@@ -12,6 +12,7 @@ dots (https://also.here/dots) is a geosocial app. It lets people mark past, curr
 - [AGENTS.md](AGENTS.md): instructions for coding agents and the hosting constraints
 - [inspiration.md](inspiration.md): related projects, standards, and apps
 - [CLAUDE.md](CLAUDE.md): points to AGENTS.md
+- [spec/spec.md](spec/spec.md): specifications and docs (the main spec index)
 - [meta/](meta/): daily session notes (`meta-YYYY-MM-DD.md`)
 - [docs/](docs/): the GitHub Pages site
   - [docs/index.html](docs/index.html): the landing page

@@ -1,0 +1,11 @@
+# Specifications
+
+The main spec index for dots. Project requirements are in [project.md](../project.md).
+
+## Contents
+
+- [spec.md](spec.md) - "Specifications and docs"
+- [spec-identity-atproto.md](spec-identity-atproto.md) - "atproto identity spec"
+- [spec-auth-atproto.md](spec-auth-atproto.md) - "atproto auth spec"
+- [spec-geo-data-structure.md](spec-geo-data-structure.md) - "geo data structure"
+- [spec-db-atproto-pds.md](spec-db-atproto-pds.md) - "database in atproto pds"
