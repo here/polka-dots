@@ -43,7 +43,7 @@ A server is only needed if dots later wants longer sessions (a confidential clie
     "grant_types": ["authorization_code", "refresh_token"],
     "response_types": ["code"],
     "redirect_uris": ["https://also.here/dots/"],
-    "scope": "atproto repo:<dots collection NSIDs>",
+    "scope": "atproto repo:here.also.dots.<record>",
     "token_endpoint_auth_method": "none",
     "dpop_bound_access_tokens": true
   }
@@ -51,10 +51,9 @@ A server is only needed if dots later wants longer sessions (a confidential clie
 - **Scopes:** request `atproto` plus fine-grained `repo:` permissions for only the dots record collections (see [spec-geo-data-structure.md](spec-geo-data-structure.md)). Avoid `transition:generic`. Private data needs `space:` scopes (see [spec-db-atproto-spaces.md](spec-db-atproto-spaces.md)).
 - **Handle resolution:** browsers can't run DNS TXT lookups, so the SDK resolves handles over HTTPS through a handle resolver service. That service is someone else's infrastructure, not ours. Choose it carefully, because it learns which handles log in.
 - **Local development:** use the atproto localhost client_id (`http://localhost` with redirect to `http://127.0.0.1:<port>/`). The Authorization Server may or may not support this.
-- **Content:** dots needs a JavaScript bundle and HTML. This conflicts with the current rule that `docs/index.html` must be exactly `hi there`. That rule has to change before login can ship.
 
 ## Open questions
 
-- The collection NSIDs and namespace for dots records. This depends on the domain we control, for example `here.also.dots.*`.
+- The record names under the `here.also.dots.*` namespace (see [spec-geo-data-structure.md](spec-geo-data-structure.md)).
 - Which handle resolver to use.
 - Whether a 2-week maximum session is acceptable, or whether dots needs a server-backed confidential client.
