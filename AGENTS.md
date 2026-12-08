@@ -8,7 +8,7 @@ The project requirements and the table of contents are in [project.md](project.m
 
 ## Hosting constraints
 
-- GitHub Pages publishes from `main` at `/` to https://here.github.io/dots/.
+- GitHub Pages publishes the `docs/` folder on `main` to https://here.github.io/dots/. Only files in `docs/` are served.
 - https://also.here/dots is served by the Cloudflare worker `dots-pages`, which forwards requests to here.github.io.
-- `index.html` must stay exactly `hi there` with no other HTML.
-- `.nojekyll` turns off Jekyll, so Markdown files are served as-is and never turned into HTML pages.
+- `docs/index.html` must stay exactly `hi there` with no other HTML.
+- `docs/.nojekyll` turns off Jekyll, so any Markdown file in `docs/` is served as-is and never turned into an HTML page.

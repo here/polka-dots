@@ -12,8 +12,9 @@ dots (https://also.here/dots) is a geosocial app. It lets people mark past, curr
 - [AGENTS.md](AGENTS.md): instructions for coding agents and the hosting constraints
 - [inspiration.md](inspiration.md): related projects, standards, and apps
 - [CLAUDE.md](CLAUDE.md): points to AGENTS.md
-- [index.html](index.html): the GitHub Pages landing page
-- [.nojekyll](.nojekyll): turns off Jekyll processing on GitHub Pages
+- [docs/](docs/): the GitHub Pages site
+  - [docs/index.html](docs/index.html): the landing page
+  - [docs/.nojekyll](docs/.nojekyll): turns off Jekyll processing on GitHub Pages
 
 ## Requirements
 
