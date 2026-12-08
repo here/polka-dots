@@ -15,10 +15,6 @@ dots (https://also.here/dots) is a geosocial app. It lets people mark past, curr
 - [index.html](index.html): the GitHub Pages landing page
 - [.nojekyll](.nojekyll): turns off Jekyll processing on GitHub Pages
 
-## Inspiration
-
-See [inspiration.md](inspiration.md) for related work: the W3C SWICG geosocial work, Foursquare and related check-in apps, Devon Zuegel's Small World, atproto Spaces, and the H3 hex grid.
-
 ## Requirements
 
 ### Locations ("dots")
