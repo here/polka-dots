@@ -39,3 +39,10 @@ Full project description, quoted from https://devonzuegel.com/page/projects:
 - **Privacy:** Spaces are access control, not encryption. Records stay on members' PDSes, and only members can read them. They sync through dedicated sync services, not the public Relay.
 - **Status:** in public beta, per the guide (checked 2026-12-08).
 - **Why it fits dots:** it's a way to share locations with a chosen group instead of publicly.
+
+## H3 global hex grid
+
+- https://h3geo.org/
+- H3 is Uber's open-source (Apache 2.0) system for indexing locations on a grid of hexagons covering the whole globe. It has 16 resolutions, from 0 (cells about 1,100 km across) down to 15 (cells about 1 m across), and each cell has a 64-bit ID.
+- Hexagons are spaced evenly from their neighbours, so it is easy to find nearby cells and to group points by area.
+- **Why it fits dots:** it lets people choose how precise a shared location is. You could share a coarse cell (roughly city or neighbourhood size) instead of exact GPS, in the same spirit as Small World. Cell IDs can also serve as keys for points of interest and for checking who is nearby.
