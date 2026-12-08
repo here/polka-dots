@@ -2,6 +2,10 @@
 
 The project requirements and the table of contents are in [project.md](project.md). Read it first.
 
+## Git
+
+- Commit freely, but push only when the user asks. Pushing to `main` publishes the site.
+
 ## Hosting constraints
 
 - GitHub Pages publishes from `main` at `/` to https://here.github.io/dots/.
