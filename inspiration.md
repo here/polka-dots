@@ -30,3 +30,12 @@ Full project description, quoted from https://devonzuegel.com/page/projects:
 > Small World is a little tool that helps you make new friends and stay in touch with old ones. It displays your friends' Twitter locations on a map and automatically notifies you when you're in the same city. Small World also notifies you when friends visit your city, reducing the # of missed connections.
 >
 > I use Small World when I travel, to find interesting people nearby. There are a lot people I'd like to share what city I'm in, but I'm not comfortable sharing my exact GPS location – sharing less granular Twitter locations is a great middle ground.
+
+## atproto Spaces
+
+- https://atproto.com/guides/spaces
+- "Spaces are a way to store and sync non-public data on AT Protocol." Each Space is a small, invite-only atproto network with its own records.
+- **Membership:** one authority (a DID, either a person or a shared identity) controls who can read and write. Membership is all-or-nothing, and apps add finer-grained roles on top.
+- **Privacy:** Spaces are access control, not encryption. Records stay on members' PDSes, and only members can read them. They sync through dedicated sync services, not the public Relay.
+- **Status:** in public beta, per the guide (checked 2026-12-08).
+- **Why it fits dots:** it's a way to share locations with a chosen group instead of publicly.

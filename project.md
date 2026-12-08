@@ -17,7 +17,7 @@ dots (https://also.here/dots) is a geosocial app. It lets people mark past, curr
 
 ## Inspiration
 
-See [inspiration.md](inspiration.md) for related work: the W3C SWICG geosocial work, Foursquare and related check-in apps, and Devon Zuegel's Small World.
+See [inspiration.md](inspiration.md) for related work: the W3C SWICG geosocial work, Foursquare and related check-in apps, Devon Zuegel's Small World, and atproto Spaces.
 
 ## Requirements
 
