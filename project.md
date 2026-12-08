@@ -1,6 +1,6 @@
-# dots
+# polka
 
-dots (https://also.here/dots) is a geosocial app. It lets people mark past, current, and future locations for:
+polka (https://also.here/polka) is a geosocial app. It lets people mark past, current, and future locations for:
 
 1. **Personal lifelogging:** a record of where you have been, where you are, and where you plan to go.
 2. **Point-of-interest discovery:** finding places worth knowing about.
@@ -33,4 +33,4 @@ dots (https://also.here/dots) is a geosocial app. It lets people mark past, curr
 - Users can discover when they are near other people.
 
 ### Hosting
-- The app is served at https://also.here/dots, which forwards to the GitHub Pages site https://here.github.io/dots/. See [AGENTS.md](AGENTS.md).
+- The app is served at https://also.here/polka, which forwards to the GitHub Pages site https://here.github.io/polka-dots/. See [AGENTS.md](AGENTS.md).

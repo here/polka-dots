@@ -1,6 +1,6 @@
 # Specifications
 
-The main spec index for dots. Project requirements are in [project.md](../project.md).
+The main spec index for polka. Project requirements are in [project.md](../project.md).
 
 ## Contents
 

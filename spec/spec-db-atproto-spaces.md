@@ -18,7 +18,7 @@ Other references:
 - Apps get access through OAuth `space:` scopes, for example `space:<spaceType>?authority=*&action=read`. Creating a space needs `manage=create`. `read_self` limits reads to the user's own records.
 - TypeScript packages: `@atproto/lex` and `@atproto/lex-space`.
 
-## Possible use in dots
+## Possible use in polka
 
 - Use `personalspace` for a private lifelog of past, current, and future dots.
 - Use `memberspace` to share locations with a chosen group, which supports finding people nearby.
@@ -26,4 +26,4 @@ Other references:
 ## Open questions
 
 - Can a browser-only client (see [spec-auth-atproto.md](spec-auth-atproto.md)) manage space credentials and read other members' records with no server? Or does reading across members need a space sync service? The guide doesn't say.
-- The space type NSID for dots.
+- The space type NSID for polka.
