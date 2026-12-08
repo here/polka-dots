@@ -2,6 +2,14 @@
 
 Related projects, standards, and apps that inform dots. See [project.md](project.md) for the requirements.
 
+## Contents
+
+- [W3C geosocial](#w3c-geosocial-swicg): https://github.com/swicg/geosocial
+- [Foursquare](#foursquare-and-related-apps): https://en.wikipedia.org/wiki/Foursquare_(company)
+- [Small World](#small-world-by-devon-zuegel): https://smallworld.kiwi/
+- [atproto Spaces](#atproto-spaces): https://atproto.com/guides/spaces
+- [H3](#h3-global-hex-grid): https://h3geo.org/
+
 ## W3C geosocial (SWICG)
 
 - https://github.com/swicg/geosocial
