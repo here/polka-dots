@@ -9,3 +9,4 @@ The main spec index for dots. Project requirements are in [project.md](../projec
 - [spec-auth-atproto.md](spec-auth-atproto.md) - "atproto auth spec"
 - [spec-geo-data-structure.md](spec-geo-data-structure.md) - "geo data structure"
 - [spec-db-atproto-pds.md](spec-db-atproto-pds.md) - "database in atproto pds"
+- [spec-db-atproto-spaces.md](spec-db-atproto-spaces.md) - "atproto pds private data"
