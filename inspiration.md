@@ -1,0 +1,32 @@
+# Inspiration
+
+Related projects, standards, and apps that inform dots. See [project.md](project.md) for the requirements.
+
+## W3C geosocial (SWICG)
+
+- https://github.com/swicg/geosocial
+- The geosocial work of the W3C Social Web Incubator Community Group (SWICG). It covers places, check-ins, and location sharing on the open social web (ActivityPub / ActivityStreams).
+
+## Foursquare and related apps
+
+- https://en.wikipedia.org/wiki/Foursquare_(company)
+- Foursquare popularized check-ins: telling people where you are right now. It later split into Foursquare City Guide, for discovering points of interest, and Swarm, for check-ins and lifelogging.
+- Related apps:
+  - **Dodgeball:** an SMS check-in service and Foursquare's predecessor.
+  - **Gowalla:** a check-in rival.
+  - **Brightkite:** another check-in rival.
+  - **Facebook Places:** check-ins inside Facebook.
+
+## Small World by Devon Zuegel
+
+- https://devonzuegel.com/page/projects
+- https://smallworld.kiwi/
+
+Full project description, quoted from https://devonzuegel.com/page/projects:
+
+> Small World – [smallworld.kiwi](https://smallworld.kiwi/)
+> June 2022
+>
+> Small World is a little tool that helps you make new friends and stay in touch with old ones. It displays your friends' Twitter locations on a map and automatically notifies you when you're in the same city. Small World also notifies you when friends visit your city, reducing the # of missed connections.
+>
+> I use Small World when I travel, to find interesting people nearby. There are a lot people I'd like to share what city I'm in, but I'm not comfortable sharing my exact GPS location – sharing less granular Twitter locations is a great middle ground.
