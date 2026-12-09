@@ -6,22 +6,31 @@
   * { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; }
   body { font-family: monospace; white-space: pre-wrap; margin: 1ch; }
   a, button, input { text-decoration: underline; cursor: pointer; }
+  iframe { display: block; width: 100%; max-width: 80ch; height: 20rem; border: 1px dotted; }
   input { text-decoration: none; cursor: text; border-bottom: 1px dotted; width: 30ch; }
 </style>
-<a href="https://also.here/">also.here</a> / polka dots
+<a href="https://also.here/">[also.here]</a> / polka dots
 
 <div id="signed-out" hidden><form id="login">handle: <input id="handle" placeholder="you.bsky.social" autocomplete="username">
 
-<button>sign in</button></form></div><div id="signed-in" hidden>signed in as <span id="who"></span>
+<button>[sign in]</button></form></div><div id="signed-in" hidden>signed in as <span id="who"></span>
 pds namespace is here.also.polka
 
-<button id="write">write here.also.polka.example</button>
+<button id="write">[write here.also.polka.example]</button>
 
-<a id="browse" target="_blank" rel="noopener">browse records on pdsls.dev</a>
+<button id="write-location">[write location to here.also.polka.example]</button>
 
-<button id="delete">delete all records in here.also.polka.*</button>  <button id="cancel" hidden>cancel</button>
+<a id="browse" target="_blank" rel="noopener">[browse records on pdsls.dev]</a>
 
-<button id="logout">sign out</button></div>
+<button id="delete">[delete all records in here.also.polka.*]</button>  <button id="cancel" hidden>[cancel]</button>
+
+<button id="logout">[sign out]</button></div>
+
+<button id="ask">[ask for location]</button>
+
+location: <span id="where"></span>
+<iframe id="map" title="map" loading="lazy"></iframe>
+<a id="osm" target="_blank" rel="noopener">[open in openstreetmap.org]</a>
 
 <span id="status"></span>
 

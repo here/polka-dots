@@ -12,7 +12,36 @@ const done = (msg) => {
   $("history").append(`${new Date().toLocaleTimeString()}  ${msg}\n`);
 };
 
+// Union Station, Los Angeles
+const DEFAULT_LOCATION = { lat: 34.0562, lng: -118.2365, label: "default: union station, los angeles" };
+
 let session;
+let here = null; // { lat, lng, accuracy } from the browser, once asked
+
+function showMap({ lat, lng, label }) {
+  const dLat = 0.006, dLng = 0.01;
+  const bbox = [lng - dLng, lat - dLat, lng + dLng, lat + dLat].map((n) => n.toFixed(6)).join(",");
+  $("map").src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lng}`;
+  $("osm").href = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=17/${lat}/${lng}`;
+  $("where").textContent = `${lat.toFixed(6)}, ${lng.toFixed(6)} (${label})`;
+}
+
+function askLocation() {
+  return new Promise((resolve, reject) => {
+    if (!navigator.geolocation) return reject(new Error("geolocation is not available in this browser"));
+    log("asking for location...");
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => {
+        here = { lat: coords.latitude, lng: coords.longitude, accuracy: coords.accuracy };
+        showMap({ ...here, label: `current, ±${Math.round(here.accuracy)} m` });
+        log("");
+        resolve(here);
+      },
+      (err) => reject(new Error("location: " + err.message)),
+      { enableHighAccuracy: true, timeout: 15000 },
+    );
+  });
+}
 let pending = null; // [{ collection, rkey }] waiting for confirmation
 
 async function xrpc(method, params, body) {
@@ -42,7 +71,7 @@ async function listNamespaceRecords() {
 
 function resetDelete() {
   pending = null;
-  $("delete").textContent = `delete all records in ${NAMESPACE}*`;
+  $("delete").textContent = `[delete all records in ${NAMESPACE}*]`;
   $("cancel").hidden = true;
 }
 
@@ -61,6 +90,9 @@ function render() {
 }
 
 async function main() {
+  showMap(DEFAULT_LOCATION);
+  $("ask").onclick = () => askLocation().catch((err) => log("error: " + err.message));
+
   if (location.origin !== new URL(CLIENT_ID).origin) {
     log("open https://also.here/polka/ to sign in");
     return;
@@ -102,6 +134,30 @@ async function main() {
     else log("error: " + JSON.stringify(body));
   };
 
+  $("write-location").onclick = async () => {
+    try {
+      const pos = here || await askLocation();
+      log("writing location...");
+      const body = await xrpc("com.atproto.repo.createRecord", null, {
+        repo: session.did,
+        collection: COLLECTION,
+        record: {
+          $type: COLLECTION,
+          createdAt: new Date().toISOString(),
+          // atproto records can't hold floats, so coordinates are strings
+          location: {
+            $type: "community.lexicon.location.geo",
+            latitude: pos.lat.toFixed(6),
+            longitude: pos.lng.toFixed(6),
+          },
+        },
+      });
+      done(`wrote location ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
+    } catch (err) {
+      log("error: " + err.message);
+    }
+  };
+
   $("delete").onclick = async () => {
     try {
       if (!pending) {
@@ -111,7 +167,7 @@ async function main() {
         const counts = {};
         for (const r of records) counts[r.collection] = (counts[r.collection] || 0) + 1;
         pending = records;
-        $("delete").textContent = `confirm: delete ${records.length} records`;
+        $("delete").textContent = `[confirm: delete ${records.length} records]`;
         $("cancel").hidden = false;
         log(Object.entries(counts).map(([c, n]) => `${c}: ${n}`).join("\n"));
         return;

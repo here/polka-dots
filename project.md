@@ -39,6 +39,8 @@ polka (https://also.here/polka) is a geosocial app. It lets people mark past, cu
 ### Sign-in
 - Users sign in with their Bluesky / atproto account (OAuth, browser only, no server).
 - Signed-in users can write a test record to `here.also.polka.example` that contains only a timestamp (`createdAt`).
+- Anyone can ask the browser for their current location. An OpenStreetMap view shows it, and defaults to Union Station, Los Angeles.
+- Signed-in users can write their location to `here.also.polka.example`: `createdAt` plus `location` (`community.lexicon.location.geo`, with latitude and longitude as strings).
 - Signed-in users can delete all their records in the `here.also.polka.*` namespace, after a confirmation step that shows the count for each collection.
 - The page is styled as plain text.
 
