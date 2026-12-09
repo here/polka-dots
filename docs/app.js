@@ -16704,7 +16704,6 @@ function fixLocation(clientMetadata) {
 // src/app.js
 var CLIENT_ID = "https://also.here/polka/oauth-client-metadata.json";
 var COLLECTION = "here.also.polka.example";
-var NAMESPACE2 = "here.also.polka.";
 var $ = (id) => document.getElementById(id);
 var log = (msg) => {
   $("status").textContent = msg;
@@ -16740,7 +16739,6 @@ function askLocation() {
     );
   });
 }
-var pending = null;
 async function xrpc(method, params, body) {
   const qs = params ? "?" + new URLSearchParams(params) : "";
   const res = await session.fetchHandler(`/xrpc/${method}${qs}`, body ? { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) } : { method: "GET" });
@@ -16748,26 +16746,18 @@ async function xrpc(method, params, body) {
   if (!res.ok) throw new Error(`${res.status} ${json.error || ""} ${json.message || ""}`.trim());
   return json;
 }
-async function listNamespaceRecords() {
-  const { collections = [] } = await xrpc("com.atproto.repo.describeRepo", { repo: session.did });
-  const records = [];
-  for (const collection of collections.filter((c) => c.startsWith(NAMESPACE2))) {
-    let cursor;
-    do {
-      const page = await xrpc(
-        "com.atproto.repo.listRecords",
-        { repo: session.did, collection, limit: "100", ...cursor ? { cursor } : {} }
-      );
-      for (const r of page.records) records.push({ collection, rkey: r.uri.split("/").pop() });
-      cursor = page.cursor;
-    } while (cursor);
-  }
-  return records;
-}
-function resetDelete() {
-  pending = null;
-  $("delete").textContent = `[delete all records in ${NAMESPACE2}*]`;
-  $("cancel").hidden = true;
+async function listRecords(collection) {
+  const rkeys = [];
+  let cursor;
+  do {
+    const page = await xrpc(
+      "com.atproto.repo.listRecords",
+      { repo: session.did, collection, limit: "100", ...cursor ? { cursor } : {} }
+    );
+    for (const r of page.records) rkeys.push(r.uri.split("/").pop());
+    cursor = page.cursor;
+  } while (cursor);
+  return rkeys;
 }
 function render() {
   $("signed-out").hidden = !!session;
@@ -16856,40 +16846,20 @@ async function main() {
   };
   $("delete").onclick = async () => {
     try {
-      if (!pending) {
-        log("counting records...");
-        const records2 = await listNamespaceRecords();
-        if (!records2.length) {
-          log(`no records in ${NAMESPACE2}*`);
-          return;
-        }
-        const counts = {};
-        for (const r of records2) counts[r.collection] = (counts[r.collection] || 0) + 1;
-        pending = records2;
-        $("delete").textContent = `[confirm: delete ${records2.length} records]`;
-        $("cancel").hidden = false;
-        log(Object.entries(counts).map(([c, n]) => `${c}: ${n}`).join("\n"));
-        return;
-      }
-      const records = pending;
-      resetDelete();
-      for (let i = 0; i < records.length; i += 100) {
-        log(`deleting ${i + 1}-${Math.min(i + 100, records.length)} of ${records.length}...`);
+      log("removing...");
+      const rkeys = await listRecords(COLLECTION);
+      for (let i = 0; i < rkeys.length; i += 100) {
+        log(`removing ${i + 1}-${Math.min(i + 100, rkeys.length)} of ${rkeys.length}...`);
         await xrpc("com.atproto.repo.applyWrites", null, {
           repo: session.did,
-          writes: records.slice(i, i + 100).map(({ collection, rkey }) => ({ $type: "com.atproto.repo.applyWrites#delete", collection, rkey }))
+          writes: rkeys.slice(i, i + 100).map((rkey) => ({ $type: "com.atproto.repo.applyWrites#delete", collection: COLLECTION, rkey }))
         });
       }
-      done(`deleted ${records.length} records in ${NAMESPACE2}*`);
+      done(`removed ${rkeys.length} records from ${COLLECTION}`);
     } catch (err) {
-      resetDelete();
       const scope = /403|scope|Forbidden/i.test(err.message) ? "\nmissing permission: sign out and sign in again to grant delete access" : "";
       log("error: " + err.message + scope);
     }
-  };
-  $("cancel").onclick = () => {
-    resetDelete();
-    log("cancelled");
   };
   $("logout").onclick = async () => {
     await session.signOut();

@@ -2,7 +2,6 @@ import { BrowserOAuthClient } from "@atproto/oauth-client-browser";
 
 const CLIENT_ID = "https://also.here/polka/oauth-client-metadata.json";
 const COLLECTION = "here.also.polka.example";
-const NAMESPACE = "here.also.polka.";
 
 const $ = (id) => document.getElementById(id);
 // status: one line, overwritten. done: appended to the list of completed actions.
@@ -42,7 +41,6 @@ function askLocation() {
     );
   });
 }
-let pending = null; // [{ collection, rkey }] waiting for confirmation
 
 async function xrpc(method, params, body) {
   const qs = params ? "?" + new URLSearchParams(params) : "";
@@ -54,25 +52,16 @@ async function xrpc(method, params, body) {
   return json;
 }
 
-async function listNamespaceRecords() {
-  const { collections = [] } = await xrpc("com.atproto.repo.describeRepo", { repo: session.did });
-  const records = [];
-  for (const collection of collections.filter((c) => c.startsWith(NAMESPACE))) {
-    let cursor;
-    do {
-      const page = await xrpc("com.atproto.repo.listRecords",
-        { repo: session.did, collection, limit: "100", ...(cursor ? { cursor } : {}) });
-      for (const r of page.records) records.push({ collection, rkey: r.uri.split("/").pop() });
-      cursor = page.cursor;
-    } while (cursor);
-  }
-  return records;
-}
-
-function resetDelete() {
-  pending = null;
-  $("delete").textContent = `[delete all records in ${NAMESPACE}*]`;
-  $("cancel").hidden = true;
+async function listRecords(collection) {
+  const rkeys = [];
+  let cursor;
+  do {
+    const page = await xrpc("com.atproto.repo.listRecords",
+      { repo: session.did, collection, limit: "100", ...(cursor ? { cursor } : {}) });
+    for (const r of page.records) rkeys.push(r.uri.split("/").pop());
+    cursor = page.cursor;
+  } while (cursor);
+  return rkeys;
 }
 
 function render() {
@@ -169,38 +158,23 @@ async function main() {
 
   $("delete").onclick = async () => {
     try {
-      if (!pending) {
-        log("counting records...");
-        const records = await listNamespaceRecords();
-        if (!records.length) { log(`no records in ${NAMESPACE}*`); return; }
-        const counts = {};
-        for (const r of records) counts[r.collection] = (counts[r.collection] || 0) + 1;
-        pending = records;
-        $("delete").textContent = `[confirm: delete ${records.length} records]`;
-        $("cancel").hidden = false;
-        log(Object.entries(counts).map(([c, n]) => `${c}: ${n}`).join("\n"));
-        return;
-      }
-      const records = pending;
-      resetDelete();
-      for (let i = 0; i < records.length; i += 100) {
-        log(`deleting ${i + 1}-${Math.min(i + 100, records.length)} of ${records.length}...`);
+      log("removing...");
+      const rkeys = await listRecords(COLLECTION);
+      for (let i = 0; i < rkeys.length; i += 100) {
+        log(`removing ${i + 1}-${Math.min(i + 100, rkeys.length)} of ${rkeys.length}...`);
         await xrpc("com.atproto.repo.applyWrites", null, {
           repo: session.did,
-          writes: records.slice(i, i + 100).map(({ collection, rkey }) =>
-            ({ $type: "com.atproto.repo.applyWrites#delete", collection, rkey })),
+          writes: rkeys.slice(i, i + 100).map((rkey) =>
+            ({ $type: "com.atproto.repo.applyWrites#delete", collection: COLLECTION, rkey })),
         });
       }
-      done(`deleted ${records.length} records in ${NAMESPACE}*`);
+      done(`removed ${rkeys.length} records from ${COLLECTION}`);
     } catch (err) {
-      resetDelete();
       const scope = /403|scope|Forbidden/i.test(err.message)
         ? "\nmissing permission: sign out and sign in again to grant delete access" : "";
       log("error: " + err.message + scope);
     }
   };
-
-  $("cancel").onclick = () => { resetDelete(); log("cancelled"); };
 
   $("logout").onclick = async () => {
     await session.signOut();
