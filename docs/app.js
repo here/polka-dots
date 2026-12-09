@@ -4,6 +4,10 @@ var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;
 var __getProtoOf = Object.getPrototypeOf;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __typeError = (msg) => {
+  throw TypeError(msg);
+};
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
 var __commonJS = (cb, mod) => function __require() {
   return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
 };
@@ -27,6 +31,20 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   isNodeMode || !mod || !mod.__esModule ? __defProp(target, "default", { value: mod, enumerable: true }) : target,
   mod
 ));
+var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
+var __accessCheck = (obj, member, msg) => member.has(obj) || __typeError("Cannot " + msg);
+var __privateGet = (obj, member, getter) => (__accessCheck(obj, member, "read from private field"), getter ? getter.call(obj) : member.get(obj));
+var __privateAdd = (obj, member, value) => member.has(obj) ? __typeError("Cannot add the same private member more than once") : member instanceof WeakSet ? member.add(obj) : member.set(obj, value);
+var __privateSet = (obj, member, value, setter) => (__accessCheck(obj, member, "write to private field"), setter ? setter.call(obj, value) : member.set(obj, value), value);
+var __privateMethod = (obj, member, method) => (__accessCheck(obj, member, "access private method"), method);
+var __privateWrapper = (obj, member, setter, getter) => ({
+  set _(value) {
+    __privateSet(obj, member, value, setter);
+  },
+  get _() {
+    return __privateGet(obj, member, getter);
+  }
+});
 
 // node_modules/core-js/internals/global-this.js
 var require_global_this = __commonJS({
@@ -73,8 +91,8 @@ var require_function_bind_native = __commonJS({
     "use strict";
     var fails = require_fails();
     module.exports = !fails(function() {
-      var test = function() {
-      }.bind();
+      var test = (function() {
+      }).bind();
       return typeof test != "function" || test.hasOwnProperty("prototype");
     });
   }
@@ -4872,10 +4890,10 @@ var empty = new Uint8Array(0);
 
 // node_modules/multiformats/dist/src/bases/base.js
 var Encoder = class {
-  name;
-  prefix;
-  baseEncode;
   constructor(name, prefix, baseEncode) {
+    __publicField(this, "name");
+    __publicField(this, "prefix");
+    __publicField(this, "baseEncode");
     this.name = name;
     this.prefix = prefix;
     this.baseEncode = baseEncode;
@@ -4889,11 +4907,11 @@ var Encoder = class {
   }
 };
 var Decoder = class {
-  name;
-  prefix;
-  baseDecode;
-  prefixCodePoint;
   constructor(name, prefix, baseDecode) {
+    __publicField(this, "name");
+    __publicField(this, "prefix");
+    __publicField(this, "baseDecode");
+    __publicField(this, "prefixCodePoint");
     this.name = name;
     this.prefix = prefix;
     const prefixCodePoint = prefix.codePointAt(0);
@@ -4918,8 +4936,8 @@ var Decoder = class {
   }
 };
 var ComposedDecoder = class {
-  decoders;
   constructor(decoders) {
+    __publicField(this, "decoders");
     this.decoders = decoders;
   }
   or(decoder6) {
@@ -4942,13 +4960,13 @@ function or(left, right) {
   });
 }
 var Codec = class {
-  name;
-  prefix;
-  baseEncode;
-  baseDecode;
-  encoder;
-  decoder;
   constructor(name, prefix, baseEncode, baseDecode) {
+    __publicField(this, "name");
+    __publicField(this, "prefix");
+    __publicField(this, "baseEncode");
+    __publicField(this, "baseDecode");
+    __publicField(this, "encoder");
+    __publicField(this, "decoder");
     this.name = name;
     this.prefix = prefix;
     this.baseEncode = baseEncode;
@@ -5658,27 +5676,14 @@ var __esDecorate = function(ctor, descriptorIn, decorators, contextIn, initializ
   done2 = true;
 };
 var Key = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_isPrivate_decorators;
   let _get_isSymetric_decorators;
   let _get_publicJwk_decorators;
   let _get_bareJwk_decorators;
   let _get_algorithms_decorators;
-  return class Key {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      _get_isPrivate_decorators = [cachedGetter];
-      _get_isSymetric_decorators = [cachedGetter];
-      _get_publicJwk_decorators = [cachedGetter];
-      _get_bareJwk_decorators = [cachedGetter];
-      _get_algorithms_decorators = [cachedGetter];
-      __esDecorate(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
+  return _a2 = class {
     constructor(jwk) {
       this.jwk = (__runInitializers(this, _instanceExtraInitializers), jwk);
     }
@@ -5789,7 +5794,20 @@ var Key = (() => {
       }
       return true;
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    _get_isPrivate_decorators = [cachedGetter];
+    _get_isSymetric_decorators = [cachedGetter];
+    _get_publicJwk_decorators = [cachedGetter];
+    _get_bareJwk_decorators = [cachedGetter];
+    _get_algorithms_decorators = [cachedGetter];
+    __esDecorate(_a2, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate(_a2, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate(_a2, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate(_a2, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate(_a2, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 function buildPublicKeyOps(keyUsages) {
   if (keyUsages == null)
@@ -5847,19 +5865,13 @@ var __esDecorate2 = function(ctor, descriptorIn, decorators, contextIn, initiali
 var extractPrivateJwk = (key) => key.privateJwk;
 var extractPublicJwk = (key) => key.publicJwk;
 var Keyset = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_signAlgorithms_decorators;
   let _get_publicJwks_decorators;
   let _get_privateJwks_decorators;
-  return class Keyset5 {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      __esDecorate2(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate2(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate2(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
-    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+  return _a2 = class {
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof _a2 ? [...iterable.preferredSigningAlgorithms] : [
       // Prefer elliptic curve algorithms
       "EdDSA",
       "ES256K",
@@ -6004,7 +6016,13 @@ var Keyset = (() => {
     toJSON() {
       return structuredClone(this.publicJwks);
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    __esDecorate2(_a2, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate2(_a2, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate2(_a2, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 
 // node_modules/jose/dist/browser/runtime/webcrypto.js
@@ -8178,27 +8196,14 @@ var __esDecorate3 = function(ctor, descriptorIn, decorators, contextIn, initiali
   done2 = true;
 };
 var Key2 = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_isPrivate_decorators;
   let _get_isSymetric_decorators;
   let _get_publicJwk_decorators;
   let _get_bareJwk_decorators;
   let _get_algorithms_decorators;
-  return class Key {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      _get_isPrivate_decorators = [cachedGetter2];
-      _get_isSymetric_decorators = [cachedGetter2];
-      _get_publicJwk_decorators = [cachedGetter2];
-      _get_bareJwk_decorators = [cachedGetter2];
-      _get_algorithms_decorators = [cachedGetter2];
-      __esDecorate3(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate3(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate3(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate3(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate3(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
+  return _a2 = class {
     constructor(jwk) {
       this.jwk = (__runInitializers3(this, _instanceExtraInitializers), jwk);
     }
@@ -8309,7 +8314,20 @@ var Key2 = (() => {
       }
       return true;
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    _get_isPrivate_decorators = [cachedGetter2];
+    _get_isSymetric_decorators = [cachedGetter2];
+    _get_publicJwk_decorators = [cachedGetter2];
+    _get_bareJwk_decorators = [cachedGetter2];
+    _get_algorithms_decorators = [cachedGetter2];
+    __esDecorate3(_a2, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate3(_a2, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate3(_a2, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate3(_a2, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate3(_a2, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 function buildPublicKeyOps2(keyUsages) {
   if (keyUsages == null)
@@ -8367,19 +8385,13 @@ var __esDecorate4 = function(ctor, descriptorIn, decorators, contextIn, initiali
 var extractPrivateJwk2 = (key) => key.privateJwk;
 var extractPublicJwk2 = (key) => key.publicJwk;
 var Keyset2 = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_signAlgorithms_decorators;
   let _get_publicJwks_decorators;
   let _get_privateJwks_decorators;
-  return class Keyset5 {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      __esDecorate4(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate4(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate4(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
-    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+  return _a2 = class {
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof _a2 ? [...iterable.preferredSigningAlgorithms] : [
       // Prefer elliptic curve algorithms
       "EdDSA",
       "ES256K",
@@ -8524,7 +8536,13 @@ var Keyset2 = (() => {
     toJSON() {
       return structuredClone(this.publicJwks);
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    __esDecorate4(_a2, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate4(_a2, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate4(_a2, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 
 // node_modules/@atproto/jwk-jose/dist/util.js
@@ -8679,7 +8697,7 @@ var JoseKey = class _JoseKey extends Key2 {
     const kid = either(jwk.kid, inputKid);
     if (jwk.use != null && isPrivateJwk2(jwk)) {
       console.warn('Deprecation warning: Private JWK with a "use" property will be rejected in the future. Please remove replace "use" with (valid) "key_ops".');
-      jwk.key_ops ??= jwk.use === "sig" ? ["sign"] : ["encrypt"];
+      jwk.key_ops ?? (jwk.key_ops = jwk.use === "sig" ? ["sign"] : ["encrypt"]);
       delete jwk.use;
     }
     return new _JoseKey(jwkSchema2.parse({ ...jwk, kid }));
@@ -9180,22 +9198,23 @@ function assert(condition, message2 = "Assertion failed") {
 // node_modules/@atproto-labs/simple-store/dist/cached-getter.js
 var returnTrue = () => true;
 var returnFalse = () => false;
+var _pending, _getter, _store, _options;
 var CachedGetter = class {
-  #pending = /* @__PURE__ */ new Map();
-  #getter;
-  #store;
-  #options = {};
   constructor(getter, store, options = {}) {
-    this.#getter = getter;
-    this.#store = store;
-    this.#options = options;
+    __privateAdd(this, _pending, /* @__PURE__ */ new Map());
+    __privateAdd(this, _getter);
+    __privateAdd(this, _store);
+    __privateAdd(this, _options, {});
+    __privateSet(this, _getter, getter);
+    __privateSet(this, _store, store);
+    __privateSet(this, _options, options);
   }
   async get(key, { signal, context, allowStale = false, noCache = false } = {}) {
     signal?.throwIfAborted();
-    const { isStale, deleteOnError } = this.#options;
+    const { isStale, deleteOnError } = __privateGet(this, _options);
     const allowStored = noCache ? returnFalse : allowStale || isStale == null ? returnTrue : async (value2) => !await isStale(key, value2);
     let previousExecutionFlow;
-    while (previousExecutionFlow = this.#pending.get(key)) {
+    while (previousExecutionFlow = __privateGet(this, _pending).get(key)) {
       try {
         const { isFresh, value: value2 } = await previousExecutionFlow;
         if (isFresh)
@@ -9215,7 +9234,7 @@ var CachedGetter = class {
       signal?.throwIfAborted();
       return Promise.resolve().then(async () => {
         const options = { signal, noCache, context };
-        return this.#getter.call(null, key, options, storedValue);
+        return __privateGet(this, _getter).call(null, key, options, storedValue);
       }).catch(async (err) => {
         if (storedValue !== void 0) {
           try {
@@ -9232,11 +9251,11 @@ var CachedGetter = class {
         return { isFresh: true, value: value2 };
       });
     }).finally(() => {
-      assert(this.#pending.get(key) === currentExecutionFlow, `Pending item for key "${key}" was replaced before it finished.`);
-      this.#pending.delete(key);
+      assert(__privateGet(this, _pending).get(key) === currentExecutionFlow, `Pending item for key "${key}" was replaced before it finished.`);
+      __privateGet(this, _pending).delete(key);
     });
-    assert(!this.#pending.has(key), `Concurrent execution flow for key "${key}" should not exist.`);
-    this.#pending.set(key, currentExecutionFlow);
+    assert(!__privateGet(this, _pending).has(key), `Concurrent execution flow for key "${key}" should not exist.`);
+    __privateGet(this, _pending).set(key, currentExecutionFlow);
     const { value } = await currentExecutionFlow;
     return value;
   }
@@ -9246,15 +9265,19 @@ var CachedGetter = class {
   // @NOTE We define the store methods here to allow for overriding them in
   // subclasses.
   async getStored(key, options) {
-    return this.#store.get(key, options);
+    return __privateGet(this, _store).get(key, options);
   }
   async setStored(key, value) {
-    await this.#store.set(key, value);
+    await __privateGet(this, _store).set(key, value);
   }
   async delStored(key, _cause) {
-    await this.#store.del(key);
+    await __privateGet(this, _store).del(key);
   }
 };
+_pending = new WeakMap();
+_getter = new WeakMap();
+_store = new WeakMap();
+_options = new WeakMap();
 
 // node_modules/@atproto-labs/simple-store/dist/swallow-store-errors.js
 var logStoreError = (err, operation) => {
@@ -9308,19 +9331,21 @@ var AC = globalThis.AbortController;
 var AS = globalThis.AbortSignal;
 if (typeof AC === "undefined") {
   AS = class AbortSignal {
-    onabort;
-    _onabort = [];
-    reason;
-    aborted = false;
+    constructor() {
+      __publicField(this, "onabort");
+      __publicField(this, "_onabort", []);
+      __publicField(this, "reason");
+      __publicField(this, "aborted", false);
+    }
     addEventListener(_, fn) {
       this._onabort.push(fn);
     }
   };
   AC = class AbortController {
     constructor() {
+      __publicField(this, "signal", new AS());
       warnACPolyfill();
     }
-    signal = new AS();
     abort(reason) {
       if (this.signal.aborted)
         return;
@@ -9350,26 +9375,25 @@ var ZeroArray = class extends Array {
     this.fill(0);
   }
 };
-var Stack = class _Stack {
-  heap;
-  length;
-  // private constructor
-  static #constructing = false;
-  static create(max) {
-    const HeapCls = getUintArray(max);
-    if (!HeapCls)
-      return [];
-    _Stack.#constructing = true;
-    const s = new _Stack(max, HeapCls);
-    _Stack.#constructing = false;
-    return s;
-  }
+var _constructing;
+var _Stack = class _Stack {
   constructor(max, HeapCls) {
-    if (!_Stack.#constructing) {
+    __publicField(this, "heap");
+    __publicField(this, "length");
+    if (!__privateGet(_Stack, _constructing)) {
       throw new TypeError("instantiate Stack using Stack.create(n)");
     }
     this.heap = new HeapCls(max);
     this.length = 0;
+  }
+  static create(max) {
+    const HeapCls = getUintArray(max);
+    if (!HeapCls)
+      return [];
+    __privateSet(_Stack, _constructing, true);
+    const s = new _Stack(max, HeapCls);
+    __privateSet(_Stack, _constructing, false);
+    return s;
   }
   push(n) {
     this.heap[this.length++] = n;
@@ -9378,175 +9402,124 @@ var Stack = class _Stack {
     return this.heap[--this.length];
   }
 };
-var LRUCache = class _LRUCache {
-  // options that cannot be changed without disaster
-  #max;
-  #maxSize;
-  #dispose;
-  #disposeAfter;
-  #fetchMethod;
-  #memoMethod;
-  /**
-   * {@link LRUCache.OptionsBase.ttl}
-   */
-  ttl;
-  /**
-   * {@link LRUCache.OptionsBase.ttlResolution}
-   */
-  ttlResolution;
-  /**
-   * {@link LRUCache.OptionsBase.ttlAutopurge}
-   */
-  ttlAutopurge;
-  /**
-   * {@link LRUCache.OptionsBase.updateAgeOnGet}
-   */
-  updateAgeOnGet;
-  /**
-   * {@link LRUCache.OptionsBase.updateAgeOnHas}
-   */
-  updateAgeOnHas;
-  /**
-   * {@link LRUCache.OptionsBase.allowStale}
-   */
-  allowStale;
-  /**
-   * {@link LRUCache.OptionsBase.noDisposeOnSet}
-   */
-  noDisposeOnSet;
-  /**
-   * {@link LRUCache.OptionsBase.noUpdateTTL}
-   */
-  noUpdateTTL;
-  /**
-   * {@link LRUCache.OptionsBase.maxEntrySize}
-   */
-  maxEntrySize;
-  /**
-   * {@link LRUCache.OptionsBase.sizeCalculation}
-   */
-  sizeCalculation;
-  /**
-   * {@link LRUCache.OptionsBase.noDeleteOnFetchRejection}
-   */
-  noDeleteOnFetchRejection;
-  /**
-   * {@link LRUCache.OptionsBase.noDeleteOnStaleGet}
-   */
-  noDeleteOnStaleGet;
-  /**
-   * {@link LRUCache.OptionsBase.allowStaleOnFetchAbort}
-   */
-  allowStaleOnFetchAbort;
-  /**
-   * {@link LRUCache.OptionsBase.allowStaleOnFetchRejection}
-   */
-  allowStaleOnFetchRejection;
-  /**
-   * {@link LRUCache.OptionsBase.ignoreFetchAbort}
-   */
-  ignoreFetchAbort;
-  // computed properties
-  #size;
-  #calculatedSize;
-  #keyMap;
-  #keyList;
-  #valList;
-  #next;
-  #prev;
-  #head;
-  #tail;
-  #free;
-  #disposed;
-  #sizes;
-  #starts;
-  #ttls;
-  #hasDispose;
-  #hasFetchMethod;
-  #hasDisposeAfter;
-  /**
-   * Do not call this method unless you need to inspect the
-   * inner workings of the cache.  If anything returned by this
-   * object is modified in any way, strange breakage may occur.
-   *
-   * These fields are private for a reason!
-   *
-   * @internal
-   */
-  static unsafeExposeInternals(c) {
-    return {
-      // properties
-      starts: c.#starts,
-      ttls: c.#ttls,
-      sizes: c.#sizes,
-      keyMap: c.#keyMap,
-      keyList: c.#keyList,
-      valList: c.#valList,
-      next: c.#next,
-      prev: c.#prev,
-      get head() {
-        return c.#head;
-      },
-      get tail() {
-        return c.#tail;
-      },
-      free: c.#free,
-      // methods
-      isBackgroundFetch: (p) => c.#isBackgroundFetch(p),
-      backgroundFetch: (k, index, options, context) => c.#backgroundFetch(k, index, options, context),
-      moveToTail: (index) => c.#moveToTail(index),
-      indexes: (options) => c.#indexes(options),
-      rindexes: (options) => c.#rindexes(options),
-      isStale: (index) => c.#isStale(index)
-    };
-  }
-  // Protected read-only members
-  /**
-   * {@link LRUCache.OptionsBase.max} (read-only)
-   */
-  get max() {
-    return this.#max;
-  }
-  /**
-   * {@link LRUCache.OptionsBase.maxSize} (read-only)
-   */
-  get maxSize() {
-    return this.#maxSize;
-  }
-  /**
-   * The total computed size of items in the cache (read-only)
-   */
-  get calculatedSize() {
-    return this.#calculatedSize;
-  }
-  /**
-   * The number of items stored in the cache (read-only)
-   */
-  get size() {
-    return this.#size;
-  }
-  /**
-   * {@link LRUCache.OptionsBase.fetchMethod} (read-only)
-   */
-  get fetchMethod() {
-    return this.#fetchMethod;
-  }
-  get memoMethod() {
-    return this.#memoMethod;
-  }
-  /**
-   * {@link LRUCache.OptionsBase.dispose} (read-only)
-   */
-  get dispose() {
-    return this.#dispose;
-  }
-  /**
-   * {@link LRUCache.OptionsBase.disposeAfter} (read-only)
-   */
-  get disposeAfter() {
-    return this.#disposeAfter;
-  }
+_constructing = new WeakMap();
+// private constructor
+__privateAdd(_Stack, _constructing, false);
+var Stack = _Stack;
+var _a, _b, _max, _maxSize, _dispose, _disposeAfter, _fetchMethod, _memoMethod, _size, _calculatedSize, _keyMap, _keyList, _valList, _next, _prev, _head, _tail, _free, _disposed, _sizes, _starts, _ttls, _hasDispose, _hasFetchMethod, _hasDisposeAfter, _LRUCache_instances, initializeTTLTracking_fn, _updateItemAge, _statusTTL, _setItemTTL, _isStale, initializeSizeTracking_fn, _removeItemSize, _addItemSize, _requireSize, indexes_fn, rindexes_fn, isValidIndex_fn, evict_fn, backgroundFetch_fn, isBackgroundFetch_fn, connect_fn, moveToTail_fn, delete_fn, clear_fn;
+var _LRUCache = class _LRUCache {
   constructor(options) {
+    __privateAdd(this, _LRUCache_instances);
+    // options that cannot be changed without disaster
+    __privateAdd(this, _max);
+    __privateAdd(this, _maxSize);
+    __privateAdd(this, _dispose);
+    __privateAdd(this, _disposeAfter);
+    __privateAdd(this, _fetchMethod);
+    __privateAdd(this, _memoMethod);
+    /**
+     * {@link LRUCache.OptionsBase.ttl}
+     */
+    __publicField(this, "ttl");
+    /**
+     * {@link LRUCache.OptionsBase.ttlResolution}
+     */
+    __publicField(this, "ttlResolution");
+    /**
+     * {@link LRUCache.OptionsBase.ttlAutopurge}
+     */
+    __publicField(this, "ttlAutopurge");
+    /**
+     * {@link LRUCache.OptionsBase.updateAgeOnGet}
+     */
+    __publicField(this, "updateAgeOnGet");
+    /**
+     * {@link LRUCache.OptionsBase.updateAgeOnHas}
+     */
+    __publicField(this, "updateAgeOnHas");
+    /**
+     * {@link LRUCache.OptionsBase.allowStale}
+     */
+    __publicField(this, "allowStale");
+    /**
+     * {@link LRUCache.OptionsBase.noDisposeOnSet}
+     */
+    __publicField(this, "noDisposeOnSet");
+    /**
+     * {@link LRUCache.OptionsBase.noUpdateTTL}
+     */
+    __publicField(this, "noUpdateTTL");
+    /**
+     * {@link LRUCache.OptionsBase.maxEntrySize}
+     */
+    __publicField(this, "maxEntrySize");
+    /**
+     * {@link LRUCache.OptionsBase.sizeCalculation}
+     */
+    __publicField(this, "sizeCalculation");
+    /**
+     * {@link LRUCache.OptionsBase.noDeleteOnFetchRejection}
+     */
+    __publicField(this, "noDeleteOnFetchRejection");
+    /**
+     * {@link LRUCache.OptionsBase.noDeleteOnStaleGet}
+     */
+    __publicField(this, "noDeleteOnStaleGet");
+    /**
+     * {@link LRUCache.OptionsBase.allowStaleOnFetchAbort}
+     */
+    __publicField(this, "allowStaleOnFetchAbort");
+    /**
+     * {@link LRUCache.OptionsBase.allowStaleOnFetchRejection}
+     */
+    __publicField(this, "allowStaleOnFetchRejection");
+    /**
+     * {@link LRUCache.OptionsBase.ignoreFetchAbort}
+     */
+    __publicField(this, "ignoreFetchAbort");
+    // computed properties
+    __privateAdd(this, _size);
+    __privateAdd(this, _calculatedSize);
+    __privateAdd(this, _keyMap);
+    __privateAdd(this, _keyList);
+    __privateAdd(this, _valList);
+    __privateAdd(this, _next);
+    __privateAdd(this, _prev);
+    __privateAdd(this, _head);
+    __privateAdd(this, _tail);
+    __privateAdd(this, _free);
+    __privateAdd(this, _disposed);
+    __privateAdd(this, _sizes);
+    __privateAdd(this, _starts);
+    __privateAdd(this, _ttls);
+    __privateAdd(this, _hasDispose);
+    __privateAdd(this, _hasFetchMethod);
+    __privateAdd(this, _hasDisposeAfter);
+    // conditionally set private methods related to TTL
+    __privateAdd(this, _updateItemAge, () => {
+    });
+    __privateAdd(this, _statusTTL, () => {
+    });
+    __privateAdd(this, _setItemTTL, () => {
+    });
+    /* c8 ignore stop */
+    __privateAdd(this, _isStale, () => false);
+    __privateAdd(this, _removeItemSize, (_i) => {
+    });
+    __privateAdd(this, _addItemSize, (_i, _s, _st) => {
+    });
+    __privateAdd(this, _requireSize, (_k, _v, size, sizeCalculation) => {
+      if (size || sizeCalculation) {
+        throw new TypeError("cannot set size without setting maxSize or maxEntrySize on cache");
+      }
+      return 0;
+    });
+    /**
+     * A String value that is used in the creation of the default string
+     * description of an object. Called by the built-in method
+     * `Object.prototype.toString`.
+     */
+    __publicField(this, _a, "LRUCache");
     const { max = 0, ttl, ttlResolution = 1, ttlAutopurge, updateAgeOnGet, updateAgeOnHas, allowStale, dispose, disposeAfter, noDisposeOnSet, noUpdateTTL, maxSize = 0, maxEntrySize = 0, sizeCalculation, fetchMethod, memoMethod, noDeleteOnFetchRejection, noDeleteOnStaleGet, allowStaleOnFetchRejection, allowStaleOnFetchAbort, ignoreFetchAbort } = options;
     if (max !== 0 && !isPosInt(max)) {
       throw new TypeError("max option must be a nonnegative integer");
@@ -9555,12 +9528,12 @@ var LRUCache = class _LRUCache {
     if (!UintArray) {
       throw new Error("invalid max value: " + max);
     }
-    this.#max = max;
-    this.#maxSize = maxSize;
-    this.maxEntrySize = maxEntrySize || this.#maxSize;
+    __privateSet(this, _max, max);
+    __privateSet(this, _maxSize, maxSize);
+    this.maxEntrySize = maxEntrySize || __privateGet(this, _maxSize);
     this.sizeCalculation = sizeCalculation;
     if (this.sizeCalculation) {
-      if (!this.#maxSize && !this.maxEntrySize) {
+      if (!__privateGet(this, _maxSize) && !this.maxEntrySize) {
         throw new TypeError("cannot set sizeCalculation without setting maxSize or maxEntrySize");
       }
       if (typeof this.sizeCalculation !== "function") {
@@ -9570,34 +9543,34 @@ var LRUCache = class _LRUCache {
     if (memoMethod !== void 0 && typeof memoMethod !== "function") {
       throw new TypeError("memoMethod must be a function if defined");
     }
-    this.#memoMethod = memoMethod;
+    __privateSet(this, _memoMethod, memoMethod);
     if (fetchMethod !== void 0 && typeof fetchMethod !== "function") {
       throw new TypeError("fetchMethod must be a function if specified");
     }
-    this.#fetchMethod = fetchMethod;
-    this.#hasFetchMethod = !!fetchMethod;
-    this.#keyMap = /* @__PURE__ */ new Map();
-    this.#keyList = new Array(max).fill(void 0);
-    this.#valList = new Array(max).fill(void 0);
-    this.#next = new UintArray(max);
-    this.#prev = new UintArray(max);
-    this.#head = 0;
-    this.#tail = 0;
-    this.#free = Stack.create(max);
-    this.#size = 0;
-    this.#calculatedSize = 0;
+    __privateSet(this, _fetchMethod, fetchMethod);
+    __privateSet(this, _hasFetchMethod, !!fetchMethod);
+    __privateSet(this, _keyMap, /* @__PURE__ */ new Map());
+    __privateSet(this, _keyList, new Array(max).fill(void 0));
+    __privateSet(this, _valList, new Array(max).fill(void 0));
+    __privateSet(this, _next, new UintArray(max));
+    __privateSet(this, _prev, new UintArray(max));
+    __privateSet(this, _head, 0);
+    __privateSet(this, _tail, 0);
+    __privateSet(this, _free, Stack.create(max));
+    __privateSet(this, _size, 0);
+    __privateSet(this, _calculatedSize, 0);
     if (typeof dispose === "function") {
-      this.#dispose = dispose;
+      __privateSet(this, _dispose, dispose);
     }
     if (typeof disposeAfter === "function") {
-      this.#disposeAfter = disposeAfter;
-      this.#disposed = [];
+      __privateSet(this, _disposeAfter, disposeAfter);
+      __privateSet(this, _disposed, []);
     } else {
-      this.#disposeAfter = void 0;
-      this.#disposed = void 0;
+      __privateSet(this, _disposeAfter, void 0);
+      __privateSet(this, _disposed, void 0);
     }
-    this.#hasDispose = !!this.#dispose;
-    this.#hasDisposeAfter = !!this.#disposeAfter;
+    __privateSet(this, _hasDispose, !!__privateGet(this, _dispose));
+    __privateSet(this, _hasDisposeAfter, !!__privateGet(this, _disposeAfter));
     this.noDisposeOnSet = !!noDisposeOnSet;
     this.noUpdateTTL = !!noUpdateTTL;
     this.noDeleteOnFetchRejection = !!noDeleteOnFetchRejection;
@@ -9605,15 +9578,15 @@ var LRUCache = class _LRUCache {
     this.allowStaleOnFetchAbort = !!allowStaleOnFetchAbort;
     this.ignoreFetchAbort = !!ignoreFetchAbort;
     if (this.maxEntrySize !== 0) {
-      if (this.#maxSize !== 0) {
-        if (!isPosInt(this.#maxSize)) {
+      if (__privateGet(this, _maxSize) !== 0) {
+        if (!isPosInt(__privateGet(this, _maxSize))) {
           throw new TypeError("maxSize must be a positive integer if specified");
         }
       }
       if (!isPosInt(this.maxEntrySize)) {
         throw new TypeError("maxEntrySize must be a positive integer if specified");
       }
-      this.#initializeSizeTracking();
+      __privateMethod(this, _LRUCache_instances, initializeSizeTracking_fn).call(this);
     }
     this.allowStale = !!allowStale;
     this.noDeleteOnStaleGet = !!noDeleteOnStaleGet;
@@ -9626,12 +9599,12 @@ var LRUCache = class _LRUCache {
       if (!isPosInt(this.ttl)) {
         throw new TypeError("ttl must be a positive integer if specified");
       }
-      this.#initializeTTLTracking();
+      __privateMethod(this, _LRUCache_instances, initializeTTLTracking_fn).call(this);
     }
-    if (this.#max === 0 && this.ttl === 0 && this.#maxSize === 0) {
+    if (__privateGet(this, _max) === 0 && this.ttl === 0 && __privateGet(this, _maxSize) === 0) {
       throw new TypeError("At least one of max, maxSize, or ttl is required");
     }
-    if (!this.ttlAutopurge && !this.#max && !this.#maxSize) {
+    if (!this.ttlAutopurge && !__privateGet(this, _max) && !__privateGet(this, _maxSize)) {
       const code = "LRU_CACHE_UNBOUNDED";
       if (shouldWarn(code)) {
         warned.add(code);
@@ -9641,184 +9614,120 @@ var LRUCache = class _LRUCache {
     }
   }
   /**
+   * Do not call this method unless you need to inspect the
+   * inner workings of the cache.  If anything returned by this
+   * object is modified in any way, strange breakage may occur.
+   *
+   * These fields are private for a reason!
+   *
+   * @internal
+   */
+  static unsafeExposeInternals(c) {
+    return {
+      // properties
+      starts: __privateGet(c, _starts),
+      ttls: __privateGet(c, _ttls),
+      sizes: __privateGet(c, _sizes),
+      keyMap: __privateGet(c, _keyMap),
+      keyList: __privateGet(c, _keyList),
+      valList: __privateGet(c, _valList),
+      next: __privateGet(c, _next),
+      prev: __privateGet(c, _prev),
+      get head() {
+        return __privateGet(c, _head);
+      },
+      get tail() {
+        return __privateGet(c, _tail);
+      },
+      free: __privateGet(c, _free),
+      // methods
+      isBackgroundFetch: (p) => {
+        var _a2;
+        return __privateMethod(_a2 = c, _LRUCache_instances, isBackgroundFetch_fn).call(_a2, p);
+      },
+      backgroundFetch: (k, index, options, context) => {
+        var _a2;
+        return __privateMethod(_a2 = c, _LRUCache_instances, backgroundFetch_fn).call(_a2, k, index, options, context);
+      },
+      moveToTail: (index) => {
+        var _a2;
+        return __privateMethod(_a2 = c, _LRUCache_instances, moveToTail_fn).call(_a2, index);
+      },
+      indexes: (options) => {
+        var _a2;
+        return __privateMethod(_a2 = c, _LRUCache_instances, indexes_fn).call(_a2, options);
+      },
+      rindexes: (options) => {
+        var _a2;
+        return __privateMethod(_a2 = c, _LRUCache_instances, rindexes_fn).call(_a2, options);
+      },
+      isStale: (index) => {
+        var _a2;
+        return __privateGet(_a2 = c, _isStale).call(_a2, index);
+      }
+    };
+  }
+  // Protected read-only members
+  /**
+   * {@link LRUCache.OptionsBase.max} (read-only)
+   */
+  get max() {
+    return __privateGet(this, _max);
+  }
+  /**
+   * {@link LRUCache.OptionsBase.maxSize} (read-only)
+   */
+  get maxSize() {
+    return __privateGet(this, _maxSize);
+  }
+  /**
+   * The total computed size of items in the cache (read-only)
+   */
+  get calculatedSize() {
+    return __privateGet(this, _calculatedSize);
+  }
+  /**
+   * The number of items stored in the cache (read-only)
+   */
+  get size() {
+    return __privateGet(this, _size);
+  }
+  /**
+   * {@link LRUCache.OptionsBase.fetchMethod} (read-only)
+   */
+  get fetchMethod() {
+    return __privateGet(this, _fetchMethod);
+  }
+  get memoMethod() {
+    return __privateGet(this, _memoMethod);
+  }
+  /**
+   * {@link LRUCache.OptionsBase.dispose} (read-only)
+   */
+  get dispose() {
+    return __privateGet(this, _dispose);
+  }
+  /**
+   * {@link LRUCache.OptionsBase.disposeAfter} (read-only)
+   */
+  get disposeAfter() {
+    return __privateGet(this, _disposeAfter);
+  }
+  /**
    * Return the number of ms left in the item's TTL. If item is not in cache,
    * returns `0`. Returns `Infinity` if item is in cache without a defined TTL.
    */
   getRemainingTTL(key) {
-    return this.#keyMap.has(key) ? Infinity : 0;
-  }
-  #initializeTTLTracking() {
-    const ttls = new ZeroArray(this.#max);
-    const starts = new ZeroArray(this.#max);
-    this.#ttls = ttls;
-    this.#starts = starts;
-    this.#setItemTTL = (index, ttl, start = perf.now()) => {
-      starts[index] = ttl !== 0 ? start : 0;
-      ttls[index] = ttl;
-      if (ttl !== 0 && this.ttlAutopurge) {
-        const t = setTimeout(() => {
-          if (this.#isStale(index)) {
-            this.#delete(this.#keyList[index], "expire");
-          }
-        }, ttl + 1);
-        if (t.unref) {
-          t.unref();
-        }
-      }
-    };
-    this.#updateItemAge = (index) => {
-      starts[index] = ttls[index] !== 0 ? perf.now() : 0;
-    };
-    this.#statusTTL = (status, index) => {
-      if (ttls[index]) {
-        const ttl = ttls[index];
-        const start = starts[index];
-        if (!ttl || !start)
-          return;
-        status.ttl = ttl;
-        status.start = start;
-        status.now = cachedNow || getNow();
-        const age = status.now - start;
-        status.remainingTTL = ttl - age;
-      }
-    };
-    let cachedNow = 0;
-    const getNow = () => {
-      const n = perf.now();
-      if (this.ttlResolution > 0) {
-        cachedNow = n;
-        const t = setTimeout(() => cachedNow = 0, this.ttlResolution);
-        if (t.unref) {
-          t.unref();
-        }
-      }
-      return n;
-    };
-    this.getRemainingTTL = (key) => {
-      const index = this.#keyMap.get(key);
-      if (index === void 0) {
-        return 0;
-      }
-      const ttl = ttls[index];
-      const start = starts[index];
-      if (!ttl || !start) {
-        return Infinity;
-      }
-      const age = (cachedNow || getNow()) - start;
-      return ttl - age;
-    };
-    this.#isStale = (index) => {
-      const s = starts[index];
-      const t = ttls[index];
-      return !!t && !!s && (cachedNow || getNow()) - s > t;
-    };
-  }
-  // conditionally set private methods related to TTL
-  #updateItemAge = () => {
-  };
-  #statusTTL = () => {
-  };
-  #setItemTTL = () => {
-  };
-  /* c8 ignore stop */
-  #isStale = () => false;
-  #initializeSizeTracking() {
-    const sizes = new ZeroArray(this.#max);
-    this.#calculatedSize = 0;
-    this.#sizes = sizes;
-    this.#removeItemSize = (index) => {
-      this.#calculatedSize -= sizes[index];
-      sizes[index] = 0;
-    };
-    this.#requireSize = (k, v, size, sizeCalculation) => {
-      if (this.#isBackgroundFetch(v)) {
-        return 0;
-      }
-      if (!isPosInt(size)) {
-        if (sizeCalculation) {
-          if (typeof sizeCalculation !== "function") {
-            throw new TypeError("sizeCalculation must be a function");
-          }
-          size = sizeCalculation(v, k);
-          if (!isPosInt(size)) {
-            throw new TypeError("sizeCalculation return invalid (expect positive integer)");
-          }
-        } else {
-          throw new TypeError("invalid size value (must be positive integer). When maxSize or maxEntrySize is used, sizeCalculation or size must be set.");
-        }
-      }
-      return size;
-    };
-    this.#addItemSize = (index, size, status) => {
-      sizes[index] = size;
-      if (this.#maxSize) {
-        const maxSize = this.#maxSize - sizes[index];
-        while (this.#calculatedSize > maxSize) {
-          this.#evict(true);
-        }
-      }
-      this.#calculatedSize += sizes[index];
-      if (status) {
-        status.entrySize = size;
-        status.totalCalculatedSize = this.#calculatedSize;
-      }
-    };
-  }
-  #removeItemSize = (_i) => {
-  };
-  #addItemSize = (_i, _s, _st) => {
-  };
-  #requireSize = (_k, _v, size, sizeCalculation) => {
-    if (size || sizeCalculation) {
-      throw new TypeError("cannot set size without setting maxSize or maxEntrySize on cache");
-    }
-    return 0;
-  };
-  *#indexes({ allowStale = this.allowStale } = {}) {
-    if (this.#size) {
-      for (let i = this.#tail; true; ) {
-        if (!this.#isValidIndex(i)) {
-          break;
-        }
-        if (allowStale || !this.#isStale(i)) {
-          yield i;
-        }
-        if (i === this.#head) {
-          break;
-        } else {
-          i = this.#prev[i];
-        }
-      }
-    }
-  }
-  *#rindexes({ allowStale = this.allowStale } = {}) {
-    if (this.#size) {
-      for (let i = this.#head; true; ) {
-        if (!this.#isValidIndex(i)) {
-          break;
-        }
-        if (allowStale || !this.#isStale(i)) {
-          yield i;
-        }
-        if (i === this.#tail) {
-          break;
-        } else {
-          i = this.#next[i];
-        }
-      }
-    }
-  }
-  #isValidIndex(index) {
-    return index !== void 0 && this.#keyMap.get(this.#keyList[index]) === index;
+    return __privateGet(this, _keyMap).has(key) ? Infinity : 0;
   }
   /**
    * Return a generator yielding `[key, value]` pairs,
    * in order from most recently used to least recently used.
    */
   *entries() {
-    for (const i of this.#indexes()) {
-      if (this.#valList[i] !== void 0 && this.#keyList[i] !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
-        yield [this.#keyList[i], this.#valList[i]];
+    for (const i of __privateMethod(this, _LRUCache_instances, indexes_fn).call(this)) {
+      if (__privateGet(this, _valList)[i] !== void 0 && __privateGet(this, _keyList)[i] !== void 0 && !__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, __privateGet(this, _valList)[i])) {
+        yield [__privateGet(this, _keyList)[i], __privateGet(this, _valList)[i]];
       }
     }
   }
@@ -9829,9 +9738,9 @@ var LRUCache = class _LRUCache {
    * in order from least recently used to most recently used.
    */
   *rentries() {
-    for (const i of this.#rindexes()) {
-      if (this.#valList[i] !== void 0 && this.#keyList[i] !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
-        yield [this.#keyList[i], this.#valList[i]];
+    for (const i of __privateMethod(this, _LRUCache_instances, rindexes_fn).call(this)) {
+      if (__privateGet(this, _valList)[i] !== void 0 && __privateGet(this, _keyList)[i] !== void 0 && !__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, __privateGet(this, _valList)[i])) {
+        yield [__privateGet(this, _keyList)[i], __privateGet(this, _valList)[i]];
       }
     }
   }
@@ -9840,9 +9749,9 @@ var LRUCache = class _LRUCache {
    * in order from most recently used to least recently used.
    */
   *keys() {
-    for (const i of this.#indexes()) {
-      const k = this.#keyList[i];
-      if (k !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+    for (const i of __privateMethod(this, _LRUCache_instances, indexes_fn).call(this)) {
+      const k = __privateGet(this, _keyList)[i];
+      if (k !== void 0 && !__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, __privateGet(this, _valList)[i])) {
         yield k;
       }
     }
@@ -9854,9 +9763,9 @@ var LRUCache = class _LRUCache {
    * in order from least recently used to most recently used.
    */
   *rkeys() {
-    for (const i of this.#rindexes()) {
-      const k = this.#keyList[i];
-      if (k !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+    for (const i of __privateMethod(this, _LRUCache_instances, rindexes_fn).call(this)) {
+      const k = __privateGet(this, _keyList)[i];
+      if (k !== void 0 && !__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, __privateGet(this, _valList)[i])) {
         yield k;
       }
     }
@@ -9866,10 +9775,10 @@ var LRUCache = class _LRUCache {
    * in order from most recently used to least recently used.
    */
   *values() {
-    for (const i of this.#indexes()) {
-      const v = this.#valList[i];
-      if (v !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
-        yield this.#valList[i];
+    for (const i of __privateMethod(this, _LRUCache_instances, indexes_fn).call(this)) {
+      const v = __privateGet(this, _valList)[i];
+      if (v !== void 0 && !__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, __privateGet(this, _valList)[i])) {
+        yield __privateGet(this, _valList)[i];
       }
     }
   }
@@ -9880,10 +9789,10 @@ var LRUCache = class _LRUCache {
    * in order from least recently used to most recently used.
    */
   *rvalues() {
-    for (const i of this.#rindexes()) {
-      const v = this.#valList[i];
-      if (v !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
-        yield this.#valList[i];
+    for (const i of __privateMethod(this, _LRUCache_instances, rindexes_fn).call(this)) {
+      const v = __privateGet(this, _valList)[i];
+      if (v !== void 0 && !__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, __privateGet(this, _valList)[i])) {
+        yield __privateGet(this, _valList)[i];
       }
     }
   }
@@ -9891,27 +9800,21 @@ var LRUCache = class _LRUCache {
    * Iterating over the cache itself yields the same results as
    * {@link LRUCache.entries}
    */
-  [Symbol.iterator]() {
+  [(_b = Symbol.iterator, _a = Symbol.toStringTag, _b)]() {
     return this.entries();
   }
-  /**
-   * A String value that is used in the creation of the default string
-   * description of an object. Called by the built-in method
-   * `Object.prototype.toString`.
-   */
-  [Symbol.toStringTag] = "LRUCache";
   /**
    * Find a value for which the supplied fn method returns a truthy value,
    * similar to `Array.find()`. fn is called as `fn(value, key, cache)`.
    */
   find(fn, getOptions = {}) {
-    for (const i of this.#indexes()) {
-      const v = this.#valList[i];
-      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+    for (const i of __privateMethod(this, _LRUCache_instances, indexes_fn).call(this)) {
+      const v = __privateGet(this, _valList)[i];
+      const value = __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v) ? v.__staleWhileFetching : v;
       if (value === void 0)
         continue;
-      if (fn(value, this.#keyList[i], this)) {
-        return this.get(this.#keyList[i], getOptions);
+      if (fn(value, __privateGet(this, _keyList)[i], this)) {
+        return this.get(__privateGet(this, _keyList)[i], getOptions);
       }
     }
   }
@@ -9927,12 +9830,12 @@ var LRUCache = class _LRUCache {
    * Does not update age or recenty of use, or iterate over stale values.
    */
   forEach(fn, thisp = this) {
-    for (const i of this.#indexes()) {
-      const v = this.#valList[i];
-      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+    for (const i of __privateMethod(this, _LRUCache_instances, indexes_fn).call(this)) {
+      const v = __privateGet(this, _valList)[i];
+      const value = __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v) ? v.__staleWhileFetching : v;
       if (value === void 0)
         continue;
-      fn.call(thisp, value, this.#keyList[i], this);
+      fn.call(thisp, value, __privateGet(this, _keyList)[i], this);
     }
   }
   /**
@@ -9940,12 +9843,12 @@ var LRUCache = class _LRUCache {
    * reverse order.  (ie, less recently used items are iterated over first.)
    */
   rforEach(fn, thisp = this) {
-    for (const i of this.#rindexes()) {
-      const v = this.#valList[i];
-      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+    for (const i of __privateMethod(this, _LRUCache_instances, rindexes_fn).call(this)) {
+      const v = __privateGet(this, _valList)[i];
+      const value = __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v) ? v.__staleWhileFetching : v;
       if (value === void 0)
         continue;
-      fn.call(thisp, value, this.#keyList[i], this);
+      fn.call(thisp, value, __privateGet(this, _keyList)[i], this);
     }
   }
   /**
@@ -9954,9 +9857,9 @@ var LRUCache = class _LRUCache {
    */
   purgeStale() {
     let deleted = false;
-    for (const i of this.#rindexes({ allowStale: true })) {
-      if (this.#isStale(i)) {
-        this.#delete(this.#keyList[i], "expire");
+    for (const i of __privateMethod(this, _LRUCache_instances, rindexes_fn).call(this, { allowStale: true })) {
+      if (__privateGet(this, _isStale).call(this, i)) {
+        __privateMethod(this, _LRUCache_instances, delete_fn).call(this, __privateGet(this, _keyList)[i], "expire");
         deleted = true;
       }
     }
@@ -9975,25 +9878,25 @@ var LRUCache = class _LRUCache {
    * if relevant.
    */
   info(key) {
-    const i = this.#keyMap.get(key);
+    const i = __privateGet(this, _keyMap).get(key);
     if (i === void 0)
       return void 0;
-    const v = this.#valList[i];
-    const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+    const v = __privateGet(this, _valList)[i];
+    const value = __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v) ? v.__staleWhileFetching : v;
     if (value === void 0)
       return void 0;
     const entry = { value };
-    if (this.#ttls && this.#starts) {
-      const ttl = this.#ttls[i];
-      const start = this.#starts[i];
+    if (__privateGet(this, _ttls) && __privateGet(this, _starts)) {
+      const ttl = __privateGet(this, _ttls)[i];
+      const start = __privateGet(this, _starts)[i];
       if (ttl && start) {
         const remain = ttl - (perf.now() - start);
         entry.ttl = remain;
         entry.start = Date.now();
       }
     }
-    if (this.#sizes) {
-      entry.size = this.#sizes[i];
+    if (__privateGet(this, _sizes)) {
+      entry.size = __privateGet(this, _sizes)[i];
     }
     return entry;
   }
@@ -10012,20 +9915,20 @@ var LRUCache = class _LRUCache {
    */
   dump() {
     const arr = [];
-    for (const i of this.#indexes({ allowStale: true })) {
-      const key = this.#keyList[i];
-      const v = this.#valList[i];
-      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+    for (const i of __privateMethod(this, _LRUCache_instances, indexes_fn).call(this, { allowStale: true })) {
+      const key = __privateGet(this, _keyList)[i];
+      const v = __privateGet(this, _valList)[i];
+      const value = __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v) ? v.__staleWhileFetching : v;
       if (value === void 0 || key === void 0)
         continue;
       const entry = { value };
-      if (this.#ttls && this.#starts) {
-        entry.ttl = this.#ttls[i];
-        const age = perf.now() - this.#starts[i];
+      if (__privateGet(this, _ttls) && __privateGet(this, _starts)) {
+        entry.ttl = __privateGet(this, _ttls)[i];
+        const age = perf.now() - __privateGet(this, _starts)[i];
         entry.start = Math.floor(Date.now() - age);
       }
-      if (this.#sizes) {
-        entry.size = this.#sizes[i];
+      if (__privateGet(this, _sizes)) {
+        entry.size = __privateGet(this, _sizes)[i];
       }
       arr.unshift([key, entry]);
     }
@@ -10081,64 +9984,65 @@ var LRUCache = class _LRUCache {
    * `cache.delete(key)`. `undefined` is never stored in the cache.
    */
   set(k, v, setOptions = {}) {
+    var _a2, _b2, _c;
     if (v === void 0) {
       this.delete(k);
       return this;
     }
     const { ttl = this.ttl, start, noDisposeOnSet = this.noDisposeOnSet, sizeCalculation = this.sizeCalculation, status } = setOptions;
     let { noUpdateTTL = this.noUpdateTTL } = setOptions;
-    const size = this.#requireSize(k, v, setOptions.size || 0, sizeCalculation);
+    const size = __privateGet(this, _requireSize).call(this, k, v, setOptions.size || 0, sizeCalculation);
     if (this.maxEntrySize && size > this.maxEntrySize) {
       if (status) {
         status.set = "miss";
         status.maxEntrySizeExceeded = true;
       }
-      this.#delete(k, "set");
+      __privateMethod(this, _LRUCache_instances, delete_fn).call(this, k, "set");
       return this;
     }
-    let index = this.#size === 0 ? void 0 : this.#keyMap.get(k);
+    let index = __privateGet(this, _size) === 0 ? void 0 : __privateGet(this, _keyMap).get(k);
     if (index === void 0) {
-      index = this.#size === 0 ? this.#tail : this.#free.length !== 0 ? this.#free.pop() : this.#size === this.#max ? this.#evict(false) : this.#size;
-      this.#keyList[index] = k;
-      this.#valList[index] = v;
-      this.#keyMap.set(k, index);
-      this.#next[this.#tail] = index;
-      this.#prev[index] = this.#tail;
-      this.#tail = index;
-      this.#size++;
-      this.#addItemSize(index, size, status);
+      index = __privateGet(this, _size) === 0 ? __privateGet(this, _tail) : __privateGet(this, _free).length !== 0 ? __privateGet(this, _free).pop() : __privateGet(this, _size) === __privateGet(this, _max) ? __privateMethod(this, _LRUCache_instances, evict_fn).call(this, false) : __privateGet(this, _size);
+      __privateGet(this, _keyList)[index] = k;
+      __privateGet(this, _valList)[index] = v;
+      __privateGet(this, _keyMap).set(k, index);
+      __privateGet(this, _next)[__privateGet(this, _tail)] = index;
+      __privateGet(this, _prev)[index] = __privateGet(this, _tail);
+      __privateSet(this, _tail, index);
+      __privateWrapper(this, _size)._++;
+      __privateGet(this, _addItemSize).call(this, index, size, status);
       if (status)
         status.set = "add";
       noUpdateTTL = false;
     } else {
-      this.#moveToTail(index);
-      const oldVal = this.#valList[index];
+      __privateMethod(this, _LRUCache_instances, moveToTail_fn).call(this, index);
+      const oldVal = __privateGet(this, _valList)[index];
       if (v !== oldVal) {
-        if (this.#hasFetchMethod && this.#isBackgroundFetch(oldVal)) {
+        if (__privateGet(this, _hasFetchMethod) && __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, oldVal)) {
           oldVal.__abortController.abort(new Error("replaced"));
           const { __staleWhileFetching: s } = oldVal;
           if (s !== void 0 && !noDisposeOnSet) {
-            if (this.#hasDispose) {
-              this.#dispose?.(s, k, "set");
+            if (__privateGet(this, _hasDispose)) {
+              (_a2 = __privateGet(this, _dispose)) == null ? void 0 : _a2.call(this, s, k, "set");
             }
-            if (this.#hasDisposeAfter) {
-              this.#disposed?.push([s, k, "set"]);
+            if (__privateGet(this, _hasDisposeAfter)) {
+              __privateGet(this, _disposed)?.push([s, k, "set"]);
             }
           }
         } else if (!noDisposeOnSet) {
-          if (this.#hasDispose) {
-            this.#dispose?.(oldVal, k, "set");
+          if (__privateGet(this, _hasDispose)) {
+            (_b2 = __privateGet(this, _dispose)) == null ? void 0 : _b2.call(this, oldVal, k, "set");
           }
-          if (this.#hasDisposeAfter) {
-            this.#disposed?.push([oldVal, k, "set"]);
+          if (__privateGet(this, _hasDisposeAfter)) {
+            __privateGet(this, _disposed)?.push([oldVal, k, "set"]);
           }
         }
-        this.#removeItemSize(index);
-        this.#addItemSize(index, size, status);
-        this.#valList[index] = v;
+        __privateGet(this, _removeItemSize).call(this, index);
+        __privateGet(this, _addItemSize).call(this, index, size, status);
+        __privateGet(this, _valList)[index] = v;
         if (status) {
           status.set = "replace";
-          const oldValue = oldVal && this.#isBackgroundFetch(oldVal) ? oldVal.__staleWhileFetching : oldVal;
+          const oldValue = oldVal && __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, oldVal) ? oldVal.__staleWhileFetching : oldVal;
           if (oldValue !== void 0)
             status.oldValue = oldValue;
         }
@@ -10146,21 +10050,21 @@ var LRUCache = class _LRUCache {
         status.set = "update";
       }
     }
-    if (ttl !== 0 && !this.#ttls) {
-      this.#initializeTTLTracking();
+    if (ttl !== 0 && !__privateGet(this, _ttls)) {
+      __privateMethod(this, _LRUCache_instances, initializeTTLTracking_fn).call(this);
     }
-    if (this.#ttls) {
+    if (__privateGet(this, _ttls)) {
       if (!noUpdateTTL) {
-        this.#setItemTTL(index, ttl, start);
+        __privateGet(this, _setItemTTL).call(this, index, ttl, start);
       }
       if (status)
-        this.#statusTTL(status, index);
+        __privateGet(this, _statusTTL).call(this, status, index);
     }
-    if (!noDisposeOnSet && this.#hasDisposeAfter && this.#disposed) {
-      const dt = this.#disposed;
+    if (!noDisposeOnSet && __privateGet(this, _hasDisposeAfter) && __privateGet(this, _disposed)) {
+      const dt = __privateGet(this, _disposed);
       let task;
       while (task = dt?.shift()) {
-        this.#disposeAfter?.(...task);
+        (_c = __privateGet(this, _disposeAfter)) == null ? void 0 : _c.call(this, ...task);
       }
     }
     return this;
@@ -10170,11 +10074,12 @@ var LRUCache = class _LRUCache {
    * `undefined` if cache is empty.
    */
   pop() {
+    var _a2;
     try {
-      while (this.#size) {
-        const val = this.#valList[this.#head];
-        this.#evict(true);
-        if (this.#isBackgroundFetch(val)) {
+      while (__privateGet(this, _size)) {
+        const val = __privateGet(this, _valList)[__privateGet(this, _head)];
+        __privateMethod(this, _LRUCache_instances, evict_fn).call(this, true);
+        if (__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, val)) {
           if (val.__staleWhileFetching) {
             return val.__staleWhileFetching;
           }
@@ -10183,44 +10088,14 @@ var LRUCache = class _LRUCache {
         }
       }
     } finally {
-      if (this.#hasDisposeAfter && this.#disposed) {
-        const dt = this.#disposed;
+      if (__privateGet(this, _hasDisposeAfter) && __privateGet(this, _disposed)) {
+        const dt = __privateGet(this, _disposed);
         let task;
         while (task = dt?.shift()) {
-          this.#disposeAfter?.(...task);
+          (_a2 = __privateGet(this, _disposeAfter)) == null ? void 0 : _a2.call(this, ...task);
         }
       }
     }
-  }
-  #evict(free) {
-    const head = this.#head;
-    const k = this.#keyList[head];
-    const v = this.#valList[head];
-    if (this.#hasFetchMethod && this.#isBackgroundFetch(v)) {
-      v.__abortController.abort(new Error("evicted"));
-    } else if (this.#hasDispose || this.#hasDisposeAfter) {
-      if (this.#hasDispose) {
-        this.#dispose?.(v, k, "evict");
-      }
-      if (this.#hasDisposeAfter) {
-        this.#disposed?.push([v, k, "evict"]);
-      }
-    }
-    this.#removeItemSize(head);
-    if (free) {
-      this.#keyList[head] = void 0;
-      this.#valList[head] = void 0;
-      this.#free.push(head);
-    }
-    if (this.#size === 1) {
-      this.#head = this.#tail = 0;
-      this.#free.length = 0;
-    } else {
-      this.#head = this.#next[head];
-    }
-    this.#keyMap.delete(k);
-    this.#size--;
-    return head;
   }
   /**
    * Check if a key is in the cache, without updating the recency of use.
@@ -10240,24 +10115,24 @@ var LRUCache = class _LRUCache {
    */
   has(k, hasOptions = {}) {
     const { updateAgeOnHas = this.updateAgeOnHas, status } = hasOptions;
-    const index = this.#keyMap.get(k);
+    const index = __privateGet(this, _keyMap).get(k);
     if (index !== void 0) {
-      const v = this.#valList[index];
-      if (this.#isBackgroundFetch(v) && v.__staleWhileFetching === void 0) {
+      const v = __privateGet(this, _valList)[index];
+      if (__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v) && v.__staleWhileFetching === void 0) {
         return false;
       }
-      if (!this.#isStale(index)) {
+      if (!__privateGet(this, _isStale).call(this, index)) {
         if (updateAgeOnHas) {
-          this.#updateItemAge(index);
+          __privateGet(this, _updateItemAge).call(this, index);
         }
         if (status) {
           status.has = "hit";
-          this.#statusTTL(status, index);
+          __privateGet(this, _statusTTL).call(this, status, index);
         }
         return true;
       } else if (status) {
         status.has = "stale";
-        this.#statusTTL(status, index);
+        __privateGet(this, _statusTTL).call(this, status, index);
       }
     } else if (status) {
       status.has = "miss";
@@ -10273,125 +10148,12 @@ var LRUCache = class _LRUCache {
    */
   peek(k, peekOptions = {}) {
     const { allowStale = this.allowStale } = peekOptions;
-    const index = this.#keyMap.get(k);
-    if (index === void 0 || !allowStale && this.#isStale(index)) {
+    const index = __privateGet(this, _keyMap).get(k);
+    if (index === void 0 || !allowStale && __privateGet(this, _isStale).call(this, index)) {
       return;
     }
-    const v = this.#valList[index];
-    return this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
-  }
-  #backgroundFetch(k, index, options, context) {
-    const v = index === void 0 ? void 0 : this.#valList[index];
-    if (this.#isBackgroundFetch(v)) {
-      return v;
-    }
-    const ac = new AC();
-    const { signal } = options;
-    signal?.addEventListener("abort", () => ac.abort(signal.reason), {
-      signal: ac.signal
-    });
-    const fetchOpts = {
-      signal: ac.signal,
-      options,
-      context
-    };
-    const cb = (v2, updateCache = false) => {
-      const { aborted } = ac.signal;
-      const ignoreAbort = options.ignoreFetchAbort && v2 !== void 0;
-      if (options.status) {
-        if (aborted && !updateCache) {
-          options.status.fetchAborted = true;
-          options.status.fetchError = ac.signal.reason;
-          if (ignoreAbort)
-            options.status.fetchAbortIgnored = true;
-        } else {
-          options.status.fetchResolved = true;
-        }
-      }
-      if (aborted && !ignoreAbort && !updateCache) {
-        return fetchFail(ac.signal.reason);
-      }
-      const bf2 = p;
-      if (this.#valList[index] === p) {
-        if (v2 === void 0) {
-          if (bf2.__staleWhileFetching) {
-            this.#valList[index] = bf2.__staleWhileFetching;
-          } else {
-            this.#delete(k, "fetch");
-          }
-        } else {
-          if (options.status)
-            options.status.fetchUpdated = true;
-          this.set(k, v2, fetchOpts.options);
-        }
-      }
-      return v2;
-    };
-    const eb = (er) => {
-      if (options.status) {
-        options.status.fetchRejected = true;
-        options.status.fetchError = er;
-      }
-      return fetchFail(er);
-    };
-    const fetchFail = (er) => {
-      const { aborted } = ac.signal;
-      const allowStaleAborted = aborted && options.allowStaleOnFetchAbort;
-      const allowStale = allowStaleAborted || options.allowStaleOnFetchRejection;
-      const noDelete = allowStale || options.noDeleteOnFetchRejection;
-      const bf2 = p;
-      if (this.#valList[index] === p) {
-        const del = !noDelete || bf2.__staleWhileFetching === void 0;
-        if (del) {
-          this.#delete(k, "fetch");
-        } else if (!allowStaleAborted) {
-          this.#valList[index] = bf2.__staleWhileFetching;
-        }
-      }
-      if (allowStale) {
-        if (options.status && bf2.__staleWhileFetching !== void 0) {
-          options.status.returnedStale = true;
-        }
-        return bf2.__staleWhileFetching;
-      } else if (bf2.__returned === bf2) {
-        throw er;
-      }
-    };
-    const pcall = (res, rej) => {
-      const fmp = this.#fetchMethod?.(k, v, fetchOpts);
-      if (fmp && fmp instanceof Promise) {
-        fmp.then((v2) => res(v2 === void 0 ? void 0 : v2), rej);
-      }
-      ac.signal.addEventListener("abort", () => {
-        if (!options.ignoreFetchAbort || options.allowStaleOnFetchAbort) {
-          res(void 0);
-          if (options.allowStaleOnFetchAbort) {
-            res = (v2) => cb(v2, true);
-          }
-        }
-      });
-    };
-    if (options.status)
-      options.status.fetchDispatched = true;
-    const p = new Promise(pcall).then(cb, eb);
-    const bf = Object.assign(p, {
-      __abortController: ac,
-      __staleWhileFetching: v,
-      __returned: void 0
-    });
-    if (index === void 0) {
-      this.set(k, bf, { ...fetchOpts.options, status: void 0 });
-      index = this.#keyMap.get(k);
-    } else {
-      this.#valList[index] = bf;
-    }
-    return bf;
-  }
-  #isBackgroundFetch(p) {
-    if (!this.#hasFetchMethod)
-      return false;
-    const b = p;
-    return !!b && b instanceof Promise && b.hasOwnProperty("__staleWhileFetching") && b.__abortController instanceof AC;
+    const v = __privateGet(this, _valList)[index];
+    return __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v) ? v.__staleWhileFetching : v;
   }
   async fetch(k, fetchOptions = {}) {
     const {
@@ -10415,7 +10177,7 @@ var LRUCache = class _LRUCache {
       status,
       signal
     } = fetchOptions;
-    if (!this.#hasFetchMethod) {
+    if (!__privateGet(this, _hasFetchMethod)) {
       if (status)
         status.fetch = "get";
       return this.get(k, {
@@ -10441,15 +10203,15 @@ var LRUCache = class _LRUCache {
       status,
       signal
     };
-    let index = this.#keyMap.get(k);
+    let index = __privateGet(this, _keyMap).get(k);
     if (index === void 0) {
       if (status)
         status.fetch = "miss";
-      const p = this.#backgroundFetch(k, index, options, context);
+      const p = __privateMethod(this, _LRUCache_instances, backgroundFetch_fn).call(this, k, index, options, context);
       return p.__returned = p;
     } else {
-      const v = this.#valList[index];
-      if (this.#isBackgroundFetch(v)) {
+      const v = __privateGet(this, _valList)[index];
+      if (__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v)) {
         const stale = allowStale && v.__staleWhileFetching !== void 0;
         if (status) {
           status.fetch = "inflight";
@@ -10458,19 +10220,19 @@ var LRUCache = class _LRUCache {
         }
         return stale ? v.__staleWhileFetching : v.__returned = v;
       }
-      const isStale = this.#isStale(index);
+      const isStale = __privateGet(this, _isStale).call(this, index);
       if (!forceRefresh && !isStale) {
         if (status)
           status.fetch = "hit";
-        this.#moveToTail(index);
+        __privateMethod(this, _LRUCache_instances, moveToTail_fn).call(this, index);
         if (updateAgeOnGet) {
-          this.#updateItemAge(index);
+          __privateGet(this, _updateItemAge).call(this, index);
         }
         if (status)
-          this.#statusTTL(status, index);
+          __privateGet(this, _statusTTL).call(this, status, index);
         return v;
       }
-      const p = this.#backgroundFetch(k, index, options, context);
+      const p = __privateMethod(this, _LRUCache_instances, backgroundFetch_fn).call(this, k, index, options, context);
       const hasStale = p.__staleWhileFetching !== void 0;
       const staleVal = hasStale && allowStale;
       if (status) {
@@ -10488,7 +10250,7 @@ var LRUCache = class _LRUCache {
     return v;
   }
   memo(k, memoOptions = {}) {
-    const memoMethod = this.#memoMethod;
+    const memoMethod = __privateGet(this, _memoMethod);
     if (!memoMethod) {
       throw new Error("no memoMethod provided to constructor");
     }
@@ -10511,18 +10273,18 @@ var LRUCache = class _LRUCache {
    */
   get(k, getOptions = {}) {
     const { allowStale = this.allowStale, updateAgeOnGet = this.updateAgeOnGet, noDeleteOnStaleGet = this.noDeleteOnStaleGet, status } = getOptions;
-    const index = this.#keyMap.get(k);
+    const index = __privateGet(this, _keyMap).get(k);
     if (index !== void 0) {
-      const value = this.#valList[index];
-      const fetching = this.#isBackgroundFetch(value);
+      const value = __privateGet(this, _valList)[index];
+      const fetching = __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, value);
       if (status)
-        this.#statusTTL(status, index);
-      if (this.#isStale(index)) {
+        __privateGet(this, _statusTTL).call(this, status, index);
+      if (__privateGet(this, _isStale).call(this, index)) {
         if (status)
           status.get = "stale";
         if (!fetching) {
           if (!noDeleteOnStaleGet) {
-            this.#delete(k, "expire");
+            __privateMethod(this, _LRUCache_instances, delete_fn).call(this, k, "expire");
           }
           if (status && allowStale)
             status.returnedStale = true;
@@ -10539,29 +10301,14 @@ var LRUCache = class _LRUCache {
         if (fetching) {
           return value.__staleWhileFetching;
         }
-        this.#moveToTail(index);
+        __privateMethod(this, _LRUCache_instances, moveToTail_fn).call(this, index);
         if (updateAgeOnGet) {
-          this.#updateItemAge(index);
+          __privateGet(this, _updateItemAge).call(this, index);
         }
         return value;
       }
     } else if (status) {
       status.get = "miss";
-    }
-  }
-  #connect(p, n) {
-    this.#prev[n] = p;
-    this.#next[p] = n;
-  }
-  #moveToTail(index) {
-    if (index !== this.#tail) {
-      if (index === this.#head) {
-        this.#head = this.#next[index];
-      } else {
-        this.#connect(this.#prev[index], this.#next[index]);
-      }
-      this.#connect(this.#tail, index);
-      this.#tail = index;
     }
   }
   /**
@@ -10570,101 +10317,440 @@ var LRUCache = class _LRUCache {
    * Returns true if the key was deleted, false otherwise.
    */
   delete(k) {
-    return this.#delete(k, "delete");
-  }
-  #delete(k, reason) {
-    let deleted = false;
-    if (this.#size !== 0) {
-      const index = this.#keyMap.get(k);
-      if (index !== void 0) {
-        deleted = true;
-        if (this.#size === 1) {
-          this.#clear(reason);
-        } else {
-          this.#removeItemSize(index);
-          const v = this.#valList[index];
-          if (this.#isBackgroundFetch(v)) {
-            v.__abortController.abort(new Error("deleted"));
-          } else if (this.#hasDispose || this.#hasDisposeAfter) {
-            if (this.#hasDispose) {
-              this.#dispose?.(v, k, reason);
-            }
-            if (this.#hasDisposeAfter) {
-              this.#disposed?.push([v, k, reason]);
-            }
-          }
-          this.#keyMap.delete(k);
-          this.#keyList[index] = void 0;
-          this.#valList[index] = void 0;
-          if (index === this.#tail) {
-            this.#tail = this.#prev[index];
-          } else if (index === this.#head) {
-            this.#head = this.#next[index];
-          } else {
-            const pi = this.#prev[index];
-            this.#next[pi] = this.#next[index];
-            const ni = this.#next[index];
-            this.#prev[ni] = this.#prev[index];
-          }
-          this.#size--;
-          this.#free.push(index);
-        }
-      }
-    }
-    if (this.#hasDisposeAfter && this.#disposed?.length) {
-      const dt = this.#disposed;
-      let task;
-      while (task = dt?.shift()) {
-        this.#disposeAfter?.(...task);
-      }
-    }
-    return deleted;
+    return __privateMethod(this, _LRUCache_instances, delete_fn).call(this, k, "delete");
   }
   /**
    * Clear the cache entirely, throwing away all values.
    */
   clear() {
-    return this.#clear("delete");
+    return __privateMethod(this, _LRUCache_instances, clear_fn).call(this, "delete");
   }
-  #clear(reason) {
-    for (const index of this.#rindexes({ allowStale: true })) {
-      const v = this.#valList[index];
-      if (this.#isBackgroundFetch(v)) {
-        v.__abortController.abort(new Error("deleted"));
-      } else {
-        const k = this.#keyList[index];
-        if (this.#hasDispose) {
-          this.#dispose?.(v, k, reason);
+};
+_max = new WeakMap();
+_maxSize = new WeakMap();
+_dispose = new WeakMap();
+_disposeAfter = new WeakMap();
+_fetchMethod = new WeakMap();
+_memoMethod = new WeakMap();
+_size = new WeakMap();
+_calculatedSize = new WeakMap();
+_keyMap = new WeakMap();
+_keyList = new WeakMap();
+_valList = new WeakMap();
+_next = new WeakMap();
+_prev = new WeakMap();
+_head = new WeakMap();
+_tail = new WeakMap();
+_free = new WeakMap();
+_disposed = new WeakMap();
+_sizes = new WeakMap();
+_starts = new WeakMap();
+_ttls = new WeakMap();
+_hasDispose = new WeakMap();
+_hasFetchMethod = new WeakMap();
+_hasDisposeAfter = new WeakMap();
+_LRUCache_instances = new WeakSet();
+initializeTTLTracking_fn = function() {
+  const ttls = new ZeroArray(__privateGet(this, _max));
+  const starts = new ZeroArray(__privateGet(this, _max));
+  __privateSet(this, _ttls, ttls);
+  __privateSet(this, _starts, starts);
+  __privateSet(this, _setItemTTL, (index, ttl, start = perf.now()) => {
+    starts[index] = ttl !== 0 ? start : 0;
+    ttls[index] = ttl;
+    if (ttl !== 0 && this.ttlAutopurge) {
+      const t = setTimeout(() => {
+        if (__privateGet(this, _isStale).call(this, index)) {
+          __privateMethod(this, _LRUCache_instances, delete_fn).call(this, __privateGet(this, _keyList)[index], "expire");
         }
-        if (this.#hasDisposeAfter) {
-          this.#disposed?.push([v, k, reason]);
-        }
+      }, ttl + 1);
+      if (t.unref) {
+        t.unref();
       }
     }
-    this.#keyMap.clear();
-    this.#valList.fill(void 0);
-    this.#keyList.fill(void 0);
-    if (this.#ttls && this.#starts) {
-      this.#ttls.fill(0);
-      this.#starts.fill(0);
+  });
+  __privateSet(this, _updateItemAge, (index) => {
+    starts[index] = ttls[index] !== 0 ? perf.now() : 0;
+  });
+  __privateSet(this, _statusTTL, (status, index) => {
+    if (ttls[index]) {
+      const ttl = ttls[index];
+      const start = starts[index];
+      if (!ttl || !start)
+        return;
+      status.ttl = ttl;
+      status.start = start;
+      status.now = cachedNow || getNow();
+      const age = status.now - start;
+      status.remainingTTL = ttl - age;
     }
-    if (this.#sizes) {
-      this.#sizes.fill(0);
+  });
+  let cachedNow = 0;
+  const getNow = () => {
+    const n = perf.now();
+    if (this.ttlResolution > 0) {
+      cachedNow = n;
+      const t = setTimeout(() => cachedNow = 0, this.ttlResolution);
+      if (t.unref) {
+        t.unref();
+      }
     }
-    this.#head = 0;
-    this.#tail = 0;
-    this.#free.length = 0;
-    this.#calculatedSize = 0;
-    this.#size = 0;
-    if (this.#hasDisposeAfter && this.#disposed) {
-      const dt = this.#disposed;
-      let task;
-      while (task = dt?.shift()) {
-        this.#disposeAfter?.(...task);
+    return n;
+  };
+  this.getRemainingTTL = (key) => {
+    const index = __privateGet(this, _keyMap).get(key);
+    if (index === void 0) {
+      return 0;
+    }
+    const ttl = ttls[index];
+    const start = starts[index];
+    if (!ttl || !start) {
+      return Infinity;
+    }
+    const age = (cachedNow || getNow()) - start;
+    return ttl - age;
+  };
+  __privateSet(this, _isStale, (index) => {
+    const s = starts[index];
+    const t = ttls[index];
+    return !!t && !!s && (cachedNow || getNow()) - s > t;
+  });
+};
+_updateItemAge = new WeakMap();
+_statusTTL = new WeakMap();
+_setItemTTL = new WeakMap();
+_isStale = new WeakMap();
+initializeSizeTracking_fn = function() {
+  const sizes = new ZeroArray(__privateGet(this, _max));
+  __privateSet(this, _calculatedSize, 0);
+  __privateSet(this, _sizes, sizes);
+  __privateSet(this, _removeItemSize, (index) => {
+    __privateSet(this, _calculatedSize, __privateGet(this, _calculatedSize) - sizes[index]);
+    sizes[index] = 0;
+  });
+  __privateSet(this, _requireSize, (k, v, size, sizeCalculation) => {
+    if (__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v)) {
+      return 0;
+    }
+    if (!isPosInt(size)) {
+      if (sizeCalculation) {
+        if (typeof sizeCalculation !== "function") {
+          throw new TypeError("sizeCalculation must be a function");
+        }
+        size = sizeCalculation(v, k);
+        if (!isPosInt(size)) {
+          throw new TypeError("sizeCalculation return invalid (expect positive integer)");
+        }
+      } else {
+        throw new TypeError("invalid size value (must be positive integer). When maxSize or maxEntrySize is used, sizeCalculation or size must be set.");
+      }
+    }
+    return size;
+  });
+  __privateSet(this, _addItemSize, (index, size, status) => {
+    sizes[index] = size;
+    if (__privateGet(this, _maxSize)) {
+      const maxSize = __privateGet(this, _maxSize) - sizes[index];
+      while (__privateGet(this, _calculatedSize) > maxSize) {
+        __privateMethod(this, _LRUCache_instances, evict_fn).call(this, true);
+      }
+    }
+    __privateSet(this, _calculatedSize, __privateGet(this, _calculatedSize) + sizes[index]);
+    if (status) {
+      status.entrySize = size;
+      status.totalCalculatedSize = __privateGet(this, _calculatedSize);
+    }
+  });
+};
+_removeItemSize = new WeakMap();
+_addItemSize = new WeakMap();
+_requireSize = new WeakMap();
+indexes_fn = function* ({ allowStale = this.allowStale } = {}) {
+  if (__privateGet(this, _size)) {
+    for (let i = __privateGet(this, _tail); true; ) {
+      if (!__privateMethod(this, _LRUCache_instances, isValidIndex_fn).call(this, i)) {
+        break;
+      }
+      if (allowStale || !__privateGet(this, _isStale).call(this, i)) {
+        yield i;
+      }
+      if (i === __privateGet(this, _head)) {
+        break;
+      } else {
+        i = __privateGet(this, _prev)[i];
       }
     }
   }
 };
+rindexes_fn = function* ({ allowStale = this.allowStale } = {}) {
+  if (__privateGet(this, _size)) {
+    for (let i = __privateGet(this, _head); true; ) {
+      if (!__privateMethod(this, _LRUCache_instances, isValidIndex_fn).call(this, i)) {
+        break;
+      }
+      if (allowStale || !__privateGet(this, _isStale).call(this, i)) {
+        yield i;
+      }
+      if (i === __privateGet(this, _tail)) {
+        break;
+      } else {
+        i = __privateGet(this, _next)[i];
+      }
+    }
+  }
+};
+isValidIndex_fn = function(index) {
+  return index !== void 0 && __privateGet(this, _keyMap).get(__privateGet(this, _keyList)[index]) === index;
+};
+evict_fn = function(free) {
+  var _a2;
+  const head = __privateGet(this, _head);
+  const k = __privateGet(this, _keyList)[head];
+  const v = __privateGet(this, _valList)[head];
+  if (__privateGet(this, _hasFetchMethod) && __privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v)) {
+    v.__abortController.abort(new Error("evicted"));
+  } else if (__privateGet(this, _hasDispose) || __privateGet(this, _hasDisposeAfter)) {
+    if (__privateGet(this, _hasDispose)) {
+      (_a2 = __privateGet(this, _dispose)) == null ? void 0 : _a2.call(this, v, k, "evict");
+    }
+    if (__privateGet(this, _hasDisposeAfter)) {
+      __privateGet(this, _disposed)?.push([v, k, "evict"]);
+    }
+  }
+  __privateGet(this, _removeItemSize).call(this, head);
+  if (free) {
+    __privateGet(this, _keyList)[head] = void 0;
+    __privateGet(this, _valList)[head] = void 0;
+    __privateGet(this, _free).push(head);
+  }
+  if (__privateGet(this, _size) === 1) {
+    __privateSet(this, _head, __privateSet(this, _tail, 0));
+    __privateGet(this, _free).length = 0;
+  } else {
+    __privateSet(this, _head, __privateGet(this, _next)[head]);
+  }
+  __privateGet(this, _keyMap).delete(k);
+  __privateWrapper(this, _size)._--;
+  return head;
+};
+backgroundFetch_fn = function(k, index, options, context) {
+  const v = index === void 0 ? void 0 : __privateGet(this, _valList)[index];
+  if (__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v)) {
+    return v;
+  }
+  const ac = new AC();
+  const { signal } = options;
+  signal?.addEventListener("abort", () => ac.abort(signal.reason), {
+    signal: ac.signal
+  });
+  const fetchOpts = {
+    signal: ac.signal,
+    options,
+    context
+  };
+  const cb = (v2, updateCache = false) => {
+    const { aborted } = ac.signal;
+    const ignoreAbort = options.ignoreFetchAbort && v2 !== void 0;
+    if (options.status) {
+      if (aborted && !updateCache) {
+        options.status.fetchAborted = true;
+        options.status.fetchError = ac.signal.reason;
+        if (ignoreAbort)
+          options.status.fetchAbortIgnored = true;
+      } else {
+        options.status.fetchResolved = true;
+      }
+    }
+    if (aborted && !ignoreAbort && !updateCache) {
+      return fetchFail(ac.signal.reason);
+    }
+    const bf2 = p;
+    if (__privateGet(this, _valList)[index] === p) {
+      if (v2 === void 0) {
+        if (bf2.__staleWhileFetching) {
+          __privateGet(this, _valList)[index] = bf2.__staleWhileFetching;
+        } else {
+          __privateMethod(this, _LRUCache_instances, delete_fn).call(this, k, "fetch");
+        }
+      } else {
+        if (options.status)
+          options.status.fetchUpdated = true;
+        this.set(k, v2, fetchOpts.options);
+      }
+    }
+    return v2;
+  };
+  const eb = (er) => {
+    if (options.status) {
+      options.status.fetchRejected = true;
+      options.status.fetchError = er;
+    }
+    return fetchFail(er);
+  };
+  const fetchFail = (er) => {
+    const { aborted } = ac.signal;
+    const allowStaleAborted = aborted && options.allowStaleOnFetchAbort;
+    const allowStale = allowStaleAborted || options.allowStaleOnFetchRejection;
+    const noDelete = allowStale || options.noDeleteOnFetchRejection;
+    const bf2 = p;
+    if (__privateGet(this, _valList)[index] === p) {
+      const del = !noDelete || bf2.__staleWhileFetching === void 0;
+      if (del) {
+        __privateMethod(this, _LRUCache_instances, delete_fn).call(this, k, "fetch");
+      } else if (!allowStaleAborted) {
+        __privateGet(this, _valList)[index] = bf2.__staleWhileFetching;
+      }
+    }
+    if (allowStale) {
+      if (options.status && bf2.__staleWhileFetching !== void 0) {
+        options.status.returnedStale = true;
+      }
+      return bf2.__staleWhileFetching;
+    } else if (bf2.__returned === bf2) {
+      throw er;
+    }
+  };
+  const pcall = (res, rej) => {
+    var _a2;
+    const fmp = (_a2 = __privateGet(this, _fetchMethod)) == null ? void 0 : _a2.call(this, k, v, fetchOpts);
+    if (fmp && fmp instanceof Promise) {
+      fmp.then((v2) => res(v2 === void 0 ? void 0 : v2), rej);
+    }
+    ac.signal.addEventListener("abort", () => {
+      if (!options.ignoreFetchAbort || options.allowStaleOnFetchAbort) {
+        res(void 0);
+        if (options.allowStaleOnFetchAbort) {
+          res = (v2) => cb(v2, true);
+        }
+      }
+    });
+  };
+  if (options.status)
+    options.status.fetchDispatched = true;
+  const p = new Promise(pcall).then(cb, eb);
+  const bf = Object.assign(p, {
+    __abortController: ac,
+    __staleWhileFetching: v,
+    __returned: void 0
+  });
+  if (index === void 0) {
+    this.set(k, bf, { ...fetchOpts.options, status: void 0 });
+    index = __privateGet(this, _keyMap).get(k);
+  } else {
+    __privateGet(this, _valList)[index] = bf;
+  }
+  return bf;
+};
+isBackgroundFetch_fn = function(p) {
+  if (!__privateGet(this, _hasFetchMethod))
+    return false;
+  const b = p;
+  return !!b && b instanceof Promise && b.hasOwnProperty("__staleWhileFetching") && b.__abortController instanceof AC;
+};
+connect_fn = function(p, n) {
+  __privateGet(this, _prev)[n] = p;
+  __privateGet(this, _next)[p] = n;
+};
+moveToTail_fn = function(index) {
+  if (index !== __privateGet(this, _tail)) {
+    if (index === __privateGet(this, _head)) {
+      __privateSet(this, _head, __privateGet(this, _next)[index]);
+    } else {
+      __privateMethod(this, _LRUCache_instances, connect_fn).call(this, __privateGet(this, _prev)[index], __privateGet(this, _next)[index]);
+    }
+    __privateMethod(this, _LRUCache_instances, connect_fn).call(this, __privateGet(this, _tail), index);
+    __privateSet(this, _tail, index);
+  }
+};
+delete_fn = function(k, reason) {
+  var _a2, _b2;
+  let deleted = false;
+  if (__privateGet(this, _size) !== 0) {
+    const index = __privateGet(this, _keyMap).get(k);
+    if (index !== void 0) {
+      deleted = true;
+      if (__privateGet(this, _size) === 1) {
+        __privateMethod(this, _LRUCache_instances, clear_fn).call(this, reason);
+      } else {
+        __privateGet(this, _removeItemSize).call(this, index);
+        const v = __privateGet(this, _valList)[index];
+        if (__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v)) {
+          v.__abortController.abort(new Error("deleted"));
+        } else if (__privateGet(this, _hasDispose) || __privateGet(this, _hasDisposeAfter)) {
+          if (__privateGet(this, _hasDispose)) {
+            (_a2 = __privateGet(this, _dispose)) == null ? void 0 : _a2.call(this, v, k, reason);
+          }
+          if (__privateGet(this, _hasDisposeAfter)) {
+            __privateGet(this, _disposed)?.push([v, k, reason]);
+          }
+        }
+        __privateGet(this, _keyMap).delete(k);
+        __privateGet(this, _keyList)[index] = void 0;
+        __privateGet(this, _valList)[index] = void 0;
+        if (index === __privateGet(this, _tail)) {
+          __privateSet(this, _tail, __privateGet(this, _prev)[index]);
+        } else if (index === __privateGet(this, _head)) {
+          __privateSet(this, _head, __privateGet(this, _next)[index]);
+        } else {
+          const pi = __privateGet(this, _prev)[index];
+          __privateGet(this, _next)[pi] = __privateGet(this, _next)[index];
+          const ni = __privateGet(this, _next)[index];
+          __privateGet(this, _prev)[ni] = __privateGet(this, _prev)[index];
+        }
+        __privateWrapper(this, _size)._--;
+        __privateGet(this, _free).push(index);
+      }
+    }
+  }
+  if (__privateGet(this, _hasDisposeAfter) && __privateGet(this, _disposed)?.length) {
+    const dt = __privateGet(this, _disposed);
+    let task;
+    while (task = dt?.shift()) {
+      (_b2 = __privateGet(this, _disposeAfter)) == null ? void 0 : _b2.call(this, ...task);
+    }
+  }
+  return deleted;
+};
+clear_fn = function(reason) {
+  var _a2, _b2;
+  for (const index of __privateMethod(this, _LRUCache_instances, rindexes_fn).call(this, { allowStale: true })) {
+    const v = __privateGet(this, _valList)[index];
+    if (__privateMethod(this, _LRUCache_instances, isBackgroundFetch_fn).call(this, v)) {
+      v.__abortController.abort(new Error("deleted"));
+    } else {
+      const k = __privateGet(this, _keyList)[index];
+      if (__privateGet(this, _hasDispose)) {
+        (_a2 = __privateGet(this, _dispose)) == null ? void 0 : _a2.call(this, v, k, reason);
+      }
+      if (__privateGet(this, _hasDisposeAfter)) {
+        __privateGet(this, _disposed)?.push([v, k, reason]);
+      }
+    }
+  }
+  __privateGet(this, _keyMap).clear();
+  __privateGet(this, _valList).fill(void 0);
+  __privateGet(this, _keyList).fill(void 0);
+  if (__privateGet(this, _ttls) && __privateGet(this, _starts)) {
+    __privateGet(this, _ttls).fill(0);
+    __privateGet(this, _starts).fill(0);
+  }
+  if (__privateGet(this, _sizes)) {
+    __privateGet(this, _sizes).fill(0);
+  }
+  __privateSet(this, _head, 0);
+  __privateSet(this, _tail, 0);
+  __privateGet(this, _free).length = 0;
+  __privateSet(this, _calculatedSize, 0);
+  __privateSet(this, _size, 0);
+  if (__privateGet(this, _hasDisposeAfter) && __privateGet(this, _disposed)) {
+    const dt = __privateGet(this, _disposed);
+    let task;
+    while (task = dt?.shift()) {
+      (_b2 = __privateGet(this, _disposeAfter)) == null ? void 0 : _b2.call(this, ...task);
+    }
+  }
+};
+var LRUCache = _LRUCache;
 
 // node_modules/@atproto-labs/simple-store-memory/dist/util.js
 var knownSizes = /* @__PURE__ */ new WeakMap();
@@ -10734,10 +10820,11 @@ function roughSizeOfObject(value) {
 var nullSymbol = Symbol("nullItem");
 var toLruValue = (value) => value === null ? nullSymbol : value;
 var fromLruValue = (value) => value === nullSymbol ? null : value;
+var _cache;
 var SimpleStoreMemory = class {
-  #cache;
   constructor({ sizeCalculation, ...options }) {
-    this.#cache = new LRUCache({
+    __privateAdd(this, _cache);
+    __privateSet(this, _cache, new LRUCache({
       ...options,
       allowStale: false,
       updateAgeOnGet: false,
@@ -10746,24 +10833,25 @@ var SimpleStoreMemory = class {
         // maxEntrySize and maxSize require a size calculation function.
         roughSizeOfObject
       ) : void 0
-    });
+    }));
   }
   get(key) {
-    const value = this.#cache.get(key);
+    const value = __privateGet(this, _cache).get(key);
     if (value === void 0)
       return void 0;
     return fromLruValue(value);
   }
   set(key, value) {
-    this.#cache.set(key, toLruValue(value));
+    __privateGet(this, _cache).set(key, toLruValue(value));
   }
   del(key) {
-    this.#cache.delete(key);
+    __privateGet(this, _cache).delete(key);
   }
   clear() {
-    this.#cache.clear();
+    __privateGet(this, _cache).clear();
   }
 };
+_cache = new WeakMap();
 
 // node_modules/@atproto-labs/did-resolver/dist/did-cache-memory.js
 var DEFAULT_TTL = 3600 * 1e3;
@@ -10853,8 +10941,8 @@ var FetchRequestError = class _FetchRequestError extends FetchError {
   constructor(request, statusCode, message2, options) {
     if (statusCode == null || !message2) {
       const info = extractInfo(extractRootCause(options?.cause));
-      statusCode ??= info[0];
-      message2 ||= info[1];
+      statusCode ?? (statusCode = info[0]);
+      message2 || (message2 = info[1]);
     }
     super(statusCode, message2, options);
     this.request = request;
@@ -11920,27 +12008,14 @@ var __esDecorate5 = function(ctor, descriptorIn, decorators, contextIn, initiali
   done2 = true;
 };
 var Key3 = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_isPrivate_decorators;
   let _get_isSymetric_decorators;
   let _get_publicJwk_decorators;
   let _get_bareJwk_decorators;
   let _get_algorithms_decorators;
-  return class Key {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      _get_isPrivate_decorators = [cachedGetter3];
-      _get_isSymetric_decorators = [cachedGetter3];
-      _get_publicJwk_decorators = [cachedGetter3];
-      _get_bareJwk_decorators = [cachedGetter3];
-      _get_algorithms_decorators = [cachedGetter3];
-      __esDecorate5(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate5(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate5(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate5(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate5(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
+  return _a2 = class {
     constructor(jwk) {
       this.jwk = (__runInitializers5(this, _instanceExtraInitializers), jwk);
     }
@@ -12051,7 +12126,20 @@ var Key3 = (() => {
       }
       return true;
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    _get_isPrivate_decorators = [cachedGetter3];
+    _get_isSymetric_decorators = [cachedGetter3];
+    _get_publicJwk_decorators = [cachedGetter3];
+    _get_bareJwk_decorators = [cachedGetter3];
+    _get_algorithms_decorators = [cachedGetter3];
+    __esDecorate5(_a2, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate5(_a2, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate5(_a2, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate5(_a2, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate5(_a2, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 function buildPublicKeyOps3(keyUsages) {
   if (keyUsages == null)
@@ -12109,19 +12197,13 @@ var __esDecorate6 = function(ctor, descriptorIn, decorators, contextIn, initiali
 var extractPrivateJwk3 = (key) => key.privateJwk;
 var extractPublicJwk3 = (key) => key.publicJwk;
 var Keyset3 = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_signAlgorithms_decorators;
   let _get_publicJwks_decorators;
   let _get_privateJwks_decorators;
-  return class Keyset5 {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      __esDecorate6(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate6(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate6(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
-    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+  return _a2 = class {
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof _a2 ? [...iterable.preferredSigningAlgorithms] : [
       // Prefer elliptic curve algorithms
       "EdDSA",
       "ES256K",
@@ -12266,7 +12348,13 @@ var Keyset3 = (() => {
     toJSON() {
       return structuredClone(this.publicJwks);
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    __esDecorate6(_a2, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate6(_a2, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate6(_a2, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 
 // node_modules/@atproto-labs/identity-resolver/dist/constants.js
@@ -13391,27 +13479,14 @@ var __esDecorate7 = function(ctor, descriptorIn, decorators, contextIn, initiali
   done2 = true;
 };
 var Key4 = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_isPrivate_decorators;
   let _get_isSymetric_decorators;
   let _get_publicJwk_decorators;
   let _get_bareJwk_decorators;
   let _get_algorithms_decorators;
-  return class Key {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      _get_isPrivate_decorators = [cachedGetter4];
-      _get_isSymetric_decorators = [cachedGetter4];
-      _get_publicJwk_decorators = [cachedGetter4];
-      _get_bareJwk_decorators = [cachedGetter4];
-      _get_algorithms_decorators = [cachedGetter4];
-      __esDecorate7(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate7(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate7(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate7(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate7(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
+  return _a2 = class {
     constructor(jwk) {
       this.jwk = (__runInitializers7(this, _instanceExtraInitializers), jwk);
     }
@@ -13522,7 +13597,20 @@ var Key4 = (() => {
       }
       return true;
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    _get_isPrivate_decorators = [cachedGetter4];
+    _get_isSymetric_decorators = [cachedGetter4];
+    _get_publicJwk_decorators = [cachedGetter4];
+    _get_bareJwk_decorators = [cachedGetter4];
+    _get_algorithms_decorators = [cachedGetter4];
+    __esDecorate7(_a2, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate7(_a2, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate7(_a2, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate7(_a2, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate7(_a2, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 function buildPublicKeyOps4(keyUsages) {
   if (keyUsages == null)
@@ -13580,19 +13668,13 @@ var __esDecorate8 = function(ctor, descriptorIn, decorators, contextIn, initiali
 var extractPrivateJwk4 = (key) => key.privateJwk;
 var extractPublicJwk4 = (key) => key.publicJwk;
 var Keyset4 = (() => {
+  var _a2;
   let _instanceExtraInitializers = [];
   let _get_signAlgorithms_decorators;
   let _get_publicJwks_decorators;
   let _get_privateJwks_decorators;
-  return class Keyset5 {
-    static {
-      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
-      __esDecorate8(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate8(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      __esDecorate8(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
-      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
-    }
-    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+  return _a2 = class {
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof _a2 ? [...iterable.preferredSigningAlgorithms] : [
       // Prefer elliptic curve algorithms
       "EdDSA",
       "ES256K",
@@ -13737,7 +13819,13 @@ var Keyset4 = (() => {
     toJSON() {
       return structuredClone(this.publicJwks);
     }
-  };
+  }, (() => {
+    const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+    __esDecorate8(_a2, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate8(_a2, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    __esDecorate8(_a2, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+    if (_metadata) Object.defineProperty(_a2, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+  })(), _a2;
 })();
 
 // node_modules/@atproto/oauth-types/dist/oauth-authorization-details.js
@@ -15458,10 +15546,8 @@ function isExpectedSessionError(err) {
   // be used properly
   err instanceof TypeError;
 }
+var _serverFactory, _runtime, _options2;
 var SessionGetter = class extends CachedGetter {
-  #serverFactory;
-  #runtime;
-  #options;
   constructor(sessionStore, serverFactory, runtime, options = {}) {
     super(async (sub, { signal }, storedSession) => {
       if (storedSession === void 0) {
@@ -15517,9 +15603,12 @@ var SessionGetter = class extends CachedGetter {
       },
       deleteOnError: isExpectedSessionError
     });
-    this.#serverFactory = serverFactory;
-    this.#runtime = runtime;
-    this.#options = options;
+    __privateAdd(this, _serverFactory);
+    __privateAdd(this, _runtime);
+    __privateAdd(this, _options2);
+    __privateSet(this, _serverFactory, serverFactory);
+    __privateSet(this, _runtime, runtime);
+    __privateSet(this, _options2, options);
   }
   async setStored(sub, session2) {
     if (sub !== session2.tokenSet.sub) {
@@ -15531,7 +15620,7 @@ var SessionGetter = class extends CachedGetter {
       const errors = [err];
       try {
         const { tokenSet, dpopKey, authMethod } = session2;
-        const server = await this.#serverFactory.fromIssuer(tokenSet.iss, authMethod, dpopKey);
+        const server = await __privateGet(this, _serverFactory).fromIssuer(tokenSet.iss, authMethod, dpopKey);
         await server.revoke(tokenSet.refresh_token ?? tokenSet.access_token);
       } catch (err2) {
         errors.push(err2);
@@ -15543,14 +15632,14 @@ var SessionGetter = class extends CachedGetter {
       }
       throw new AggregateError(errors, `Failed to store session for ${sub}`);
     }
-    await this.#options.onSessionUpdated?.call(null, sub, session2);
+    await __privateGet(this, _options2).onSessionUpdated?.call(null, sub, session2);
   }
   async delStored(sub, cause) {
     await super.delStored(sub, cause);
-    await this.#options.onSessionDeleted?.call(null, sub, cause);
+    await __privateGet(this, _options2).onSessionDeleted?.call(null, sub, cause);
   }
   async get(sub, options) {
-    const session2 = await this.#runtime.usingLock(`@atproto-oauth-client-${sub}`, async () => {
+    const session2 = await __privateGet(this, _runtime).usingLock(`@atproto-oauth-client-${sub}`, async () => {
       const env_1 = { stack: [], error: void 0, hasError: false };
       try {
         const signal = timeoutSignal(3e4);
@@ -15584,6 +15673,9 @@ var SessionGetter = class extends CachedGetter {
     });
   }
 };
+_serverFactory = new WeakMap();
+_runtime = new WeakMap();
+_options2 = new WeakMap();
 
 // node_modules/@atproto/oauth-client/dist/types.js
 var clientMetadataSchema = oauthClientMetadataSchema.extend({
@@ -15968,10 +16060,11 @@ var DBObjectStore = class {
 };
 
 // node_modules/@atproto/oauth-client-browser/dist/indexed-db/db-transaction.js
+var _tx;
 var DBTransaction = class {
-  #tx;
   constructor(tx) {
-    this.#tx = tx;
+    __privateAdd(this, _tx);
+    __privateSet(this, _tx, tx);
     const onAbort = () => {
       cleanup();
     };
@@ -15979,7 +16072,7 @@ var DBTransaction = class {
       cleanup();
     };
     const cleanup = () => {
-      this.#tx = null;
+      __privateSet(this, _tx, null);
       tx.removeEventListener("abort", onAbort);
       tx.removeEventListener("complete", onComplete);
     };
@@ -15987,18 +16080,18 @@ var DBTransaction = class {
     tx.addEventListener("complete", onComplete);
   }
   get tx() {
-    if (!this.#tx)
+    if (!__privateGet(this, _tx))
       throw new Error("Transaction already ended");
-    return this.#tx;
+    return __privateGet(this, _tx);
   }
   async abort() {
     const { tx } = this;
-    this.#tx = null;
+    __privateSet(this, _tx, null);
     tx.abort();
   }
   async commit() {
     const { tx } = this;
-    this.#tx = null;
+    __privateSet(this, _tx, null);
     tx.commit?.();
   }
   objectStore(name) {
@@ -16006,13 +16099,28 @@ var DBTransaction = class {
     return new DBObjectStore(store);
   }
   [Symbol.dispose]() {
-    if (this.#tx)
+    if (__privateGet(this, _tx))
       this.commit();
   }
 };
+_tx = new WeakMap();
 
 // node_modules/@atproto/oauth-client-browser/dist/indexed-db/db.js
-var DB = class _DB {
+var _db;
+var _DB = class _DB {
+  constructor(db, txOptions) {
+    __privateAdd(this, _db);
+    this.txOptions = txOptions;
+    __privateSet(this, _db, db);
+    const cleanup = () => {
+      __privateSet(this, _db, null);
+      db.removeEventListener("versionchange", cleanup);
+      db.removeEventListener("close", cleanup);
+      db.close();
+    };
+    db.addEventListener("versionchange", cleanup);
+    db.addEventListener("close", cleanup);
+  }
   static async open(dbName, migrations, txOptions) {
     const db = await new Promise((resolve, reject) => {
       const request = indexedDB.open(dbName, migrations.length);
@@ -16036,23 +16144,10 @@ var DB = class _DB {
     });
     return new _DB(db, txOptions);
   }
-  #db;
-  constructor(db, txOptions) {
-    this.txOptions = txOptions;
-    this.#db = db;
-    const cleanup = () => {
-      this.#db = null;
-      db.removeEventListener("versionchange", cleanup);
-      db.removeEventListener("close", cleanup);
-      db.close();
-    };
-    db.addEventListener("versionchange", cleanup);
-    db.addEventListener("close", cleanup);
-  }
   get db() {
-    if (!this.#db)
+    if (!__privateGet(this, _db))
       throw new Error("Database closed");
-    return this.#db;
+    return __privateGet(this, _db);
   }
   get name() {
     return this.db.name;
@@ -16091,14 +16186,16 @@ var DB = class _DB {
   }
   close() {
     const { db } = this;
-    this.#db = null;
+    __privateSet(this, _db, null);
     db.close();
   }
   async [Symbol.asyncDispose]() {
-    if (this.#db)
+    if (__privateGet(this, _db))
       await this.close();
   }
 };
+_db = new WeakMap();
+var DB = _DB;
 
 // node_modules/@atproto/oauth-client-browser/dist/browser-oauth-database.js
 function encodeKey(key) {
@@ -16122,24 +16219,25 @@ var STORES = [
   "authorizationServerMetadataCache",
   "protectedResourceMetadataCache"
 ];
+var _dbPromise, _cleanupInterval;
 var BrowserOAuthDatabase = class {
-  #dbPromise;
-  #cleanupInterval;
   constructor(options) {
-    this.#dbPromise = DB.open(options?.name ?? "@atproto-oauth-client", [
+    __privateAdd(this, _dbPromise);
+    __privateAdd(this, _cleanupInterval);
+    __privateSet(this, _dbPromise, DB.open(options?.name ?? "@atproto-oauth-client", [
       (db) => {
         for (const name of STORES) {
           const store = db.createObjectStore(name, { autoIncrement: true });
           store.createIndex("expiresAt", "expiresAt", { unique: false });
         }
       }
-    ], { durability: options?.durability ?? "strict" });
-    this.#cleanupInterval = setInterval(() => {
+    ], { durability: options?.durability ?? "strict" }));
+    __privateSet(this, _cleanupInterval, setInterval(() => {
       void this.cleanup();
-    }, options?.cleanupInterval ?? 3e4);
+    }, options?.cleanupInterval ?? 3e4));
   }
   async run(storeName, mode, fn) {
-    const db = await this.#dbPromise;
+    const db = await __privateGet(this, _dbPromise);
     return await db.transaction([storeName], mode, (tx) => fn(tx.objectStore(storeName)));
   }
   createStore(name, { encode: encode3, decode: decode3, expiresAt }) {
@@ -16228,22 +16326,24 @@ var BrowserOAuthDatabase = class {
     });
   }
   async cleanup() {
-    const db = await this.#dbPromise;
+    const db = await __privateGet(this, _dbPromise);
     for (const name of STORES) {
       await db.transaction([name], "readwrite", (tx) => tx.objectStore(name).index("expiresAt").deleteAll(IDBKeyRange.upperBound(Date.now())));
     }
   }
   async [Symbol.asyncDispose]() {
-    clearInterval(this.#cleanupInterval);
-    this.#cleanupInterval = void 0;
-    const dbPromise = this.#dbPromise;
-    this.#dbPromise = Promise.reject(new Error("Database has been disposed"));
-    this.#dbPromise.catch(() => null);
+    clearInterval(__privateGet(this, _cleanupInterval));
+    __privateSet(this, _cleanupInterval, void 0);
+    const dbPromise = __privateGet(this, _dbPromise);
+    __privateSet(this, _dbPromise, Promise.reject(new Error("Database has been disposed")));
+    __privateGet(this, _dbPromise).catch(() => null);
     const db = await dbPromise.catch(() => null);
     if (db)
       await db[Symbol.asyncDispose]();
   }
 };
+_dbPromise = new WeakMap();
+_cleanupInterval = new WeakMap();
 
 // node_modules/@atproto/oauth-client-browser/dist/browser-runtime-implementation.js
 var nativeRequestLock = typeof navigator !== "undefined" && navigator.locks?.request ? (name, fn) => navigator.locks.request(name, { mode: "exclusive" }, async () => fn()) : void 0;
@@ -16681,7 +16781,10 @@ function render() {
     $("browse").href = `https://pdsls.dev/at://${session.did}/${COLLECTION}`;
   }
 }
+addEventListener("error", (e) => log("error: " + e.message));
+addEventListener("unhandledrejection", (e) => log("error: " + (e.reason?.message || e.reason)));
 async function main() {
+  render();
   showMap(DEFAULT_LOCATION);
   $("ask").onclick = () => askLocation().catch((err) => log("error: " + err.message));
   if (location.origin !== new URL(CLIENT_ID).origin) {

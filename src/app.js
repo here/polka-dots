@@ -89,7 +89,12 @@ function render() {
   }
 }
 
+// Show any uncaught error in the status line instead of failing silently.
+addEventListener("error", (e) => log("error: " + e.message));
+addEventListener("unhandledrejection", (e) => log("error: " + (e.reason?.message || e.reason)));
+
 async function main() {
+  render(); // show the sign-in form right away, even if the OAuth client fails to load
   showMap(DEFAULT_LOCATION);
   $("ask").onclick = () => askLocation().catch((err) => log("error: " + err.message));
 
