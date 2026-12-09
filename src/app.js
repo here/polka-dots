@@ -5,7 +5,12 @@ const COLLECTION = "here.also.polka.example";
 const NAMESPACE = "here.also.polka.";
 
 const $ = (id) => document.getElementById(id);
-const log = (msg) => { $("log").textContent = msg; };
+// status: one line, overwritten. done: appended to the list of completed actions.
+const log = (msg) => { $("status").textContent = msg; };
+const done = (msg) => {
+  log("");
+  $("history").append(`${new Date().toLocaleTimeString()}  ${msg}\n`);
+};
 
 let session;
 let pending = null; // [{ collection, rkey }] waiting for confirmation
@@ -37,7 +42,7 @@ async function listNamespaceRecords() {
 
 function resetDelete() {
   pending = null;
-  $("delete").textContent = `[delete all records in ${NAMESPACE}*]`;
+  $("delete").textContent = `delete all records in ${NAMESPACE}*`;
   $("cancel").hidden = true;
 }
 
@@ -88,7 +93,8 @@ async function main() {
       }),
     });
     const body = await res.json();
-    log(res.ok ? "wrote " + body.uri : "error: " + JSON.stringify(body));
+    if (res.ok) done("wrote " + body.uri);
+    else log("error: " + JSON.stringify(body));
   };
 
   $("delete").onclick = async () => {
@@ -100,7 +106,7 @@ async function main() {
         const counts = {};
         for (const r of records) counts[r.collection] = (counts[r.collection] || 0) + 1;
         pending = records;
-        $("delete").textContent = `[confirm: delete ${records.length} records]`;
+        $("delete").textContent = `confirm: delete ${records.length} records`;
         $("cancel").hidden = false;
         log(Object.entries(counts).map(([c, n]) => `${c}: ${n}`).join("\n"));
         return;
@@ -115,7 +121,7 @@ async function main() {
             ({ $type: "com.atproto.repo.applyWrites#delete", collection, rkey })),
         });
       }
-      log(`deleted ${records.length} records`);
+      done(`deleted ${records.length} records in ${NAMESPACE}*`);
     } catch (err) {
       resetDelete();
       const scope = /403|scope|Forbidden/i.test(err.message)
