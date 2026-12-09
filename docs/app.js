@@ -16827,7 +16827,7 @@ async function main() {
   $("write-location").onclick = async () => {
     try {
       if (!here) {
-        log("press [ask for location] first");
+        log("press [update location] first");
         return;
       }
       const pos = here;
