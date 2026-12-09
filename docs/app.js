@@ -16827,11 +16827,7 @@ async function main() {
   };
   $("write-location").onclick = async () => {
     try {
-      if (!here) {
-        log("press [update location] first");
-        return;
-      }
-      const pos = here;
+      const pos = here || DEFAULT_LOCATION;
       log("writing location...");
       const body = await xrpc("com.atproto.repo.createRecord", null, {
         repo: session.did,
