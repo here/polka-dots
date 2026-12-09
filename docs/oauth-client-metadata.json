@@ -1,0 +1,12 @@
+{
+  "client_id": "https://also.here/polka/oauth-client-metadata.json",
+  "client_name": "polka",
+  "client_uri": "https://also.here/polka/",
+  "application_type": "web",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "redirect_uris": ["https://also.here/polka/"],
+  "scope": "atproto repo:here.also.polka.example?action=create",
+  "token_endpoint_auth_method": "none",
+  "dpop_bound_access_tokens": true
+}

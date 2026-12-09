@@ -31,9 +31,9 @@ A server is only needed if polka later wants longer sessions (a confidential cli
 
 ## Design
 
-- **Client SDK:** `@atproto/oauth-client-browser`. It handles PAR, PKCE (S256), DPoP (ES256) with nonce tracking, refreshing tokens with locking, and checking the user's identity. Load it as a static ES module bundle, with no build server.
+- **Client SDK:** `@atproto/oauth-client-browser`. It handles PAR, PKCE (S256), DPoP (ES256) with nonce tracking, refreshing tokens with locking, and checking the user's identity. It's pinned to `0.5.17` and bundled with esbuild into `docs/app.js` (see [src/app.js](../src/app.js)).
 - **client_id:** `https://also.here/polka/oauth-client-metadata.json`, a file published from `docs/`. It must return HTTP **200** with `application/json` and **no redirect**, and the `client_id` must exactly match the URL it is fetched from. Both GitHub Pages and the `polka-pages` worker meet this; verify it after deploying.
-- **Client metadata** (draft):
+- **Client metadata** (live in [docs/oauth-client-metadata.json](../docs/oauth-client-metadata.json); the scope there is currently the narrower `repo:here.also.polka.example?action=create`):
   ```json
   {
     "client_id": "https://also.here/polka/oauth-client-metadata.json",

@@ -1,0 +1,14 @@
+{
+  "name": "polka-dots",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=esm --minify --target=es2022 --outfile=docs/app.js"
+  },
+  "dependencies": {
+    "@atproto/oauth-client-browser": "0.5.17"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0"
+  }
+}

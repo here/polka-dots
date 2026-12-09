@@ -13,9 +13,13 @@ polka (https://also.here/polka) is a geosocial app. It lets people mark past, cu
 - [inspiration.md](inspiration.md): related projects, standards, and apps
 - [CLAUDE.md](CLAUDE.md): points to AGENTS.md
 - [spec/spec.md](spec/spec.md): specifications and docs (the main spec index)
+- [src/app.js](src/app.js): app source; run `npm install && npm run build` to rebuild `docs/app.js`
+- [worker/polka-pages.js](worker/polka-pages.js): Cloudflare worker code for `also.here/polka*`
 - [meta/](meta/): daily session notes (`meta-YYYY-MM-DD.md`)
 - [docs/](docs/): the GitHub Pages site
-  - [docs/index.html](docs/index.html): the landing page
+  - [docs/index.html](docs/index.html): the app page (plain text, Bluesky sign-in, write test record)
+  - [docs/app.js](docs/app.js): bundled app script, built from `src/` (do not edit)
+  - [docs/oauth-client-metadata.json](docs/oauth-client-metadata.json): atproto OAuth client metadata (the `client_id`)
   - [docs/.nojekyll](docs/.nojekyll): turns off Jekyll processing on GitHub Pages
 
 ## Requirements
@@ -31,6 +35,11 @@ polka (https://also.here/polka) is a geosocial app. It lets people mark past, cu
 
 ### People proximity discovery
 - Users can discover when they are near other people.
+
+### Sign-in
+- Users sign in with their Bluesky / atproto account (OAuth, browser only, no server).
+- Signed-in users can write a test record to `here.also.polka.example` that contains only a timestamp (`createdAt`).
+- The page is styled as plain text.
 
 ### Hosting
 - The app is served at https://also.here/polka, which forwards to the GitHub Pages site https://here.github.io/polka-dots/. See [AGENTS.md](AGENTS.md).
