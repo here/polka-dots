@@ -11,7 +11,10 @@ let session;
 function render() {
   $("signed-out").hidden = !!session;
   $("signed-in").hidden = !session;
-  if (session) $("who").textContent = session.did;
+  if (session) {
+    $("who").textContent = session.did;
+    $("browse").href = `https://pdsls.dev/at://${session.did}/${COLLECTION}`;
+  }
 }
 
 async function main() {
