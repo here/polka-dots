@@ -39,6 +39,7 @@ polka (https://also.here/polka) is a geosocial app. It lets people mark past, cu
 ### Sign-in
 - Users sign in with their Bluesky / atproto account (OAuth, browser only, no server).
 - Signed-in users can write a test record to `here.also.polka.example` that contains only a timestamp (`createdAt`).
+- Signed-in users can delete all their records in the `here.also.polka.*` namespace, after a confirmation step that shows the count for each collection.
 - The page is styled as plain text.
 
 ### Hosting
