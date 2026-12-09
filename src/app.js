@@ -5,10 +5,21 @@ const COLLECTION = "here.also.polka.example";
 
 const $ = (id) => document.getElementById(id);
 // status: one line, overwritten. done: appended to the list of completed actions.
-const log = (msg) => { $("status").textContent = msg; };
+// The updates block hides itself when there is no status and no history.
+const showUpdates = () => {
+  $("updates").hidden = $("status").hidden && !$("history").childElementCount;
+};
+const log = (msg) => {
+  $("status").textContent = msg;
+  $("status").hidden = !msg;
+  showUpdates();
+};
 const done = (msg) => {
+  const line = document.createElement("div");
+  line.className = "l";
+  line.textContent = `${new Date().toLocaleTimeString()}  ${msg}`;
+  $("history").append(line);
   log("");
-  $("history").append(`${new Date().toLocaleTimeString()}  ${msg}\n`);
 };
 
 // Union Station, Los Angeles
@@ -67,6 +78,7 @@ async function listRecords(collection) {
 function render() {
   $("signed-out").hidden = !!session;
   $("signed-in").hidden = !session;
+  $("actions").hidden = !session;
   if (session) {
     $("who").textContent = session.did;
     xrpc("com.atproto.repo.describeRepo", { repo: session.did })
@@ -103,7 +115,7 @@ async function main() {
   session = result?.session;
   render();
 
-  $("login").onsubmit = async (e) => {
+  $("signed-out").onsubmit = async (e) => {
     e.preventDefault();
     const handle = $("handle").value.trim();
     if (!handle) return;

@@ -16705,13 +16705,20 @@ function fixLocation(clientMetadata) {
 var CLIENT_ID = "https://also.here/polka/oauth-client-metadata.json";
 var COLLECTION = "here.also.polka.example";
 var $ = (id) => document.getElementById(id);
+var showUpdates = () => {
+  $("updates").hidden = $("status").hidden && !$("history").childElementCount;
+};
 var log = (msg) => {
   $("status").textContent = msg;
+  $("status").hidden = !msg;
+  showUpdates();
 };
 var done = (msg) => {
+  const line = document.createElement("div");
+  line.className = "l";
+  line.textContent = `${(/* @__PURE__ */ new Date()).toLocaleTimeString()}  ${msg}`;
+  $("history").append(line);
   log("");
-  $("history").append(`${(/* @__PURE__ */ new Date()).toLocaleTimeString()}  ${msg}
-`);
 };
 var DEFAULT_LOCATION = { lat: 34.0562, lng: -118.2365, label: "default: union station, los angeles" };
 var session;
@@ -16762,6 +16769,7 @@ async function listRecords(collection) {
 function render() {
   $("signed-out").hidden = !!session;
   $("signed-in").hidden = !session;
+  $("actions").hidden = !session;
   if (session) {
     $("who").textContent = session.did;
     xrpc("com.atproto.repo.describeRepo", { repo: session.did }).then(({ handle, handleIsCorrect }) => {
@@ -16791,7 +16799,7 @@ async function main() {
   const result = await client.init();
   session = result?.session;
   render();
-  $("login").onsubmit = async (e) => {
+  $("signed-out").onsubmit = async (e) => {
     e.preventDefault();
     const handle = $("handle").value.trim();
     if (!handle) return;
