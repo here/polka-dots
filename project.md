@@ -14,6 +14,7 @@ polka (https://also.here/polka) is a geosocial app. It lets people mark past, cu
 - [CLAUDE.md](CLAUDE.md): points to AGENTS.md
 - [spec/spec.md](spec/spec.md): specifications and docs (the main spec index)
 - [src/app.js](src/app.js): app source; run `npm install && npm run build` to rebuild `docs/app.js`
+- [scripts/cache-bust.js](scripts/cache-bust.js): stamps `docs/index.html` with `app.js?v=<hash>`, run by `npm run build`
 - [worker/polka-pages.js](worker/polka-pages.js): Cloudflare worker code for `also.here/polka*`
 - [meta/](meta/): daily session notes (`meta-YYYY-MM-DD.md`)
 - [docs/](docs/): the GitHub Pages site

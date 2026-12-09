@@ -136,7 +136,8 @@ async function main() {
 
   $("write-location").onclick = async () => {
     try {
-      const pos = here || await askLocation();
+      if (!here) { log("press [ask for location] first"); return; }
+      const pos = here;
       log("writing location...");
       const body = await xrpc("com.atproto.repo.createRecord", null, {
         repo: session.did,

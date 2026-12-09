@@ -1,4 +1,16795 @@
-var Sf=Object.create;var ds=Object.defineProperty;var kf=Object.getOwnPropertyDescriptor;var Ef=Object.getOwnPropertyNames;var Af=Object.getPrototypeOf,Rf=Object.prototype.hasOwnProperty;var k=(t,e)=>()=>(e||t((e={exports:{}}).exports,e),e.exports),ga=(t,e)=>{for(var r in e)ds(t,r,{get:e[r],enumerable:!0})},Tf=(t,e,r,n)=>{if(e&&typeof e=="object"||typeof e=="function")for(let o of Ef(e))!Rf.call(t,o)&&o!==r&&ds(t,o,{get:()=>e[o],enumerable:!(n=kf(e,o))||n.enumerable});return t};var gr=(t,e,r)=>(r=t!=null?Sf(Af(t)):{},Tf(e||!t||!t.__esModule?ds(r,"default",{value:t,enumerable:!0}):r,t));var ie=k((fs,wa)=>{"use strict";var wr=function(t){return t&&t.Math===Math&&t};wa.exports=wr(typeof globalThis=="object"&&globalThis)||wr(typeof window=="object"&&window)||wr(typeof self=="object"&&self)||wr(typeof global=="object"&&global)||wr(typeof fs=="object"&&fs)||function(){return this}()||Function("return this")()});var va=k((Lw,_a)=>{"use strict";var If=ie();_a.exports=If});var lt=k((zw,ba)=>{"use strict";ba.exports=function(t){try{return!!t()}catch{return!0}}});var ps=k((Mw,xa)=>{"use strict";var Cf=lt();xa.exports=!Cf(function(){var t=function(){}.bind();return typeof t!="function"||t.hasOwnProperty("prototype")})});var Kt=k((Hw,Ea)=>{"use strict";var Sa=ps(),ka=Function.prototype,hs=ka.call,Pf=Sa&&ka.bind.bind(hs,hs);Ea.exports=Sa?Pf:function(t){return function(){return hs.apply(t,arguments)}}});var ms=k((Fw,Aa)=>{"use strict";Aa.exports=function(t){return t==null}});var ys=k((qw,Ra)=>{"use strict";var Of=ms(),Kf=TypeError;Ra.exports=function(t){if(Of(t))throw new Kf("Can't call method on "+t);return t}});var Ia=k((Vw,Ta)=>{"use strict";var Df=ys(),jf=Object;Ta.exports=function(t){return jf(Df(t))}});var _n=k((Zw,Ca)=>{"use strict";var Jf=Kt(),$f=Ia(),Uf=Jf({}.hasOwnProperty);Ca.exports=Object.hasOwn||function(e,r){return Uf($f(e),r)}});var Oa=k((Gw,Pa)=>{"use strict";Pa.exports=!1});var ja=k((Bw,Da)=>{"use strict";var Ka=ie(),Wf=Object.defineProperty;Da.exports=function(t,e){try{Wf(Ka,t,{value:e,configurable:!0,writable:!0})}catch{Ka[t]=e}return e}});var Wa=k((Yw,Ua)=>{"use strict";var Nf=Oa(),Lf=ie(),zf=ja(),Ja="__core-js_shared__",$a=Ua.exports=Lf[Ja]||zf(Ja,{});($a.versions||($a.versions=[])).push({version:"3.51.0",mode:Nf?"pure":"global",copyright:"\xA9 2013\u20132025 Denis Pushkarev (zloirock.ru), 2025\u20132026 CoreJS Company (core-js.io). All rights reserved.",license:"https://github.com/zloirock/core-js/blob/v3.51.0/LICENSE",source:"https://github.com/zloirock/core-js"})});var za=k((Xw,La)=>{"use strict";var Na=Wa(),Mf=Object.create||Object;La.exports=function(t,e){return Na[t]||(Na[t]=e||Mf(null))}});var Ha=k((Qw,Ma)=>{"use strict";var Hf=Kt(),Ff=0,qf=Math.random(),Vf=Hf(1.1.toString);Ma.exports=function(t){return"Symbol("+(t===void 0?"":t)+")_"+Vf(++Ff+qf,36)}});var Za=k((e_,Va)=>{"use strict";var Zf=ie(),Fa=Zf.navigator,qa=Fa&&Fa.userAgent;Va.exports=qa?String(qa):""});var tc=k((t_,ec)=>{"use strict";var Qa=ie(),gs=Za(),Ga=Qa.process,Ba=Qa.Deno,Ya=Ga&&Ga.versions||Ba&&Ba.version,Xa=Ya&&Ya.v8,ye,vn;Xa&&(ye=Xa.split("."),vn=ye[0]>0&&ye[0]<4?1:+(ye[0]+ye[1]));!vn&&gs&&(ye=gs.match(/Edge\/(\d+)/),(!ye||ye[1]>=74)&&(ye=gs.match(/Chrome\/(\d+)/),ye&&(vn=+ye[1])));ec.exports=vn});var ws=k((r_,nc)=>{"use strict";var rc=tc(),Gf=lt(),Bf=ie(),Yf=Bf.String;nc.exports=!!Object.getOwnPropertySymbols&&!Gf(function(){var t=Symbol("symbol detection");return!Yf(t)||!(Object(t)instanceof Symbol)||!Symbol.sham&&rc&&rc<41})});var _s=k((n_,oc)=>{"use strict";var Xf=ws();oc.exports=Xf&&!Symbol.sham&&typeof Symbol.iterator=="symbol"});var bs=k((o_,ic)=>{"use strict";var Qf=ie(),ep=za(),sc=_n(),tp=Ha(),rp=ws(),np=_s(),Dt=Qf.Symbol,vs=ep("wks"),op=np?Dt.for||Dt:Dt&&Dt.withoutSetter||tp;ic.exports=function(t){return sc(vs,t)||(vs[t]=rp&&sc(Dt,t)?Dt[t]:op("Symbol."+t)),vs[t]}});var bn=k(ac=>{"use strict";var sp=bs();ac.f=sp});var _r=k((i_,cc)=>{"use strict";var ip=lt();cc.exports=!ip(function(){return Object.defineProperty({},1,{get:function(){return 7}})[1]!==7})});var jt=k((a_,lc)=>{"use strict";var xs=typeof document=="object"&&document.all;lc.exports=typeof xs>"u"&&xs!==void 0?function(t){return typeof t=="function"||t===xs}:function(t){return typeof t=="function"}});var vr=k((c_,uc)=>{"use strict";var ap=jt();uc.exports=function(t){return typeof t=="object"?t!==null:ap(t)}});var pc=k((l_,fc)=>{"use strict";var cp=ie(),dc=vr(),Ss=cp.document,lp=dc(Ss)&&dc(Ss.createElement);fc.exports=function(t){return lp?Ss.createElement(t):{}}});var ks=k((u_,hc)=>{"use strict";var up=_r(),dp=lt(),fp=pc();hc.exports=!up&&!dp(function(){return Object.defineProperty(fp("div"),"a",{get:function(){return 7}}).a!==7})});var yc=k((d_,mc)=>{"use strict";var pp=_r(),hp=lt();mc.exports=pp&&hp(function(){return Object.defineProperty(function(){},"prototype",{value:42,writable:!1}).prototype!==42})});var wc=k((f_,gc)=>{"use strict";var mp=vr(),yp=String,gp=TypeError;gc.exports=function(t){if(mp(t))return t;throw new gp(yp(t)+" is not an object")}});var Sn=k((p_,_c)=>{"use strict";var wp=ps(),xn=Function.prototype.call;_c.exports=wp?xn.bind(xn):function(){return xn.apply(xn,arguments)}});var bc=k((h_,vc)=>{"use strict";var Es=ie(),_p=jt(),vp=function(t){return _p(t)?t:void 0};vc.exports=function(t,e){return arguments.length<2?vp(Es[t]):Es[t]&&Es[t][e]}});var Sc=k((m_,xc)=>{"use strict";var bp=Kt();xc.exports=bp({}.isPrototypeOf)});var As=k((y_,kc)=>{"use strict";var xp=bc(),Sp=jt(),kp=Sc(),Ep=_s(),Ap=Object;kc.exports=Ep?function(t){return typeof t=="symbol"}:function(t){var e=xp("Symbol");return Sp(e)&&kp(e.prototype,Ap(t))}});var Ac=k((g_,Ec)=>{"use strict";var Rp=String;Ec.exports=function(t){try{return Rp(t)}catch{return"Object"}}});var Tc=k((w_,Rc)=>{"use strict";var Tp=jt(),Ip=Ac(),Cp=TypeError;Rc.exports=function(t){if(Tp(t))return t;throw new Cp(Ip(t)+" is not a function")}});var Cc=k((__,Ic)=>{"use strict";var Pp=Tc(),Op=ms();Ic.exports=function(t,e){var r=t[e];return Op(r)?void 0:Pp(r)}});var Oc=k((v_,Pc)=>{"use strict";var Rs=Sn(),Ts=jt(),Is=vr(),Kp=TypeError;Pc.exports=function(t,e){var r,n;if(e==="string"&&Ts(r=t.toString)&&!Is(n=Rs(r,t))||Ts(r=t.valueOf)&&!Is(n=Rs(r,t))||e!=="string"&&Ts(r=t.toString)&&!Is(n=Rs(r,t)))return n;throw new Kp("Can't convert object to primitive value")}});var Jc=k((b_,jc)=>{"use strict";var Dp=Sn(),Kc=vr(),Dc=As(),jp=Cc(),Jp=Oc(),$p=bs(),Up=TypeError,Wp=$p("toPrimitive");jc.exports=function(t,e){if(!Kc(t)||Dc(t))return t;var r=jp(t,Wp),n;if(r){if(e===void 0&&(e="default"),n=Dp(r,t,e),!Kc(n)||Dc(n))return n;throw new Up("Can't convert object to primitive value")}return e===void 0&&(e="number"),Jp(t,e)}});var Cs=k((x_,$c)=>{"use strict";var Np=Jc(),Lp=As();$c.exports=function(t){var e=Np(t,"string");return Lp(e)?e:e+""}});var En=k(Wc=>{"use strict";var zp=_r(),Mp=ks(),Hp=yc(),kn=wc(),Uc=Cs(),Fp=TypeError,Ps=Object.defineProperty,qp=Object.getOwnPropertyDescriptor,Os="enumerable",Ks="configurable",Ds="writable";Wc.f=zp?Hp?function(e,r,n){if(kn(e),r=Uc(r),kn(n),typeof e=="function"&&r==="prototype"&&"value"in n&&Ds in n&&!n[Ds]){var o=qp(e,r);o&&o[Ds]&&(e[r]=n.value,n={configurable:Ks in n?n[Ks]:o[Ks],enumerable:Os in n?n[Os]:o[Os],writable:!1})}return Ps(e,r,n)}:Ps:function(e,r,n){if(kn(e),r=Uc(r),kn(n),Mp)try{return Ps(e,r,n)}catch{}if("get"in n||"set"in n)throw new Fp("Accessors not supported");return"value"in n&&(e[r]=n.value),e}});var js=k((k_,Lc)=>{"use strict";var Nc=va(),Vp=_n(),Zp=bn(),Gp=En().f;Lc.exports=function(t){var e=Nc.Symbol||(Nc.Symbol={});Vp(e,t)||Gp(e,t,{value:Zp.f(t)})}});var Fc=k(Hc=>{"use strict";var zc={}.propertyIsEnumerable,Mc=Object.getOwnPropertyDescriptor,Bp=Mc&&!zc.call({1:2},1);Hc.f=Bp?function(e){var r=Mc(this,e);return!!r&&r.enumerable}:zc});var Vc=k((A_,qc)=>{"use strict";qc.exports=function(t,e){return{enumerable:!(t&1),configurable:!(t&2),writable:!(t&4),value:e}}});var Bc=k((R_,Gc)=>{"use strict";var Zc=Kt(),Yp=Zc({}.toString),Xp=Zc("".slice);Gc.exports=function(t){return Xp(Yp(t),8,-1)}});var Xc=k((T_,Yc)=>{"use strict";var Qp=Kt(),eh=lt(),th=Bc(),Js=Object,rh=Qp("".split);Yc.exports=eh(function(){return!Js("z").propertyIsEnumerable(0)})?function(t){return th(t)==="String"?rh(t,""):Js(t)}:Js});var el=k((I_,Qc)=>{"use strict";var nh=Xc(),oh=ys();Qc.exports=function(t){return nh(oh(t))}});var $s=k(rl=>{"use strict";var sh=_r(),ih=Sn(),ah=Fc(),ch=Vc(),lh=el(),uh=Cs(),dh=_n(),fh=ks(),tl=Object.getOwnPropertyDescriptor;rl.f=sh?tl:function(e,r){if(e=lh(e),r=uh(r),fh)try{return tl(e,r)}catch{}if(dh(e,r))return ch(!ih(ah.f,e,r),e[r])}});var nl=k(()=>{"use strict";var ph=ie(),hh=js(),mh=En().f,yh=$s().f,Us=ph.Symbol;hh("asyncDispose");Us&&(br=yh(Us,"asyncDispose"),br.enumerable&&br.configurable&&br.writable&&mh(Us,"asyncDispose",{value:br.value,enumerable:!1,configurable:!1,writable:!1}));var br});var sl=k((K_,ol)=>{"use strict";nl();var gh=bn();ol.exports=gh.f("asyncDispose")});var il=k(()=>{"use strict";var wh=ie(),_h=js(),vh=En().f,bh=$s().f,Ws=wh.Symbol;_h("dispose");Ws&&(xr=bh(Ws,"dispose"),xr.enumerable&&xr.configurable&&xr.writable&&vh(Ws,"dispose",{value:xr.value,enumerable:!1,configurable:!1,writable:!1}));var xr});var Sr=k((J_,al)=>{"use strict";il();var xh=bn();al.exports=xh.f("dispose")});var yD=gr(sl(),1),gD=gr(Sr(),1);var s={};ga(s,{BRAND:()=>Zh,DIRTY:()=>ut,EMPTY_PATH:()=>Ah,INVALID:()=>S,NEVER:()=>Om,OK:()=>M,ParseStatus:()=>L,Schema:()=>R,ZodAny:()=>Ze,ZodArray:()=>Ue,ZodBigInt:()=>ft,ZodBoolean:()=>pt,ZodBranded:()=>Er,ZodCatch:()=>kt,ZodDate:()=>ht,ZodDefault:()=>St,ZodDiscriminatedUnion:()=>Tn,ZodEffects:()=>le,ZodEnum:()=>bt,ZodError:()=>W,ZodFirstPartyTypeKind:()=>E,ZodFunction:()=>Cn,ZodIntersection:()=>wt,ZodIssueCode:()=>h,ZodLazy:()=>_t,ZodLiteral:()=>vt,ZodMap:()=>Lt,ZodNaN:()=>Mt,ZodNativeEnum:()=>xt,ZodNever:()=>ge,ZodNull:()=>yt,ZodNullable:()=>xe,ZodNumber:()=>dt,ZodObject:()=>X,ZodOptional:()=>ae,ZodParsedType:()=>b,ZodPipeline:()=>Ar,ZodPromise:()=>Ge,ZodReadonly:()=>Et,ZodRecord:()=>In,ZodSchema:()=>R,ZodSet:()=>zt,ZodString:()=>Ve,ZodSymbol:()=>Wt,ZodTransformer:()=>le,ZodTuple:()=>be,ZodType:()=>R,ZodUndefined:()=>mt,ZodUnion:()=>gt,ZodUnknown:()=>$e,ZodVoid:()=>Nt,addIssueToContext:()=>v,any:()=>nm,array:()=>am,bigint:()=>Xh,boolean:()=>wl,coerce:()=>Pm,custom:()=>ml,date:()=>Qh,datetimeRegex:()=>pl,defaultErrorMap:()=>je,discriminatedUnion:()=>dm,effect:()=>Sm,enum:()=>vm,function:()=>gm,getErrorMap:()=>Jt,getParsedType:()=>ve,instanceof:()=>Bh,intersection:()=>fm,isAborted:()=>An,isAsync:()=>$t,isDirty:()=>Rn,isValid:()=>qe,late:()=>Gh,lazy:()=>wm,literal:()=>_m,makeIssue:()=>kr,map:()=>mm,nan:()=>Yh,nativeEnum:()=>bm,never:()=>sm,null:()=>rm,nullable:()=>Em,number:()=>gl,object:()=>cm,objectUtil:()=>Ns,oboolean:()=>Cm,onumber:()=>Im,optional:()=>km,ostring:()=>Tm,pipeline:()=>Rm,preprocess:()=>Am,promise:()=>xm,quotelessJson:()=>Sh,record:()=>hm,set:()=>ym,setErrorMap:()=>Eh,strictObject:()=>lm,string:()=>yl,symbol:()=>em,transformer:()=>Sm,tuple:()=>pm,undefined:()=>tm,union:()=>um,unknown:()=>om,util:()=>T,void:()=>im});var T;(function(t){t.assertEqual=o=>{};function e(o){}t.assertIs=e;function r(o){throw new Error}t.assertNever=r,t.arrayToEnum=o=>{let i={};for(let a of o)i[a]=a;return i},t.getValidEnumValues=o=>{let i=t.objectKeys(o).filter(c=>typeof o[o[c]]!="number"),a={};for(let c of i)a[c]=o[c];return t.objectValues(a)},t.objectValues=o=>t.objectKeys(o).map(function(i){return o[i]}),t.objectKeys=typeof Object.keys=="function"?o=>Object.keys(o):o=>{let i=[];for(let a in o)Object.prototype.hasOwnProperty.call(o,a)&&i.push(a);return i},t.find=(o,i)=>{for(let a of o)if(i(a))return a},t.isInteger=typeof Number.isInteger=="function"?o=>Number.isInteger(o):o=>typeof o=="number"&&Number.isFinite(o)&&Math.floor(o)===o;function n(o,i=" | "){return o.map(a=>typeof a=="string"?`'${a}'`:a).join(i)}t.joinValues=n,t.jsonStringifyReplacer=(o,i)=>typeof i=="bigint"?i.toString():i})(T||(T={}));var Ns;(function(t){t.mergeShapes=(e,r)=>({...e,...r})})(Ns||(Ns={}));var b=T.arrayToEnum(["string","nan","number","integer","float","boolean","date","bigint","symbol","function","undefined","null","array","object","unknown","promise","void","never","map","set"]),ve=t=>{switch(typeof t){case"undefined":return b.undefined;case"string":return b.string;case"number":return Number.isNaN(t)?b.nan:b.number;case"boolean":return b.boolean;case"function":return b.function;case"bigint":return b.bigint;case"symbol":return b.symbol;case"object":return Array.isArray(t)?b.array:t===null?b.null:t.then&&typeof t.then=="function"&&t.catch&&typeof t.catch=="function"?b.promise:typeof Map<"u"&&t instanceof Map?b.map:typeof Set<"u"&&t instanceof Set?b.set:typeof Date<"u"&&t instanceof Date?b.date:b.object;default:return b.unknown}};var h=T.arrayToEnum(["invalid_type","invalid_literal","custom","invalid_union","invalid_union_discriminator","invalid_enum_value","unrecognized_keys","invalid_arguments","invalid_return_type","invalid_date","invalid_string","too_small","too_big","invalid_intersection_types","not_multiple_of","not_finite"]),Sh=t=>JSON.stringify(t,null,2).replace(/"([^"]+)":/g,"$1:"),W=class t extends Error{get errors(){return this.issues}constructor(e){super(),this.issues=[],this.addIssue=n=>{this.issues=[...this.issues,n]},this.addIssues=(n=[])=>{this.issues=[...this.issues,...n]};let r=new.target.prototype;Object.setPrototypeOf?Object.setPrototypeOf(this,r):this.__proto__=r,this.name="ZodError",this.issues=e}format(e){let r=e||function(i){return i.message},n={_errors:[]},o=i=>{for(let a of i.issues)if(a.code==="invalid_union")a.unionErrors.map(o);else if(a.code==="invalid_return_type")o(a.returnTypeError);else if(a.code==="invalid_arguments")o(a.argumentsError);else if(a.path.length===0)n._errors.push(r(a));else{let c=n,l=0;for(;l<a.path.length;){let u=a.path[l];l===a.path.length-1?(c[u]=c[u]||{_errors:[]},c[u]._errors.push(r(a))):c[u]=c[u]||{_errors:[]},c=c[u],l++}}};return o(this),n}static assert(e){if(!(e instanceof t))throw new Error(`Not a ZodError: ${e}`)}toString(){return this.message}get message(){return JSON.stringify(this.issues,T.jsonStringifyReplacer,2)}get isEmpty(){return this.issues.length===0}flatten(e=r=>r.message){let r={},n=[];for(let o of this.issues)if(o.path.length>0){let i=o.path[0];r[i]=r[i]||[],r[i].push(e(o))}else n.push(e(o));return{formErrors:n,fieldErrors:r}}get formErrors(){return this.flatten()}};W.create=t=>new W(t);var kh=(t,e)=>{let r;switch(t.code){case h.invalid_type:t.received===b.undefined?r="Required":r=`Expected ${t.expected}, received ${t.received}`;break;case h.invalid_literal:r=`Invalid literal value, expected ${JSON.stringify(t.expected,T.jsonStringifyReplacer)}`;break;case h.unrecognized_keys:r=`Unrecognized key(s) in object: ${T.joinValues(t.keys,", ")}`;break;case h.invalid_union:r="Invalid input";break;case h.invalid_union_discriminator:r=`Invalid discriminator value. Expected ${T.joinValues(t.options)}`;break;case h.invalid_enum_value:r=`Invalid enum value. Expected ${T.joinValues(t.options)}, received '${t.received}'`;break;case h.invalid_arguments:r="Invalid function arguments";break;case h.invalid_return_type:r="Invalid function return type";break;case h.invalid_date:r="Invalid date";break;case h.invalid_string:typeof t.validation=="object"?"includes"in t.validation?(r=`Invalid input: must include "${t.validation.includes}"`,typeof t.validation.position=="number"&&(r=`${r} at one or more positions greater than or equal to ${t.validation.position}`)):"startsWith"in t.validation?r=`Invalid input: must start with "${t.validation.startsWith}"`:"endsWith"in t.validation?r=`Invalid input: must end with "${t.validation.endsWith}"`:T.assertNever(t.validation):t.validation!=="regex"?r=`Invalid ${t.validation}`:r="Invalid";break;case h.too_small:t.type==="array"?r=`Array must contain ${t.exact?"exactly":t.inclusive?"at least":"more than"} ${t.minimum} element(s)`:t.type==="string"?r=`String must contain ${t.exact?"exactly":t.inclusive?"at least":"over"} ${t.minimum} character(s)`:t.type==="number"?r=`Number must be ${t.exact?"exactly equal to ":t.inclusive?"greater than or equal to ":"greater than "}${t.minimum}`:t.type==="bigint"?r=`Number must be ${t.exact?"exactly equal to ":t.inclusive?"greater than or equal to ":"greater than "}${t.minimum}`:t.type==="date"?r=`Date must be ${t.exact?"exactly equal to ":t.inclusive?"greater than or equal to ":"greater than "}${new Date(Number(t.minimum))}`:r="Invalid input";break;case h.too_big:t.type==="array"?r=`Array must contain ${t.exact?"exactly":t.inclusive?"at most":"less than"} ${t.maximum} element(s)`:t.type==="string"?r=`String must contain ${t.exact?"exactly":t.inclusive?"at most":"under"} ${t.maximum} character(s)`:t.type==="number"?r=`Number must be ${t.exact?"exactly":t.inclusive?"less than or equal to":"less than"} ${t.maximum}`:t.type==="bigint"?r=`BigInt must be ${t.exact?"exactly":t.inclusive?"less than or equal to":"less than"} ${t.maximum}`:t.type==="date"?r=`Date must be ${t.exact?"exactly":t.inclusive?"smaller than or equal to":"smaller than"} ${new Date(Number(t.maximum))}`:r="Invalid input";break;case h.custom:r="Invalid input";break;case h.invalid_intersection_types:r="Intersection results could not be merged";break;case h.not_multiple_of:r=`Number must be a multiple of ${t.multipleOf}`;break;case h.not_finite:r="Number must be finite";break;default:r=e.defaultError,T.assertNever(t)}return{message:r}},je=kh;var cl=je;function Eh(t){cl=t}function Jt(){return cl}var kr=t=>{let{data:e,path:r,errorMaps:n,issueData:o}=t,i=[...r,...o.path||[]],a={...o,path:i};if(o.message!==void 0)return{...o,path:i,message:o.message};let c="",l=n.filter(u=>!!u).slice().reverse();for(let u of l)c=u(a,{data:e,defaultError:c}).message;return{...o,path:i,message:c}},Ah=[];function v(t,e){let r=Jt(),n=kr({issueData:e,data:t.data,path:t.path,errorMaps:[t.common.contextualErrorMap,t.schemaErrorMap,r,r===je?void 0:je].filter(o=>!!o)});t.common.issues.push(n)}var L=class t{constructor(){this.value="valid"}dirty(){this.value==="valid"&&(this.value="dirty")}abort(){this.value!=="aborted"&&(this.value="aborted")}static mergeArray(e,r){let n=[];for(let o of r){if(o.status==="aborted")return S;o.status==="dirty"&&e.dirty(),n.push(o.value)}return{status:e.value,value:n}}static async mergeObjectAsync(e,r){let n=[];for(let o of r){let i=await o.key,a=await o.value;n.push({key:i,value:a})}return t.mergeObjectSync(e,n)}static mergeObjectSync(e,r){let n={};for(let o of r){let{key:i,value:a}=o;if(i.status==="aborted"||a.status==="aborted")return S;i.status==="dirty"&&e.dirty(),a.status==="dirty"&&e.dirty(),i.value!=="__proto__"&&(typeof a.value<"u"||o.alwaysSet)&&(n[i.value]=a.value)}return{status:e.value,value:n}}},S=Object.freeze({status:"aborted"}),ut=t=>({status:"dirty",value:t}),M=t=>({status:"valid",value:t}),An=t=>t.status==="aborted",Rn=t=>t.status==="dirty",qe=t=>t.status==="valid",$t=t=>typeof Promise<"u"&&t instanceof Promise;var x;(function(t){t.errToObj=e=>typeof e=="string"?{message:e}:e||{},t.toString=e=>typeof e=="string"?e:e?.message})(x||(x={}));var ce=class{constructor(e,r,n,o){this._cachedPath=[],this.parent=e,this.data=r,this._path=n,this._key=o}get path(){return this._cachedPath.length||(Array.isArray(this._key)?this._cachedPath.push(...this._path,...this._key):this._cachedPath.push(...this._path,this._key)),this._cachedPath}},ll=(t,e)=>{if(qe(e))return{success:!0,data:e.value};if(!t.common.issues.length)throw new Error("Validation failed but no issues detected.");return{success:!1,get error(){if(this._error)return this._error;let r=new W(t.common.issues);return this._error=r,this._error}}};function A(t){if(!t)return{};let{errorMap:e,invalid_type_error:r,required_error:n,description:o}=t;if(e&&(r||n))throw new Error(`Can't use "invalid_type_error" or "required_error" in conjunction with custom error map.`);return e?{errorMap:e,description:o}:{errorMap:(a,c)=>{let{message:l}=t;return a.code==="invalid_enum_value"?{message:l??c.defaultError}:typeof c.data>"u"?{message:l??n??c.defaultError}:a.code!=="invalid_type"?{message:c.defaultError}:{message:l??r??c.defaultError}},description:o}}var R=class{get description(){return this._def.description}_getType(e){return ve(e.data)}_getOrReturnCtx(e,r){return r||{common:e.parent.common,data:e.data,parsedType:ve(e.data),schemaErrorMap:this._def.errorMap,path:e.path,parent:e.parent}}_processInputParams(e){return{status:new L,ctx:{common:e.parent.common,data:e.data,parsedType:ve(e.data),schemaErrorMap:this._def.errorMap,path:e.path,parent:e.parent}}}_parseSync(e){let r=this._parse(e);if($t(r))throw new Error("Synchronous parse encountered promise.");return r}_parseAsync(e){let r=this._parse(e);return Promise.resolve(r)}parse(e,r){let n=this.safeParse(e,r);if(n.success)return n.data;throw n.error}safeParse(e,r){let n={common:{issues:[],async:r?.async??!1,contextualErrorMap:r?.errorMap},path:r?.path||[],schemaErrorMap:this._def.errorMap,parent:null,data:e,parsedType:ve(e)},o=this._parseSync({data:e,path:n.path,parent:n});return ll(n,o)}"~validate"(e){let r={common:{issues:[],async:!!this["~standard"].async},path:[],schemaErrorMap:this._def.errorMap,parent:null,data:e,parsedType:ve(e)};if(!this["~standard"].async)try{let n=this._parseSync({data:e,path:[],parent:r});return qe(n)?{value:n.value}:{issues:r.common.issues}}catch(n){n?.message?.toLowerCase()?.includes("encountered")&&(this["~standard"].async=!0),r.common={issues:[],async:!0}}return this._parseAsync({data:e,path:[],parent:r}).then(n=>qe(n)?{value:n.value}:{issues:r.common.issues})}async parseAsync(e,r){let n=await this.safeParseAsync(e,r);if(n.success)return n.data;throw n.error}async safeParseAsync(e,r){let n={common:{issues:[],contextualErrorMap:r?.errorMap,async:!0},path:r?.path||[],schemaErrorMap:this._def.errorMap,parent:null,data:e,parsedType:ve(e)},o=this._parse({data:e,path:n.path,parent:n}),i=await($t(o)?o:Promise.resolve(o));return ll(n,i)}refine(e,r){let n=o=>typeof r=="string"||typeof r>"u"?{message:r}:typeof r=="function"?r(o):r;return this._refinement((o,i)=>{let a=e(o),c=()=>i.addIssue({code:h.custom,...n(o)});return typeof Promise<"u"&&a instanceof Promise?a.then(l=>l?!0:(c(),!1)):a?!0:(c(),!1)})}refinement(e,r){return this._refinement((n,o)=>e(n)?!0:(o.addIssue(typeof r=="function"?r(n,o):r),!1))}_refinement(e){return new le({schema:this,typeName:E.ZodEffects,effect:{type:"refinement",refinement:e}})}superRefine(e){return this._refinement(e)}constructor(e){this.spa=this.safeParseAsync,this._def=e,this.parse=this.parse.bind(this),this.safeParse=this.safeParse.bind(this),this.parseAsync=this.parseAsync.bind(this),this.safeParseAsync=this.safeParseAsync.bind(this),this.spa=this.spa.bind(this),this.refine=this.refine.bind(this),this.refinement=this.refinement.bind(this),this.superRefine=this.superRefine.bind(this),this.optional=this.optional.bind(this),this.nullable=this.nullable.bind(this),this.nullish=this.nullish.bind(this),this.array=this.array.bind(this),this.promise=this.promise.bind(this),this.or=this.or.bind(this),this.and=this.and.bind(this),this.transform=this.transform.bind(this),this.brand=this.brand.bind(this),this.default=this.default.bind(this),this.catch=this.catch.bind(this),this.describe=this.describe.bind(this),this.pipe=this.pipe.bind(this),this.readonly=this.readonly.bind(this),this.isNullable=this.isNullable.bind(this),this.isOptional=this.isOptional.bind(this),this["~standard"]={version:1,vendor:"zod",validate:r=>this["~validate"](r)}}optional(){return ae.create(this,this._def)}nullable(){return xe.create(this,this._def)}nullish(){return this.nullable().optional()}array(){return Ue.create(this)}promise(){return Ge.create(this,this._def)}or(e){return gt.create([this,e],this._def)}and(e){return wt.create(this,e,this._def)}transform(e){return new le({...A(this._def),schema:this,typeName:E.ZodEffects,effect:{type:"transform",transform:e}})}default(e){let r=typeof e=="function"?e:()=>e;return new St({...A(this._def),innerType:this,defaultValue:r,typeName:E.ZodDefault})}brand(){return new Er({typeName:E.ZodBranded,type:this,...A(this._def)})}catch(e){let r=typeof e=="function"?e:()=>e;return new kt({...A(this._def),innerType:this,catchValue:r,typeName:E.ZodCatch})}describe(e){let r=this.constructor;return new r({...this._def,description:e})}pipe(e){return Ar.create(this,e)}readonly(){return Et.create(this)}isOptional(){return this.safeParse(void 0).success}isNullable(){return this.safeParse(null).success}},Rh=/^c[^\s-]{8,}$/i,Th=/^[0-9a-z]+$/,Ih=/^[0-9A-HJKMNP-TV-Z]{26}$/i,Ch=/^[0-9a-fA-F]{8}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{12}$/i,Ph=/^[a-z0-9_-]{21}$/i,Oh=/^[A-Za-z0-9-_]+\.[A-Za-z0-9-_]+\.[A-Za-z0-9-_]*$/,Kh=/^[-+]?P(?!$)(?:(?:[-+]?\d+Y)|(?:[-+]?\d+[.,]\d+Y$))?(?:(?:[-+]?\d+M)|(?:[-+]?\d+[.,]\d+M$))?(?:(?:[-+]?\d+W)|(?:[-+]?\d+[.,]\d+W$))?(?:(?:[-+]?\d+D)|(?:[-+]?\d+[.,]\d+D$))?(?:T(?=[\d+-])(?:(?:[-+]?\d+H)|(?:[-+]?\d+[.,]\d+H$))?(?:(?:[-+]?\d+M)|(?:[-+]?\d+[.,]\d+M$))?(?:[-+]?\d+(?:[.,]\d+)?S)?)??$/,Dh=/^(?!\.)(?!.*\.\.)([A-Z0-9_'+\-\.]*)[A-Z0-9_+-]@([A-Z0-9][A-Z0-9\-]*\.)+[A-Z]{2,}$/i,jh="^(\\p{Extended_Pictographic}|\\p{Emoji_Component})+$",Ls,Jh=/^(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])$/,$h=/^(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\/(3[0-2]|[12]?[0-9])$/,Uh=/^(([0-9a-fA-F]{1,4}:){7,7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:)|fe80:(:[0-9a-fA-F]{0,4}){0,4}%[0-9a-zA-Z]{1,}|::(ffff(:0{1,4}){0,1}:){0,1}((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])|([0-9a-fA-F]{1,4}:){1,4}:((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9]))$/,Wh=/^(([0-9a-fA-F]{1,4}:){7,7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:)|fe80:(:[0-9a-fA-F]{0,4}){0,4}%[0-9a-zA-Z]{1,}|::(ffff(:0{1,4}){0,1}:){0,1}((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])|([0-9a-fA-F]{1,4}:){1,4}:((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9]))\/(12[0-8]|1[01][0-9]|[1-9]?[0-9])$/,Nh=/^([0-9a-zA-Z+/]{4})*(([0-9a-zA-Z+/]{2}==)|([0-9a-zA-Z+/]{3}=))?$/,Lh=/^([0-9a-zA-Z-_]{4})*(([0-9a-zA-Z-_]{2}(==)?)|([0-9a-zA-Z-_]{3}(=)?))?$/,dl="((\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-((0[13578]|1[02])-(0[1-9]|[12]\\d|3[01])|(0[469]|11)-(0[1-9]|[12]\\d|30)|(02)-(0[1-9]|1\\d|2[0-8])))",zh=new RegExp(`^${dl}$`);function fl(t){let e="[0-5]\\d";t.precision?e=`${e}\\.\\d{${t.precision}}`:t.precision==null&&(e=`${e}(\\.\\d+)?`);let r=t.precision?"+":"?";return`([01]\\d|2[0-3]):[0-5]\\d(:${e})${r}`}function Mh(t){return new RegExp(`^${fl(t)}$`)}function pl(t){let e=`${dl}T${fl(t)}`,r=[];return r.push(t.local?"Z?":"Z"),t.offset&&r.push("([+-]\\d{2}:?\\d{2})"),e=`${e}(${r.join("|")})`,new RegExp(`^${e}$`)}function Hh(t,e){return!!((e==="v4"||!e)&&Jh.test(t)||(e==="v6"||!e)&&Uh.test(t))}function Fh(t,e){if(!Oh.test(t))return!1;try{let[r]=t.split(".");if(!r)return!1;let n=r.replace(/-/g,"+").replace(/_/g,"/").padEnd(r.length+(4-r.length%4)%4,"="),o=JSON.parse(atob(n));return!(typeof o!="object"||o===null||"typ"in o&&o?.typ!=="JWT"||!o.alg||e&&o.alg!==e)}catch{return!1}}function qh(t,e){return!!((e==="v4"||!e)&&$h.test(t)||(e==="v6"||!e)&&Wh.test(t))}var Ve=class t extends R{_parse(e){if(this._def.coerce&&(e.data=String(e.data)),this._getType(e)!==b.string){let i=this._getOrReturnCtx(e);return v(i,{code:h.invalid_type,expected:b.string,received:i.parsedType}),S}let n=new L,o;for(let i of this._def.checks)if(i.kind==="min")e.data.length<i.value&&(o=this._getOrReturnCtx(e,o),v(o,{code:h.too_small,minimum:i.value,type:"string",inclusive:!0,exact:!1,message:i.message}),n.dirty());else if(i.kind==="max")e.data.length>i.value&&(o=this._getOrReturnCtx(e,o),v(o,{code:h.too_big,maximum:i.value,type:"string",inclusive:!0,exact:!1,message:i.message}),n.dirty());else if(i.kind==="length"){let a=e.data.length>i.value,c=e.data.length<i.value;(a||c)&&(o=this._getOrReturnCtx(e,o),a?v(o,{code:h.too_big,maximum:i.value,type:"string",inclusive:!0,exact:!0,message:i.message}):c&&v(o,{code:h.too_small,minimum:i.value,type:"string",inclusive:!0,exact:!0,message:i.message}),n.dirty())}else if(i.kind==="email")Dh.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"email",code:h.invalid_string,message:i.message}),n.dirty());else if(i.kind==="emoji")Ls||(Ls=new RegExp(jh,"u")),Ls.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"emoji",code:h.invalid_string,message:i.message}),n.dirty());else if(i.kind==="uuid")Ch.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"uuid",code:h.invalid_string,message:i.message}),n.dirty());else if(i.kind==="nanoid")Ph.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"nanoid",code:h.invalid_string,message:i.message}),n.dirty());else if(i.kind==="cuid")Rh.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"cuid",code:h.invalid_string,message:i.message}),n.dirty());else if(i.kind==="cuid2")Th.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"cuid2",code:h.invalid_string,message:i.message}),n.dirty());else if(i.kind==="ulid")Ih.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"ulid",code:h.invalid_string,message:i.message}),n.dirty());else if(i.kind==="url")try{new URL(e.data)}catch{o=this._getOrReturnCtx(e,o),v(o,{validation:"url",code:h.invalid_string,message:i.message}),n.dirty()}else i.kind==="regex"?(i.regex.lastIndex=0,i.regex.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"regex",code:h.invalid_string,message:i.message}),n.dirty())):i.kind==="trim"?e.data=e.data.trim():i.kind==="includes"?e.data.includes(i.value,i.position)||(o=this._getOrReturnCtx(e,o),v(o,{code:h.invalid_string,validation:{includes:i.value,position:i.position},message:i.message}),n.dirty()):i.kind==="toLowerCase"?e.data=e.data.toLowerCase():i.kind==="toUpperCase"?e.data=e.data.toUpperCase():i.kind==="startsWith"?e.data.startsWith(i.value)||(o=this._getOrReturnCtx(e,o),v(o,{code:h.invalid_string,validation:{startsWith:i.value},message:i.message}),n.dirty()):i.kind==="endsWith"?e.data.endsWith(i.value)||(o=this._getOrReturnCtx(e,o),v(o,{code:h.invalid_string,validation:{endsWith:i.value},message:i.message}),n.dirty()):i.kind==="datetime"?pl(i).test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{code:h.invalid_string,validation:"datetime",message:i.message}),n.dirty()):i.kind==="date"?zh.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{code:h.invalid_string,validation:"date",message:i.message}),n.dirty()):i.kind==="time"?Mh(i).test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{code:h.invalid_string,validation:"time",message:i.message}),n.dirty()):i.kind==="duration"?Kh.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"duration",code:h.invalid_string,message:i.message}),n.dirty()):i.kind==="ip"?Hh(e.data,i.version)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"ip",code:h.invalid_string,message:i.message}),n.dirty()):i.kind==="jwt"?Fh(e.data,i.alg)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"jwt",code:h.invalid_string,message:i.message}),n.dirty()):i.kind==="cidr"?qh(e.data,i.version)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"cidr",code:h.invalid_string,message:i.message}),n.dirty()):i.kind==="base64"?Nh.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"base64",code:h.invalid_string,message:i.message}),n.dirty()):i.kind==="base64url"?Lh.test(e.data)||(o=this._getOrReturnCtx(e,o),v(o,{validation:"base64url",code:h.invalid_string,message:i.message}),n.dirty()):T.assertNever(i);return{status:n.value,value:e.data}}_regex(e,r,n){return this.refinement(o=>e.test(o),{validation:r,code:h.invalid_string,...x.errToObj(n)})}_addCheck(e){return new t({...this._def,checks:[...this._def.checks,e]})}email(e){return this._addCheck({kind:"email",...x.errToObj(e)})}url(e){return this._addCheck({kind:"url",...x.errToObj(e)})}emoji(e){return this._addCheck({kind:"emoji",...x.errToObj(e)})}uuid(e){return this._addCheck({kind:"uuid",...x.errToObj(e)})}nanoid(e){return this._addCheck({kind:"nanoid",...x.errToObj(e)})}cuid(e){return this._addCheck({kind:"cuid",...x.errToObj(e)})}cuid2(e){return this._addCheck({kind:"cuid2",...x.errToObj(e)})}ulid(e){return this._addCheck({kind:"ulid",...x.errToObj(e)})}base64(e){return this._addCheck({kind:"base64",...x.errToObj(e)})}base64url(e){return this._addCheck({kind:"base64url",...x.errToObj(e)})}jwt(e){return this._addCheck({kind:"jwt",...x.errToObj(e)})}ip(e){return this._addCheck({kind:"ip",...x.errToObj(e)})}cidr(e){return this._addCheck({kind:"cidr",...x.errToObj(e)})}datetime(e){return typeof e=="string"?this._addCheck({kind:"datetime",precision:null,offset:!1,local:!1,message:e}):this._addCheck({kind:"datetime",precision:typeof e?.precision>"u"?null:e?.precision,offset:e?.offset??!1,local:e?.local??!1,...x.errToObj(e?.message)})}date(e){return this._addCheck({kind:"date",message:e})}time(e){return typeof e=="string"?this._addCheck({kind:"time",precision:null,message:e}):this._addCheck({kind:"time",precision:typeof e?.precision>"u"?null:e?.precision,...x.errToObj(e?.message)})}duration(e){return this._addCheck({kind:"duration",...x.errToObj(e)})}regex(e,r){return this._addCheck({kind:"regex",regex:e,...x.errToObj(r)})}includes(e,r){return this._addCheck({kind:"includes",value:e,position:r?.position,...x.errToObj(r?.message)})}startsWith(e,r){return this._addCheck({kind:"startsWith",value:e,...x.errToObj(r)})}endsWith(e,r){return this._addCheck({kind:"endsWith",value:e,...x.errToObj(r)})}min(e,r){return this._addCheck({kind:"min",value:e,...x.errToObj(r)})}max(e,r){return this._addCheck({kind:"max",value:e,...x.errToObj(r)})}length(e,r){return this._addCheck({kind:"length",value:e,...x.errToObj(r)})}nonempty(e){return this.min(1,x.errToObj(e))}trim(){return new t({...this._def,checks:[...this._def.checks,{kind:"trim"}]})}toLowerCase(){return new t({...this._def,checks:[...this._def.checks,{kind:"toLowerCase"}]})}toUpperCase(){return new t({...this._def,checks:[...this._def.checks,{kind:"toUpperCase"}]})}get isDatetime(){return!!this._def.checks.find(e=>e.kind==="datetime")}get isDate(){return!!this._def.checks.find(e=>e.kind==="date")}get isTime(){return!!this._def.checks.find(e=>e.kind==="time")}get isDuration(){return!!this._def.checks.find(e=>e.kind==="duration")}get isEmail(){return!!this._def.checks.find(e=>e.kind==="email")}get isURL(){return!!this._def.checks.find(e=>e.kind==="url")}get isEmoji(){return!!this._def.checks.find(e=>e.kind==="emoji")}get isUUID(){return!!this._def.checks.find(e=>e.kind==="uuid")}get isNANOID(){return!!this._def.checks.find(e=>e.kind==="nanoid")}get isCUID(){return!!this._def.checks.find(e=>e.kind==="cuid")}get isCUID2(){return!!this._def.checks.find(e=>e.kind==="cuid2")}get isULID(){return!!this._def.checks.find(e=>e.kind==="ulid")}get isIP(){return!!this._def.checks.find(e=>e.kind==="ip")}get isCIDR(){return!!this._def.checks.find(e=>e.kind==="cidr")}get isBase64(){return!!this._def.checks.find(e=>e.kind==="base64")}get isBase64url(){return!!this._def.checks.find(e=>e.kind==="base64url")}get minLength(){let e=null;for(let r of this._def.checks)r.kind==="min"&&(e===null||r.value>e)&&(e=r.value);return e}get maxLength(){let e=null;for(let r of this._def.checks)r.kind==="max"&&(e===null||r.value<e)&&(e=r.value);return e}};Ve.create=t=>new Ve({checks:[],typeName:E.ZodString,coerce:t?.coerce??!1,...A(t)});function Vh(t,e){let r=(t.toString().split(".")[1]||"").length,n=(e.toString().split(".")[1]||"").length,o=r>n?r:n,i=Number.parseInt(t.toFixed(o).replace(".","")),a=Number.parseInt(e.toFixed(o).replace(".",""));return i%a/10**o}var dt=class t extends R{constructor(){super(...arguments),this.min=this.gte,this.max=this.lte,this.step=this.multipleOf}_parse(e){if(this._def.coerce&&(e.data=Number(e.data)),this._getType(e)!==b.number){let i=this._getOrReturnCtx(e);return v(i,{code:h.invalid_type,expected:b.number,received:i.parsedType}),S}let n,o=new L;for(let i of this._def.checks)i.kind==="int"?T.isInteger(e.data)||(n=this._getOrReturnCtx(e,n),v(n,{code:h.invalid_type,expected:"integer",received:"float",message:i.message}),o.dirty()):i.kind==="min"?(i.inclusive?e.data<i.value:e.data<=i.value)&&(n=this._getOrReturnCtx(e,n),v(n,{code:h.too_small,minimum:i.value,type:"number",inclusive:i.inclusive,exact:!1,message:i.message}),o.dirty()):i.kind==="max"?(i.inclusive?e.data>i.value:e.data>=i.value)&&(n=this._getOrReturnCtx(e,n),v(n,{code:h.too_big,maximum:i.value,type:"number",inclusive:i.inclusive,exact:!1,message:i.message}),o.dirty()):i.kind==="multipleOf"?Vh(e.data,i.value)!==0&&(n=this._getOrReturnCtx(e,n),v(n,{code:h.not_multiple_of,multipleOf:i.value,message:i.message}),o.dirty()):i.kind==="finite"?Number.isFinite(e.data)||(n=this._getOrReturnCtx(e,n),v(n,{code:h.not_finite,message:i.message}),o.dirty()):T.assertNever(i);return{status:o.value,value:e.data}}gte(e,r){return this.setLimit("min",e,!0,x.toString(r))}gt(e,r){return this.setLimit("min",e,!1,x.toString(r))}lte(e,r){return this.setLimit("max",e,!0,x.toString(r))}lt(e,r){return this.setLimit("max",e,!1,x.toString(r))}setLimit(e,r,n,o){return new t({...this._def,checks:[...this._def.checks,{kind:e,value:r,inclusive:n,message:x.toString(o)}]})}_addCheck(e){return new t({...this._def,checks:[...this._def.checks,e]})}int(e){return this._addCheck({kind:"int",message:x.toString(e)})}positive(e){return this._addCheck({kind:"min",value:0,inclusive:!1,message:x.toString(e)})}negative(e){return this._addCheck({kind:"max",value:0,inclusive:!1,message:x.toString(e)})}nonpositive(e){return this._addCheck({kind:"max",value:0,inclusive:!0,message:x.toString(e)})}nonnegative(e){return this._addCheck({kind:"min",value:0,inclusive:!0,message:x.toString(e)})}multipleOf(e,r){return this._addCheck({kind:"multipleOf",value:e,message:x.toString(r)})}finite(e){return this._addCheck({kind:"finite",message:x.toString(e)})}safe(e){return this._addCheck({kind:"min",inclusive:!0,value:Number.MIN_SAFE_INTEGER,message:x.toString(e)})._addCheck({kind:"max",inclusive:!0,value:Number.MAX_SAFE_INTEGER,message:x.toString(e)})}get minValue(){let e=null;for(let r of this._def.checks)r.kind==="min"&&(e===null||r.value>e)&&(e=r.value);return e}get maxValue(){let e=null;for(let r of this._def.checks)r.kind==="max"&&(e===null||r.value<e)&&(e=r.value);return e}get isInt(){return!!this._def.checks.find(e=>e.kind==="int"||e.kind==="multipleOf"&&T.isInteger(e.value))}get isFinite(){let e=null,r=null;for(let n of this._def.checks){if(n.kind==="finite"||n.kind==="int"||n.kind==="multipleOf")return!0;n.kind==="min"?(r===null||n.value>r)&&(r=n.value):n.kind==="max"&&(e===null||n.value<e)&&(e=n.value)}return Number.isFinite(r)&&Number.isFinite(e)}};dt.create=t=>new dt({checks:[],typeName:E.ZodNumber,coerce:t?.coerce||!1,...A(t)});var ft=class t extends R{constructor(){super(...arguments),this.min=this.gte,this.max=this.lte}_parse(e){if(this._def.coerce)try{e.data=BigInt(e.data)}catch{return this._getInvalidInput(e)}if(this._getType(e)!==b.bigint)return this._getInvalidInput(e);let n,o=new L;for(let i of this._def.checks)i.kind==="min"?(i.inclusive?e.data<i.value:e.data<=i.value)&&(n=this._getOrReturnCtx(e,n),v(n,{code:h.too_small,type:"bigint",minimum:i.value,inclusive:i.inclusive,message:i.message}),o.dirty()):i.kind==="max"?(i.inclusive?e.data>i.value:e.data>=i.value)&&(n=this._getOrReturnCtx(e,n),v(n,{code:h.too_big,type:"bigint",maximum:i.value,inclusive:i.inclusive,message:i.message}),o.dirty()):i.kind==="multipleOf"?e.data%i.value!==BigInt(0)&&(n=this._getOrReturnCtx(e,n),v(n,{code:h.not_multiple_of,multipleOf:i.value,message:i.message}),o.dirty()):T.assertNever(i);return{status:o.value,value:e.data}}_getInvalidInput(e){let r=this._getOrReturnCtx(e);return v(r,{code:h.invalid_type,expected:b.bigint,received:r.parsedType}),S}gte(e,r){return this.setLimit("min",e,!0,x.toString(r))}gt(e,r){return this.setLimit("min",e,!1,x.toString(r))}lte(e,r){return this.setLimit("max",e,!0,x.toString(r))}lt(e,r){return this.setLimit("max",e,!1,x.toString(r))}setLimit(e,r,n,o){return new t({...this._def,checks:[...this._def.checks,{kind:e,value:r,inclusive:n,message:x.toString(o)}]})}_addCheck(e){return new t({...this._def,checks:[...this._def.checks,e]})}positive(e){return this._addCheck({kind:"min",value:BigInt(0),inclusive:!1,message:x.toString(e)})}negative(e){return this._addCheck({kind:"max",value:BigInt(0),inclusive:!1,message:x.toString(e)})}nonpositive(e){return this._addCheck({kind:"max",value:BigInt(0),inclusive:!0,message:x.toString(e)})}nonnegative(e){return this._addCheck({kind:"min",value:BigInt(0),inclusive:!0,message:x.toString(e)})}multipleOf(e,r){return this._addCheck({kind:"multipleOf",value:e,message:x.toString(r)})}get minValue(){let e=null;for(let r of this._def.checks)r.kind==="min"&&(e===null||r.value>e)&&(e=r.value);return e}get maxValue(){let e=null;for(let r of this._def.checks)r.kind==="max"&&(e===null||r.value<e)&&(e=r.value);return e}};ft.create=t=>new ft({checks:[],typeName:E.ZodBigInt,coerce:t?.coerce??!1,...A(t)});var pt=class extends R{_parse(e){if(this._def.coerce&&(e.data=!!e.data),this._getType(e)!==b.boolean){let n=this._getOrReturnCtx(e);return v(n,{code:h.invalid_type,expected:b.boolean,received:n.parsedType}),S}return M(e.data)}};pt.create=t=>new pt({typeName:E.ZodBoolean,coerce:t?.coerce||!1,...A(t)});var ht=class t extends R{_parse(e){if(this._def.coerce&&(e.data=new Date(e.data)),this._getType(e)!==b.date){let i=this._getOrReturnCtx(e);return v(i,{code:h.invalid_type,expected:b.date,received:i.parsedType}),S}if(Number.isNaN(e.data.getTime())){let i=this._getOrReturnCtx(e);return v(i,{code:h.invalid_date}),S}let n=new L,o;for(let i of this._def.checks)i.kind==="min"?e.data.getTime()<i.value&&(o=this._getOrReturnCtx(e,o),v(o,{code:h.too_small,message:i.message,inclusive:!0,exact:!1,minimum:i.value,type:"date"}),n.dirty()):i.kind==="max"?e.data.getTime()>i.value&&(o=this._getOrReturnCtx(e,o),v(o,{code:h.too_big,message:i.message,inclusive:!0,exact:!1,maximum:i.value,type:"date"}),n.dirty()):T.assertNever(i);return{status:n.value,value:new Date(e.data.getTime())}}_addCheck(e){return new t({...this._def,checks:[...this._def.checks,e]})}min(e,r){return this._addCheck({kind:"min",value:e.getTime(),message:x.toString(r)})}max(e,r){return this._addCheck({kind:"max",value:e.getTime(),message:x.toString(r)})}get minDate(){let e=null;for(let r of this._def.checks)r.kind==="min"&&(e===null||r.value>e)&&(e=r.value);return e!=null?new Date(e):null}get maxDate(){let e=null;for(let r of this._def.checks)r.kind==="max"&&(e===null||r.value<e)&&(e=r.value);return e!=null?new Date(e):null}};ht.create=t=>new ht({checks:[],coerce:t?.coerce||!1,typeName:E.ZodDate,...A(t)});var Wt=class extends R{_parse(e){if(this._getType(e)!==b.symbol){let n=this._getOrReturnCtx(e);return v(n,{code:h.invalid_type,expected:b.symbol,received:n.parsedType}),S}return M(e.data)}};Wt.create=t=>new Wt({typeName:E.ZodSymbol,...A(t)});var mt=class extends R{_parse(e){if(this._getType(e)!==b.undefined){let n=this._getOrReturnCtx(e);return v(n,{code:h.invalid_type,expected:b.undefined,received:n.parsedType}),S}return M(e.data)}};mt.create=t=>new mt({typeName:E.ZodUndefined,...A(t)});var yt=class extends R{_parse(e){if(this._getType(e)!==b.null){let n=this._getOrReturnCtx(e);return v(n,{code:h.invalid_type,expected:b.null,received:n.parsedType}),S}return M(e.data)}};yt.create=t=>new yt({typeName:E.ZodNull,...A(t)});var Ze=class extends R{constructor(){super(...arguments),this._any=!0}_parse(e){return M(e.data)}};Ze.create=t=>new Ze({typeName:E.ZodAny,...A(t)});var $e=class extends R{constructor(){super(...arguments),this._unknown=!0}_parse(e){return M(e.data)}};$e.create=t=>new $e({typeName:E.ZodUnknown,...A(t)});var ge=class extends R{_parse(e){let r=this._getOrReturnCtx(e);return v(r,{code:h.invalid_type,expected:b.never,received:r.parsedType}),S}};ge.create=t=>new ge({typeName:E.ZodNever,...A(t)});var Nt=class extends R{_parse(e){if(this._getType(e)!==b.undefined){let n=this._getOrReturnCtx(e);return v(n,{code:h.invalid_type,expected:b.void,received:n.parsedType}),S}return M(e.data)}};Nt.create=t=>new Nt({typeName:E.ZodVoid,...A(t)});var Ue=class t extends R{_parse(e){let{ctx:r,status:n}=this._processInputParams(e),o=this._def;if(r.parsedType!==b.array)return v(r,{code:h.invalid_type,expected:b.array,received:r.parsedType}),S;if(o.exactLength!==null){let a=r.data.length>o.exactLength.value,c=r.data.length<o.exactLength.value;(a||c)&&(v(r,{code:a?h.too_big:h.too_small,minimum:c?o.exactLength.value:void 0,maximum:a?o.exactLength.value:void 0,type:"array",inclusive:!0,exact:!0,message:o.exactLength.message}),n.dirty())}if(o.minLength!==null&&r.data.length<o.minLength.value&&(v(r,{code:h.too_small,minimum:o.minLength.value,type:"array",inclusive:!0,exact:!1,message:o.minLength.message}),n.dirty()),o.maxLength!==null&&r.data.length>o.maxLength.value&&(v(r,{code:h.too_big,maximum:o.maxLength.value,type:"array",inclusive:!0,exact:!1,message:o.maxLength.message}),n.dirty()),r.common.async)return Promise.all([...r.data].map((a,c)=>o.type._parseAsync(new ce(r,a,r.path,c)))).then(a=>L.mergeArray(n,a));let i=[...r.data].map((a,c)=>o.type._parseSync(new ce(r,a,r.path,c)));return L.mergeArray(n,i)}get element(){return this._def.type}min(e,r){return new t({...this._def,minLength:{value:e,message:x.toString(r)}})}max(e,r){return new t({...this._def,maxLength:{value:e,message:x.toString(r)}})}length(e,r){return new t({...this._def,exactLength:{value:e,message:x.toString(r)}})}nonempty(e){return this.min(1,e)}};Ue.create=(t,e)=>new Ue({type:t,minLength:null,maxLength:null,exactLength:null,typeName:E.ZodArray,...A(e)});function Ut(t){if(t instanceof X){let e={};for(let r in t.shape){let n=t.shape[r];e[r]=ae.create(Ut(n))}return new X({...t._def,shape:()=>e})}else return t instanceof Ue?new Ue({...t._def,type:Ut(t.element)}):t instanceof ae?ae.create(Ut(t.unwrap())):t instanceof xe?xe.create(Ut(t.unwrap())):t instanceof be?be.create(t.items.map(e=>Ut(e))):t}var X=class t extends R{constructor(){super(...arguments),this._cached=null,this.nonstrict=this.passthrough,this.augment=this.extend}_getCached(){if(this._cached!==null)return this._cached;let e=this._def.shape(),r=T.objectKeys(e);return this._cached={shape:e,keys:r},this._cached}_parse(e){if(this._getType(e)!==b.object){let u=this._getOrReturnCtx(e);return v(u,{code:h.invalid_type,expected:b.object,received:u.parsedType}),S}let{status:n,ctx:o}=this._processInputParams(e),{shape:i,keys:a}=this._getCached(),c=[];if(!(this._def.catchall instanceof ge&&this._def.unknownKeys==="strip"))for(let u in o.data)a.includes(u)||c.push(u);let l=[];for(let u of a){let d=i[u],f=o.data[u];l.push({key:{status:"valid",value:u},value:d._parse(new ce(o,f,o.path,u)),alwaysSet:u in o.data})}if(this._def.catchall instanceof ge){let u=this._def.unknownKeys;if(u==="passthrough")for(let d of c)l.push({key:{status:"valid",value:d},value:{status:"valid",value:o.data[d]}});else if(u==="strict")c.length>0&&(v(o,{code:h.unrecognized_keys,keys:c}),n.dirty());else if(u!=="strip")throw new Error("Internal ZodObject error: invalid unknownKeys value.")}else{let u=this._def.catchall;for(let d of c){let f=o.data[d];l.push({key:{status:"valid",value:d},value:u._parse(new ce(o,f,o.path,d)),alwaysSet:d in o.data})}}return o.common.async?Promise.resolve().then(async()=>{let u=[];for(let d of l){let f=await d.key,p=await d.value;u.push({key:f,value:p,alwaysSet:d.alwaysSet})}return u}).then(u=>L.mergeObjectSync(n,u)):L.mergeObjectSync(n,l)}get shape(){return this._def.shape()}strict(e){return x.errToObj,new t({...this._def,unknownKeys:"strict",...e!==void 0?{errorMap:(r,n)=>{let o=this._def.errorMap?.(r,n).message??n.defaultError;return r.code==="unrecognized_keys"?{message:x.errToObj(e).message??o}:{message:o}}}:{}})}strip(){return new t({...this._def,unknownKeys:"strip"})}passthrough(){return new t({...this._def,unknownKeys:"passthrough"})}extend(e){return new t({...this._def,shape:()=>({...this._def.shape(),...e})})}merge(e){return new t({unknownKeys:e._def.unknownKeys,catchall:e._def.catchall,shape:()=>({...this._def.shape(),...e._def.shape()}),typeName:E.ZodObject})}setKey(e,r){return this.augment({[e]:r})}catchall(e){return new t({...this._def,catchall:e})}pick(e){let r={};for(let n of T.objectKeys(e))e[n]&&this.shape[n]&&(r[n]=this.shape[n]);return new t({...this._def,shape:()=>r})}omit(e){let r={};for(let n of T.objectKeys(this.shape))e[n]||(r[n]=this.shape[n]);return new t({...this._def,shape:()=>r})}deepPartial(){return Ut(this)}partial(e){let r={};for(let n of T.objectKeys(this.shape)){let o=this.shape[n];e&&!e[n]?r[n]=o:r[n]=o.optional()}return new t({...this._def,shape:()=>r})}required(e){let r={};for(let n of T.objectKeys(this.shape))if(e&&!e[n])r[n]=this.shape[n];else{let i=this.shape[n];for(;i instanceof ae;)i=i._def.innerType;r[n]=i}return new t({...this._def,shape:()=>r})}keyof(){return hl(T.objectKeys(this.shape))}};X.create=(t,e)=>new X({shape:()=>t,unknownKeys:"strip",catchall:ge.create(),typeName:E.ZodObject,...A(e)});X.strictCreate=(t,e)=>new X({shape:()=>t,unknownKeys:"strict",catchall:ge.create(),typeName:E.ZodObject,...A(e)});X.lazycreate=(t,e)=>new X({shape:t,unknownKeys:"strip",catchall:ge.create(),typeName:E.ZodObject,...A(e)});var gt=class extends R{_parse(e){let{ctx:r}=this._processInputParams(e),n=this._def.options;function o(i){for(let c of i)if(c.result.status==="valid")return c.result;for(let c of i)if(c.result.status==="dirty")return r.common.issues.push(...c.ctx.common.issues),c.result;let a=i.map(c=>new W(c.ctx.common.issues));return v(r,{code:h.invalid_union,unionErrors:a}),S}if(r.common.async)return Promise.all(n.map(async i=>{let a={...r,common:{...r.common,issues:[]},parent:null};return{result:await i._parseAsync({data:r.data,path:r.path,parent:a}),ctx:a}})).then(o);{let i,a=[];for(let l of n){let u={...r,common:{...r.common,issues:[]},parent:null},d=l._parseSync({data:r.data,path:r.path,parent:u});if(d.status==="valid")return d;d.status==="dirty"&&!i&&(i={result:d,ctx:u}),u.common.issues.length&&a.push(u.common.issues)}if(i)return r.common.issues.push(...i.ctx.common.issues),i.result;let c=a.map(l=>new W(l));return v(r,{code:h.invalid_union,unionErrors:c}),S}}get options(){return this._def.options}};gt.create=(t,e)=>new gt({options:t,typeName:E.ZodUnion,...A(e)});var Je=t=>t instanceof _t?Je(t.schema):t instanceof le?Je(t.innerType()):t instanceof vt?[t.value]:t instanceof bt?t.options:t instanceof xt?T.objectValues(t.enum):t instanceof St?Je(t._def.innerType):t instanceof mt?[void 0]:t instanceof yt?[null]:t instanceof ae?[void 0,...Je(t.unwrap())]:t instanceof xe?[null,...Je(t.unwrap())]:t instanceof Er||t instanceof Et?Je(t.unwrap()):t instanceof kt?Je(t._def.innerType):[],Tn=class t extends R{_parse(e){let{ctx:r}=this._processInputParams(e);if(r.parsedType!==b.object)return v(r,{code:h.invalid_type,expected:b.object,received:r.parsedType}),S;let n=this.discriminator,o=r.data[n],i=this.optionsMap.get(o);return i?r.common.async?i._parseAsync({data:r.data,path:r.path,parent:r}):i._parseSync({data:r.data,path:r.path,parent:r}):(v(r,{code:h.invalid_union_discriminator,options:Array.from(this.optionsMap.keys()),path:[n]}),S)}get discriminator(){return this._def.discriminator}get options(){return this._def.options}get optionsMap(){return this._def.optionsMap}static create(e,r,n){let o=new Map;for(let i of r){let a=Je(i.shape[e]);if(!a.length)throw new Error(`A discriminator value for key \`${e}\` could not be extracted from all schema options`);for(let c of a){if(o.has(c))throw new Error(`Discriminator property ${String(e)} has duplicate value ${String(c)}`);o.set(c,i)}}return new t({typeName:E.ZodDiscriminatedUnion,discriminator:e,options:r,optionsMap:o,...A(n)})}};function zs(t,e){let r=ve(t),n=ve(e);if(t===e)return{valid:!0,data:t};if(r===b.object&&n===b.object){let o=T.objectKeys(e),i=T.objectKeys(t).filter(c=>o.indexOf(c)!==-1),a={...t,...e};for(let c of i){let l=zs(t[c],e[c]);if(!l.valid)return{valid:!1};a[c]=l.data}return{valid:!0,data:a}}else if(r===b.array&&n===b.array){if(t.length!==e.length)return{valid:!1};let o=[];for(let i=0;i<t.length;i++){let a=t[i],c=e[i],l=zs(a,c);if(!l.valid)return{valid:!1};o.push(l.data)}return{valid:!0,data:o}}else return r===b.date&&n===b.date&&+t==+e?{valid:!0,data:t}:{valid:!1}}var wt=class extends R{_parse(e){let{status:r,ctx:n}=this._processInputParams(e),o=(i,a)=>{if(An(i)||An(a))return S;let c=zs(i.value,a.value);return c.valid?((Rn(i)||Rn(a))&&r.dirty(),{status:r.value,value:c.data}):(v(n,{code:h.invalid_intersection_types}),S)};return n.common.async?Promise.all([this._def.left._parseAsync({data:n.data,path:n.path,parent:n}),this._def.right._parseAsync({data:n.data,path:n.path,parent:n})]).then(([i,a])=>o(i,a)):o(this._def.left._parseSync({data:n.data,path:n.path,parent:n}),this._def.right._parseSync({data:n.data,path:n.path,parent:n}))}};wt.create=(t,e,r)=>new wt({left:t,right:e,typeName:E.ZodIntersection,...A(r)});var be=class t extends R{_parse(e){let{status:r,ctx:n}=this._processInputParams(e);if(n.parsedType!==b.array)return v(n,{code:h.invalid_type,expected:b.array,received:n.parsedType}),S;if(n.data.length<this._def.items.length)return v(n,{code:h.too_small,minimum:this._def.items.length,inclusive:!0,exact:!1,type:"array"}),S;!this._def.rest&&n.data.length>this._def.items.length&&(v(n,{code:h.too_big,maximum:this._def.items.length,inclusive:!0,exact:!1,type:"array"}),r.dirty());let i=[...n.data].map((a,c)=>{let l=this._def.items[c]||this._def.rest;return l?l._parse(new ce(n,a,n.path,c)):null}).filter(a=>!!a);return n.common.async?Promise.all(i).then(a=>L.mergeArray(r,a)):L.mergeArray(r,i)}get items(){return this._def.items}rest(e){return new t({...this._def,rest:e})}};be.create=(t,e)=>{if(!Array.isArray(t))throw new Error("You must pass an array of schemas to z.tuple([ ... ])");return new be({items:t,typeName:E.ZodTuple,rest:null,...A(e)})};var In=class t extends R{get keySchema(){return this._def.keyType}get valueSchema(){return this._def.valueType}_parse(e){let{status:r,ctx:n}=this._processInputParams(e);if(n.parsedType!==b.object)return v(n,{code:h.invalid_type,expected:b.object,received:n.parsedType}),S;let o=[],i=this._def.keyType,a=this._def.valueType;for(let c in n.data)o.push({key:i._parse(new ce(n,c,n.path,c)),value:a._parse(new ce(n,n.data[c],n.path,c)),alwaysSet:c in n.data});return n.common.async?L.mergeObjectAsync(r,o):L.mergeObjectSync(r,o)}get element(){return this._def.valueType}static create(e,r,n){return r instanceof R?new t({keyType:e,valueType:r,typeName:E.ZodRecord,...A(n)}):new t({keyType:Ve.create(),valueType:e,typeName:E.ZodRecord,...A(r)})}},Lt=class extends R{get keySchema(){return this._def.keyType}get valueSchema(){return this._def.valueType}_parse(e){let{status:r,ctx:n}=this._processInputParams(e);if(n.parsedType!==b.map)return v(n,{code:h.invalid_type,expected:b.map,received:n.parsedType}),S;let o=this._def.keyType,i=this._def.valueType,a=[...n.data.entries()].map(([c,l],u)=>({key:o._parse(new ce(n,c,n.path,[u,"key"])),value:i._parse(new ce(n,l,n.path,[u,"value"]))}));if(n.common.async){let c=new Map;return Promise.resolve().then(async()=>{for(let l of a){let u=await l.key,d=await l.value;if(u.status==="aborted"||d.status==="aborted")return S;(u.status==="dirty"||d.status==="dirty")&&r.dirty(),c.set(u.value,d.value)}return{status:r.value,value:c}})}else{let c=new Map;for(let l of a){let u=l.key,d=l.value;if(u.status==="aborted"||d.status==="aborted")return S;(u.status==="dirty"||d.status==="dirty")&&r.dirty(),c.set(u.value,d.value)}return{status:r.value,value:c}}}};Lt.create=(t,e,r)=>new Lt({valueType:e,keyType:t,typeName:E.ZodMap,...A(r)});var zt=class t extends R{_parse(e){let{status:r,ctx:n}=this._processInputParams(e);if(n.parsedType!==b.set)return v(n,{code:h.invalid_type,expected:b.set,received:n.parsedType}),S;let o=this._def;o.minSize!==null&&n.data.size<o.minSize.value&&(v(n,{code:h.too_small,minimum:o.minSize.value,type:"set",inclusive:!0,exact:!1,message:o.minSize.message}),r.dirty()),o.maxSize!==null&&n.data.size>o.maxSize.value&&(v(n,{code:h.too_big,maximum:o.maxSize.value,type:"set",inclusive:!0,exact:!1,message:o.maxSize.message}),r.dirty());let i=this._def.valueType;function a(l){let u=new Set;for(let d of l){if(d.status==="aborted")return S;d.status==="dirty"&&r.dirty(),u.add(d.value)}return{status:r.value,value:u}}let c=[...n.data.values()].map((l,u)=>i._parse(new ce(n,l,n.path,u)));return n.common.async?Promise.all(c).then(l=>a(l)):a(c)}min(e,r){return new t({...this._def,minSize:{value:e,message:x.toString(r)}})}max(e,r){return new t({...this._def,maxSize:{value:e,message:x.toString(r)}})}size(e,r){return this.min(e,r).max(e,r)}nonempty(e){return this.min(1,e)}};zt.create=(t,e)=>new zt({valueType:t,minSize:null,maxSize:null,typeName:E.ZodSet,...A(e)});var Cn=class t extends R{constructor(){super(...arguments),this.validate=this.implement}_parse(e){let{ctx:r}=this._processInputParams(e);if(r.parsedType!==b.function)return v(r,{code:h.invalid_type,expected:b.function,received:r.parsedType}),S;function n(c,l){return kr({data:c,path:r.path,errorMaps:[r.common.contextualErrorMap,r.schemaErrorMap,Jt(),je].filter(u=>!!u),issueData:{code:h.invalid_arguments,argumentsError:l}})}function o(c,l){return kr({data:c,path:r.path,errorMaps:[r.common.contextualErrorMap,r.schemaErrorMap,Jt(),je].filter(u=>!!u),issueData:{code:h.invalid_return_type,returnTypeError:l}})}let i={errorMap:r.common.contextualErrorMap},a=r.data;if(this._def.returns instanceof Ge){let c=this;return M(async function(...l){let u=new W([]),d=await c._def.args.parseAsync(l,i).catch(m=>{throw u.addIssue(n(l,m)),u}),f=await Reflect.apply(a,this,d);return await c._def.returns._def.type.parseAsync(f,i).catch(m=>{throw u.addIssue(o(f,m)),u})})}else{let c=this;return M(function(...l){let u=c._def.args.safeParse(l,i);if(!u.success)throw new W([n(l,u.error)]);let d=Reflect.apply(a,this,u.data),f=c._def.returns.safeParse(d,i);if(!f.success)throw new W([o(d,f.error)]);return f.data})}}parameters(){return this._def.args}returnType(){return this._def.returns}args(...e){return new t({...this._def,args:be.create(e).rest($e.create())})}returns(e){return new t({...this._def,returns:e})}implement(e){return this.parse(e)}strictImplement(e){return this.parse(e)}static create(e,r,n){return new t({args:e||be.create([]).rest($e.create()),returns:r||$e.create(),typeName:E.ZodFunction,...A(n)})}},_t=class extends R{get schema(){return this._def.getter()}_parse(e){let{ctx:r}=this._processInputParams(e);return this._def.getter()._parse({data:r.data,path:r.path,parent:r})}};_t.create=(t,e)=>new _t({getter:t,typeName:E.ZodLazy,...A(e)});var vt=class extends R{_parse(e){if(e.data!==this._def.value){let r=this._getOrReturnCtx(e);return v(r,{received:r.data,code:h.invalid_literal,expected:this._def.value}),S}return{status:"valid",value:e.data}}get value(){return this._def.value}};vt.create=(t,e)=>new vt({value:t,typeName:E.ZodLiteral,...A(e)});function hl(t,e){return new bt({values:t,typeName:E.ZodEnum,...A(e)})}var bt=class t extends R{_parse(e){if(typeof e.data!="string"){let r=this._getOrReturnCtx(e),n=this._def.values;return v(r,{expected:T.joinValues(n),received:r.parsedType,code:h.invalid_type}),S}if(this._cache||(this._cache=new Set(this._def.values)),!this._cache.has(e.data)){let r=this._getOrReturnCtx(e),n=this._def.values;return v(r,{received:r.data,code:h.invalid_enum_value,options:n}),S}return M(e.data)}get options(){return this._def.values}get enum(){let e={};for(let r of this._def.values)e[r]=r;return e}get Values(){let e={};for(let r of this._def.values)e[r]=r;return e}get Enum(){let e={};for(let r of this._def.values)e[r]=r;return e}extract(e,r=this._def){return t.create(e,{...this._def,...r})}exclude(e,r=this._def){return t.create(this.options.filter(n=>!e.includes(n)),{...this._def,...r})}};bt.create=hl;var xt=class extends R{_parse(e){let r=T.getValidEnumValues(this._def.values),n=this._getOrReturnCtx(e);if(n.parsedType!==b.string&&n.parsedType!==b.number){let o=T.objectValues(r);return v(n,{expected:T.joinValues(o),received:n.parsedType,code:h.invalid_type}),S}if(this._cache||(this._cache=new Set(T.getValidEnumValues(this._def.values))),!this._cache.has(e.data)){let o=T.objectValues(r);return v(n,{received:n.data,code:h.invalid_enum_value,options:o}),S}return M(e.data)}get enum(){return this._def.values}};xt.create=(t,e)=>new xt({values:t,typeName:E.ZodNativeEnum,...A(e)});var Ge=class extends R{unwrap(){return this._def.type}_parse(e){let{ctx:r}=this._processInputParams(e);if(r.parsedType!==b.promise&&r.common.async===!1)return v(r,{code:h.invalid_type,expected:b.promise,received:r.parsedType}),S;let n=r.parsedType===b.promise?r.data:Promise.resolve(r.data);return M(n.then(o=>this._def.type.parseAsync(o,{path:r.path,errorMap:r.common.contextualErrorMap})))}};Ge.create=(t,e)=>new Ge({type:t,typeName:E.ZodPromise,...A(e)});var le=class extends R{innerType(){return this._def.schema}sourceType(){return this._def.schema._def.typeName===E.ZodEffects?this._def.schema.sourceType():this._def.schema}_parse(e){let{status:r,ctx:n}=this._processInputParams(e),o=this._def.effect||null,i={addIssue:a=>{v(n,a),a.fatal?r.abort():r.dirty()},get path(){return n.path}};if(i.addIssue=i.addIssue.bind(i),o.type==="preprocess"){let a=o.transform(n.data,i);if(n.common.async)return Promise.resolve(a).then(async c=>{if(r.value==="aborted")return S;let l=await this._def.schema._parseAsync({data:c,path:n.path,parent:n});return l.status==="aborted"?S:l.status==="dirty"?ut(l.value):r.value==="dirty"?ut(l.value):l});{if(r.value==="aborted")return S;let c=this._def.schema._parseSync({data:a,path:n.path,parent:n});return c.status==="aborted"?S:c.status==="dirty"?ut(c.value):r.value==="dirty"?ut(c.value):c}}if(o.type==="refinement"){let a=c=>{let l=o.refinement(c,i);if(n.common.async)return Promise.resolve(l);if(l instanceof Promise)throw new Error("Async refinement encountered during synchronous parse operation. Use .parseAsync instead.");return c};if(n.common.async===!1){let c=this._def.schema._parseSync({data:n.data,path:n.path,parent:n});return c.status==="aborted"?S:(c.status==="dirty"&&r.dirty(),a(c.value),{status:r.value,value:c.value})}else return this._def.schema._parseAsync({data:n.data,path:n.path,parent:n}).then(c=>c.status==="aborted"?S:(c.status==="dirty"&&r.dirty(),a(c.value).then(()=>({status:r.value,value:c.value}))))}if(o.type==="transform")if(n.common.async===!1){let a=this._def.schema._parseSync({data:n.data,path:n.path,parent:n});if(!qe(a))return S;let c=o.transform(a.value,i);if(c instanceof Promise)throw new Error("Asynchronous transform encountered during synchronous parse operation. Use .parseAsync instead.");return{status:r.value,value:c}}else return this._def.schema._parseAsync({data:n.data,path:n.path,parent:n}).then(a=>qe(a)?Promise.resolve(o.transform(a.value,i)).then(c=>({status:r.value,value:c})):S);T.assertNever(o)}};le.create=(t,e,r)=>new le({schema:t,typeName:E.ZodEffects,effect:e,...A(r)});le.createWithPreprocess=(t,e,r)=>new le({schema:e,effect:{type:"preprocess",transform:t},typeName:E.ZodEffects,...A(r)});var ae=class extends R{_parse(e){return this._getType(e)===b.undefined?M(void 0):this._def.innerType._parse(e)}unwrap(){return this._def.innerType}};ae.create=(t,e)=>new ae({innerType:t,typeName:E.ZodOptional,...A(e)});var xe=class extends R{_parse(e){return this._getType(e)===b.null?M(null):this._def.innerType._parse(e)}unwrap(){return this._def.innerType}};xe.create=(t,e)=>new xe({innerType:t,typeName:E.ZodNullable,...A(e)});var St=class extends R{_parse(e){let{ctx:r}=this._processInputParams(e),n=r.data;return r.parsedType===b.undefined&&(n=this._def.defaultValue()),this._def.innerType._parse({data:n,path:r.path,parent:r})}removeDefault(){return this._def.innerType}};St.create=(t,e)=>new St({innerType:t,typeName:E.ZodDefault,defaultValue:typeof e.default=="function"?e.default:()=>e.default,...A(e)});var kt=class extends R{_parse(e){let{ctx:r}=this._processInputParams(e),n={...r,common:{...r.common,issues:[]}},o=this._def.innerType._parse({data:n.data,path:n.path,parent:{...n}});return $t(o)?o.then(i=>({status:"valid",value:i.status==="valid"?i.value:this._def.catchValue({get error(){return new W(n.common.issues)},input:n.data})})):{status:"valid",value:o.status==="valid"?o.value:this._def.catchValue({get error(){return new W(n.common.issues)},input:n.data})}}removeCatch(){return this._def.innerType}};kt.create=(t,e)=>new kt({innerType:t,typeName:E.ZodCatch,catchValue:typeof e.catch=="function"?e.catch:()=>e.catch,...A(e)});var Mt=class extends R{_parse(e){if(this._getType(e)!==b.nan){let n=this._getOrReturnCtx(e);return v(n,{code:h.invalid_type,expected:b.nan,received:n.parsedType}),S}return{status:"valid",value:e.data}}};Mt.create=t=>new Mt({typeName:E.ZodNaN,...A(t)});var Zh=Symbol("zod_brand"),Er=class extends R{_parse(e){let{ctx:r}=this._processInputParams(e),n=r.data;return this._def.type._parse({data:n,path:r.path,parent:r})}unwrap(){return this._def.type}},Ar=class t extends R{_parse(e){let{status:r,ctx:n}=this._processInputParams(e);if(n.common.async)return(async()=>{let i=await this._def.in._parseAsync({data:n.data,path:n.path,parent:n});return i.status==="aborted"?S:i.status==="dirty"?(r.dirty(),ut(i.value)):this._def.out._parseAsync({data:i.value,path:n.path,parent:n})})();{let o=this._def.in._parseSync({data:n.data,path:n.path,parent:n});return o.status==="aborted"?S:o.status==="dirty"?(r.dirty(),{status:"dirty",value:o.value}):this._def.out._parseSync({data:o.value,path:n.path,parent:n})}}static create(e,r){return new t({in:e,out:r,typeName:E.ZodPipeline})}},Et=class extends R{_parse(e){let r=this._def.innerType._parse(e),n=o=>(qe(o)&&(o.value=Object.freeze(o.value)),o);return $t(r)?r.then(o=>n(o)):n(r)}unwrap(){return this._def.innerType}};Et.create=(t,e)=>new Et({innerType:t,typeName:E.ZodReadonly,...A(e)});function ul(t,e){let r=typeof t=="function"?t(e):typeof t=="string"?{message:t}:t;return typeof r=="string"?{message:r}:r}function ml(t,e={},r){return t?Ze.create().superRefine((n,o)=>{let i=t(n);if(i instanceof Promise)return i.then(a=>{if(!a){let c=ul(e,n),l=c.fatal??r??!0;o.addIssue({code:"custom",...c,fatal:l})}});if(!i){let a=ul(e,n),c=a.fatal??r??!0;o.addIssue({code:"custom",...a,fatal:c})}}):Ze.create()}var Gh={object:X.lazycreate},E;(function(t){t.ZodString="ZodString",t.ZodNumber="ZodNumber",t.ZodNaN="ZodNaN",t.ZodBigInt="ZodBigInt",t.ZodBoolean="ZodBoolean",t.ZodDate="ZodDate",t.ZodSymbol="ZodSymbol",t.ZodUndefined="ZodUndefined",t.ZodNull="ZodNull",t.ZodAny="ZodAny",t.ZodUnknown="ZodUnknown",t.ZodNever="ZodNever",t.ZodVoid="ZodVoid",t.ZodArray="ZodArray",t.ZodObject="ZodObject",t.ZodUnion="ZodUnion",t.ZodDiscriminatedUnion="ZodDiscriminatedUnion",t.ZodIntersection="ZodIntersection",t.ZodTuple="ZodTuple",t.ZodRecord="ZodRecord",t.ZodMap="ZodMap",t.ZodSet="ZodSet",t.ZodFunction="ZodFunction",t.ZodLazy="ZodLazy",t.ZodLiteral="ZodLiteral",t.ZodEnum="ZodEnum",t.ZodEffects="ZodEffects",t.ZodNativeEnum="ZodNativeEnum",t.ZodOptional="ZodOptional",t.ZodNullable="ZodNullable",t.ZodDefault="ZodDefault",t.ZodCatch="ZodCatch",t.ZodPromise="ZodPromise",t.ZodBranded="ZodBranded",t.ZodPipeline="ZodPipeline",t.ZodReadonly="ZodReadonly"})(E||(E={}));var Bh=(t,e={message:`Input not instance of ${t.name}`})=>ml(r=>r instanceof t,e),yl=Ve.create,gl=dt.create,Yh=Mt.create,Xh=ft.create,wl=pt.create,Qh=ht.create,em=Wt.create,tm=mt.create,rm=yt.create,nm=Ze.create,om=$e.create,sm=ge.create,im=Nt.create,am=Ue.create,cm=X.create,lm=X.strictCreate,um=gt.create,dm=Tn.create,fm=wt.create,pm=be.create,hm=In.create,mm=Lt.create,ym=zt.create,gm=Cn.create,wm=_t.create,_m=vt.create,vm=bt.create,bm=xt.create,xm=Ge.create,Sm=le.create,km=ae.create,Em=xe.create,Am=le.createWithPreprocess,Rm=Ar.create,Tm=()=>yl().optional(),Im=()=>gl().optional(),Cm=()=>wl().optional(),Pm={string:t=>Ve.create({...t,coerce:!0}),number:t=>dt.create({...t,coerce:!0}),boolean:t=>pt.create({...t,coerce:!0}),bigint:t=>ft.create({...t,coerce:!0}),date:t=>ht.create({...t,coerce:!0})};var Om=S;var _l="ERR_JWKS_NO_MATCHING_KEY",Km="ERR_JWK_INVALID",Ms="ERR_JWK_NOT_FOUND",Ht="ERR_JWT_INVALID",Dm="ERR_JWT_CREATE",jm="ERR_JWT_VERIFY",V=class extends TypeError{constructor(e="JWK error",r=Km,n){super(e,n),this.code=r}},Pn=class t extends Error{constructor(e="Unable to create JWT",r=Dm,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof V?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}},We=class t extends Error{constructor(e="Invalid JWT",r=jm,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof V?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}};var uv=new Uint8Array(0);var Hs=class{name;prefix;baseEncode;constructor(e,r,n){this.name=e,this.prefix=r,this.baseEncode=n}encode(e){if(e instanceof Uint8Array)return`${this.prefix}${this.baseEncode(e)}`;throw Error("Unknown type, must be binary type")}},Fs=class{name;prefix;baseDecode;prefixCodePoint;constructor(e,r,n){this.name=e,this.prefix=r;let o=r.codePointAt(0);if(o===void 0)throw new Error("Invalid prefix character");this.prefixCodePoint=o,this.baseDecode=n}decode(e){if(typeof e=="string"){if(e.codePointAt(0)!==this.prefixCodePoint)throw Error(`Unable to decode multibase string ${JSON.stringify(e)}, ${this.name} decoder only supports inputs prefixed with ${this.prefix}`);return this.baseDecode(e.slice(this.prefix.length))}else throw Error("Can only multibase decode strings")}or(e){return vl(this,e)}},qs=class{decoders;constructor(e){this.decoders=e}or(e){return vl(this,e)}decode(e){let r=e[0],n=this.decoders[r];if(n!=null)return n.decode(e);throw RangeError(`Unable to decode multibase string ${JSON.stringify(e)}, only inputs prefixed with ${Object.keys(this.decoders)} are supported`)}};function vl(t,e){return new qs({...t.decoders??{[t.prefix]:t},...e.decoders??{[e.prefix]:e}})}var Vs=class{name;prefix;baseEncode;baseDecode;encoder;decoder;constructor(e,r,n,o){this.name=e,this.prefix=r,this.baseEncode=n,this.baseDecode=o,this.encoder=new Hs(e,r,n),this.decoder=new Fs(e,r,o)}encode(e){return this.encoder.encode(e)}decode(e){return this.decoder.decode(e)}};function Jm({name:t,prefix:e,encode:r,decode:n}){return new Vs(t,e,r,n)}function $m(t,e,r,n){let o=t.length;for(;t[o-1]==="=";)--o;let i=new Uint8Array(o*r/8|0),a=0,c=0,l=0;for(let u=0;u<o;++u){let d=e[t[u]];if(d===void 0)throw new SyntaxError(`Non-${n} character`);c=c<<r|d,a+=r,a>=8&&(a-=8,i[l++]=255&c>>a)}if(a>=r||(255&c<<8-a)!==0)throw new SyntaxError("Unexpected end of data");return i}function Um(t,e,r){let n=e[e.length-1]==="=",o=(1<<r)-1,i="",a=0,c=0;for(let l=0;l<t.length;++l)for(c=c<<8|t[l],a+=8;a>r;)a-=r,i+=e[o&c>>a];if(a!==0&&(i+=e[o&c<<r-a]),n)for(;(i.length*r&7)!==0;)i+="=";return i}function Wm(t){let e={};for(let r=0;r<t.length;++r)e[t[r]]=r;return e}function Rr({name:t,prefix:e,bitsPerChar:r,alphabet:n}){let o=Wm(n);return Jm({prefix:e,name:t,encode(i){return Um(i,n,r)},decode(i){return $m(i,o,r,t)}})}var _v=Rr({prefix:"m",name:"base64",alphabet:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",bitsPerChar:6}),vv=Rr({prefix:"M",name:"base64pad",alphabet:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=",bitsPerChar:6}),Q=Rr({prefix:"u",name:"base64url",alphabet:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",bitsPerChar:6}),bv=Rr({prefix:"U",name:"base64urlpad",alphabet:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_=",bitsPerChar:6});var Zs=t=>t!==void 0,bl=t=>(e,r)=>{let n=t.indexOf(e),o=t.indexOf(r);return n===o?0:n===-1?1:o===-1?-1:n-o};function xl(t){return t==null?e=>!0:Array.isArray(t)?e=>t.includes(e):e=>e===t}var Se=(t,e)=>function(){let r=t.call(this);return Object.defineProperty(this,t.name,{get:()=>r,enumerable:!0,configurable:!0}),r},Nm=new TextDecoder;function Gs(t){let e=Q.baseDecode(t),r=Nm.decode(e);return JSON.parse(r)}var Bs=(t,e)=>{let r;for(let n=0;n<t.length;n++)if(r=t.charCodeAt(n),!(65<=r&&r<=90||97<=r&&r<=122||48<=r&&r<=57||r===45||r===95||r===46)){let o=String.fromCodePoint(t.codePointAt(n));return e.addIssue({code:h.custom,message:`Invalid character "${o}" in JWT at position ${n}`})}},Ys=(t,e=2)=>{if(!Number.isFinite(t)||t<1||(t|0)!==t)throw new TypeError(`Count must be a natural number (got ${t})`);let r=t*e+(t-1),n="Invalid JWT format";return(o,i)=>{if(o.length<r)return i.addIssue({code:h.custom,message:`${n}: too short`}),!1;let a=0;for(let c=0;c<t-1;c++){let l=o.indexOf(".",a);if(l===-1)return i.addIssue({code:h.custom,message:`${n}: expected ${t} segments, got ${c+1}`}),!1;if(l-a<e)return i.addIssue({code:h.custom,message:`${n}: segment ${c+1} is too short`}),!1;a=l+1}return o.indexOf(".",a)!==-1?(i.addIssue({code:h.custom,message:`${n}: too many segments`}),!1):o.length-a<e?(i.addIssue({code:h.custom,message:`${n}: last segment is too short`}),!1):!0}};function Sl(t,e,r){return r.indexOf(t,e+1)===-1}var Tr=["verify","encrypt","wrapKey"],Tv=s.enum(Tr);function On(t){return Tr.includes(t)}function Ir(t){return t==="verify"}function Cr(t){return t==="encrypt"||t==="wrapKey"}var Xs=["sign","decrypt","unwrapKey","deriveKey","deriveBits"],Iv=s.enum(Xs);function Lm(t){return Xs.includes(t)}var zm=[...Xs,...Tr],Mm=s.enum(zm),Pr=s.object({kty:s.string().min(1),alg:s.string().min(1).optional(),kid:s.string().min(1).optional(),use:s.enum(["sig","enc"]).optional(),key_ops:s.array(Mm).min(1,{message:"At least one key usage must be specified"}).refine(t=>t.every(Sl),{message:"key_ops must not contain duplicates"}).optional(),x5c:s.array(s.string()).optional(),x5t:s.string().min(1).optional(),"x5t#S256":s.string().min(1).optional(),x5u:s.string().url().optional(),ext:s.boolean().optional(),iat:s.number().int().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),revoked:s.object({revoked_at:s.number().int(),reason:s.string().optional()}).optional()}),Hm=Pr.extend({kty:s.literal("RSA"),alg:s.enum(["RS256","RS384","RS512","PS256","PS384","PS512"]).optional(),n:s.string().min(1),e:s.string().min(1),d:s.string().min(1).optional(),p:s.string().min(1).optional(),q:s.string().min(1).optional(),dp:s.string().min(1).optional(),dq:s.string().min(1).optional(),qi:s.string().min(1).optional(),oth:s.array(s.object({r:s.string().optional(),d:s.string().optional(),t:s.string().optional()})).min(1).optional()}),Fm=Pr.extend({kty:s.literal("EC"),alg:s.enum(["ES256","ES384","ES512"]).optional(),crv:s.enum(["P-256","P-384","P-521"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),qm=Pr.extend({kty:s.literal("EC"),alg:s.enum(["ES256K"]).optional(),crv:s.enum(["secp256k1"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),Vm=Pr.extend({kty:s.literal("OKP"),alg:s.enum(["EdDSA"]).optional(),crv:s.enum(["Ed25519","Ed448"]),x:s.string().min(1),d:s.string().min(1).optional()}),Zm=Pr.extend({kty:s.literal("oct"),alg:s.enum(["HS256","HS384","HS512"]).optional(),k:s.string()}),Be=s.union([Hm,Fm,qm,Vm,Zm]).refine(t=>t.use==null||El(t),{message:'"use" can only be used with public keys',path:["use"]}).refine(t=>!t.key_ops?.some(Lm)||Dn(t),{message:"private key usage not allowed for public keys",path:["key_ops"]}).refine(t=>t.use==null||t.key_ops==null||t.use==="sig"&&t.key_ops.every(Ir)||t.use==="enc"&&t.key_ops.every(Cr),{message:'"key_ops" must be consistent with "use"',path:["key_ops"]});var Ft=Be.refine(Gm,{message:'"kid" is required',path:["kid"]}).refine(El,{message:"private key not allowed"}).refine(t=>!t.key_ops||t.key_ops.every(On),{message:'"key_ops" must not contain private key usage for public keys',path:["key_ops"]}),Cv=Be.refine(Dn,{message:"private key required"});function Gm(t){return"kid"in t&&t.kid!=null}function Kn(t){return"k"in t&&t.k!=null}function kl(t){return"d"in t&&t.d!=null}function Dn(t){return kl(t)||Kn(t)}function El(t){return!kl(t)&&!Kn(t)}var{process:Al}=globalThis,Rl=typeof Al<"u"&&typeof Al?.versions?.node=="string";function*Tl(t){if(typeof t.alg=="string"){yield t.alg;return}switch(t.kty){case"EC":{if(Qs(t)&&(yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW"),ei(t)){let e="crv"in t?t.crv:void 0;switch(e){case"P-256":case"P-384":yield`ES${e.slice(-3)}`;break;case"P-521":yield"ES512";break;case"secp256k1":Rl&&(yield"ES256K");break;default:throw new V(`Unsupported crv "${e}"`)}}return}case"OKP":{if(!t.use)throw new V('Missing "use" Parameter value');yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW";return}case"RSA":{Qs(t)&&(yield"RSA-OAEP",yield"RSA-OAEP-256",yield"RSA-OAEP-384",yield"RSA-OAEP-512",Rl&&(yield"RSA1_5")),ei(t)&&(yield"PS256",yield"PS384",yield"PS512",yield"RS256",yield"RS384",yield"RS512");return}case"oct":{Qs(t)&&(yield"A128GCMKW",yield"A192GCMKW",yield"A256GCMKW",yield"A128KW",yield"A192KW",yield"A256KW"),ei(t)&&(yield"HS256",yield"HS384",yield"HS512");return}default:throw new V(`Unsupported kty "${t.kty}"`)}}function Qs(t){return t.key_ops?.some(Cr)??(t.use==null||t.use==="enc")}function ei(t){return t.key_ops?.some(Ir)??(t.use==null||t.use==="sig")}var Uv=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>Be.safeParse(e)).filter(e=>e.success).map(e=>e.data))}),Wv=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>Ft.safeParse(e)).filter(e=>e.success).map(e=>e.data))});var Hv=s.string().superRefine(Bs).superRefine(Ys(3));var Fv=s.string().superRefine(Bs).superRefine(Ys(2));var Il=s.object({alg:s.string(),jku:s.string().url().optional(),jwk:s.object({kty:s.string(),crv:s.string().optional(),x:s.string().optional(),y:s.string().optional(),e:s.string().optional(),n:s.string().optional()}).optional(),kid:s.string().optional(),x5u:s.string().optional(),x5c:s.array(s.string()).optional(),x5t:s.string().optional(),"x5t#S256":s.string().optional(),typ:s.string().optional(),cty:s.string().optional(),crit:s.array(s.string()).optional()}).passthrough(),Bm=s.string().superRefine((t,e)=>{try{let r=new URL(t);r.protocol!=="http:"&&r.protocol!=="https:"&&e.addIssue({code:s.ZodIssueCode.custom,message:"Only http: and https: protocols are allowed"}),(r.username||r.password)&&e.addIssue({code:s.ZodIssueCode.custom,message:"Credentials not allowed"}),r.search&&e.addIssue({code:s.ZodIssueCode.custom,message:"Query string not allowed"}),r.hash&&e.addIssue({code:s.ZodIssueCode.custom,message:"Fragment not allowed"})}catch{e.addIssue({code:s.ZodIssueCode.invalid_string,validation:"url"})}return t}),Cl=s.object({iss:s.string().optional(),aud:s.union([s.string(),s.array(s.string()).nonempty()]).optional(),sub:s.string().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),iat:s.number().int().optional(),jti:s.string().optional(),htm:s.string().optional(),htu:Bm.optional(),ath:s.string().optional(),acr:s.string().optional(),azp:s.string().optional(),amr:s.array(s.string()).optional(),cnf:s.object({kid:s.string().optional(),jwk:Ft.optional(),jwe:s.string().optional(),jku:s.string().url().optional(),jkt:s.string().optional(),"x5t#S256":s.string().optional(),osc:s.string().optional()}).optional(),client_id:s.string().optional(),scope:s.string().optional(),nonce:s.string().optional(),at_hash:s.string().optional(),c_hash:s.string().optional(),s_hash:s.string().optional(),auth_time:s.number().int().optional(),name:s.string().optional(),family_name:s.string().optional(),given_name:s.string().optional(),middle_name:s.string().optional(),nickname:s.string().optional(),preferred_username:s.string().optional(),gender:s.string().optional(),picture:s.string().url().optional(),profile:s.string().url().optional(),website:s.string().url().optional(),birthdate:s.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),zoneinfo:s.string().regex(/^[A-Za-z0-9_/]+$/).optional(),locale:s.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),updated_at:s.number().int().optional(),email:s.string().optional(),email_verified:s.boolean().optional(),phone_number:s.string().optional(),phone_number_verified:s.boolean().optional(),address:s.object({formatted:s.string().optional(),street_address:s.string().optional(),locality:s.string().optional(),region:s.string().optional(),postal_code:s.string().optional(),country:s.string().optional()}).optional(),authorization_details:s.array(s.object({type:s.string(),locations:s.array(s.string()).optional(),actions:s.array(s.string()).optional(),datatypes:s.array(s.string()).optional(),identifier:s.string().optional(),privileges:s.array(s.string()).optional()}).passthrough()).optional()}).passthrough();function Pl(t){let{0:e,1:r,length:n}=t.split(".");if(n>3||n<2)throw new We(void 0,Ht);let o=Il.parse(Gs(e));if(n===2&&o?.alg!=="none")throw new We(void 0,Ht);let i=Cl.parse(Gs(r));return{header:o,payload:i}}var Ym=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},Or=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},eb=(()=>{let t=[],e,r,n,o,i;return class{static{let c=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;e=[Se],r=[Se],n=[Se],o=[Se],i=[Se],Or(this,null,e,{kind:"getter",name:"isPrivate",static:!1,private:!1,access:{has:l=>"isPrivate"in l,get:l=>l.isPrivate},metadata:c},null,t),Or(this,null,r,{kind:"getter",name:"isSymetric",static:!1,private:!1,access:{has:l=>"isSymetric"in l,get:l=>l.isSymetric},metadata:c},null,t),Or(this,null,n,{kind:"getter",name:"publicJwk",static:!1,private:!1,access:{has:l=>"publicJwk"in l,get:l=>l.publicJwk},metadata:c},null,t),Or(this,null,o,{kind:"getter",name:"bareJwk",static:!1,private:!1,access:{has:l=>"bareJwk"in l,get:l=>l.bareJwk},metadata:c},null,t),Or(this,null,i,{kind:"getter",name:"algorithms",static:!1,private:!1,access:{has:l=>"algorithms"in l,get:l=>l.algorithms},metadata:c},null,t),c&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:c})}constructor(c){this.jwk=(Ym(this,t),c)}get isPrivate(){return Dn(this.jwk)}get isSymetric(){return Kn(this.jwk)}get privateJwk(){if(this.isPrivate)return this.jwk}get publicJwk(){if(this.isSymetric)return;if(!this.isPrivate)return this.jwk;let c=Ft.safeParse({...this.jwk,d:void 0,k:void 0,use:void 0,key_ops:Xm(this.keyOps)??Tr});if(c.success)return Object.freeze(c.data)}get bareJwk(){if(this.isSymetric)return;let{kty:c,crv:l,e:u,n:d,x:f,y:p}=this.jwk;return Object.freeze(Be.parse({crv:l,e:u,kty:c,n:d,x:f,y:p}))}get use(){return this.jwk.use}get keyOps(){return this.jwk.key_ops}get alg(){return this.jwk.alg}get kid(){return this.jwk.kid}get crv(){return this.jwk.crv}get algorithms(){return Object.freeze(Array.from(Tl(this.jwk)))}get isRevoked(){return this.jwk.revoked!=null}isActive(c){if(!c?.allowRevoked&&this.isRevoked)return!1;let l=c?.clockTolerance??0;if(l!==1/0){let u=c?.currentDate?.getTime()??Date.now(),{exp:d,nbf:f}=this.jwk;if(f!=null&&!(u>=f*1e3-l)||d!=null&&!(u<d*1e3+l))return!1}return!0}matches(c){return!(c.kid!=null&&!(Array.isArray(c.kid)?this.kid!=null&&c.kid.includes(this.kid):this.kid===c.kid)||c.alg!=null&&!(Array.isArray(c.alg)?c.alg.some(u=>this.algorithms.includes(u)):this.algorithms.includes(c.alg))||c.usage!=null&&(!(this.keyOps==null||this.keyOps.includes(c.usage)||c.usage==="verify"&&this.keyOps.includes("sign")||c.usage==="encrypt"&&this.keyOps.includes("decrypt")||c.usage==="wrapKey"&&this.keyOps.includes("unwrapKey"))||!(this.use==null||this.use==="sig"&&Ir(c.usage)||this.use==="enc"&&Cr(c.usage))||!(this.isPrivate||On(c.usage))))}}})();function Xm(t){if(t==null)return;let e=new Set(t.filter(On));return t.includes("sign")&&e.add("verify"),t.includes("decrypt")&&e.add("encrypt"),t.includes("unwrapKey")&&e.add("wrapKey"),Array.from(e)}var Qm=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},ti=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},ey=t=>t.privateJwk,ty=t=>t.publicJwk,ib=(()=>{let t=[],e,r,n;return class Ol{static{let i=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;ti(this,null,e,{kind:"getter",name:"signAlgorithms",static:!1,private:!1,access:{has:a=>"signAlgorithms"in a,get:a=>a.signAlgorithms},metadata:i},null,t),ti(this,null,r,{kind:"getter",name:"publicJwks",static:!1,private:!1,access:{has:a=>"publicJwks"in a,get:a=>a.publicJwks},metadata:i},null,t),ti(this,null,n,{kind:"getter",name:"privateJwks",static:!1,private:!1,access:{has:a=>"privateJwks"in a,get:a=>a.privateJwks},metadata:i},null,t),i&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:i})}constructor(i,a=i instanceof Ol?[...i.preferredSigningAlgorithms]:["EdDSA","ES256K","ES256","PS256","PS384","PS512","HS256","HS384","HS512"]){this.preferredSigningAlgorithms=(Qm(this,t),a);let c=[],l=new Set;for(let u of i)if(u&&(c.push(u),u.kid)){if(l.has(u.kid))throw new V(`Duplicate key: ${u.kid}`);l.add(u.kid)}this.keys=Object.freeze(c)}get size(){return this.keys.length}get signAlgorithms(){let i=new Set;for(let a of this)if(a.use==="sig")for(let c of a.algorithms)i.add(c);return Object.freeze([...i].sort(bl(this.preferredSigningAlgorithms)))}get publicJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,ty).filter(Zs))})}get privateJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,ey).filter(Zs))})}has(i){return this.keys.some(a=>a.kid===i)}get(i){let a=this.find(i);if(a)return a;throw new V(`Key not found ${i.kid??i.alg??i.usage??"<unknown>"}`,Ms)}find(i){for(let a of this.list(i))return a}*list(i){for(let a of this)a.isActive(i)&&a.matches(i)&&(yield a)}findPrivateKey({kid:i,alg:a,usage:c,...l}){let u=[];Array.isArray(a)&&a.length===1&&(a=a[0]);for(let p of this.list({...l,kid:i,alg:a,usage:c})){if(typeof a=="string")return{key:p,alg:a};u.push(p)}let d=xl(a),f=u.map(p=>[p,p.algorithms.filter(d)]);for(let p of this.preferredSigningAlgorithms)for(let[m,g]of f)if(g.includes(p))return{key:m,alg:p};for(let[p,m]of f)for(let g of m)return{key:p,alg:g};throw new V(`No private key found for ${i||a||c}`,Ms)}[(e=[Se],r=[Se],n=[Se],Symbol.iterator)](){return this.keys.values()}async createJwt({alg:i,kid:a,...c},l){try{let{key:u,alg:d}=this.findPrivateKey({alg:i,kid:a,usage:"sign",allowRevoked:!1}),f={...c,alg:d,kid:u.kid};return typeof l=="function"&&(l=await l(f,u)),await u.createJwt(f,l)}catch(u){throw Pn.from(u)}}async verifyJwt(i,a){let{header:c}=Pl(i),{kid:l,alg:u}=c,d=[];for(let f of this.list({...a,kid:l,alg:u,usage:"verify"}))try{return{...await f.verifyJwt(i,a),key:f}}catch(p){d.push(p)}switch(d.length){case 0:throw new We("No key matched",_l);case 1:throw We.from(d[0],Ht);default:throw We.from(d,Ht)}}toJSON(){return structuredClone(this.publicJwks)}}})();var H=crypto,At=t=>t instanceof CryptoKey;var ry=async(t,e)=>{let r=`SHA-${t.slice(-3)}`;return new Uint8Array(await H.subtle.digest(r,e))},Kl=ry;var F=new TextEncoder,we=new TextDecoder,xb=2**32;function jn(...t){let e=t.reduce((o,{length:i})=>o+i,0),r=new Uint8Array(e),n=0;for(let o of t)r.set(o,n),n+=o.length;return r}var ny=t=>{let e=t;typeof e=="string"&&(e=F.encode(e));let r=32768,n=[];for(let o=0;o<e.length;o+=r)n.push(String.fromCharCode.apply(null,e.subarray(o,o+r)));return btoa(n.join(""))},Ye=t=>ny(t).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_"),oy=t=>{let e=atob(t),r=new Uint8Array(e.length);for(let n=0;n<e.length;n++)r[n]=e.charCodeAt(n);return r},ke=t=>{let e=t;e instanceof Uint8Array&&(e=we.decode(e)),e=e.replace(/-/g,"+").replace(/_/g,"/").replace(/\s/g,"");try{return oy(e)}catch{throw new TypeError("The input to be decoded is not correctly encoded.")}};var zn={};ga(zn,{JOSEAlgNotAllowed:()=>qt,JOSEError:()=>N,JOSENotSupported:()=>P,JWEDecryptionFailed:()=>Jn,JWEInvalid:()=>$n,JWKInvalid:()=>Vt,JWKSInvalid:()=>Un,JWKSMultipleMatchingKeys:()=>Nn,JWKSNoMatchingKey:()=>Wn,JWKSTimeout:()=>Ln,JWSInvalid:()=>C,JWSSignatureVerificationFailed:()=>Zt,JWTClaimValidationFailed:()=>Z,JWTExpired:()=>Rt,JWTInvalid:()=>Ee});var N=class extends Error{constructor(e,r){super(e,r),this.code="ERR_JOSE_GENERIC",this.name=this.constructor.name,Error.captureStackTrace?.(this,this.constructor)}};N.code="ERR_JOSE_GENERIC";var Z=class extends N{constructor(e,r,n="unspecified",o="unspecified"){super(e,{cause:{claim:n,reason:o,payload:r}}),this.code="ERR_JWT_CLAIM_VALIDATION_FAILED",this.claim=n,this.reason=o,this.payload=r}};Z.code="ERR_JWT_CLAIM_VALIDATION_FAILED";var Rt=class extends N{constructor(e,r,n="unspecified",o="unspecified"){super(e,{cause:{claim:n,reason:o,payload:r}}),this.code="ERR_JWT_EXPIRED",this.claim=n,this.reason=o,this.payload=r}};Rt.code="ERR_JWT_EXPIRED";var qt=class extends N{constructor(){super(...arguments),this.code="ERR_JOSE_ALG_NOT_ALLOWED"}};qt.code="ERR_JOSE_ALG_NOT_ALLOWED";var P=class extends N{constructor(){super(...arguments),this.code="ERR_JOSE_NOT_SUPPORTED"}};P.code="ERR_JOSE_NOT_SUPPORTED";var Jn=class extends N{constructor(e="decryption operation failed",r){super(e,r),this.code="ERR_JWE_DECRYPTION_FAILED"}};Jn.code="ERR_JWE_DECRYPTION_FAILED";var $n=class extends N{constructor(){super(...arguments),this.code="ERR_JWE_INVALID"}};$n.code="ERR_JWE_INVALID";var C=class extends N{constructor(){super(...arguments),this.code="ERR_JWS_INVALID"}};C.code="ERR_JWS_INVALID";var Ee=class extends N{constructor(){super(...arguments),this.code="ERR_JWT_INVALID"}};Ee.code="ERR_JWT_INVALID";var Vt=class extends N{constructor(){super(...arguments),this.code="ERR_JWK_INVALID"}};Vt.code="ERR_JWK_INVALID";var Un=class extends N{constructor(){super(...arguments),this.code="ERR_JWKS_INVALID"}};Un.code="ERR_JWKS_INVALID";var Wn=class extends N{constructor(e="no applicable key found in the JSON Web Key Set",r){super(e,r),this.code="ERR_JWKS_NO_MATCHING_KEY"}};Wn.code="ERR_JWKS_NO_MATCHING_KEY";var Nn=class extends N{constructor(e="multiple matching keys found in the JSON Web Key Set",r){super(e,r),this.code="ERR_JWKS_MULTIPLE_MATCHING_KEYS"}};Nn.code="ERR_JWKS_MULTIPLE_MATCHING_KEYS";var Ln=class extends N{constructor(e="request timed out",r){super(e,r),this.code="ERR_JWKS_TIMEOUT"}};Ln.code="ERR_JWKS_TIMEOUT";var Zt=class extends N{constructor(e="signature verification failed",r){super(e,r),this.code="ERR_JWS_SIGNATURE_VERIFICATION_FAILED"}};Zt.code="ERR_JWS_SIGNATURE_VERIFICATION_FAILED";function Ae(t,e="algorithm.name"){return new TypeError(`CryptoKey does not support this operation, its ${e} must be ${t}`)}function Kr(t,e){return t.name===e}function ri(t){return parseInt(t.name.slice(4),10)}function sy(t){switch(t){case"ES256":return"P-256";case"ES384":return"P-384";case"ES512":return"P-521";default:throw new Error("unreachable")}}function iy(t,e){if(e.length&&!e.some(r=>t.usages.includes(r))){let r="CryptoKey does not support this operation, its usages must include ";if(e.length>2){let n=e.pop();r+=`one of ${e.join(", ")}, or ${n}.`}else e.length===2?r+=`one of ${e[0]} or ${e[1]}.`:r+=`${e[0]}.`;throw new TypeError(r)}}function Dl(t,e,...r){switch(e){case"HS256":case"HS384":case"HS512":{if(!Kr(t.algorithm,"HMAC"))throw Ae("HMAC");let n=parseInt(e.slice(2),10);if(ri(t.algorithm.hash)!==n)throw Ae(`SHA-${n}`,"algorithm.hash");break}case"RS256":case"RS384":case"RS512":{if(!Kr(t.algorithm,"RSASSA-PKCS1-v1_5"))throw Ae("RSASSA-PKCS1-v1_5");let n=parseInt(e.slice(2),10);if(ri(t.algorithm.hash)!==n)throw Ae(`SHA-${n}`,"algorithm.hash");break}case"PS256":case"PS384":case"PS512":{if(!Kr(t.algorithm,"RSA-PSS"))throw Ae("RSA-PSS");let n=parseInt(e.slice(2),10);if(ri(t.algorithm.hash)!==n)throw Ae(`SHA-${n}`,"algorithm.hash");break}case"EdDSA":{if(t.algorithm.name!=="Ed25519"&&t.algorithm.name!=="Ed448")throw Ae("Ed25519 or Ed448");break}case"Ed25519":{if(!Kr(t.algorithm,"Ed25519"))throw Ae("Ed25519");break}case"ES256":case"ES384":case"ES512":{if(!Kr(t.algorithm,"ECDSA"))throw Ae("ECDSA");let n=sy(e);if(t.algorithm.namedCurve!==n)throw Ae(n,"algorithm.namedCurve");break}default:throw new TypeError("CryptoKey does not support this operation")}iy(t,r)}function jl(t,e,...r){if(r=r.filter(Boolean),r.length>2){let n=r.pop();t+=`one of type ${r.join(", ")}, or ${n}.`}else r.length===2?t+=`one of type ${r[0]} or ${r[1]}.`:t+=`of type ${r[0]}.`;return e==null?t+=` Received ${e}`:typeof e=="function"&&e.name?t+=` Received function ${e.name}`:typeof e=="object"&&e!=null&&e.constructor?.name&&(t+=` Received an instance of ${e.constructor.name}`),t}var Dr=(t,...e)=>jl("Key must be ",t,...e);function ni(t,e,...r){return jl(`Key for the ${t} algorithm must be `,e,...r)}var oi=t=>At(t)?!0:t?.[Symbol.toStringTag]==="KeyObject",Xe=["CryptoKey"];var ay=(...t)=>{let e=t.filter(Boolean);if(e.length===0||e.length===1)return!0;let r;for(let n of e){let o=Object.keys(n);if(!r||r.size===0){r=new Set(o);continue}for(let i of o){if(r.has(i))return!1;r.add(i)}}return!0},Mn=ay;function cy(t){return typeof t=="object"&&t!==null}function ee(t){if(!cy(t)||Object.prototype.toString.call(t)!=="[object Object]")return!1;if(Object.getPrototypeOf(t)===null)return!0;let e=t;for(;Object.getPrototypeOf(e)!==null;)e=Object.getPrototypeOf(e);return Object.getPrototypeOf(t)===e}var Hn=(t,e)=>{if(t.startsWith("RS")||t.startsWith("PS")){let{modulusLength:r}=e.algorithm;if(typeof r!="number"||r<2048)throw new TypeError(`${t} requires key modulusLength to be 2048 bits or larger`)}};function Ne(t){return ee(t)&&typeof t.kty=="string"}function Jl(t){return t.kty!=="oct"&&typeof t.d=="string"}function $l(t){return t.kty!=="oct"&&typeof t.d>"u"}function Ul(t){return Ne(t)&&t.kty==="oct"&&typeof t.k=="string"}function uy(t){let e,r;switch(t.kty){case"RSA":{switch(t.alg){case"PS256":case"PS384":case"PS512":e={name:"RSA-PSS",hash:`SHA-${t.alg.slice(-3)}`},r=t.d?["sign"]:["verify"];break;case"RS256":case"RS384":case"RS512":e={name:"RSASSA-PKCS1-v1_5",hash:`SHA-${t.alg.slice(-3)}`},r=t.d?["sign"]:["verify"];break;case"RSA-OAEP":case"RSA-OAEP-256":case"RSA-OAEP-384":case"RSA-OAEP-512":e={name:"RSA-OAEP",hash:`SHA-${parseInt(t.alg.slice(-3),10)||1}`},r=t.d?["decrypt","unwrapKey"]:["encrypt","wrapKey"];break;default:throw new P('Invalid or unsupported JWK "alg" (Algorithm) Parameter value')}break}case"EC":{switch(t.alg){case"ES256":e={name:"ECDSA",namedCurve:"P-256"},r=t.d?["sign"]:["verify"];break;case"ES384":e={name:"ECDSA",namedCurve:"P-384"},r=t.d?["sign"]:["verify"];break;case"ES512":e={name:"ECDSA",namedCurve:"P-521"},r=t.d?["sign"]:["verify"];break;case"ECDH-ES":case"ECDH-ES+A128KW":case"ECDH-ES+A192KW":case"ECDH-ES+A256KW":e={name:"ECDH",namedCurve:t.crv},r=t.d?["deriveBits"]:[];break;default:throw new P('Invalid or unsupported JWK "alg" (Algorithm) Parameter value')}break}case"OKP":{switch(t.alg){case"Ed25519":e={name:"Ed25519"},r=t.d?["sign"]:["verify"];break;case"EdDSA":e={name:t.crv},r=t.d?["sign"]:["verify"];break;case"ECDH-ES":case"ECDH-ES+A128KW":case"ECDH-ES+A192KW":case"ECDH-ES+A256KW":e={name:t.crv},r=t.d?["deriveBits"]:[];break;default:throw new P('Invalid or unsupported JWK "alg" (Algorithm) Parameter value')}break}default:throw new P('Invalid or unsupported JWK "kty" (Key Type) Parameter value')}return{algorithm:e,keyUsages:r}}var dy=async t=>{if(!t.alg)throw new TypeError('"alg" argument is required when "jwk.alg" is not present');let{algorithm:e,keyUsages:r}=uy(t),n=[e,t.ext??!1,t.key_ops??r],o={...t};return delete o.alg,delete o.use,H.subtle.importKey("jwk",o,...n)},Fn=dy;var Wl=t=>ke(t),Gt,Bt,Nl=t=>t?.[Symbol.toStringTag]==="KeyObject",qn=async(t,e,r,n,o=!1)=>{let i=t.get(e);if(i?.[n])return i[n];let a=await Fn({...r,alg:n});return o&&Object.freeze(e),i?i[n]=a:t.set(e,{[n]:a}),a},fy=(t,e)=>{if(Nl(t)){let r=t.export({format:"jwk"});return delete r.d,delete r.dp,delete r.dq,delete r.p,delete r.q,delete r.qi,r.k?Wl(r.k):(Bt||(Bt=new WeakMap),qn(Bt,t,r,e))}return Ne(t)?t.k?ke(t.k):(Bt||(Bt=new WeakMap),qn(Bt,t,t,e,!0)):t},py=(t,e)=>{if(Nl(t)){let r=t.export({format:"jwk"});return r.k?Wl(r.k):(Gt||(Gt=new WeakMap),qn(Gt,t,r,e))}return Ne(t)?t.k?ke(t.k):(Gt||(Gt=new WeakMap),qn(Gt,t,t,e,!0)):t},si={normalizePublicKey:fy,normalizePrivateKey:py};var Qe=(t,e,r=0)=>{r===0&&(e.unshift(e.length),e.unshift(6));let n=t.indexOf(e[0],r);if(n===-1)return!1;let o=t.subarray(n,n+e.length);return o.length!==e.length?!1:o.every((i,a)=>i===e[a])||Qe(t,e,n+1)},Ll=t=>{switch(!0){case Qe(t,[42,134,72,206,61,3,1,7]):return"P-256";case Qe(t,[43,129,4,0,34]):return"P-384";case Qe(t,[43,129,4,0,35]):return"P-521";case Qe(t,[43,101,110]):return"X25519";case Qe(t,[43,101,111]):return"X448";case Qe(t,[43,101,112]):return"Ed25519";case Qe(t,[43,101,113]):return"Ed448";default:throw new P("Invalid or unsupported EC Key Curve or OKP Key Sub Type")}},hy=async(t,e,r,n,o)=>{let i,a,c=new Uint8Array(atob(r.replace(t,"")).split("").map(u=>u.charCodeAt(0))),l=e==="spki";switch(n){case"PS256":case"PS384":case"PS512":i={name:"RSA-PSS",hash:`SHA-${n.slice(-3)}`},a=l?["verify"]:["sign"];break;case"RS256":case"RS384":case"RS512":i={name:"RSASSA-PKCS1-v1_5",hash:`SHA-${n.slice(-3)}`},a=l?["verify"]:["sign"];break;case"RSA-OAEP":case"RSA-OAEP-256":case"RSA-OAEP-384":case"RSA-OAEP-512":i={name:"RSA-OAEP",hash:`SHA-${parseInt(n.slice(-3),10)||1}`},a=l?["encrypt","wrapKey"]:["decrypt","unwrapKey"];break;case"ES256":i={name:"ECDSA",namedCurve:"P-256"},a=l?["verify"]:["sign"];break;case"ES384":i={name:"ECDSA",namedCurve:"P-384"},a=l?["verify"]:["sign"];break;case"ES512":i={name:"ECDSA",namedCurve:"P-521"},a=l?["verify"]:["sign"];break;case"ECDH-ES":case"ECDH-ES+A128KW":case"ECDH-ES+A192KW":case"ECDH-ES+A256KW":{let u=Ll(c);i=u.startsWith("P-")?{name:"ECDH",namedCurve:u}:{name:u},a=l?[]:["deriveBits"];break}case"Ed25519":i={name:"Ed25519"},a=l?["verify"]:["sign"];break;case"EdDSA":i={name:Ll(c)},a=l?["verify"]:["sign"];break;default:throw new P('Invalid or unsupported "alg" (Algorithm) value')}return H.subtle.importKey(e,c,i,o?.extractable??!1,a)},zl=(t,e,r)=>hy(/(?:-----(?:BEGIN|END) PRIVATE KEY-----|\s)/g,"pkcs8",t,e,r);async function ii(t,e,r){if(typeof t!="string"||t.indexOf("-----BEGIN PRIVATE KEY-----")!==0)throw new TypeError('"pkcs8" must be PKCS#8 formatted string');return zl(t,e,r)}async function jr(t,e){if(!ee(t))throw new TypeError("JWK must be an object");switch(e||(e=t.alg),t.kty){case"oct":if(typeof t.k!="string"||!t.k)throw new TypeError('missing "k" (Key Value) Parameter value');return ke(t.k);case"RSA":if("oth"in t&&t.oth!==void 0)throw new P('RSA JWK "oth" (Other Primes Info) Parameter value is not supported');case"EC":case"OKP":return Fn({...t,alg:e});default:throw new P('Unsupported "kty" (Key Type) Parameter value')}}var Yt=t=>t?.[Symbol.toStringTag],ai=(t,e,r)=>{if(e.use!==void 0&&e.use!=="sig")throw new TypeError("Invalid key for this operation, when present its use must be sig");if(e.key_ops!==void 0&&e.key_ops.includes?.(r)!==!0)throw new TypeError(`Invalid key for this operation, when present its key_ops must include ${r}`);if(e.alg!==void 0&&e.alg!==t)throw new TypeError(`Invalid key for this operation, when present its alg must be ${t}`);return!0},my=(t,e,r,n)=>{if(!(e instanceof Uint8Array)){if(n&&Ne(e)){if(Ul(e)&&ai(t,e,r))return;throw new TypeError('JSON Web Key for symmetric algorithms must have JWK "kty" (Key Type) equal to "oct" and the JWK "k" (Key Value) present')}if(!oi(e))throw new TypeError(ni(t,e,...Xe,"Uint8Array",n?"JSON Web Key":null));if(e.type!=="secret")throw new TypeError(`${Yt(e)} instances for symmetric algorithms must be of type "secret"`)}},yy=(t,e,r,n)=>{if(n&&Ne(e))switch(r){case"sign":if(Jl(e)&&ai(t,e,r))return;throw new TypeError("JSON Web Key for this operation be a private JWK");case"verify":if($l(e)&&ai(t,e,r))return;throw new TypeError("JSON Web Key for this operation be a public JWK")}if(!oi(e))throw new TypeError(ni(t,e,...Xe,n?"JSON Web Key":null));if(e.type==="secret")throw new TypeError(`${Yt(e)} instances for asymmetric algorithms must not be of type "secret"`);if(r==="sign"&&e.type==="public")throw new TypeError(`${Yt(e)} instances for asymmetric algorithm signing must be of type "private"`);if(r==="decrypt"&&e.type==="public")throw new TypeError(`${Yt(e)} instances for asymmetric algorithm decryption must be of type "private"`);if(e.algorithm&&r==="verify"&&e.type==="private")throw new TypeError(`${Yt(e)} instances for asymmetric algorithm verifying must be of type "public"`);if(e.algorithm&&r==="encrypt"&&e.type==="private")throw new TypeError(`${Yt(e)} instances for asymmetric algorithm encryption must be of type "public"`)};function Ml(t,e,r,n){e.startsWith("HS")||e==="dir"||e.startsWith("PBES2")||/^A\d{3}(?:GCM)?KW$/.test(e)?my(e,r,n,t):yy(e,r,n,t)}var ex=Ml.bind(void 0,!1),Jr=Ml.bind(void 0,!0);function gy(t,e,r,n,o){if(o.crit!==void 0&&n?.crit===void 0)throw new t('"crit" (Critical) Header Parameter MUST be integrity protected');if(!n||n.crit===void 0)return new Set;if(!Array.isArray(n.crit)||n.crit.length===0||n.crit.some(a=>typeof a!="string"||a.length===0))throw new t('"crit" (Critical) Header Parameter MUST be an array of non-empty strings when present');let i;r!==void 0?i=new Map([...Object.entries(r),...e.entries()]):i=e;for(let a of n.crit){if(!i.has(a))throw new P(`Extension Header Parameter "${a}" is not recognized`);if(o[a]===void 0)throw new t(`Extension Header Parameter "${a}" is missing`);if(i.get(a)&&n[a]===void 0)throw new t(`Extension Header Parameter "${a}" MUST be integrity protected`)}return new Set(n.crit)}var Vn=gy;var wy=(t,e)=>{if(e!==void 0&&(!Array.isArray(e)||e.some(r=>typeof r!="string")))throw new TypeError(`"${t}" option must be an array of strings`);if(e)return new Set(e)},Hl=wy;var _y=async t=>{if(t instanceof Uint8Array)return{kty:"oct",k:Ye(t)};if(!At(t))throw new TypeError(Dr(t,...Xe,"Uint8Array"));if(!t.extractable)throw new TypeError("non-extractable CryptoKey cannot be exported as a JWK");let{ext:e,key_ops:r,alg:n,use:o,...i}=await H.subtle.exportKey("jwk",t);return i},Fl=_y;async function ci(t){return Fl(t)}function $r(t,e){let r=`SHA-${t.slice(-3)}`;switch(t){case"HS256":case"HS384":case"HS512":return{hash:r,name:"HMAC"};case"PS256":case"PS384":case"PS512":return{hash:r,name:"RSA-PSS",saltLength:t.slice(-3)>>3};case"RS256":case"RS384":case"RS512":return{hash:r,name:"RSASSA-PKCS1-v1_5"};case"ES256":case"ES384":case"ES512":return{hash:r,name:"ECDSA",namedCurve:e.namedCurve};case"Ed25519":return{name:"Ed25519"};case"EdDSA":return{name:e.name};default:throw new P(`alg ${t} is not supported either by JOSE or your javascript runtime`)}}async function Ur(t,e,r){if(r==="sign"&&(e=await si.normalizePrivateKey(e,t)),r==="verify"&&(e=await si.normalizePublicKey(e,t)),At(e))return Dl(e,t,r),e;if(e instanceof Uint8Array){if(!t.startsWith("HS"))throw new TypeError(Dr(e,...Xe));return H.subtle.importKey("raw",e,{hash:`SHA-${t.slice(-3)}`,name:"HMAC"},!1,[r])}throw new TypeError(Dr(e,...Xe,"Uint8Array","JSON Web Key"))}var vy=async(t,e,r,n)=>{let o=await Ur(t,e,"verify");Hn(t,o);let i=$r(t,o.algorithm);try{return await H.subtle.verify(i,o,r,n)}catch{return!1}},ql=vy;async function Vl(t,e,r){if(!ee(t))throw new C("Flattened JWS must be an object");if(t.protected===void 0&&t.header===void 0)throw new C('Flattened JWS must have either of the "protected" or "header" members');if(t.protected!==void 0&&typeof t.protected!="string")throw new C("JWS Protected Header incorrect type");if(t.payload===void 0)throw new C("JWS Payload missing");if(typeof t.signature!="string")throw new C("JWS Signature missing or incorrect type");if(t.header!==void 0&&!ee(t.header))throw new C("JWS Unprotected Header incorrect type");let n={};if(t.protected)try{let y=ke(t.protected);n=JSON.parse(we.decode(y))}catch{throw new C("JWS Protected Header is invalid")}if(!Mn(n,t.header))throw new C("JWS Protected and JWS Unprotected Header Parameter names must be disjoint");let o={...n,...t.header},i=Vn(C,new Map([["b64",!0]]),r?.crit,n,o),a=!0;if(i.has("b64")&&(a=n.b64,typeof a!="boolean"))throw new C('The "b64" (base64url-encode payload) Header Parameter must be a boolean');let{alg:c}=o;if(typeof c!="string"||!c)throw new C('JWS "alg" (Algorithm) Header Parameter missing or invalid');let l=r&&Hl("algorithms",r.algorithms);if(l&&!l.has(c))throw new qt('"alg" (Algorithm) Header Parameter value not allowed');if(a){if(typeof t.payload!="string")throw new C("JWS Payload must be a string")}else if(typeof t.payload!="string"&&!(t.payload instanceof Uint8Array))throw new C("JWS Payload must be a string or an Uint8Array instance");let u=!1;typeof e=="function"?(e=await e(n,t),u=!0,Jr(c,e,"verify"),Ne(e)&&(e=await jr(e,c))):Jr(c,e,"verify");let d=jn(F.encode(t.protected??""),F.encode("."),typeof t.payload=="string"?F.encode(t.payload):t.payload),f;try{f=ke(t.signature)}catch{throw new C("Failed to base64url decode the signature")}if(!await ql(c,e,f,d))throw new Zt;let m;if(a)try{m=ke(t.payload)}catch{throw new C("Failed to base64url decode the payload")}else typeof t.payload=="string"?m=F.encode(t.payload):m=t.payload;let g={payload:m};return t.protected!==void 0&&(g.protectedHeader=n),t.header!==void 0&&(g.unprotectedHeader=t.header),u?{...g,key:e}:g}async function Zl(t,e,r){if(t instanceof Uint8Array&&(t=we.decode(t)),typeof t!="string")throw new C("Compact JWS must be a string or Uint8Array");let{0:n,1:o,2:i,length:a}=t.split(".");if(a!==3)throw new C("Invalid Compact JWS");let c=await Vl({payload:o,protected:n,signature:i},e,r),l={payload:c.payload,protectedHeader:c.protectedHeader};return typeof e=="function"?{...l,key:c.key}:l}var Re=t=>Math.floor(t.getTime()/1e3);var by=/^(\+|\-)? ?(\d+|\d+\.\d+) ?(seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|weeks?|w|years?|yrs?|y)(?: (ago|from now))?$/i,Tt=t=>{let e=by.exec(t);if(!e||e[4]&&e[1])throw new TypeError("Invalid time period format");let r=parseFloat(e[2]),n=e[3].toLowerCase(),o;switch(n){case"sec":case"secs":case"second":case"seconds":case"s":o=Math.round(r);break;case"minute":case"minutes":case"min":case"mins":case"m":o=Math.round(r*60);break;case"hour":case"hours":case"hr":case"hrs":case"h":o=Math.round(r*3600);break;case"day":case"days":case"d":o=Math.round(r*86400);break;case"week":case"weeks":case"w":o=Math.round(r*604800);break;default:o=Math.round(r*31557600);break}return e[1]==="-"||e[4]==="ago"?-o:o};var Gl=t=>t.toLowerCase().replace(/^application\//,""),xy=(t,e)=>typeof t=="string"?e.includes(t):Array.isArray(t)?e.some(Set.prototype.has.bind(new Set(t))):!1,Bl=(t,e,r={})=>{let n;try{n=JSON.parse(we.decode(e))}catch{}if(!ee(n))throw new Ee("JWT Claims Set must be a top-level JSON object");let{typ:o}=r;if(o&&(typeof t.typ!="string"||Gl(t.typ)!==Gl(o)))throw new Z('unexpected "typ" JWT header value',n,"typ","check_failed");let{requiredClaims:i=[],issuer:a,subject:c,audience:l,maxTokenAge:u}=r,d=[...i];u!==void 0&&d.push("iat"),l!==void 0&&d.push("aud"),c!==void 0&&d.push("sub"),a!==void 0&&d.push("iss");for(let g of new Set(d.reverse()))if(!(g in n))throw new Z(`missing required "${g}" claim`,n,g,"missing");if(a&&!(Array.isArray(a)?a:[a]).includes(n.iss))throw new Z('unexpected "iss" claim value',n,"iss","check_failed");if(c&&n.sub!==c)throw new Z('unexpected "sub" claim value',n,"sub","check_failed");if(l&&!xy(n.aud,typeof l=="string"?[l]:l))throw new Z('unexpected "aud" claim value',n,"aud","check_failed");let f;switch(typeof r.clockTolerance){case"string":f=Tt(r.clockTolerance);break;case"number":f=r.clockTolerance;break;case"undefined":f=0;break;default:throw new TypeError("Invalid clockTolerance option type")}let{currentDate:p}=r,m=Re(p||new Date);if((n.iat!==void 0||u)&&typeof n.iat!="number")throw new Z('"iat" claim must be a number',n,"iat","invalid");if(n.nbf!==void 0){if(typeof n.nbf!="number")throw new Z('"nbf" claim must be a number',n,"nbf","invalid");if(n.nbf>m+f)throw new Z('"nbf" claim timestamp check failed',n,"nbf","check_failed")}if(n.exp!==void 0){if(typeof n.exp!="number")throw new Z('"exp" claim must be a number',n,"exp","invalid");if(n.exp<=m-f)throw new Rt('"exp" claim timestamp check failed',n,"exp","check_failed")}if(u){let g=m-n.iat,y=typeof u=="number"?u:Tt(u);if(g-f>y)throw new Rt('"iat" claim timestamp check failed (too far in the past)',n,"iat","check_failed");if(g<0-f)throw new Z('"iat" claim timestamp check failed (it should be in the past)',n,"iat","check_failed")}return n};async function li(t,e,r){let n=await Zl(t,e,r);if(n.protectedHeader.crit?.includes("b64")&&n.protectedHeader.b64===!1)throw new Ee("JWTs MUST NOT use unencoded payload");let i={payload:Bl(n.protectedHeader,n.payload,r),protectedHeader:n.protectedHeader};return typeof e=="function"?{...i,key:n.key}:i}var Sy=async(t,e,r)=>{let n=await Ur(t,e,"sign");Hn(t,n);let o=await H.subtle.sign($r(t,n.algorithm),n,r);return new Uint8Array(o)},Yl=Sy;var Zn=class{constructor(e){if(!(e instanceof Uint8Array))throw new TypeError("payload must be an instance of Uint8Array");this._payload=e}setProtectedHeader(e){if(this._protectedHeader)throw new TypeError("setProtectedHeader can only be called once");return this._protectedHeader=e,this}setUnprotectedHeader(e){if(this._unprotectedHeader)throw new TypeError("setUnprotectedHeader can only be called once");return this._unprotectedHeader=e,this}async sign(e,r){if(!this._protectedHeader&&!this._unprotectedHeader)throw new C("either setProtectedHeader or setUnprotectedHeader must be called before #sign()");if(!Mn(this._protectedHeader,this._unprotectedHeader))throw new C("JWS Protected and JWS Unprotected Header Parameter names must be disjoint");let n={...this._protectedHeader,...this._unprotectedHeader},o=Vn(C,new Map([["b64",!0]]),r?.crit,this._protectedHeader,n),i=!0;if(o.has("b64")&&(i=this._protectedHeader.b64,typeof i!="boolean"))throw new C('The "b64" (base64url-encode payload) Header Parameter must be a boolean');let{alg:a}=n;if(typeof a!="string"||!a)throw new C('JWS "alg" (Algorithm) Header Parameter missing or invalid');Jr(a,e,"sign");let c=this._payload;i&&(c=F.encode(Ye(c)));let l;this._protectedHeader?l=F.encode(Ye(JSON.stringify(this._protectedHeader))):l=F.encode("");let u=jn(l,F.encode("."),c),d=await Yl(a,e,u),f={signature:Ye(d),payload:""};return i&&(f.payload=we.decode(c)),this._unprotectedHeader&&(f.header=this._unprotectedHeader),this._protectedHeader&&(f.protected=we.decode(l)),f}};var Gn=class{constructor(e){this._flattened=new Zn(e)}setProtectedHeader(e){return this._flattened.setProtectedHeader(e),this}async sign(e,r){let n=await this._flattened.sign(e,r);if(n.payload===void 0)throw new TypeError("use the flattened module for creating JWS with b64: false");return`${n.protected}.${n.payload}.${n.signature}`}};function It(t,e){if(!Number.isFinite(e))throw new TypeError(`Invalid ${t} input`);return e}var Bn=class{constructor(e={}){if(!ee(e))throw new TypeError("JWT Claims Set MUST be an object");this._payload=e}setIssuer(e){return this._payload={...this._payload,iss:e},this}setSubject(e){return this._payload={...this._payload,sub:e},this}setAudience(e){return this._payload={...this._payload,aud:e},this}setJti(e){return this._payload={...this._payload,jti:e},this}setNotBefore(e){return typeof e=="number"?this._payload={...this._payload,nbf:It("setNotBefore",e)}:e instanceof Date?this._payload={...this._payload,nbf:It("setNotBefore",Re(e))}:this._payload={...this._payload,nbf:Re(new Date)+Tt(e)},this}setExpirationTime(e){return typeof e=="number"?this._payload={...this._payload,exp:It("setExpirationTime",e)}:e instanceof Date?this._payload={...this._payload,exp:It("setExpirationTime",Re(e))}:this._payload={...this._payload,exp:Re(new Date)+Tt(e)},this}setIssuedAt(e){return typeof e>"u"?this._payload={...this._payload,iat:Re(new Date)}:e instanceof Date?this._payload={...this._payload,iat:It("setIssuedAt",Re(e))}:typeof e=="string"?this._payload={...this._payload,iat:It("setIssuedAt",Re(new Date)+Tt(e))}:this._payload={...this._payload,iat:It("setIssuedAt",e)},this}};var Wr=class extends Bn{setProtectedHeader(e){return this._protectedHeader=e,this}async sign(e,r){let n=new Gn(F.encode(JSON.stringify(this._payload)));if(n.setProtectedHeader(this._protectedHeader),Array.isArray(this._protectedHeader?.crit)&&this._protectedHeader.crit.includes("b64")&&this._protectedHeader.b64===!1)throw new Ee("JWTs MUST NOT use unencoded payload");return n.sign(e,r)}};var et=(t,e)=>{if(typeof t!="string"||!t)throw new Vt(`${e} missing or invalid`)};async function ui(t,e){if(!ee(t))throw new TypeError("JWK must be an object");if(e??(e="sha256"),e!=="sha256"&&e!=="sha384"&&e!=="sha512")throw new TypeError('digestAlgorithm must one of "sha256", "sha384", or "sha512"');let r;switch(t.kty){case"EC":et(t.crv,'"crv" (Curve) Parameter'),et(t.x,'"x" (X Coordinate) Parameter'),et(t.y,'"y" (Y Coordinate) Parameter'),r={crv:t.crv,kty:t.kty,x:t.x,y:t.y};break;case"OKP":et(t.crv,'"crv" (Subtype of Key Pair) Parameter'),et(t.x,'"x" (Public Key) Parameter'),r={crv:t.crv,kty:t.kty,x:t.x};break;case"RSA":et(t.e,'"e" (Exponent) Parameter'),et(t.n,'"n" (Modulus) Parameter'),r={e:t.e,kty:t.kty,n:t.n};break;case"oct":et(t.k,'"k" (Key Value) Parameter'),r={k:t.k,kty:t.kty};break;default:throw new P('"kty" (Key Type) Parameter missing or unsupported')}let n=F.encode(JSON.stringify(r));return Ye(await Kl(e,n))}function di(t){let e=t?.modulusLength??2048;if(typeof e!="number"||e<2048)throw new P("Invalid or unsupported modulusLength option provided, 2048 bits or larger keys must be used");return e}async function Xl(t,e){let r,n;switch(t){case"PS256":case"PS384":case"PS512":r={name:"RSA-PSS",hash:`SHA-${t.slice(-3)}`,publicExponent:new Uint8Array([1,0,1]),modulusLength:di(e)},n=["sign","verify"];break;case"RS256":case"RS384":case"RS512":r={name:"RSASSA-PKCS1-v1_5",hash:`SHA-${t.slice(-3)}`,publicExponent:new Uint8Array([1,0,1]),modulusLength:di(e)},n=["sign","verify"];break;case"RSA-OAEP":case"RSA-OAEP-256":case"RSA-OAEP-384":case"RSA-OAEP-512":r={name:"RSA-OAEP",hash:`SHA-${parseInt(t.slice(-3),10)||1}`,publicExponent:new Uint8Array([1,0,1]),modulusLength:di(e)},n=["decrypt","unwrapKey","encrypt","wrapKey"];break;case"ES256":r={name:"ECDSA",namedCurve:"P-256"},n=["sign","verify"];break;case"ES384":r={name:"ECDSA",namedCurve:"P-384"},n=["sign","verify"];break;case"ES512":r={name:"ECDSA",namedCurve:"P-521"},n=["sign","verify"];break;case"Ed25519":r={name:"Ed25519"},n=["sign","verify"];break;case"EdDSA":{n=["sign","verify"];let o=e?.crv??"Ed25519";switch(o){case"Ed25519":case"Ed448":r={name:o};break;default:throw new P("Invalid or unsupported crv option provided")}break}case"ECDH-ES":case"ECDH-ES+A128KW":case"ECDH-ES+A192KW":case"ECDH-ES+A256KW":{n=["deriveKey","deriveBits"];let o=e?.crv??"P-256";switch(o){case"P-256":case"P-384":case"P-521":{r={name:"ECDH",namedCurve:o};break}case"X25519":case"X448":r={name:o};break;default:throw new P("Invalid or unsupported crv option provided, supported values are P-256, P-384, P-521, X25519, and X448")}break}default:throw new P('Invalid or unsupported JWK "alg" (Algorithm) Parameter value')}return H.subtle.generateKey(r,e?.extractable??!1,n)}async function fi(t,e){return Xl(t,e)}var Ql="ERR_JWKS_NO_MATCHING_KEY",ky="ERR_JWK_INVALID",pi="ERR_JWK_NOT_FOUND",Xt="ERR_JWT_INVALID",Ey="ERR_JWT_CREATE",Ay="ERR_JWT_VERIFY",j=class extends TypeError{constructor(e="JWK error",r=ky,n){super(e,n),this.code=r}},Le=class t extends Error{constructor(e="Unable to create JWT",r=Ey,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof j?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}},te=class t extends Error{constructor(e="Invalid JWT",r=Ay,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof j?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}};var hi=t=>t!==void 0,eu=t=>(e,r)=>{let n=t.indexOf(e),o=t.indexOf(r);return n===o?0:n===-1?1:o===-1?-1:n-o};function tu(t){return t==null?e=>!0:Array.isArray(t)?e=>t.includes(e):e=>e===t}var Te=(t,e)=>function(){let r=t.call(this);return Object.defineProperty(this,t.name,{get:()=>r,enumerable:!0,configurable:!0}),r},Ry=new TextDecoder;function mi(t){let e=Q.baseDecode(t),r=Ry.decode(e);return JSON.parse(r)}var yi=(t,e)=>{let r;for(let n=0;n<t.length;n++)if(r=t.charCodeAt(n),!(65<=r&&r<=90||97<=r&&r<=122||48<=r&&r<=57||r===45||r===95||r===46)){let o=String.fromCodePoint(t.codePointAt(n));return e.addIssue({code:h.custom,message:`Invalid character "${o}" in JWT at position ${n}`})}},gi=(t,e=2)=>{if(!Number.isFinite(t)||t<1||(t|0)!==t)throw new TypeError(`Count must be a natural number (got ${t})`);let r=t*e+(t-1),n="Invalid JWT format";return(o,i)=>{if(o.length<r)return i.addIssue({code:h.custom,message:`${n}: too short`}),!1;let a=0;for(let c=0;c<t-1;c++){let l=o.indexOf(".",a);if(l===-1)return i.addIssue({code:h.custom,message:`${n}: expected ${t} segments, got ${c+1}`}),!1;if(l-a<e)return i.addIssue({code:h.custom,message:`${n}: segment ${c+1} is too short`}),!1;a=l+1}return o.indexOf(".",a)!==-1?(i.addIssue({code:h.custom,message:`${n}: too many segments`}),!1):o.length-a<e?(i.addIssue({code:h.custom,message:`${n}: last segment is too short`}),!1):!0}};function ru(t,e,r){return r.indexOf(t,e+1)===-1}var Nr=["verify","encrypt","wrapKey"],QS=s.enum(Nr);function Yn(t){return Nr.includes(t)}function Lr(t){return t==="verify"}function zr(t){return t==="encrypt"||t==="wrapKey"}var wi=["sign","decrypt","unwrapKey","deriveKey","deriveBits"],ek=s.enum(wi);function Ty(t){return wi.includes(t)}var Iy=[...wi,...Nr],Cy=s.enum(Iy),Mr=s.object({kty:s.string().min(1),alg:s.string().min(1).optional(),kid:s.string().min(1).optional(),use:s.enum(["sig","enc"]).optional(),key_ops:s.array(Cy).min(1,{message:"At least one key usage must be specified"}).refine(t=>t.every(ru),{message:"key_ops must not contain duplicates"}).optional(),x5c:s.array(s.string()).optional(),x5t:s.string().min(1).optional(),"x5t#S256":s.string().min(1).optional(),x5u:s.string().url().optional(),ext:s.boolean().optional(),iat:s.number().int().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),revoked:s.object({revoked_at:s.number().int(),reason:s.string().optional()}).optional()}),Py=Mr.extend({kty:s.literal("RSA"),alg:s.enum(["RS256","RS384","RS512","PS256","PS384","PS512"]).optional(),n:s.string().min(1),e:s.string().min(1),d:s.string().min(1).optional(),p:s.string().min(1).optional(),q:s.string().min(1).optional(),dp:s.string().min(1).optional(),dq:s.string().min(1).optional(),qi:s.string().min(1).optional(),oth:s.array(s.object({r:s.string().optional(),d:s.string().optional(),t:s.string().optional()})).min(1).optional()}),Oy=Mr.extend({kty:s.literal("EC"),alg:s.enum(["ES256","ES384","ES512"]).optional(),crv:s.enum(["P-256","P-384","P-521"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),Ky=Mr.extend({kty:s.literal("EC"),alg:s.enum(["ES256K"]).optional(),crv:s.enum(["secp256k1"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),Dy=Mr.extend({kty:s.literal("OKP"),alg:s.enum(["EdDSA"]).optional(),crv:s.enum(["Ed25519","Ed448"]),x:s.string().min(1),d:s.string().min(1).optional()}),jy=Mr.extend({kty:s.literal("oct"),alg:s.enum(["HS256","HS384","HS512"]).optional(),k:s.string()}),tt=s.union([Py,Oy,Ky,Dy,jy]).refine(t=>t.use==null||ou(t),{message:'"use" can only be used with public keys',path:["use"]}).refine(t=>!t.key_ops?.some(Ty)||er(t),{message:"private key usage not allowed for public keys",path:["key_ops"]}).refine(t=>t.use==null||t.key_ops==null||t.use==="sig"&&t.key_ops.every(Lr)||t.use==="enc"&&t.key_ops.every(zr),{message:'"key_ops" must be consistent with "use"',path:["key_ops"]});var Qt=tt.refine(Jy,{message:'"kid" is required',path:["kid"]}).refine(ou,{message:"private key not allowed"}).refine(t=>!t.key_ops||t.key_ops.every(Yn),{message:'"key_ops" must not contain private key usage for public keys',path:["key_ops"]}),tk=tt.refine(er,{message:"private key required"});function Jy(t){return"kid"in t&&t.kid!=null}function Xn(t){return"k"in t&&t.k!=null}function nu(t){return"d"in t&&t.d!=null}function er(t){return nu(t)||Xn(t)}function ou(t){return!nu(t)&&!Xn(t)}var{process:su}=globalThis,iu=typeof su<"u"&&typeof su?.versions?.node=="string";function*au(t){if(typeof t.alg=="string"){yield t.alg;return}switch(t.kty){case"EC":{if(_i(t)&&(yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW"),vi(t)){let e="crv"in t?t.crv:void 0;switch(e){case"P-256":case"P-384":yield`ES${e.slice(-3)}`;break;case"P-521":yield"ES512";break;case"secp256k1":iu&&(yield"ES256K");break;default:throw new j(`Unsupported crv "${e}"`)}}return}case"OKP":{if(!t.use)throw new j('Missing "use" Parameter value');yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW";return}case"RSA":{_i(t)&&(yield"RSA-OAEP",yield"RSA-OAEP-256",yield"RSA-OAEP-384",yield"RSA-OAEP-512",iu&&(yield"RSA1_5")),vi(t)&&(yield"PS256",yield"PS384",yield"PS512",yield"RS256",yield"RS384",yield"RS512");return}case"oct":{_i(t)&&(yield"A128GCMKW",yield"A192GCMKW",yield"A256GCMKW",yield"A128KW",yield"A192KW",yield"A256KW"),vi(t)&&(yield"HS256",yield"HS384",yield"HS512");return}default:throw new j(`Unsupported kty "${t.kty}"`)}}function _i(t){return t.key_ops?.some(zr)??(t.use==null||t.use==="enc")}function vi(t){return t.key_ops?.some(Lr)??(t.use==null||t.use==="sig")}var lk=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>tt.safeParse(e)).filter(e=>e.success).map(e=>e.data))}),uk=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>Qt.safeParse(e)).filter(e=>e.success).map(e=>e.data))});var mk=s.string().superRefine(yi).superRefine(gi(3));var yk=s.string().superRefine(yi).superRefine(gi(2));var Qn=s.object({alg:s.string(),jku:s.string().url().optional(),jwk:s.object({kty:s.string(),crv:s.string().optional(),x:s.string().optional(),y:s.string().optional(),e:s.string().optional(),n:s.string().optional()}).optional(),kid:s.string().optional(),x5u:s.string().optional(),x5c:s.array(s.string()).optional(),x5t:s.string().optional(),"x5t#S256":s.string().optional(),typ:s.string().optional(),cty:s.string().optional(),crit:s.array(s.string()).optional()}).passthrough(),$y=s.string().superRefine((t,e)=>{try{let r=new URL(t);r.protocol!=="http:"&&r.protocol!=="https:"&&e.addIssue({code:s.ZodIssueCode.custom,message:"Only http: and https: protocols are allowed"}),(r.username||r.password)&&e.addIssue({code:s.ZodIssueCode.custom,message:"Credentials not allowed"}),r.search&&e.addIssue({code:s.ZodIssueCode.custom,message:"Query string not allowed"}),r.hash&&e.addIssue({code:s.ZodIssueCode.custom,message:"Fragment not allowed"})}catch{e.addIssue({code:s.ZodIssueCode.invalid_string,validation:"url"})}return t}),eo=s.object({iss:s.string().optional(),aud:s.union([s.string(),s.array(s.string()).nonempty()]).optional(),sub:s.string().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),iat:s.number().int().optional(),jti:s.string().optional(),htm:s.string().optional(),htu:$y.optional(),ath:s.string().optional(),acr:s.string().optional(),azp:s.string().optional(),amr:s.array(s.string()).optional(),cnf:s.object({kid:s.string().optional(),jwk:Qt.optional(),jwe:s.string().optional(),jku:s.string().url().optional(),jkt:s.string().optional(),"x5t#S256":s.string().optional(),osc:s.string().optional()}).optional(),client_id:s.string().optional(),scope:s.string().optional(),nonce:s.string().optional(),at_hash:s.string().optional(),c_hash:s.string().optional(),s_hash:s.string().optional(),auth_time:s.number().int().optional(),name:s.string().optional(),family_name:s.string().optional(),given_name:s.string().optional(),middle_name:s.string().optional(),nickname:s.string().optional(),preferred_username:s.string().optional(),gender:s.string().optional(),picture:s.string().url().optional(),profile:s.string().url().optional(),website:s.string().url().optional(),birthdate:s.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),zoneinfo:s.string().regex(/^[A-Za-z0-9_/]+$/).optional(),locale:s.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),updated_at:s.number().int().optional(),email:s.string().optional(),email_verified:s.boolean().optional(),phone_number:s.string().optional(),phone_number_verified:s.boolean().optional(),address:s.object({formatted:s.string().optional(),street_address:s.string().optional(),locality:s.string().optional(),region:s.string().optional(),postal_code:s.string().optional(),country:s.string().optional()}).optional(),authorization_details:s.array(s.object({type:s.string(),locations:s.array(s.string()).optional(),actions:s.array(s.string()).optional(),datatypes:s.array(s.string()).optional(),identifier:s.string().optional(),privileges:s.array(s.string()).optional()}).passthrough()).optional()}).passthrough();function cu(t){let{0:e,1:r,length:n}=t.split(".");if(n>3||n<2)throw new te(void 0,Xt);let o=Qn.parse(mi(e));if(n===2&&o?.alg!=="none")throw new te(void 0,Xt);let i=eo.parse(mi(r));return{header:o,payload:i}}var Uy=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},Hr=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},lu=(()=>{let t=[],e,r,n,o,i;return class{static{let c=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;e=[Te],r=[Te],n=[Te],o=[Te],i=[Te],Hr(this,null,e,{kind:"getter",name:"isPrivate",static:!1,private:!1,access:{has:l=>"isPrivate"in l,get:l=>l.isPrivate},metadata:c},null,t),Hr(this,null,r,{kind:"getter",name:"isSymetric",static:!1,private:!1,access:{has:l=>"isSymetric"in l,get:l=>l.isSymetric},metadata:c},null,t),Hr(this,null,n,{kind:"getter",name:"publicJwk",static:!1,private:!1,access:{has:l=>"publicJwk"in l,get:l=>l.publicJwk},metadata:c},null,t),Hr(this,null,o,{kind:"getter",name:"bareJwk",static:!1,private:!1,access:{has:l=>"bareJwk"in l,get:l=>l.bareJwk},metadata:c},null,t),Hr(this,null,i,{kind:"getter",name:"algorithms",static:!1,private:!1,access:{has:l=>"algorithms"in l,get:l=>l.algorithms},metadata:c},null,t),c&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:c})}constructor(c){this.jwk=(Uy(this,t),c)}get isPrivate(){return er(this.jwk)}get isSymetric(){return Xn(this.jwk)}get privateJwk(){if(this.isPrivate)return this.jwk}get publicJwk(){if(this.isSymetric)return;if(!this.isPrivate)return this.jwk;let c=Qt.safeParse({...this.jwk,d:void 0,k:void 0,use:void 0,key_ops:Wy(this.keyOps)??Nr});if(c.success)return Object.freeze(c.data)}get bareJwk(){if(this.isSymetric)return;let{kty:c,crv:l,e:u,n:d,x:f,y:p}=this.jwk;return Object.freeze(tt.parse({crv:l,e:u,kty:c,n:d,x:f,y:p}))}get use(){return this.jwk.use}get keyOps(){return this.jwk.key_ops}get alg(){return this.jwk.alg}get kid(){return this.jwk.kid}get crv(){return this.jwk.crv}get algorithms(){return Object.freeze(Array.from(au(this.jwk)))}get isRevoked(){return this.jwk.revoked!=null}isActive(c){if(!c?.allowRevoked&&this.isRevoked)return!1;let l=c?.clockTolerance??0;if(l!==1/0){let u=c?.currentDate?.getTime()??Date.now(),{exp:d,nbf:f}=this.jwk;if(f!=null&&!(u>=f*1e3-l)||d!=null&&!(u<d*1e3+l))return!1}return!0}matches(c){return!(c.kid!=null&&!(Array.isArray(c.kid)?this.kid!=null&&c.kid.includes(this.kid):this.kid===c.kid)||c.alg!=null&&!(Array.isArray(c.alg)?c.alg.some(u=>this.algorithms.includes(u)):this.algorithms.includes(c.alg))||c.usage!=null&&(!(this.keyOps==null||this.keyOps.includes(c.usage)||c.usage==="verify"&&this.keyOps.includes("sign")||c.usage==="encrypt"&&this.keyOps.includes("decrypt")||c.usage==="wrapKey"&&this.keyOps.includes("unwrapKey"))||!(this.use==null||this.use==="sig"&&Lr(c.usage)||this.use==="enc"&&zr(c.usage))||!(this.isPrivate||Yn(c.usage))))}}})();function Wy(t){if(t==null)return;let e=new Set(t.filter(Yn));return t.includes("sign")&&e.add("verify"),t.includes("decrypt")&&e.add("encrypt"),t.includes("unwrapKey")&&e.add("wrapKey"),Array.from(e)}var Ny=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},bi=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},Ly=t=>t.privateJwk,zy=t=>t.publicJwk,Ck=(()=>{let t=[],e,r,n;return class uu{static{let i=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;bi(this,null,e,{kind:"getter",name:"signAlgorithms",static:!1,private:!1,access:{has:a=>"signAlgorithms"in a,get:a=>a.signAlgorithms},metadata:i},null,t),bi(this,null,r,{kind:"getter",name:"publicJwks",static:!1,private:!1,access:{has:a=>"publicJwks"in a,get:a=>a.publicJwks},metadata:i},null,t),bi(this,null,n,{kind:"getter",name:"privateJwks",static:!1,private:!1,access:{has:a=>"privateJwks"in a,get:a=>a.privateJwks},metadata:i},null,t),i&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:i})}constructor(i,a=i instanceof uu?[...i.preferredSigningAlgorithms]:["EdDSA","ES256K","ES256","PS256","PS384","PS512","HS256","HS384","HS512"]){this.preferredSigningAlgorithms=(Ny(this,t),a);let c=[],l=new Set;for(let u of i)if(u&&(c.push(u),u.kid)){if(l.has(u.kid))throw new j(`Duplicate key: ${u.kid}`);l.add(u.kid)}this.keys=Object.freeze(c)}get size(){return this.keys.length}get signAlgorithms(){let i=new Set;for(let a of this)if(a.use==="sig")for(let c of a.algorithms)i.add(c);return Object.freeze([...i].sort(eu(this.preferredSigningAlgorithms)))}get publicJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,zy).filter(hi))})}get privateJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,Ly).filter(hi))})}has(i){return this.keys.some(a=>a.kid===i)}get(i){let a=this.find(i);if(a)return a;throw new j(`Key not found ${i.kid??i.alg??i.usage??"<unknown>"}`,pi)}find(i){for(let a of this.list(i))return a}*list(i){for(let a of this)a.isActive(i)&&a.matches(i)&&(yield a)}findPrivateKey({kid:i,alg:a,usage:c,...l}){let u=[];Array.isArray(a)&&a.length===1&&(a=a[0]);for(let p of this.list({...l,kid:i,alg:a,usage:c})){if(typeof a=="string")return{key:p,alg:a};u.push(p)}let d=tu(a),f=u.map(p=>[p,p.algorithms.filter(d)]);for(let p of this.preferredSigningAlgorithms)for(let[m,g]of f)if(g.includes(p))return{key:m,alg:p};for(let[p,m]of f)for(let g of m)return{key:p,alg:g};throw new j(`No private key found for ${i||a||c}`,pi)}[(e=[Te],r=[Te],n=[Te],Symbol.iterator)](){return this.keys.values()}async createJwt({alg:i,kid:a,...c},l){try{let{key:u,alg:d}=this.findPrivateKey({alg:i,kid:a,usage:"sign",allowRevoked:!1}),f={...c,alg:d,kid:u.kid};return typeof l=="function"&&(l=await l(f,u)),await u.createJwt(f,l)}catch(u){throw Le.from(u)}}async verifyJwt(i,a){let{header:c}=cu(i),{kid:l,alg:u}=c,d=[];for(let f of this.list({...a,kid:l,alg:u,usage:"verify"}))try{return{...await f.verifyJwt(i,a),key:f}}catch(p){d.push(p)}switch(d.length){case 0:throw new te("No key matched",Ql);case 1:throw te.from(d[0],Xt);default:throw te.from(d,Xt)}}toJSON(){return structuredClone(this.publicJwks)}}})();function du(t,e){if(t!=null&&e!=null&&t!==e)throw new TypeError(`Expected "${e}", got "${t}"`);return t??e??void 0}var{JOSEError:fu}=zn;var to=class t extends lu{async getKeyObj(e){if(!this.algorithms.includes(e))throw new j(`Key cannot be used with algorithm "${e}"`);try{return await jr(this.jwk,e)}catch(r){throw new j("Failed to import JWK",void 0,{cause:r})}}async deriveJwkThumbprint(e="sha256"){return ui(this.jwk,e)}async createJwt(e,r){try{let{kid:n}=e;if(n&&n!==this.kid)throw new Le(`Invalid "kid" (${n}) used to sign with key "${this.kid}"`);let{alg:o}=e;if(!o)throw new Le('Missing "alg" in JWT header');let i=await this.getKeyObj(o);return await new Wr(r).setProtectedHeader({...e,alg:o,kid:this.kid}).sign(i)}catch(n){throw n instanceof fu?new Le(n.message,n.code,{cause:n}):Le.from(n)}}async verifyJwt(e,r){try{let n=await li(e,async({alg:a})=>this.getKeyObj(a),{...r,algorithms:this.algorithms}),o=Qn.safeParse(n.protectedHeader);if(!o.success)throw new te("Invalid JWT header",void 0,{cause:o.error});let i=eo.safeParse(n.payload);if(!i.success)throw new te("Invalid JWT payload",void 0,{cause:i.error});return{protectedHeader:o.data,payload:i.data}}catch(n){throw n instanceof fu?new te(n.message,n.code,{cause:n}):te.from(n)}}static async generateKeyPair(e=["ES256"],r){if(!e.length)throw new j("No algorithms provided for key generation");let n=[];for(let o of e)try{return await fi(o,r)}catch(i){n.push(i)}throw new j("Failed to generate key pair",void 0,{cause:new AggregateError(n,"None of the algorithms worked")})}static async generate(e=["ES256"],r,n){let o=await this.generateKeyPair(e,{...n,extractable:!0});return this.fromKeyLike(o.privateKey,r)}static async fromImportable(e,r){if(typeof e=="string"){if(e.startsWith("-----"))return this.fromPKCS8(e,"",r);if(e.startsWith("{"))return this.fromJWK(e,r);throw new j("Invalid input")}if(typeof e=="object")return"kty"in e||"alg"in e?this.fromJWK(e,r):this.fromKeyLike(e,r);throw new j("Invalid input")}static async fromKeyLike(e,r,n){let o=await ci(e);if(n){if(!o.alg)o.alg=n;else if(o.alg!==n)throw new j('Invalid "alg" in JWK')}return this.fromJWK(o,r)}static async fromPKCS8(e,r,n){let o=await ii(e,r,{extractable:!0});return this.fromKeyLike(o,n)}static async fromJWK(e,r){let n=typeof e=="string"?JSON.parse(e):e;if(!n||typeof n!="object")throw new j("Invalid JWK");let o=du(n.kid,r);return n.use!=null&&er(n)&&(console.warn('Deprecation warning: Private JWK with a "use" property will be rejected in the future. Please remove replace "use" with (valid) "key_ops".'),n.key_ops??=n.use==="sig"?["sign"]:["encrypt"],delete n.use),new t(tt.parse({...n,kid:o}))}};function pu(t){switch(t.name){case"RSA-PSS":case"RSASSA-PKCS1-v1_5":{let e=t.hash.name;switch(e){case"SHA-256":case"SHA-384":case"SHA-512":return`${t.name==="RSA-PSS"?"PS":"RS"}${e.slice(-3)}`;default:throw new TypeError("unsupported RsaHashedKeyAlgorithm hash")}}case"ECDSA":{let e=t.namedCurve;switch(e){case"P-256":case"P-384":case"P-512":return`ES${e.slice(-3)}`;case"P-521":return"ES512";default:throw new TypeError("unsupported EcKeyAlgorithm namedCurve")}}case"Ed448":case"Ed25519":return"EdDSA";default:throw new TypeError(`Unexpected algorithm "${t.name}"`)}}function hu(t,e){return typeof t=="object"&&t!==null&&"privateKey"in t&&t.privateKey instanceof CryptoKey&&t.privateKey.type==="private"&&(e==null||t.privateKey.extractable===e)&&t.privateKey.usages.includes("sign")&&"publicKey"in t&&t.publicKey instanceof CryptoKey&&t.publicKey.type==="public"&&t.publicKey.extractable===!0&&t.publicKey.usages.includes("verify")}var Ct=class t extends to{static async generate(e=["ES256"],r=crypto.randomUUID(),n){let o=await this.generateKeyPair(e,n);if(!hu(o))throw new TypeError("Invalid CryptoKeyPair");return this.fromKeypair(o,r)}static async fromKeypair(e,r){let{alg:n=pu(e.privateKey.algorithm),...o}=await crypto.subtle.exportKey("jwk",e.privateKey.extractable?e.privateKey:e.publicKey);return new t(Be.parse({...o,kid:r,alg:n}),e)}constructor(e,r){if(!e.alg)throw new V('JWK "alg" is required for Webcrypto keys');super(e),this.cryptoKeyPair=r}get isPrivate(){return!0}async getKeyObj(e){if(this.jwk.alg!==e)throw new V(`Key cannot be used with algorithm "${e}"`);return this.cryptoKeyPair.privateKey}};var m2=gr(Sr(),1);var xi=t=>typeof t=="number"?t:void 0;var G=class t extends Error{constructor(e,r,n,o=400,i){super(r,{cause:i}),this.did=e,this.code=n,this.status=o}get statusCode(){return this.status}toString(){return`${this.constructor.name} ${this.code} (${this.did}): ${this.message}`}static from(e,r){if(e instanceof t)return e;let n=e instanceof Error?e.message:typeof e=="string"?e:"An unknown error occurred",o=typeof e=="object"&&e!=null?("statusCode"in e?xi(e.statusCode):void 0)??("status"in e?xi(e.status):void 0):void 0;return new t(r,n,"did-unknown-error",o,e)}},I=class extends G{constructor(e,r,n){super(e,r,"did-invalid",400,n)}};var Si="did:",ro=Si.length;function My(t,e=0,r=t.length){if(!Number.isFinite(r)||!Number.isFinite(e)||r<e||r>t.length)throw new TypeError("Invalid start or end position");if(r===e)throw new I(t,"Empty method name");let n;for(let o=e;o<r;o++)if(n=t.charCodeAt(o),(n<97||n>122)&&(n<48||n>57))throw new I(t,`Invalid character at position ${o} in DID method name`)}function mu(t){let e=t.indexOf(":",ro);return t.slice(ro,e)}function no(t,e=0,r=t.length){if(!Number.isFinite(r)||!Number.isFinite(e)||r<e||r>t.length)throw new TypeError("Invalid start or end position");if(r===e)throw new I(t,"DID method-specific id must not be empty");let n;for(let o=e;o<r;o++)if(n=t.charCodeAt(o),(n<97||n>122)&&(n<65||n>90)&&(n<48||n>57)&&n!==46&&n!==45&&n!==95){if(n===58){if(o===r-1)throw new I(t,'DID cannot end with ":"');continue}if(n===37){if(n=t.charCodeAt(++o),(n<48||n>57)&&(n<65||n>70))throw new I(t,`Invalid pct-encoded character at position ${o}`);if(n=t.charCodeAt(++o),(n<48||n>57)&&(n<65||n>70))throw new I(t,`Invalid pct-encoded character at position ${o}`);if(o>=r)throw new I(t,`Incomplete pct-encoded character at position ${o-2}`);continue}throw new I(t,`Disallowed character in DID at position ${o}`)}}function Hy(t){if(typeof t!="string")throw new I(typeof t,"DID must be a string");let{length:e}=t;if(e>2048)throw new I(t,"DID is too long (2048 chars max)");if(!t.startsWith(Si))throw new I(t,`DID requires "${Si}" prefix`);let r=t.indexOf(":",ro);if(r===-1)throw new I(t,"Missing colon after method name");My(t,ro,r),no(t,r+1,e)}var oo=s.string().superRefine((t,e)=>{try{return Hy(t),!0}catch(r){return e.addIssue({code:s.ZodIssueCode.custom,message:r instanceof Error?r.message:"Unexpected error"}),!1}});function so(t,e=0,r=t.length){let n;for(let o=e;o<r;o++)if(n=t.charCodeAt(o),!(n>=65&&n<=90||n>=97&&n<=122||n>=48&&n<=57||n===45||n===46||n===95||n===126)){if(!(n===33||n===36||n===38||n===39||n===40||n===41||n===42||n===43||n===44||n===59||n===61)){if(!(n===58||n===64)){if(!(n===47||n===63))if(n===37){if(o+2>=r||!yu(t.charCodeAt(o+1))||!yu(t.charCodeAt(o+2)))return!1;o+=2}else return!1}}}return!0}function yu(t){return t>=48&&t<=57||t>=65&&t<=70||t>=97&&t<=102}var Fr=URL.canParse?.bind(URL)??((t,e)=>{try{return new URL(t,e),!0}catch{return!1}});var Vr="did:plc:",gu=Vr.length,qr=32;function wu(t){if(typeof t!="string"||t.length!==qr||!t.startsWith(Vr))return!1;for(let e=gu;e<qr;e++)if(!_u(t.charCodeAt(e)))return!1;return!0}function io(t){if(typeof t!="string")throw new I(typeof t,"DID must be a string");if(!t.startsWith(Vr))throw new I(t,"Invalid did:plc prefix");if(t.length!==qr)throw new I(t,`did:plc must be ${qr} characters long`);for(let e=gu;e<qr;e++)if(!_u(t.charCodeAt(e)))throw new I(t,`Invalid character at position ${e}`)}var _u=t=>t>=97&&t<=122||t>=50&&t<=55;var ue="did:web:";function vu(t){if(typeof t!="string"||!t.startsWith(ue)||t.charAt(ue.length)===":")return!1;try{no(t,ue.length)}catch{return!1}return Fr(ki(t))}function bu(t){if(typeof t!="string")throw new I(typeof t,"DID must be a string");if(!t.startsWith(ue))throw new I(t,"Invalid did:web prefix");if(t.charAt(ue.length)===":")throw new I(t,"did:web MSID must not start with a colon");if(no(t,ue.length),!Fr(ki(t)))throw new I(t,"Invalid Web DID")}function xu(t){try{return new URL(ki(t))}catch(e){throw new I(t,"Invalid Web DID",e)}}function ki(t){let e=ue.length,r=t.indexOf(":",e),o=(r===-1?t.slice(e):t.slice(e,r)).replaceAll("%3A",":"),i=r===-1?"":t.slice(r).replaceAll(":","/");return`${o.startsWith("localhost")&&(o.length===9||o.charCodeAt(9)===58)?"http":"https"}://${o}${i}`}function Su(t,e,r){return r.charCodeAt(0)===35?r.length===e.length+1&&r.endsWith(e):r.length===e.length+1+t.length&&r.charCodeAt(t.length)===35&&r.startsWith(t)&&r.endsWith(e)}var ku=s.string().refine(Zr,'Atproto only allows "plc" and "web" DID methods');function Zr(t){return wu(t)||qy(t)}function Ei(t){if(typeof t!="string")throw new I(typeof t,"DID must be a string");if(t.startsWith(Vr))io(t);else if(t.startsWith(ue))Fy(t);else throw new I(t,'Atproto only allows "plc" and "web" DID methods')}function Fy(t){if(bu(t),Eu(t))throw new I(t,"Atproto does not allow path components in Web DIDs");if(Au(t))throw new I(t,"Atproto does not allow port numbers in Web DIDs, except for localhost")}function qy(t){return!(!vu(t)||Eu(t)||Au(t))}function Eu(t){return t.includes(":",ue.length)}function Vy(t){return t==="did:web:localhost"||t.startsWith("did:web:localhost:")||t.startsWith("did:web:localhost%3A")}function Au(t){if(Vy(t))return!1;let e=t.indexOf(":",ue.length);return e===-1?t.includes("%3A",ue.length):t.lastIndexOf("%3A",e)!==-1}function Ru(t){let e=t.service?.find(Zy,t);if(!e)throw new G(t.id,`Document ${t.id} does not contain a (valid) #atproto_pds service URL`,"did-service-not-found");return new URL(e.serviceEndpoint)}function Zy(t){return t?.type==="AtprotoPersonalDataServer"&&typeof t.serviceEndpoint=="string"&&Fr(t.serviceEndpoint)&&Su(this.id,"atproto_pds",t.id)}var PE=Object.freeze(["EcdsaSecp256r1VerificationKey2019","EcdsaSecp256k1VerificationKey2019","Multikey"]);var OE=Object.freeze(["EcdsaSecp256r1VerificationKey2019","Multikey"]);var tr=s.string().url("RFC3968 compliant URI"),Tu=s.union([oo,s.array(oo)]),Ai=s.union([tr.refine(t=>{let e=t.indexOf("#");return e===-1?!1:so(t,e+1)},{message:"Missing or invalid fragment in RFC3968 URI"}),s.string().refine(t=>t.charCodeAt(0)===35,{message:"Fragment must start with #"}).refine(t=>so(t,1),{message:"Invalid char in URI fragment"})]),Iu=s.object({id:Ai,type:s.string().min(1),controller:Tu,publicKeyJwk:s.record(s.string(),s.unknown()).optional(),publicKeyMultibase:s.string().optional()}),Gy=Ai,By=s.union([s.string(),s.array(s.string())]),Yy=s.union([tr,s.record(s.string(),tr),s.array(s.union([tr,s.record(s.string(),tr)])).nonempty()]),Xy=s.object({id:Gy,type:By,serviceEndpoint:Yy}),Qy=s.union([Ai,Iu]),eg=s.object({"@context":s.union([s.literal("https://www.w3.org/ns/did/v1"),s.array(s.string().url()).nonempty().refine(t=>t[0]==="https://www.w3.org/ns/did/v1",{message:"First @context must be https://www.w3.org/ns/did/v1"})]).optional(),id:oo,controller:Tu.optional(),alsoKnownAs:s.array(tr).optional(),service:s.array(Xy).optional(),authentication:s.array(Qy).optional(),verificationMethod:s.array(Iu).optional()}),ao=eg.superRefine(({id:t,service:e},r)=>{if(e){let n=new Set;for(let o=0;o<e.length;o++){let i=e[o],a=i.id.startsWith("#")?`${t}${i.id}`:i.id;n.has(a)?r.addIssue({code:s.ZodIssueCode.custom,message:`Duplicate service id (${i.id}) found in the document`,path:["service",o,"id"]}):n.add(a)}}});function Ri(t,e="Assertion failed"){if(!t)throw new Error(e)}var tg=()=>!0,rg=()=>!1,de=class{#e=new Map;#o;#s;#p={};constructor(e,r,n={}){this.#o=e,this.#s=r,this.#p=n}async get(e,{signal:r,context:n,allowStale:o=!1,noCache:i=!1}={}){r?.throwIfAborted();let{isStale:a,deleteOnError:c}=this.#p,l=i?rg:o||a==null?tg:async p=>!await a(e,p),u;for(;u=this.#e.get(e);){try{let{isFresh:p,value:m}=await u;if(p||await l(m))return m}catch{}r?.throwIfAborted()}let d=Promise.resolve().then(async()=>{r?.throwIfAborted();let p=await this.getStored(e,{signal:r});return p!==void 0&&await l(p)?{isFresh:!1,value:p}:(r?.throwIfAborted(),Promise.resolve().then(async()=>{let m={signal:r,noCache:i,context:n};return this.#o.call(null,e,m,p)}).catch(async m=>{if(p!==void 0)try{await c?.(m,e,p)&&await this.delStored(e,m)}catch(g){throw new AggregateError([m,g],"Error while deleting stored value")}throw m}).then(async m=>(await this.setStored(e,m),{isFresh:!0,value:m})))}).finally(()=>{Ri(this.#e.get(e)===d,`Pending item for key "${e}" was replaced before it finished.`),this.#e.delete(e)});Ri(!this.#e.has(e),`Concurrent execution flow for key "${e}" should not exist.`),this.#e.set(e,d);let{value:f}=await d;return f}async getStored(e,r){return this.#s.get(e,r)}async setStored(e,r){await this.#s.set(e,r)}async delStored(e,r){await this.#s.del(e)}};var ng=(t,e)=>{console.error(`SimpleStore error during "${e}"`,t)};function rt(t,e=ng){return{async get(r,n){n?.signal?.throwIfAborted();try{return await t.get(r,n)}catch(o){if(n?.signal?.aborted)throw o;e(o,"get",r);return}},async set(r,n){try{await t.set(r,n)}catch(o){e(o,"set",r)}},async del(r){try{await t.del(r)}catch(n){e(n,"del",r)}},async clear(){try{await t.clear?.()}catch(r){e(r,"clear")}}}}var rr=typeof performance=="object"&&performance&&typeof performance.now=="function"?performance:Date,Pu=new Set,Ti=typeof process=="object"&&process?process:{},Ou=(t,e,r,n)=>{typeof Ti.emitWarning=="function"?Ti.emitWarning(t,e,r,n):console.error(`[${r}] ${e}: ${t}`)},co=globalThis.AbortController,Cu=globalThis.AbortSignal;if(typeof co>"u"){Cu=class{onabort;_onabort=[];reason;aborted=!1;addEventListener(n,o){this._onabort.push(o)}},co=class{constructor(){e()}signal=new Cu;abort(n){if(!this.signal.aborted){this.signal.reason=n,this.signal.aborted=!0;for(let o of this.signal._onabort)o(n);this.signal.onabort?.(n)}}};let t=Ti.env?.LRU_CACHE_IGNORE_AC_WARNING!=="1",e=()=>{t&&(t=!1,Ou("AbortController is not defined. If using lru-cache in node 14, load an AbortController polyfill from the `node-abort-controller` package. A minimal polyfill is provided for use by LRUCache.fetch(), but it should not be relied upon in other contexts (eg, passing it to other APIs that use AbortController/AbortSignal might have undesirable effects). You may disable this with LRU_CACHE_IGNORE_AC_WARNING=1 in the env.","NO_ABORT_CONTROLLER","ENOTSUP",e))}}var og=t=>!Pu.has(t),nA=Symbol("type"),nt=t=>t&&t===Math.floor(t)&&t>0&&isFinite(t),Ku=t=>nt(t)?t<=Math.pow(2,8)?Uint8Array:t<=Math.pow(2,16)?Uint16Array:t<=Math.pow(2,32)?Uint32Array:t<=Number.MAX_SAFE_INTEGER?nr:null:null,nr=class extends Array{constructor(e){super(e),this.fill(0)}},Ii=class t{heap;length;static#e=!1;static create(e){let r=Ku(e);if(!r)return[];t.#e=!0;let n=new t(e,r);return t.#e=!1,n}constructor(e,r){if(!t.#e)throw new TypeError("instantiate Stack using Stack.create(n)");this.heap=new r(e),this.length=0}push(e){this.heap[this.length++]=e}pop(){return this.heap[--this.length]}},lo=class t{#e;#o;#s;#p;#C;#P;ttl;ttlResolution;ttlAutopurge;updateAgeOnGet;updateAgeOnHas;allowStale;noDisposeOnSet;noUpdateTTL;maxEntrySize;sizeCalculation;noDeleteOnFetchRejection;noDeleteOnStaleGet;allowStaleOnFetchAbort;allowStaleOnFetchRejection;ignoreFetchAbort;#a;#g;#i;#n;#t;#d;#h;#u;#c;#w;#l;#_;#v;#m;#b;#A;#f;static unsafeExposeInternals(e){return{starts:e.#v,ttls:e.#m,sizes:e.#_,keyMap:e.#i,keyList:e.#n,valList:e.#t,next:e.#d,prev:e.#h,get head(){return e.#u},get tail(){return e.#c},free:e.#w,isBackgroundFetch:r=>e.#r(r),backgroundFetch:(r,n,o,i)=>e.#D(r,n,o,i),moveToTail:r=>e.#I(r),indexes:r=>e.#x(r),rindexes:r=>e.#S(r),isStale:r=>e.#y(r)}}get max(){return this.#e}get maxSize(){return this.#o}get calculatedSize(){return this.#g}get size(){return this.#a}get fetchMethod(){return this.#C}get memoMethod(){return this.#P}get dispose(){return this.#s}get disposeAfter(){return this.#p}constructor(e){let{max:r=0,ttl:n,ttlResolution:o=1,ttlAutopurge:i,updateAgeOnGet:a,updateAgeOnHas:c,allowStale:l,dispose:u,disposeAfter:d,noDisposeOnSet:f,noUpdateTTL:p,maxSize:m=0,maxEntrySize:g=0,sizeCalculation:y,fetchMethod:_,memoMethod:w,noDeleteOnFetchRejection:K,noDeleteOnStaleGet:oe,allowStaleOnFetchRejection:$,allowStaleOnFetchAbort:q,ignoreFetchAbort:De}=e;if(r!==0&&!nt(r))throw new TypeError("max option must be a nonnegative integer");let se=r?Ku(r):Array;if(!se)throw new Error("invalid max value: "+r);if(this.#e=r,this.#o=m,this.maxEntrySize=g||this.#o,this.sizeCalculation=y,this.sizeCalculation){if(!this.#o&&!this.maxEntrySize)throw new TypeError("cannot set sizeCalculation without setting maxSize or maxEntrySize");if(typeof this.sizeCalculation!="function")throw new TypeError("sizeCalculation set to non-function")}if(w!==void 0&&typeof w!="function")throw new TypeError("memoMethod must be a function if defined");if(this.#P=w,_!==void 0&&typeof _!="function")throw new TypeError("fetchMethod must be a function if specified");if(this.#C=_,this.#A=!!_,this.#i=new Map,this.#n=new Array(r).fill(void 0),this.#t=new Array(r).fill(void 0),this.#d=new se(r),this.#h=new se(r),this.#u=0,this.#c=0,this.#w=Ii.create(r),this.#a=0,this.#g=0,typeof u=="function"&&(this.#s=u),typeof d=="function"?(this.#p=d,this.#l=[]):(this.#p=void 0,this.#l=void 0),this.#b=!!this.#s,this.#f=!!this.#p,this.noDisposeOnSet=!!f,this.noUpdateTTL=!!p,this.noDeleteOnFetchRejection=!!K,this.allowStaleOnFetchRejection=!!$,this.allowStaleOnFetchAbort=!!q,this.ignoreFetchAbort=!!De,this.maxEntrySize!==0){if(this.#o!==0&&!nt(this.#o))throw new TypeError("maxSize must be a positive integer if specified");if(!nt(this.maxEntrySize))throw new TypeError("maxEntrySize must be a positive integer if specified");this.#L()}if(this.allowStale=!!l,this.noDeleteOnStaleGet=!!oe,this.updateAgeOnGet=!!a,this.updateAgeOnHas=!!c,this.ttlResolution=nt(o)||o===0?o:1,this.ttlAutopurge=!!i,this.ttl=n||0,this.ttl){if(!nt(this.ttl))throw new TypeError("ttl must be a positive integer if specified");this.#j()}if(this.#e===0&&this.ttl===0&&this.#o===0)throw new TypeError("At least one of max, maxSize, or ttl is required");if(!this.ttlAutopurge&&!this.#e&&!this.#o){let Ot="LRU_CACHE_UNBOUNDED";og(Ot)&&(Pu.add(Ot),Ou("TTL caching without ttlAutopurge, max, or maxSize can result in unbounded memory consumption.","UnboundedCacheWarning",Ot,t))}}getRemainingTTL(e){return this.#i.has(e)?1/0:0}#j(){let e=new nr(this.#e),r=new nr(this.#e);this.#m=e,this.#v=r,this.#J=(i,a,c=rr.now())=>{if(r[i]=a!==0?c:0,e[i]=a,a!==0&&this.ttlAutopurge){let l=setTimeout(()=>{this.#y(i)&&this.#k(this.#n[i],"expire")},a+1);l.unref&&l.unref()}},this.#R=i=>{r[i]=e[i]!==0?rr.now():0},this.#E=(i,a)=>{if(e[a]){let c=e[a],l=r[a];if(!c||!l)return;i.ttl=c,i.start=l,i.now=n||o();let u=i.now-l;i.remainingTTL=c-u}};let n=0,o=()=>{let i=rr.now();if(this.ttlResolution>0){n=i;let a=setTimeout(()=>n=0,this.ttlResolution);a.unref&&a.unref()}return i};this.getRemainingTTL=i=>{let a=this.#i.get(i);if(a===void 0)return 0;let c=e[a],l=r[a];if(!c||!l)return 1/0;let u=(n||o())-l;return c-u},this.#y=i=>{let a=r[i],c=e[i];return!!c&&!!a&&(n||o())-a>c}}#R=()=>{};#E=()=>{};#J=()=>{};#y=()=>!1;#L(){let e=new nr(this.#e);this.#g=0,this.#_=e,this.#T=r=>{this.#g-=e[r],e[r]=0},this.#$=(r,n,o,i)=>{if(this.#r(n))return 0;if(!nt(o))if(i){if(typeof i!="function")throw new TypeError("sizeCalculation must be a function");if(o=i(n,r),!nt(o))throw new TypeError("sizeCalculation return invalid (expect positive integer)")}else throw new TypeError("invalid size value (must be positive integer). When maxSize or maxEntrySize is used, sizeCalculation or size must be set.");return o},this.#O=(r,n,o)=>{if(e[r]=n,this.#o){let i=this.#o-e[r];for(;this.#g>i;)this.#K(!0)}this.#g+=e[r],o&&(o.entrySize=n,o.totalCalculatedSize=this.#g)}}#T=e=>{};#O=(e,r,n)=>{};#$=(e,r,n,o)=>{if(n||o)throw new TypeError("cannot set size without setting maxSize or maxEntrySize on cache");return 0};*#x({allowStale:e=this.allowStale}={}){if(this.#a)for(let r=this.#c;!(!this.#U(r)||((e||!this.#y(r))&&(yield r),r===this.#u));)r=this.#h[r]}*#S({allowStale:e=this.allowStale}={}){if(this.#a)for(let r=this.#u;!(!this.#U(r)||((e||!this.#y(r))&&(yield r),r===this.#c));)r=this.#d[r]}#U(e){return e!==void 0&&this.#i.get(this.#n[e])===e}*entries(){for(let e of this.#x())this.#t[e]!==void 0&&this.#n[e]!==void 0&&!this.#r(this.#t[e])&&(yield[this.#n[e],this.#t[e]])}*rentries(){for(let e of this.#S())this.#t[e]!==void 0&&this.#n[e]!==void 0&&!this.#r(this.#t[e])&&(yield[this.#n[e],this.#t[e]])}*keys(){for(let e of this.#x()){let r=this.#n[e];r!==void 0&&!this.#r(this.#t[e])&&(yield r)}}*rkeys(){for(let e of this.#S()){let r=this.#n[e];r!==void 0&&!this.#r(this.#t[e])&&(yield r)}}*values(){for(let e of this.#x())this.#t[e]!==void 0&&!this.#r(this.#t[e])&&(yield this.#t[e])}*rvalues(){for(let e of this.#S())this.#t[e]!==void 0&&!this.#r(this.#t[e])&&(yield this.#t[e])}[Symbol.iterator](){return this.entries()}[Symbol.toStringTag]="LRUCache";find(e,r={}){for(let n of this.#x()){let o=this.#t[n],i=this.#r(o)?o.__staleWhileFetching:o;if(i!==void 0&&e(i,this.#n[n],this))return this.get(this.#n[n],r)}}forEach(e,r=this){for(let n of this.#x()){let o=this.#t[n],i=this.#r(o)?o.__staleWhileFetching:o;i!==void 0&&e.call(r,i,this.#n[n],this)}}rforEach(e,r=this){for(let n of this.#S()){let o=this.#t[n],i=this.#r(o)?o.__staleWhileFetching:o;i!==void 0&&e.call(r,i,this.#n[n],this)}}purgeStale(){let e=!1;for(let r of this.#S({allowStale:!0}))this.#y(r)&&(this.#k(this.#n[r],"expire"),e=!0);return e}info(e){let r=this.#i.get(e);if(r===void 0)return;let n=this.#t[r],o=this.#r(n)?n.__staleWhileFetching:n;if(o===void 0)return;let i={value:o};if(this.#m&&this.#v){let a=this.#m[r],c=this.#v[r];if(a&&c){let l=a-(rr.now()-c);i.ttl=l,i.start=Date.now()}}return this.#_&&(i.size=this.#_[r]),i}dump(){let e=[];for(let r of this.#x({allowStale:!0})){let n=this.#n[r],o=this.#t[r],i=this.#r(o)?o.__staleWhileFetching:o;if(i===void 0||n===void 0)continue;let a={value:i};if(this.#m&&this.#v){a.ttl=this.#m[r];let c=rr.now()-this.#v[r];a.start=Math.floor(Date.now()-c)}this.#_&&(a.size=this.#_[r]),e.unshift([n,a])}return e}load(e){this.clear();for(let[r,n]of e){if(n.start){let o=Date.now()-n.start;n.start=rr.now()-o}this.set(r,n.value,n)}}set(e,r,n={}){if(r===void 0)return this.delete(e),this;let{ttl:o=this.ttl,start:i,noDisposeOnSet:a=this.noDisposeOnSet,sizeCalculation:c=this.sizeCalculation,status:l}=n,{noUpdateTTL:u=this.noUpdateTTL}=n,d=this.#$(e,r,n.size||0,c);if(this.maxEntrySize&&d>this.maxEntrySize)return l&&(l.set="miss",l.maxEntrySizeExceeded=!0),this.#k(e,"set"),this;let f=this.#a===0?void 0:this.#i.get(e);if(f===void 0)f=this.#a===0?this.#c:this.#w.length!==0?this.#w.pop():this.#a===this.#e?this.#K(!1):this.#a,this.#n[f]=e,this.#t[f]=r,this.#i.set(e,f),this.#d[this.#c]=f,this.#h[f]=this.#c,this.#c=f,this.#a++,this.#O(f,d,l),l&&(l.set="add"),u=!1;else{this.#I(f);let p=this.#t[f];if(r!==p){if(this.#A&&this.#r(p)){p.__abortController.abort(new Error("replaced"));let{__staleWhileFetching:m}=p;m!==void 0&&!a&&(this.#b&&this.#s?.(m,e,"set"),this.#f&&this.#l?.push([m,e,"set"]))}else a||(this.#b&&this.#s?.(p,e,"set"),this.#f&&this.#l?.push([p,e,"set"]));if(this.#T(f),this.#O(f,d,l),this.#t[f]=r,l){l.set="replace";let m=p&&this.#r(p)?p.__staleWhileFetching:p;m!==void 0&&(l.oldValue=m)}}else l&&(l.set="update")}if(o!==0&&!this.#m&&this.#j(),this.#m&&(u||this.#J(f,o,i),l&&this.#E(l,f)),!a&&this.#f&&this.#l){let p=this.#l,m;for(;m=p?.shift();)this.#p?.(...m)}return this}pop(){try{for(;this.#a;){let e=this.#t[this.#u];if(this.#K(!0),this.#r(e)){if(e.__staleWhileFetching)return e.__staleWhileFetching}else if(e!==void 0)return e}}finally{if(this.#f&&this.#l){let e=this.#l,r;for(;r=e?.shift();)this.#p?.(...r)}}}#K(e){let r=this.#u,n=this.#n[r],o=this.#t[r];return this.#A&&this.#r(o)?o.__abortController.abort(new Error("evicted")):(this.#b||this.#f)&&(this.#b&&this.#s?.(o,n,"evict"),this.#f&&this.#l?.push([o,n,"evict"])),this.#T(r),e&&(this.#n[r]=void 0,this.#t[r]=void 0,this.#w.push(r)),this.#a===1?(this.#u=this.#c=0,this.#w.length=0):this.#u=this.#d[r],this.#i.delete(n),this.#a--,r}has(e,r={}){let{updateAgeOnHas:n=this.updateAgeOnHas,status:o}=r,i=this.#i.get(e);if(i!==void 0){let a=this.#t[i];if(this.#r(a)&&a.__staleWhileFetching===void 0)return!1;if(this.#y(i))o&&(o.has="stale",this.#E(o,i));else return n&&this.#R(i),o&&(o.has="hit",this.#E(o,i)),!0}else o&&(o.has="miss");return!1}peek(e,r={}){let{allowStale:n=this.allowStale}=r,o=this.#i.get(e);if(o===void 0||!n&&this.#y(o))return;let i=this.#t[o];return this.#r(i)?i.__staleWhileFetching:i}#D(e,r,n,o){let i=r===void 0?void 0:this.#t[r];if(this.#r(i))return i;let a=new co,{signal:c}=n;c?.addEventListener("abort",()=>a.abort(c.reason),{signal:a.signal});let l={signal:a.signal,options:n,context:o},u=(y,_=!1)=>{let{aborted:w}=a.signal,K=n.ignoreFetchAbort&&y!==void 0;if(n.status&&(w&&!_?(n.status.fetchAborted=!0,n.status.fetchError=a.signal.reason,K&&(n.status.fetchAbortIgnored=!0)):n.status.fetchResolved=!0),w&&!K&&!_)return f(a.signal.reason);let oe=m;return this.#t[r]===m&&(y===void 0?oe.__staleWhileFetching?this.#t[r]=oe.__staleWhileFetching:this.#k(e,"fetch"):(n.status&&(n.status.fetchUpdated=!0),this.set(e,y,l.options))),y},d=y=>(n.status&&(n.status.fetchRejected=!0,n.status.fetchError=y),f(y)),f=y=>{let{aborted:_}=a.signal,w=_&&n.allowStaleOnFetchAbort,K=w||n.allowStaleOnFetchRejection,oe=K||n.noDeleteOnFetchRejection,$=m;if(this.#t[r]===m&&(!oe||$.__staleWhileFetching===void 0?this.#k(e,"fetch"):w||(this.#t[r]=$.__staleWhileFetching)),K)return n.status&&$.__staleWhileFetching!==void 0&&(n.status.returnedStale=!0),$.__staleWhileFetching;if($.__returned===$)throw y},p=(y,_)=>{let w=this.#C?.(e,i,l);w&&w instanceof Promise&&w.then(K=>y(K===void 0?void 0:K),_),a.signal.addEventListener("abort",()=>{(!n.ignoreFetchAbort||n.allowStaleOnFetchAbort)&&(y(void 0),n.allowStaleOnFetchAbort&&(y=K=>u(K,!0)))})};n.status&&(n.status.fetchDispatched=!0);let m=new Promise(p).then(u,d),g=Object.assign(m,{__abortController:a,__staleWhileFetching:i,__returned:void 0});return r===void 0?(this.set(e,g,{...l.options,status:void 0}),r=this.#i.get(e)):this.#t[r]=g,g}#r(e){if(!this.#A)return!1;let r=e;return!!r&&r instanceof Promise&&r.hasOwnProperty("__staleWhileFetching")&&r.__abortController instanceof co}async fetch(e,r={}){let{allowStale:n=this.allowStale,updateAgeOnGet:o=this.updateAgeOnGet,noDeleteOnStaleGet:i=this.noDeleteOnStaleGet,ttl:a=this.ttl,noDisposeOnSet:c=this.noDisposeOnSet,size:l=0,sizeCalculation:u=this.sizeCalculation,noUpdateTTL:d=this.noUpdateTTL,noDeleteOnFetchRejection:f=this.noDeleteOnFetchRejection,allowStaleOnFetchRejection:p=this.allowStaleOnFetchRejection,ignoreFetchAbort:m=this.ignoreFetchAbort,allowStaleOnFetchAbort:g=this.allowStaleOnFetchAbort,context:y,forceRefresh:_=!1,status:w,signal:K}=r;if(!this.#A)return w&&(w.fetch="get"),this.get(e,{allowStale:n,updateAgeOnGet:o,noDeleteOnStaleGet:i,status:w});let oe={allowStale:n,updateAgeOnGet:o,noDeleteOnStaleGet:i,ttl:a,noDisposeOnSet:c,size:l,sizeCalculation:u,noUpdateTTL:d,noDeleteOnFetchRejection:f,allowStaleOnFetchRejection:p,allowStaleOnFetchAbort:g,ignoreFetchAbort:m,status:w,signal:K},$=this.#i.get(e);if($===void 0){w&&(w.fetch="miss");let q=this.#D(e,$,oe,y);return q.__returned=q}else{let q=this.#t[$];if(this.#r(q)){let ya=n&&q.__staleWhileFetching!==void 0;return w&&(w.fetch="inflight",ya&&(w.returnedStale=!0)),ya?q.__staleWhileFetching:q.__returned=q}let De=this.#y($);if(!_&&!De)return w&&(w.fetch="hit"),this.#I($),o&&this.#R($),w&&this.#E(w,$),q;let se=this.#D(e,$,oe,y),us=se.__staleWhileFetching!==void 0&&n;return w&&(w.fetch=De?"stale":"refresh",us&&De&&(w.returnedStale=!0)),us?se.__staleWhileFetching:se.__returned=se}}async forceFetch(e,r={}){let n=await this.fetch(e,r);if(n===void 0)throw new Error("fetch() returned undefined");return n}memo(e,r={}){let n=this.#P;if(!n)throw new Error("no memoMethod provided to constructor");let{context:o,forceRefresh:i,...a}=r,c=this.get(e,a);if(!i&&c!==void 0)return c;let l=n(e,c,{options:a,context:o});return this.set(e,l,a),l}get(e,r={}){let{allowStale:n=this.allowStale,updateAgeOnGet:o=this.updateAgeOnGet,noDeleteOnStaleGet:i=this.noDeleteOnStaleGet,status:a}=r,c=this.#i.get(e);if(c!==void 0){let l=this.#t[c],u=this.#r(l);return a&&this.#E(a,c),this.#y(c)?(a&&(a.get="stale"),u?(a&&n&&l.__staleWhileFetching!==void 0&&(a.returnedStale=!0),n?l.__staleWhileFetching:void 0):(i||this.#k(e,"expire"),a&&n&&(a.returnedStale=!0),n?l:void 0)):(a&&(a.get="hit"),u?l.__staleWhileFetching:(this.#I(c),o&&this.#R(c),l))}else a&&(a.get="miss")}#W(e,r){this.#h[r]=e,this.#d[e]=r}#I(e){e!==this.#c&&(e===this.#u?this.#u=this.#d[e]:this.#W(this.#h[e],this.#d[e]),this.#W(this.#c,e),this.#c=e)}delete(e){return this.#k(e,"delete")}#k(e,r){let n=!1;if(this.#a!==0){let o=this.#i.get(e);if(o!==void 0)if(n=!0,this.#a===1)this.#N(r);else{this.#T(o);let i=this.#t[o];if(this.#r(i)?i.__abortController.abort(new Error("deleted")):(this.#b||this.#f)&&(this.#b&&this.#s?.(i,e,r),this.#f&&this.#l?.push([i,e,r])),this.#i.delete(e),this.#n[o]=void 0,this.#t[o]=void 0,o===this.#c)this.#c=this.#h[o];else if(o===this.#u)this.#u=this.#d[o];else{let a=this.#h[o];this.#d[a]=this.#d[o];let c=this.#d[o];this.#h[c]=this.#h[o]}this.#a--,this.#w.push(o)}}if(this.#f&&this.#l?.length){let o=this.#l,i;for(;i=o?.shift();)this.#p?.(...i)}return n}clear(){return this.#N("delete")}#N(e){for(let r of this.#S({allowStale:!0})){let n=this.#t[r];if(this.#r(n))n.__abortController.abort(new Error("deleted"));else{let o=this.#n[r];this.#b&&this.#s?.(n,o,e),this.#f&&this.#l?.push([n,o,e])}}if(this.#i.clear(),this.#t.fill(void 0),this.#n.fill(void 0),this.#m&&this.#v&&(this.#m.fill(0),this.#v.fill(0)),this.#_&&this.#_.fill(0),this.#u=0,this.#c=0,this.#w.length=0,this.#g=0,this.#a=0,this.#f&&this.#l){let r=this.#l,n;for(;n=r?.shift();)this.#p?.(...n)}}};var Ci=new WeakMap;function Du(t){let e=new Set,r=[t],n=0;for(;r.length;){let o=r.pop();switch(typeof o){case"string":n+=12+4*Math.ceil(o.length/4);break;case"number":n+=12;break;case"boolean":n+=4;break;case"object":if(n+=4,o===null)break;if(Ci.has(o)){n+=Ci.get(o);break}if(e.has(o))continue;if(e.add(o),Array.isArray(o))n+=4,r.push(...o);else{n+=8;let i=Object.getOwnPropertyNames(o);for(let a=0;a<i.length;a++){n+=4;let c=i[a],l=o[c];l!==void 0&&r.push(l),r.push(c)}}break;case"function":n+=8;break;case"symbol":n+=8;break;case"bigint":n+=16;break}}return typeof t=="object"&&t!==null&&Ci.set(t,n),n}var Ju=Symbol("nullItem"),sg=t=>t===null?Ju:t,ju=t=>t===Ju?null:t,_e=class{#e;constructor({sizeCalculation:e,...r}){this.#e=new lo({...r,allowStale:!1,updateAgeOnGet:!1,updateAgeOnHas:!1,sizeCalculation:e?(n,o)=>e(ju(n),o):r.maxEntrySize!=null||r.maxSize!=null?Du:void 0})}get(e){let r=this.#e.get(e);if(r!==void 0)return ju(r)}set(e,r){this.#e.set(e,sg(r))}del(e){this.#e.delete(e)}clear(){this.#e.clear()}};var $u=3600*1e3,ig=50*1024*1024,uo=class extends _e{constructor(e){super(e?.max==null?{ttl:$u,maxSize:ig,...e}:{ttl:$u,...e})}};var Gr=class{constructor(e,r=new uo,n){this.getter=new de((o,i)=>e.resolve(o,i),rt(r,n))}async resolve(e,r){return this.getter.get(e,r)}};var fo=t=>typeof t=="string"?t:void 0,Pi=class extends TransformStream{constructor(e,r=()=>new Error("Response too large")){if(!(e>=0))throw new TypeError("maxBytes must be a non-negative number");let n=0;super({transform:(o,i)=>{(n+=o.length)<=e?i.enqueue(o):i.error(r())}})}};function Br(t){console.warn("Failed to cancel response body",t)}async function ne(t,e){t.body&&!t.bodyUsed&&!t.body.locked&&typeof t.body.cancel=="function"&&(typeof e=="function"?t.body.cancel().catch(e):e==="log"?t.body.cancel().catch(Br):await t.body.cancel())}var ze=class extends Error{constructor(e,r,n){super(r,n),this.statusCode=e}get expose(){return!0}};function Uu(t){return function(e,r){return t.call(this,Wu(e,r))}}function Wu(t,e){return!e&&t instanceof Request?t:new Request(t,e)}var Yr=class t extends ze{constructor(e,r,n,o){if(r==null||!n){let i=cg(ag(o?.cause));r??=i[0],n||=i[1]}super(r,n,o),this.request=e}get expose(){return this.statusCode!==500}static from(e,r){return r instanceof t?r:new t(e,void 0,void 0,{cause:r})}};function ag(t){return t instanceof TypeError&&t.message==="fetch failed"&&t.cause!==void 0?t.cause:t}function cg(t){if(typeof t=="string"&&t.length>0)return[500,t];if(!(t instanceof Error))return[500,"Failed to fetch"];switch(t.message){case"failed to fetch the data URL":return[400,t.message];case"unexpected redirect":case"cors failure":case"blocked":case"proxy authentication required":return[502,t.message]}let e="code"in t?t.code:void 0;if(typeof e=="string")switch(!0){case e==="ENOTFOUND":return[400,"Invalid hostname"];case e==="ECONNREFUSED":return[502,"Connection refused"];case e==="DEPTH_ZERO_SELF_SIGNED_CERT":return[502,"Self-signed certificate"];case e.startsWith("ERR_TLS"):return[502,"TLS error"];case e.startsWith("ECONN"):return[502,"Connection error"];default:return[500,`${e} error`]}return[500,t.message]}var SA=Object.freeze(["example.com","*.example.com","example.org","*.example.org","example.net","*.example.net","googleusercontent.com","*.googleusercontent.com"]);function Pt(...t){return t.reduce(Nu)}function Nu(t,e){return async(...r)=>e(await t(...r))}var Lu=/^application\/(?:[^()<>@,;:/[\]\\?={} \t]+\+)?json$/i,J=class t extends ze{constructor(e,r=e.status,n=e.statusText,o){super(r,n,o),this.response=e}static async from(e,r=ug,n=e.status,o){let i=typeof r=="string"?r:typeof r=="function"?await r(e):void 0;return new t(e,n,i,o)}},ug=async t=>{let e=Oi(t);if(e)try{if(e==="text/plain")return await t.text();if(Lu.test(e)){let r=await t.json();if(typeof r=="string")return r;if(typeof r=="object"&&r!=null){if("error_description"in r){let n=fo(r.error_description);if(n)return n}if("error"in r){let n=fo(r.error);if(n)return n}if("message"in r){let n=fo(r.message);if(n)return n}}}}catch{}};async function zu(t,e=1/0){if(Oi(t)!=="application/json")return;fg(t,e);let n=t.clone();if(!n.body||e===1/0)return n.json();let o=await dg(n.body,e);if(!o)throw new J(t,502,"Response too large");return JSON.parse(new TextDecoder().decode(o))}async function dg(t,e){let r=t.getReader(),n=[],o=0;for(let c=await r.read();!c.done;c=await r.read()){if(o+=c.value.byteLength,o>e)return r.cancel().catch(Br),null;n.push(c.value)}if(n.length===1)return n[0];let i=new Uint8Array(o),a=0;for(let c of n)i.set(c,a),a+=c.byteLength;return i}function fg(t,e){if(!(e>=0))throw new TypeError("maxBytes must be a non-negative number");let r=pg(t);if(r!=null&&r>e)throw new J(t,502,"Response too large");return r}function pg(t){let e=t.headers.get("Content-Length");if(e==null)return;if(!/^\d+$/.test(e))throw new J(t,502,"Invalid Content-Length");let r=Number(e);if(!Number.isSafeInteger(r))throw new J(t,502,"Content-Length too large");return r}function Oi(t){let e=t.headers.get("Content-Type");if(e!=null)return e.split(";",1)[0].trim()}function Ki(t,e=Br){return async r=>{try{return await t(r)}catch(n){throw await ne(r,e??void 0),n}}}function po(t){return Ki(e=>hg(e,t))}async function hg(t,e){if(t.ok)return t;throw await J.from(t,e)}function mg(t,e=!0){let r=typeof t=="string"?n=>n===t:t instanceof RegExp?n=>t.test(n):t;return Ki(n=>yg(n,r,e))}async function yg(t,e,r=!0){let n=Oi(t);if(n){if(!e(n.toLowerCase()))throw await J.from(t,`Unexpected response Content-Type (${n})`,502)}else if(r)throw await J.from(t,"Missing response Content-Type header",502);return t}async function gg(t){let e=await t.text();try{let r=JSON.parse(e);return{response:t,json:r}}catch(r){throw new J(t,502,"Unable to parse response as JSON",{cause:r})}}function or(t=Lu,e=!0){return Pt(mg(t,e),Ki(gg))}function wg(t,e){if("parseAsync"in t&&typeof t.parseAsync=="function")return async r=>t.parseAsync(r.json,e);if("parse"in t&&typeof t.parse=="function")return async r=>t.parse(r.json,e);throw new TypeError("Invalid schema")}var ho=wg;function fe(t=globalThis.fetch,e=globalThis){return Uu(async r=>{try{return await t.call(e,r)}catch(n){throw Yr.from(r,n)}})}var mo=class{constructor(e){this.methods=new Map(Object.entries(e))}async resolve(e,r){r?.signal?.throwIfAborted();let n=mu(e),o=this.methods.get(n);if(!o)throw new G(e,"Unsupported DID method","did-method-invalid",400);try{let i=await o.resolve(e,r);if(i.id!==e)throw new G(e,`DID document id (${i.id}) does not match DID`,"did-document-id-mismatch",400);return i}catch(i){if(i instanceof J){let a=i.response.status>=500?502:i.response.status;throw new G(e,i.message,"did-fetch-error",a,i)}throw i instanceof ze?new G(e,i.message,"did-fetch-error",400,i):i instanceof W?new G(e,i.message,"did-document-format-error",503,i):G.from(i,e)}}};var _g=Pt(po(),or(/^application\/(did\+ld\+)?json$/),ho(ao)),yo=class{constructor(e){this.plcDirectoryUrl=new URL(e?.plcDirectoryUrl||"https://plc.directory/"),this.fetch=fe(e?.fetch)}async resolve(e,r){io(e);let n=new URL(`/${encodeURIComponent(e)}`,this.plcDirectoryUrl);return this.fetch(n,{redirect:"error",headers:{accept:"application/did+ld+json,application/json"},signal:r?.signal}).then(_g)}};var vg=Pt(po(),or(/^application\/(did\+ld\+)?json$/),ho(ao)),go=class{constructor({fetch:e=globalThis.fetch,allowHttp:r=!0}={}){this.fetch=fe(e),this.allowHttp=r}async resolve(e,r){let n=bg(e);if(!this.allowHttp&&n.protocol==="http:")throw new G(e,'Resolution of "http" did:web is not allowed',"did-web-http-not-allowed");return this.fetch(n,{redirect:"error",headers:{accept:"application/did+ld+json,application/json"},signal:r?.signal}).then(vg)}};function bg(t){let e=xu(t);return e.pathname==="/"?new URL("/.well-known/did.json",e):new URL(`${e.pathname}/did.json`,e)}var wo=class extends mo{constructor(e){super({plc:new yo(e),web:new go(e)})}};function Mu(t){let{didResolver:e,didCache:r,onDidCacheError:n}=t;return e instanceof Gr&&!r?e:new Gr(e??new wo(t),r,n)}var ot=class extends Error{constructor(){super(...arguments),this.name="HandleResolverError"}};function _o(t){return t===null||Zr(t)}var xg=s.object({error:s.string(),message:s.string().optional()}),vo=class{constructor(e,r){this.serviceUrl=new URL(e),this.fetch=r?.fetch??globalThis.fetch}async resolve(e,r){let n=new URL("/xrpc/com.atproto.identity.resolveHandle",this.serviceUrl);n.searchParams.set("handle",e);let o=await this.fetch.call(null,n,{cache:r?.noCache?"no-cache":void 0,signal:r?.signal,redirect:"error"}),i=await o.json();if(o.status===400){let{error:c,data:l}=xg.safeParse(i);if(c)throw new ot(`Invalid response from resolveHandle method: ${c.message}`,{cause:c});if(l.error==="InvalidRequest"&&l.message==="Unable to resolve handle")return null}if(!o.ok)throw new ot("Invalid status code from resolveHandle method");let a=i?.did;if(!_o(a))throw new ot("Invalid DID returned from resolveHandle method");return a}};var Xr=class{constructor(e,r=new _e({max:1e3,ttl:10*6e4}),n){this.getter=new de((o,i)=>e.resolve(o,i),rt(r,n))}async resolve(e,r){return this.getter.get(e,r)}};function Hu(t){let{handleResolver:e,handleCache:r,onHandleCacheError:n}=t;return e instanceof Xr&&!r?e:new Xr(typeof e=="string"||e instanceof URL?new vo(e,t):e,r,n)}var Fu="ERR_JWKS_NO_MATCHING_KEY",Sg="ERR_JWK_INVALID",Di="ERR_JWK_NOT_FOUND",sr="ERR_JWT_INVALID",kg="ERR_JWT_CREATE",Eg="ERR_JWT_VERIFY",pe=class extends TypeError{constructor(e="JWK error",r=Sg,n){super(e,n),this.code=r}},bo=class t extends Error{constructor(e="Unable to create JWT",r=kg,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof pe?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}},Me=class t extends Error{constructor(e="Invalid JWT",r=Eg,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof pe?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}};var ji=t=>t!==void 0,qu=t=>(e,r)=>{let n=t.indexOf(e),o=t.indexOf(r);return n===o?0:n===-1?1:o===-1?-1:n-o};function Vu(t){return t==null?e=>!0:Array.isArray(t)?e=>t.includes(e):e=>e===t}var Ie=(t,e)=>function(){let r=t.call(this);return Object.defineProperty(this,t.name,{get:()=>r,enumerable:!0,configurable:!0}),r},Ag=new TextDecoder;function Ji(t){let e=Q.baseDecode(t),r=Ag.decode(e);return JSON.parse(r)}var $i=(t,e)=>{let r;for(let n=0;n<t.length;n++)if(r=t.charCodeAt(n),!(65<=r&&r<=90||97<=r&&r<=122||48<=r&&r<=57||r===45||r===95||r===46)){let o=String.fromCodePoint(t.codePointAt(n));return e.addIssue({code:h.custom,message:`Invalid character "${o}" in JWT at position ${n}`})}},Ui=(t,e=2)=>{if(!Number.isFinite(t)||t<1||(t|0)!==t)throw new TypeError(`Count must be a natural number (got ${t})`);let r=t*e+(t-1),n="Invalid JWT format";return(o,i)=>{if(o.length<r)return i.addIssue({code:h.custom,message:`${n}: too short`}),!1;let a=0;for(let c=0;c<t-1;c++){let l=o.indexOf(".",a);if(l===-1)return i.addIssue({code:h.custom,message:`${n}: expected ${t} segments, got ${c+1}`}),!1;if(l-a<e)return i.addIssue({code:h.custom,message:`${n}: segment ${c+1} is too short`}),!1;a=l+1}return o.indexOf(".",a)!==-1?(i.addIssue({code:h.custom,message:`${n}: too many segments`}),!1):o.length-a<e?(i.addIssue({code:h.custom,message:`${n}: last segment is too short`}),!1):!0}};function Zu(t,e,r){return r.indexOf(t,e+1)===-1}var Qr=["verify","encrypt","wrapKey"],_T=s.enum(Qr);function xo(t){return Qr.includes(t)}function en(t){return t==="verify"}function tn(t){return t==="encrypt"||t==="wrapKey"}var Wi=["sign","decrypt","unwrapKey","deriveKey","deriveBits"],vT=s.enum(Wi);function Rg(t){return Wi.includes(t)}var Tg=[...Wi,...Qr],Ig=s.enum(Tg),rn=s.object({kty:s.string().min(1),alg:s.string().min(1).optional(),kid:s.string().min(1).optional(),use:s.enum(["sig","enc"]).optional(),key_ops:s.array(Ig).min(1,{message:"At least one key usage must be specified"}).refine(t=>t.every(Zu),{message:"key_ops must not contain duplicates"}).optional(),x5c:s.array(s.string()).optional(),x5t:s.string().min(1).optional(),"x5t#S256":s.string().min(1).optional(),x5u:s.string().url().optional(),ext:s.boolean().optional(),iat:s.number().int().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),revoked:s.object({revoked_at:s.number().int(),reason:s.string().optional()}).optional()}),Cg=rn.extend({kty:s.literal("RSA"),alg:s.enum(["RS256","RS384","RS512","PS256","PS384","PS512"]).optional(),n:s.string().min(1),e:s.string().min(1),d:s.string().min(1).optional(),p:s.string().min(1).optional(),q:s.string().min(1).optional(),dp:s.string().min(1).optional(),dq:s.string().min(1).optional(),qi:s.string().min(1).optional(),oth:s.array(s.object({r:s.string().optional(),d:s.string().optional(),t:s.string().optional()})).min(1).optional()}),Pg=rn.extend({kty:s.literal("EC"),alg:s.enum(["ES256","ES384","ES512"]).optional(),crv:s.enum(["P-256","P-384","P-521"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),Og=rn.extend({kty:s.literal("EC"),alg:s.enum(["ES256K"]).optional(),crv:s.enum(["secp256k1"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),Kg=rn.extend({kty:s.literal("OKP"),alg:s.enum(["EdDSA"]).optional(),crv:s.enum(["Ed25519","Ed448"]),x:s.string().min(1),d:s.string().min(1).optional()}),Dg=rn.extend({kty:s.literal("oct"),alg:s.enum(["HS256","HS384","HS512"]).optional(),k:s.string()}),ir=s.union([Cg,Pg,Og,Kg,Dg]).refine(t=>t.use==null||Bu(t),{message:'"use" can only be used with public keys',path:["use"]}).refine(t=>!t.key_ops?.some(Rg)||ko(t),{message:"private key usage not allowed for public keys",path:["key_ops"]}).refine(t=>t.use==null||t.key_ops==null||t.use==="sig"&&t.key_ops.every(en)||t.use==="enc"&&t.key_ops.every(tn),{message:'"key_ops" must be consistent with "use"',path:["key_ops"]});var ar=ir.refine(jg,{message:'"kid" is required',path:["kid"]}).refine(Bu,{message:"private key not allowed"}).refine(t=>!t.key_ops||t.key_ops.every(xo),{message:'"key_ops" must not contain private key usage for public keys',path:["key_ops"]}),bT=ir.refine(ko,{message:"private key required"});function jg(t){return"kid"in t&&t.kid!=null}function So(t){return"k"in t&&t.k!=null}function Gu(t){return"d"in t&&t.d!=null}function ko(t){return Gu(t)||So(t)}function Bu(t){return!Gu(t)&&!So(t)}var{process:Yu}=globalThis,Xu=typeof Yu<"u"&&typeof Yu?.versions?.node=="string";function*Qu(t){if(typeof t.alg=="string"){yield t.alg;return}switch(t.kty){case"EC":{if(Ni(t)&&(yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW"),Li(t)){let e="crv"in t?t.crv:void 0;switch(e){case"P-256":case"P-384":yield`ES${e.slice(-3)}`;break;case"P-521":yield"ES512";break;case"secp256k1":Xu&&(yield"ES256K");break;default:throw new pe(`Unsupported crv "${e}"`)}}return}case"OKP":{if(!t.use)throw new pe('Missing "use" Parameter value');yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW";return}case"RSA":{Ni(t)&&(yield"RSA-OAEP",yield"RSA-OAEP-256",yield"RSA-OAEP-384",yield"RSA-OAEP-512",Xu&&(yield"RSA1_5")),Li(t)&&(yield"PS256",yield"PS384",yield"PS512",yield"RS256",yield"RS384",yield"RS512");return}case"oct":{Ni(t)&&(yield"A128GCMKW",yield"A192GCMKW",yield"A256GCMKW",yield"A128KW",yield"A192KW",yield"A256KW"),Li(t)&&(yield"HS256",yield"HS384",yield"HS512");return}default:throw new pe(`Unsupported kty "${t.kty}"`)}}function Ni(t){return t.key_ops?.some(tn)??(t.use==null||t.use==="enc")}function Li(t){return t.key_ops?.some(en)??(t.use==null||t.use==="sig")}var TT=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>ir.safeParse(e)).filter(e=>e.success).map(e=>e.data))}),IT=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>ar.safeParse(e)).filter(e=>e.success).map(e=>e.data))});var DT=s.string().superRefine($i).superRefine(Ui(3));var jT=s.string().superRefine($i).superRefine(Ui(2));var ed=s.object({alg:s.string(),jku:s.string().url().optional(),jwk:s.object({kty:s.string(),crv:s.string().optional(),x:s.string().optional(),y:s.string().optional(),e:s.string().optional(),n:s.string().optional()}).optional(),kid:s.string().optional(),x5u:s.string().optional(),x5c:s.array(s.string()).optional(),x5t:s.string().optional(),"x5t#S256":s.string().optional(),typ:s.string().optional(),cty:s.string().optional(),crit:s.array(s.string()).optional()}).passthrough(),Jg=s.string().superRefine((t,e)=>{try{let r=new URL(t);r.protocol!=="http:"&&r.protocol!=="https:"&&e.addIssue({code:s.ZodIssueCode.custom,message:"Only http: and https: protocols are allowed"}),(r.username||r.password)&&e.addIssue({code:s.ZodIssueCode.custom,message:"Credentials not allowed"}),r.search&&e.addIssue({code:s.ZodIssueCode.custom,message:"Query string not allowed"}),r.hash&&e.addIssue({code:s.ZodIssueCode.custom,message:"Fragment not allowed"})}catch{e.addIssue({code:s.ZodIssueCode.invalid_string,validation:"url"})}return t}),td=s.object({iss:s.string().optional(),aud:s.union([s.string(),s.array(s.string()).nonempty()]).optional(),sub:s.string().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),iat:s.number().int().optional(),jti:s.string().optional(),htm:s.string().optional(),htu:Jg.optional(),ath:s.string().optional(),acr:s.string().optional(),azp:s.string().optional(),amr:s.array(s.string()).optional(),cnf:s.object({kid:s.string().optional(),jwk:ar.optional(),jwe:s.string().optional(),jku:s.string().url().optional(),jkt:s.string().optional(),"x5t#S256":s.string().optional(),osc:s.string().optional()}).optional(),client_id:s.string().optional(),scope:s.string().optional(),nonce:s.string().optional(),at_hash:s.string().optional(),c_hash:s.string().optional(),s_hash:s.string().optional(),auth_time:s.number().int().optional(),name:s.string().optional(),family_name:s.string().optional(),given_name:s.string().optional(),middle_name:s.string().optional(),nickname:s.string().optional(),preferred_username:s.string().optional(),gender:s.string().optional(),picture:s.string().url().optional(),profile:s.string().url().optional(),website:s.string().url().optional(),birthdate:s.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),zoneinfo:s.string().regex(/^[A-Za-z0-9_/]+$/).optional(),locale:s.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),updated_at:s.number().int().optional(),email:s.string().optional(),email_verified:s.boolean().optional(),phone_number:s.string().optional(),phone_number_verified:s.boolean().optional(),address:s.object({formatted:s.string().optional(),street_address:s.string().optional(),locality:s.string().optional(),region:s.string().optional(),postal_code:s.string().optional(),country:s.string().optional()}).optional(),authorization_details:s.array(s.object({type:s.string(),locations:s.array(s.string()).optional(),actions:s.array(s.string()).optional(),datatypes:s.array(s.string()).optional(),identifier:s.string().optional(),privileges:s.array(s.string()).optional()}).passthrough()).optional()}).passthrough();function rd(t){let{0:e,1:r,length:n}=t.split(".");if(n>3||n<2)throw new Me(void 0,sr);let o=ed.parse(Ji(e));if(n===2&&o?.alg!=="none")throw new Me(void 0,sr);let i=td.parse(Ji(r));return{header:o,payload:i}}var $g=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},nn=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},Ug=(()=>{let t=[],e,r,n,o,i;return class{static{let c=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;e=[Ie],r=[Ie],n=[Ie],o=[Ie],i=[Ie],nn(this,null,e,{kind:"getter",name:"isPrivate",static:!1,private:!1,access:{has:l=>"isPrivate"in l,get:l=>l.isPrivate},metadata:c},null,t),nn(this,null,r,{kind:"getter",name:"isSymetric",static:!1,private:!1,access:{has:l=>"isSymetric"in l,get:l=>l.isSymetric},metadata:c},null,t),nn(this,null,n,{kind:"getter",name:"publicJwk",static:!1,private:!1,access:{has:l=>"publicJwk"in l,get:l=>l.publicJwk},metadata:c},null,t),nn(this,null,o,{kind:"getter",name:"bareJwk",static:!1,private:!1,access:{has:l=>"bareJwk"in l,get:l=>l.bareJwk},metadata:c},null,t),nn(this,null,i,{kind:"getter",name:"algorithms",static:!1,private:!1,access:{has:l=>"algorithms"in l,get:l=>l.algorithms},metadata:c},null,t),c&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:c})}constructor(c){this.jwk=($g(this,t),c)}get isPrivate(){return ko(this.jwk)}get isSymetric(){return So(this.jwk)}get privateJwk(){if(this.isPrivate)return this.jwk}get publicJwk(){if(this.isSymetric)return;if(!this.isPrivate)return this.jwk;let c=ar.safeParse({...this.jwk,d:void 0,k:void 0,use:void 0,key_ops:Wg(this.keyOps)??Qr});if(c.success)return Object.freeze(c.data)}get bareJwk(){if(this.isSymetric)return;let{kty:c,crv:l,e:u,n:d,x:f,y:p}=this.jwk;return Object.freeze(ir.parse({crv:l,e:u,kty:c,n:d,x:f,y:p}))}get use(){return this.jwk.use}get keyOps(){return this.jwk.key_ops}get alg(){return this.jwk.alg}get kid(){return this.jwk.kid}get crv(){return this.jwk.crv}get algorithms(){return Object.freeze(Array.from(Qu(this.jwk)))}get isRevoked(){return this.jwk.revoked!=null}isActive(c){if(!c?.allowRevoked&&this.isRevoked)return!1;let l=c?.clockTolerance??0;if(l!==1/0){let u=c?.currentDate?.getTime()??Date.now(),{exp:d,nbf:f}=this.jwk;if(f!=null&&!(u>=f*1e3-l)||d!=null&&!(u<d*1e3+l))return!1}return!0}matches(c){return!(c.kid!=null&&!(Array.isArray(c.kid)?this.kid!=null&&c.kid.includes(this.kid):this.kid===c.kid)||c.alg!=null&&!(Array.isArray(c.alg)?c.alg.some(u=>this.algorithms.includes(u)):this.algorithms.includes(c.alg))||c.usage!=null&&(!(this.keyOps==null||this.keyOps.includes(c.usage)||c.usage==="verify"&&this.keyOps.includes("sign")||c.usage==="encrypt"&&this.keyOps.includes("decrypt")||c.usage==="wrapKey"&&this.keyOps.includes("unwrapKey"))||!(this.use==null||this.use==="sig"&&en(c.usage)||this.use==="enc"&&tn(c.usage))||!(this.isPrivate||xo(c.usage))))}}})();function Wg(t){if(t==null)return;let e=new Set(t.filter(xo));return t.includes("sign")&&e.add("verify"),t.includes("decrypt")&&e.add("encrypt"),t.includes("unwrapKey")&&e.add("wrapKey"),Array.from(e)}var Ng=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},zi=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},Lg=t=>t.privateJwk,zg=t=>t.publicJwk,Mi=(()=>{let t=[],e,r,n;return class nd{static{let i=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;zi(this,null,e,{kind:"getter",name:"signAlgorithms",static:!1,private:!1,access:{has:a=>"signAlgorithms"in a,get:a=>a.signAlgorithms},metadata:i},null,t),zi(this,null,r,{kind:"getter",name:"publicJwks",static:!1,private:!1,access:{has:a=>"publicJwks"in a,get:a=>a.publicJwks},metadata:i},null,t),zi(this,null,n,{kind:"getter",name:"privateJwks",static:!1,private:!1,access:{has:a=>"privateJwks"in a,get:a=>a.privateJwks},metadata:i},null,t),i&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:i})}constructor(i,a=i instanceof nd?[...i.preferredSigningAlgorithms]:["EdDSA","ES256K","ES256","PS256","PS384","PS512","HS256","HS384","HS512"]){this.preferredSigningAlgorithms=(Ng(this,t),a);let c=[],l=new Set;for(let u of i)if(u&&(c.push(u),u.kid)){if(l.has(u.kid))throw new pe(`Duplicate key: ${u.kid}`);l.add(u.kid)}this.keys=Object.freeze(c)}get size(){return this.keys.length}get signAlgorithms(){let i=new Set;for(let a of this)if(a.use==="sig")for(let c of a.algorithms)i.add(c);return Object.freeze([...i].sort(qu(this.preferredSigningAlgorithms)))}get publicJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,zg).filter(ji))})}get privateJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,Lg).filter(ji))})}has(i){return this.keys.some(a=>a.kid===i)}get(i){let a=this.find(i);if(a)return a;throw new pe(`Key not found ${i.kid??i.alg??i.usage??"<unknown>"}`,Di)}find(i){for(let a of this.list(i))return a}*list(i){for(let a of this)a.isActive(i)&&a.matches(i)&&(yield a)}findPrivateKey({kid:i,alg:a,usage:c,...l}){let u=[];Array.isArray(a)&&a.length===1&&(a=a[0]);for(let p of this.list({...l,kid:i,alg:a,usage:c})){if(typeof a=="string")return{key:p,alg:a};u.push(p)}let d=Vu(a),f=u.map(p=>[p,p.algorithms.filter(d)]);for(let p of this.preferredSigningAlgorithms)for(let[m,g]of f)if(g.includes(p))return{key:m,alg:p};for(let[p,m]of f)for(let g of m)return{key:p,alg:g};throw new pe(`No private key found for ${i||a||c}`,Di)}[(e=[Ie],r=[Ie],n=[Ie],Symbol.iterator)](){return this.keys.values()}async createJwt({alg:i,kid:a,...c},l){try{let{key:u,alg:d}=this.findPrivateKey({alg:i,kid:a,usage:"sign",allowRevoked:!1}),f={...c,alg:d,kid:u.kid};return typeof l=="function"&&(l=await l(f,u)),await u.createJwt(f,l)}catch(u){throw bo.from(u)}}async verifyJwt(i,a){let{header:c}=rd(i),{kid:l,alg:u}=c,d=[];for(let f of this.list({...a,kid:l,alg:u,usage:"verify"}))try{return{...await f.verifyJwt(i,a),key:f}}catch(p){d.push(p)}switch(d.length){case 0:throw new Me("No key matched",Fu);case 1:throw Me.from(d[0],sr);default:throw Me.from(d,sr)}}toJSON(){return structuredClone(this.publicJwks)}}})();var on="handle.invalid";var cr=class extends Error{constructor(){super(...arguments),this.name="IdentityResolverError"}};function Mg(t){if(t.alsoKnownAs){for(let e of t.alsoKnownAs)if(e.startsWith("at://"))return e.slice(5)}}function Eo(t){let e=Mg(t);if(e)return Hi(e)}function Hi(t){let e=Hg(t);return Fg(e)?e:void 0}function Hg(t){return t.toLowerCase()}function Fg(t){return t.length>0&&t.length<254&&/^([a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?$/.test(t)}var Ao=class{constructor(e,r){this.didResolver=e,this.handleResolver=r}async resolve(e,r){return Zr(e)?this.resolveFromDid(e,r):this.resolveFromHandle(e,r)}async resolveFromDid(e,r){let n=await this.getDocumentFromDid(e,r);r?.signal?.throwIfAborted();let o=Eo(n),i=o?await this.handleResolver.resolve(o,r).catch(()=>{}):void 0;return{did:n.id,didDoc:n,handle:o&&i===e?o:on}}async resolveFromHandle(e,r){let n=await this.getDocumentFromHandle(e,r);return{did:n.id,didDoc:n,handle:Eo(n)||on}}async getDocumentFromDid(e,r){return this.didResolver.resolve(e,r)}async getDocumentFromHandle(e,r){let n=Hi(e);if(!n)throw new cr(`Invalid handle "${e}" provided.`);let o=await this.handleResolver.resolve(n,r);if(!o)throw new cr(`Handle "${n}" does not resolve to a DID`);r?.signal?.throwIfAborted();let i=await this.didResolver.resolve(o,r);if(n!==Eo(i))throw new cr(`Did document for "${o}" does not include the handle "${n}"`);return i}};function od(t){if("identityResolver"in t&&t.identityResolver!=null)return t.identityResolver;if("handleResolver"in t&&t.handleResolver!=null){let e=Mu(t),r=Hu(t);return new Ao(e,r)}throw new TypeError("identityResolver or handleResolver option is required")}var Ro="urn:ietf:params:oauth:client-assertion-type:jwt-bearer";var sd=URL.canParse?.bind(URL)??(t=>{try{return new URL(t),!0}catch{return!1}});function To(t){return!!(t.match(/^\d+\.\d+\.\d+\.\d+$/)||t.startsWith("[")&&t.endsWith("]"))}function sn(t){return t==="localhost"||t==="127.0.0.1"||t==="[::1]"}function id(t){let e=t.split(".");if(e.length<2)return!0;let r=e.at(-1).toLowerCase();return r==="test"||r==="local"||r==="localhost"||r==="invalid"||r==="example"}function ad(t){let e=t.startsWith("https://")?8:t.startsWith("http://")?7:-1;if(e===-1)throw new TypeError('URL must use the "https:" or "http:" protocol');let r=t.indexOf("#",e),n=t.indexOf("?",e),o=n!==-1&&(r===-1||n<r)?n:-1,i=r===-1?o===-1?t.length:o:o===-1?r:Math.min(r,o),a=t.indexOf("/",e),c=a===-1||a>i?i:a;if(e===c)throw new TypeError("URL must contain a host");return t.substring(c,i)}var Fi=t=>{if(typeof t=="string"&&t.startsWith("{")&&t.endsWith("}"))try{return JSON.parse(t)}catch{return t}return t},cd=t=>{if(typeof t=="string"){let e=Number(t);if(!Number.isNaN(e))return e}return t};var ld=(t,e)=>{if(t.length===0)throw new TypeError("Value cannot be empty");if(t.includes(" "))throw new TypeError("Value cannot contain spaces");let r=e.length,n=t.length;if(r<n)return!1;let o=e.indexOf(t),i;for(;o!==-1;){if(i=o+n,(o===0||e.charCodeAt(o-1)===32)&&(i===r||e.charCodeAt(i)===32))return!0;o=e.indexOf(t,i+1)}return!1};var an=s.string().refine(t=>t.includes(":")&&sd(t),{message:"Invalid URL"}),qi=an.superRefine((t,e)=>{if(!t.startsWith("http://"))return e.addIssue({code:h.custom,message:'URL must use the "http:" protocol'}),!1;let r=new URL(t);return sn(r.hostname)?!0:(e.addIssue({code:h.custom,message:'URL must use "localhost", "127.0.0.1" or "[::1]" as hostname'}),!1)}),cn=an.superRefine((t,e)=>{if(!t.startsWith("https://"))return e.addIssue({code:h.custom,message:'URL must use the "https:" protocol'}),!1;let r=new URL(t);if(sn(r.hostname))return e.addIssue({code:h.custom,message:"https: URL must not use a loopback host"}),!1;if(!To(r.hostname)){if(!r.hostname.includes("."))return e.addIssue({code:h.custom,message:"Domain name must contain at least two segments"}),!1;if(r.hostname.endsWith(".local"))return e.addIssue({code:h.custom,message:'Domain name must not end with ".local"'}),!1}return!0}),O=s.string().superRefine((t,e)=>{if(t.startsWith("http://")){let r=qi.safeParse(t);return r.success||r.error.issues.forEach(e.addIssue,e),r.success}if(t.startsWith("https://")){let r=cn.safeParse(t);return r.success||r.error.issues.forEach(e.addIssue,e),r.success}return e.addIssue({code:h.custom,message:'URL must use the "http:" or "https:" protocol'}),!1}),ud=an.superRefine((t,e)=>{let r=t.indexOf("."),n=t.indexOf(":");if(r===-1||n===-1||r>n)return e.addIssue({code:h.custom,message:'Private-use URI scheme requires a "." as part of the protocol'}),!1;let o=new URL(t);if(!o.protocol.includes("."))return e.addIssue({code:h.custom,message:"Invalid private-use URI scheme"}),!1;let a=o.protocol.slice(0,-1).split(".").reverse().join(".");return id(a)&&e.addIssue({code:h.custom,message:"Private-use URI Scheme redirect URI must not be a local hostname"}),o.href.startsWith(`${o.protocol}//`)||o.username||o.password||o.hostname||o.port?(e.addIssue({code:h.custom,message:"Private-Use URI Scheme must be in the form <scheme>:/{path} (notice the single slash!) as per RFC 8252"}),!1):!0});var dd=Object.freeze(["http://127.0.0.1/","http://[::1]/"]);var qg=/^[\x21\x23-\x5B\x5D-\x7E]+(?: [\x21\x23-\x5B\x5D-\x7E]+)*$/,Vi=t=>qg.test(t),lr=s.string().refine(Vi,{message:"Invalid OAuth scope"});var fd="atproto";function Zi(t){return Vi(t)&&ld(fd,t)}var pd=s.string().refine(Zi,{message:"Invalid ATProto OAuth scope"}),hd=fd;var re=s.string().min(1);var md=qi.superRefine((t,e)=>t.startsWith("http://localhost")?(e.addIssue({code:h.custom,message:'Use of "localhost" hostname is not allowed (RFC 8252), use a loopback IP such as "127.0.0.1" instead'}),!1):!0),Gi=md,ur=s.string().superRefine((t,e)=>{if(t.startsWith("https:")){let r=cn.safeParse(t);return r.success||r.error.issues.forEach(e.addIssue,e),r.success}else if(t.startsWith("http:")){let r=md.safeParse(t);return r.success||r.error.issues.forEach(e.addIssue,e),r.success}else if(/^[^.:]+(?:\.[^.:]+)+:/.test(t)){let r=ud.safeParse(t);return r.success||r.error.issues.forEach(e.addIssue,e),r.success}else return e.addIssue({code:h.custom,message:'URL must use the "https:" or "http:" protocol, or a private-use URI scheme (RFC 8252)'}),!1});var st="http://localhost",yd=re.superRefine((t,e)=>{let r=Yi(t);return r.success||e.addIssue({code:"custom",message:r.message}),r.success});function gd(t){Bi(t)}function wd(t){return Yi(t).success}function Bi(t){let e=Yi(t);if(e.success)return e.value;throw new TypeError(`Invalid loopback client ID: ${e.message}`)}function Yi(t){if(!t.startsWith(st))return{success:!1,message:`Value must start with "${st}"`};if(t.includes("#",st.length))return{success:!1,message:"Value must not contain a hash component"};let e=t.length>st.length&&t.charCodeAt(st.length)===47?st.length+1:st.length;if(t.length!==e&&t.charCodeAt(e)!==63)return{success:!1,message:"Value must not contain a path component"};let r=t.slice(e+1);return Vg(r)}function Vg(t){let e={},r=typeof t=="string"?new URLSearchParams(t):t;for(let[n,o]of r)if(n==="scope"){if("scope"in e)return{success:!1,message:'Duplicate "scope" query parameter'};let i=lr.safeParse(o);if(!i.success)return{success:!1,message:`Invalid "scope" query parameter: ${i.error.issues.map(c=>c.message).join(", ")||"Validation failed"}`};e.scope=i.data}else if(n==="redirect_uri"){let i=Gi.safeParse(o);if(!i.success)return{success:!1,message:`Invalid "redirect_uri" query parameter: ${i.error.issues.map(c=>c.message).join(", ")||"Validation failed"}`};e.redirect_uris==null?e.redirect_uris=[i.data]:e.redirect_uris.push(i.data)}else return{success:!1,message:`Unexpected query parameter "${n}"`};return{success:!0,value:e}}function _d(t){let{scope:e=hd,redirect_uris:r}=Bi(t);if(!Zi(e))throw new TypeError('ATProto Loopback ClientID must include "atproto" scope');return{scope:e,redirect_uris:r??[...dd]}}function Xi(t){let e=_d(t);return Zg(t,e)}function Zg(t,e){return{client_id:t,scope:e.scope,redirect_uris:e.redirect_uris,response_types:["code"],grant_types:["authorization_code","refresh_token"],token_endpoint_auth_method:"none",application_type:"native",dpop_bound_access_tokens:!0}}var vd="ERR_JWKS_NO_MATCHING_KEY",Gg="ERR_JWK_INVALID",Qi="ERR_JWK_NOT_FOUND",dr="ERR_JWT_INVALID",Bg="ERR_JWT_CREATE",Yg="ERR_JWT_VERIFY",he=class extends TypeError{constructor(e="JWK error",r=Gg,n){super(e,n),this.code=r}},Io=class t extends Error{constructor(e="Unable to create JWT",r=Bg,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof he?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}},He=class t extends Error{constructor(e="Invalid JWT",r=Yg,n){super(e,n),this.code=r}static from(e,r,n){return e instanceof t?e:e instanceof he?new t(n,e.code,{cause:e}):new t(n,r,{cause:e})}};var ea=t=>t!==void 0,bd=t=>(e,r)=>{let n=t.indexOf(e),o=t.indexOf(r);return n===o?0:n===-1?1:o===-1?-1:n-o};function xd(t){return t==null?e=>!0:Array.isArray(t)?e=>t.includes(e):e=>e===t}var Ce=(t,e)=>function(){let r=t.call(this);return Object.defineProperty(this,t.name,{get:()=>r,enumerable:!0,configurable:!0}),r},Xg=new TextDecoder;function ta(t){let e=Q.baseDecode(t),r=Xg.decode(e);return JSON.parse(r)}var ra=(t,e)=>{let r;for(let n=0;n<t.length;n++)if(r=t.charCodeAt(n),!(65<=r&&r<=90||97<=r&&r<=122||48<=r&&r<=57||r===45||r===95||r===46)){let o=String.fromCodePoint(t.codePointAt(n));return e.addIssue({code:h.custom,message:`Invalid character "${o}" in JWT at position ${n}`})}},na=(t,e=2)=>{if(!Number.isFinite(t)||t<1||(t|0)!==t)throw new TypeError(`Count must be a natural number (got ${t})`);let r=t*e+(t-1),n="Invalid JWT format";return(o,i)=>{if(o.length<r)return i.addIssue({code:h.custom,message:`${n}: too short`}),!1;let a=0;for(let c=0;c<t-1;c++){let l=o.indexOf(".",a);if(l===-1)return i.addIssue({code:h.custom,message:`${n}: expected ${t} segments, got ${c+1}`}),!1;if(l-a<e)return i.addIssue({code:h.custom,message:`${n}: segment ${c+1} is too short`}),!1;a=l+1}return o.indexOf(".",a)!==-1?(i.addIssue({code:h.custom,message:`${n}: too many segments`}),!1):o.length-a<e?(i.addIssue({code:h.custom,message:`${n}: last segment is too short`}),!1):!0}};function Sd(t,e,r){return r.indexOf(t,e+1)===-1}var ln=["verify","encrypt","wrapKey"],u0=s.enum(ln);function Co(t){return ln.includes(t)}function un(t){return t==="verify"}function dn(t){return t==="encrypt"||t==="wrapKey"}var oa=["sign","decrypt","unwrapKey","deriveKey","deriveBits"],d0=s.enum(oa);function Qg(t){return oa.includes(t)}var ew=[...oa,...ln],tw=s.enum(ew),fn=s.object({kty:s.string().min(1),alg:s.string().min(1).optional(),kid:s.string().min(1).optional(),use:s.enum(["sig","enc"]).optional(),key_ops:s.array(tw).min(1,{message:"At least one key usage must be specified"}).refine(t=>t.every(Sd),{message:"key_ops must not contain duplicates"}).optional(),x5c:s.array(s.string()).optional(),x5t:s.string().min(1).optional(),"x5t#S256":s.string().min(1).optional(),x5u:s.string().url().optional(),ext:s.boolean().optional(),iat:s.number().int().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),revoked:s.object({revoked_at:s.number().int(),reason:s.string().optional()}).optional()}),rw=fn.extend({kty:s.literal("RSA"),alg:s.enum(["RS256","RS384","RS512","PS256","PS384","PS512"]).optional(),n:s.string().min(1),e:s.string().min(1),d:s.string().min(1).optional(),p:s.string().min(1).optional(),q:s.string().min(1).optional(),dp:s.string().min(1).optional(),dq:s.string().min(1).optional(),qi:s.string().min(1).optional(),oth:s.array(s.object({r:s.string().optional(),d:s.string().optional(),t:s.string().optional()})).min(1).optional()}),nw=fn.extend({kty:s.literal("EC"),alg:s.enum(["ES256","ES384","ES512"]).optional(),crv:s.enum(["P-256","P-384","P-521"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),ow=fn.extend({kty:s.literal("EC"),alg:s.enum(["ES256K"]).optional(),crv:s.enum(["secp256k1"]),x:s.string().min(1),y:s.string().min(1),d:s.string().min(1).optional()}),sw=fn.extend({kty:s.literal("OKP"),alg:s.enum(["EdDSA"]).optional(),crv:s.enum(["Ed25519","Ed448"]),x:s.string().min(1),d:s.string().min(1).optional()}),iw=fn.extend({kty:s.literal("oct"),alg:s.enum(["HS256","HS384","HS512"]).optional(),k:s.string()}),fr=s.union([rw,nw,ow,sw,iw]).refine(t=>t.use==null||Ed(t),{message:'"use" can only be used with public keys',path:["use"]}).refine(t=>!t.key_ops?.some(Qg)||Oo(t),{message:"private key usage not allowed for public keys",path:["key_ops"]}).refine(t=>t.use==null||t.key_ops==null||t.use==="sig"&&t.key_ops.every(un)||t.use==="enc"&&t.key_ops.every(dn),{message:'"key_ops" must be consistent with "use"',path:["key_ops"]});var pr=fr.refine(aw,{message:'"kid" is required',path:["kid"]}).refine(Ed,{message:"private key not allowed"}).refine(t=>!t.key_ops||t.key_ops.every(Co),{message:'"key_ops" must not contain private key usage for public keys',path:["key_ops"]}),f0=fr.refine(Oo,{message:"private key required"});function aw(t){return"kid"in t&&t.kid!=null}function Po(t){return"k"in t&&t.k!=null}function kd(t){return"d"in t&&t.d!=null}function Oo(t){return kd(t)||Po(t)}function Ed(t){return!kd(t)&&!Po(t)}var{process:Ad}=globalThis,Rd=typeof Ad<"u"&&typeof Ad?.versions?.node=="string";function*Td(t){if(typeof t.alg=="string"){yield t.alg;return}switch(t.kty){case"EC":{if(sa(t)&&(yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW"),ia(t)){let e="crv"in t?t.crv:void 0;switch(e){case"P-256":case"P-384":yield`ES${e.slice(-3)}`;break;case"P-521":yield"ES512";break;case"secp256k1":Rd&&(yield"ES256K");break;default:throw new he(`Unsupported crv "${e}"`)}}return}case"OKP":{if(!t.use)throw new he('Missing "use" Parameter value');yield"ECDH-ES",yield"ECDH-ES+A128KW",yield"ECDH-ES+A192KW",yield"ECDH-ES+A256KW";return}case"RSA":{sa(t)&&(yield"RSA-OAEP",yield"RSA-OAEP-256",yield"RSA-OAEP-384",yield"RSA-OAEP-512",Rd&&(yield"RSA1_5")),ia(t)&&(yield"PS256",yield"PS384",yield"PS512",yield"RS256",yield"RS384",yield"RS512");return}case"oct":{sa(t)&&(yield"A128GCMKW",yield"A192GCMKW",yield"A256GCMKW",yield"A128KW",yield"A192KW",yield"A256KW"),ia(t)&&(yield"HS256",yield"HS384",yield"HS512");return}default:throw new he(`Unsupported kty "${t.kty}"`)}}function sa(t){return t.key_ops?.some(dn)??(t.use==null||t.use==="enc")}function ia(t){return t.key_ops?.some(un)??(t.use==null||t.use==="sig")}var v0=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>fr.safeParse(e)).filter(e=>e.success).map(e=>e.data))}),Id=s.object({keys:s.array(s.unknown()).transform(t=>t.map(e=>pr.safeParse(e)).filter(e=>e.success).map(e=>e.data))});var it=s.string().superRefine(ra).superRefine(na(3));var Cd=s.string().superRefine(ra).superRefine(na(2));var Pd=s.object({alg:s.string(),jku:s.string().url().optional(),jwk:s.object({kty:s.string(),crv:s.string().optional(),x:s.string().optional(),y:s.string().optional(),e:s.string().optional(),n:s.string().optional()}).optional(),kid:s.string().optional(),x5u:s.string().optional(),x5c:s.array(s.string()).optional(),x5t:s.string().optional(),"x5t#S256":s.string().optional(),typ:s.string().optional(),cty:s.string().optional(),crit:s.array(s.string()).optional()}).passthrough(),cw=s.string().superRefine((t,e)=>{try{let r=new URL(t);r.protocol!=="http:"&&r.protocol!=="https:"&&e.addIssue({code:s.ZodIssueCode.custom,message:"Only http: and https: protocols are allowed"}),(r.username||r.password)&&e.addIssue({code:s.ZodIssueCode.custom,message:"Credentials not allowed"}),r.search&&e.addIssue({code:s.ZodIssueCode.custom,message:"Query string not allowed"}),r.hash&&e.addIssue({code:s.ZodIssueCode.custom,message:"Fragment not allowed"})}catch{e.addIssue({code:s.ZodIssueCode.invalid_string,validation:"url"})}return t}),Od=s.object({iss:s.string().optional(),aud:s.union([s.string(),s.array(s.string()).nonempty()]).optional(),sub:s.string().optional(),exp:s.number().int().optional(),nbf:s.number().int().optional(),iat:s.number().int().optional(),jti:s.string().optional(),htm:s.string().optional(),htu:cw.optional(),ath:s.string().optional(),acr:s.string().optional(),azp:s.string().optional(),amr:s.array(s.string()).optional(),cnf:s.object({kid:s.string().optional(),jwk:pr.optional(),jwe:s.string().optional(),jku:s.string().url().optional(),jkt:s.string().optional(),"x5t#S256":s.string().optional(),osc:s.string().optional()}).optional(),client_id:s.string().optional(),scope:s.string().optional(),nonce:s.string().optional(),at_hash:s.string().optional(),c_hash:s.string().optional(),s_hash:s.string().optional(),auth_time:s.number().int().optional(),name:s.string().optional(),family_name:s.string().optional(),given_name:s.string().optional(),middle_name:s.string().optional(),nickname:s.string().optional(),preferred_username:s.string().optional(),gender:s.string().optional(),picture:s.string().url().optional(),profile:s.string().url().optional(),website:s.string().url().optional(),birthdate:s.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),zoneinfo:s.string().regex(/^[A-Za-z0-9_/]+$/).optional(),locale:s.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),updated_at:s.number().int().optional(),email:s.string().optional(),email_verified:s.boolean().optional(),phone_number:s.string().optional(),phone_number_verified:s.boolean().optional(),address:s.object({formatted:s.string().optional(),street_address:s.string().optional(),locality:s.string().optional(),region:s.string().optional(),postal_code:s.string().optional(),country:s.string().optional()}).optional(),authorization_details:s.array(s.object({type:s.string(),locations:s.array(s.string()).optional(),actions:s.array(s.string()).optional(),datatypes:s.array(s.string()).optional(),identifier:s.string().optional(),privileges:s.array(s.string()).optional()}).passthrough()).optional()}).passthrough();function Kd(t){let{0:e,1:r,length:n}=t.split(".");if(n>3||n<2)throw new He(void 0,dr);let o=Pd.parse(ta(e));if(n===2&&o?.alg!=="none")throw new He(void 0,dr);let i=Od.parse(ta(r));return{header:o,payload:i}}var lw=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},pn=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},K0=(()=>{let t=[],e,r,n,o,i;return class{static{let c=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;e=[Ce],r=[Ce],n=[Ce],o=[Ce],i=[Ce],pn(this,null,e,{kind:"getter",name:"isPrivate",static:!1,private:!1,access:{has:l=>"isPrivate"in l,get:l=>l.isPrivate},metadata:c},null,t),pn(this,null,r,{kind:"getter",name:"isSymetric",static:!1,private:!1,access:{has:l=>"isSymetric"in l,get:l=>l.isSymetric},metadata:c},null,t),pn(this,null,n,{kind:"getter",name:"publicJwk",static:!1,private:!1,access:{has:l=>"publicJwk"in l,get:l=>l.publicJwk},metadata:c},null,t),pn(this,null,o,{kind:"getter",name:"bareJwk",static:!1,private:!1,access:{has:l=>"bareJwk"in l,get:l=>l.bareJwk},metadata:c},null,t),pn(this,null,i,{kind:"getter",name:"algorithms",static:!1,private:!1,access:{has:l=>"algorithms"in l,get:l=>l.algorithms},metadata:c},null,t),c&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:c})}constructor(c){this.jwk=(lw(this,t),c)}get isPrivate(){return Oo(this.jwk)}get isSymetric(){return Po(this.jwk)}get privateJwk(){if(this.isPrivate)return this.jwk}get publicJwk(){if(this.isSymetric)return;if(!this.isPrivate)return this.jwk;let c=pr.safeParse({...this.jwk,d:void 0,k:void 0,use:void 0,key_ops:uw(this.keyOps)??ln});if(c.success)return Object.freeze(c.data)}get bareJwk(){if(this.isSymetric)return;let{kty:c,crv:l,e:u,n:d,x:f,y:p}=this.jwk;return Object.freeze(fr.parse({crv:l,e:u,kty:c,n:d,x:f,y:p}))}get use(){return this.jwk.use}get keyOps(){return this.jwk.key_ops}get alg(){return this.jwk.alg}get kid(){return this.jwk.kid}get crv(){return this.jwk.crv}get algorithms(){return Object.freeze(Array.from(Td(this.jwk)))}get isRevoked(){return this.jwk.revoked!=null}isActive(c){if(!c?.allowRevoked&&this.isRevoked)return!1;let l=c?.clockTolerance??0;if(l!==1/0){let u=c?.currentDate?.getTime()??Date.now(),{exp:d,nbf:f}=this.jwk;if(f!=null&&!(u>=f*1e3-l)||d!=null&&!(u<d*1e3+l))return!1}return!0}matches(c){return!(c.kid!=null&&!(Array.isArray(c.kid)?this.kid!=null&&c.kid.includes(this.kid):this.kid===c.kid)||c.alg!=null&&!(Array.isArray(c.alg)?c.alg.some(u=>this.algorithms.includes(u)):this.algorithms.includes(c.alg))||c.usage!=null&&(!(this.keyOps==null||this.keyOps.includes(c.usage)||c.usage==="verify"&&this.keyOps.includes("sign")||c.usage==="encrypt"&&this.keyOps.includes("decrypt")||c.usage==="wrapKey"&&this.keyOps.includes("unwrapKey"))||!(this.use==null||this.use==="sig"&&un(c.usage)||this.use==="enc"&&dn(c.usage))||!(this.isPrivate||Co(c.usage))))}}})();function uw(t){if(t==null)return;let e=new Set(t.filter(Co));return t.includes("sign")&&e.add("verify"),t.includes("decrypt")&&e.add("encrypt"),t.includes("unwrapKey")&&e.add("wrapKey"),Array.from(e)}var dw=function(t,e,r){for(var n=arguments.length>2,o=0;o<e.length;o++)r=n?e[o].call(t,r):e[o].call(t);return n?r:void 0},aa=function(t,e,r,n,o,i){function a(w){if(w!==void 0&&typeof w!="function")throw new TypeError("Function expected");return w}for(var c=n.kind,l=c==="getter"?"get":c==="setter"?"set":"value",u=!e&&t?n.static?t:t.prototype:null,d=e||(u?Object.getOwnPropertyDescriptor(u,n.name):{}),f,p=!1,m=r.length-1;m>=0;m--){var g={};for(var y in n)g[y]=y==="access"?{}:n[y];for(var y in n.access)g.access[y]=n.access[y];g.addInitializer=function(w){if(p)throw new TypeError("Cannot add initializers after decoration has completed");i.push(a(w||null))};var _=(0,r[m])(c==="accessor"?{get:d.get,set:d.set}:d[l],g);if(c==="accessor"){if(_===void 0)continue;if(_===null||typeof _!="object")throw new TypeError("Object expected");(f=a(_.get))&&(d.get=f),(f=a(_.set))&&(d.set=f),(f=a(_.init))&&o.unshift(f)}else(f=a(_))&&(c==="field"?o.unshift(f):d[l]=f)}u&&Object.defineProperty(u,n.name,d),p=!0},fw=t=>t.privateJwk,pw=t=>t.publicJwk,W0=(()=>{let t=[],e,r,n;return class Dd{static{let i=typeof Symbol=="function"&&Symbol.metadata?Object.create(null):void 0;aa(this,null,e,{kind:"getter",name:"signAlgorithms",static:!1,private:!1,access:{has:a=>"signAlgorithms"in a,get:a=>a.signAlgorithms},metadata:i},null,t),aa(this,null,r,{kind:"getter",name:"publicJwks",static:!1,private:!1,access:{has:a=>"publicJwks"in a,get:a=>a.publicJwks},metadata:i},null,t),aa(this,null,n,{kind:"getter",name:"privateJwks",static:!1,private:!1,access:{has:a=>"privateJwks"in a,get:a=>a.privateJwks},metadata:i},null,t),i&&Object.defineProperty(this,Symbol.metadata,{enumerable:!0,configurable:!0,writable:!0,value:i})}constructor(i,a=i instanceof Dd?[...i.preferredSigningAlgorithms]:["EdDSA","ES256K","ES256","PS256","PS384","PS512","HS256","HS384","HS512"]){this.preferredSigningAlgorithms=(dw(this,t),a);let c=[],l=new Set;for(let u of i)if(u&&(c.push(u),u.kid)){if(l.has(u.kid))throw new he(`Duplicate key: ${u.kid}`);l.add(u.kid)}this.keys=Object.freeze(c)}get size(){return this.keys.length}get signAlgorithms(){let i=new Set;for(let a of this)if(a.use==="sig")for(let c of a.algorithms)i.add(c);return Object.freeze([...i].sort(bd(this.preferredSigningAlgorithms)))}get publicJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,pw).filter(ea))})}get privateJwks(){return Object.freeze({keys:Object.freeze(Array.from(this,fw).filter(ea))})}has(i){return this.keys.some(a=>a.kid===i)}get(i){let a=this.find(i);if(a)return a;throw new he(`Key not found ${i.kid??i.alg??i.usage??"<unknown>"}`,Qi)}find(i){for(let a of this.list(i))return a}*list(i){for(let a of this)a.isActive(i)&&a.matches(i)&&(yield a)}findPrivateKey({kid:i,alg:a,usage:c,...l}){let u=[];Array.isArray(a)&&a.length===1&&(a=a[0]);for(let p of this.list({...l,kid:i,alg:a,usage:c})){if(typeof a=="string")return{key:p,alg:a};u.push(p)}let d=xd(a),f=u.map(p=>[p,p.algorithms.filter(d)]);for(let p of this.preferredSigningAlgorithms)for(let[m,g]of f)if(g.includes(p))return{key:m,alg:p};for(let[p,m]of f)for(let g of m)return{key:p,alg:g};throw new he(`No private key found for ${i||a||c}`,Qi)}[(e=[Ce],r=[Ce],n=[Ce],Symbol.iterator)](){return this.keys.values()}async createJwt({alg:i,kid:a,...c},l){try{let{key:u,alg:d}=this.findPrivateKey({alg:i,kid:a,usage:"sign",allowRevoked:!1}),f={...c,alg:d,kid:u.kid};return typeof l=="function"&&(l=await l(f,u)),await u.createJwt(f,l)}catch(u){throw Io.from(u)}}async verifyJwt(i,a){let{header:c}=Kd(i),{kid:l,alg:u}=c,d=[];for(let f of this.list({...a,kid:l,alg:u,usage:"verify"}))try{return{...await f.verifyJwt(i,a),key:f}}catch(p){d.push(p)}switch(d.length){case 0:throw new He("No key matched",vd);case 1:throw He.from(d[0],dr);default:throw He.from(d,dr)}}toJSON(){return structuredClone(this.publicJwks)}}})();var hw=s.object({type:s.string(),locations:s.array(an).optional(),actions:s.array(s.string()).optional(),datatypes:s.array(s.string()).optional(),identifier:s.string().optional(),privileges:s.array(s.string()).optional()}),Ko=s.array(hw);var jd=s.union([s.string().regex(/^DPoP$/i).transform(()=>"DPoP"),s.string().regex(/^Bearer$/i).transform(()=>"Bearer")]);var Jd=s.object({access_token:s.string(),token_type:jd,scope:s.string().optional(),refresh_token:s.string().optional(),expires_in:s.number().optional(),id_token:it.optional(),authorization_details:Ko.optional()}).passthrough();var $d=Jd.extend({token_type:s.literal("DPoP"),sub:ku,scope:pd,id_token:s.never().optional()});var Ud=s.string().min(1);var Wd=s.object({grant_type:s.literal("authorization_code"),code:s.string().min(1),redirect_uri:ur,code_verifier:s.string().min(43).max(128).regex(/^[a-zA-Z0-9-._~]+$/).optional()});var Do=s.object({request:s.union([it,Cd])});var jo=s.enum(["S256","plain"]);var Jo=s.enum(["none","login","consent","select_account","create"]);var Nd=s.enum(["query","fragment","form_post"]);var $o=s.enum(["code","token","none","code id_token token","code id_token","code token","id_token token","id_token"]);var Ld=s.enum(["auth_time","nonce","acr","name","family_name","given_name","middle_name","nickname","preferred_username","gender","picture","profile","website","birthdate","zoneinfo","locale","updated_at","email","email_verified","phone_number","phone_number_verified","address"]);var zd=s.union([s.string(),s.number(),s.boolean()]),Md=s.object({essential:s.boolean().optional(),value:zd.optional(),values:s.array(zd).optional()});var Hd=s.enum(["userinfo","id_token"]);var Uo=s.object({client_id:re,state:s.string().optional(),redirect_uri:ur.optional(),scope:lr.optional(),response_type:$o,code_challenge:s.string().optional(),code_challenge_method:jo.optional(),dpop_jkt:s.string().optional(),response_mode:Nd.optional(),nonce:s.string().optional(),max_age:s.preprocess(cd,s.number().int().min(0)).optional(),claims:s.preprocess(Fi,s.record(Hd,s.record(Ld,s.union([s.literal(null),Md])))).optional(),login_hint:s.string().min(1).optional(),ui_locales:s.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?( [a-z]{2,3}(-[A-Z]{2})?)*$/).optional(),id_token_hint:it.optional(),display:s.enum(["page","popup","touch","wap"]).optional(),prompt:Jo.optional(),authorization_details:s.preprocess(Fi,Ko).optional()});var QC=s.union([Uo,Do]);var Fd=s.string().min(1);var qd=s.object({request_uri:Fd});var dP=s.intersection(s.object({client_id:re}),s.union([qd.extend({request:s.never().optional()}),Do.extend({request_uri:s.never().optional()}),Uo.extend({request_uri:s.never().optional(),request:s.never().optional()})]));var hP=s.enum(["invalid_request","unauthorized_client","access_denied","unsupported_response_type","invalid_scope","server_error","temporarily_unavailable"]);var at=O.superRefine((t,e)=>{if(t.endsWith("/"))return e.addIssue({code:s.ZodIssueCode.custom,message:"Issuer URL must not end with a slash"}),!1;let r=new URL(t);if(r.username||r.password)return e.addIssue({code:s.ZodIssueCode.custom,message:"Issuer URL must not contain a username or password"}),!1;if(r.hash||r.search)return e.addIssue({code:s.ZodIssueCode.custom,message:"Issuer URL must not contain a query or fragment"}),!1;let n=r.pathname==="/"?r.origin:r.href;return t!==n?(e.addIssue({code:s.ZodIssueCode.custom,message:"Issuer URL must be in the canonical form"}),!1):!0});var mw=s.object({issuer:at,claims_supported:s.array(s.string()).optional(),claims_locales_supported:s.array(s.string()).optional(),claims_parameter_supported:s.boolean().optional(),request_parameter_supported:s.boolean().optional(),request_uri_parameter_supported:s.boolean().optional(),require_request_uri_registration:s.boolean().optional(),scopes_supported:s.array(s.string()).optional(),subject_types_supported:s.array(s.string()).optional(),response_types_supported:s.array(s.string()).optional(),response_modes_supported:s.array(s.string()).optional(),grant_types_supported:s.array(s.string()).optional(),code_challenge_methods_supported:s.array(jo).min(1).optional(),ui_locales_supported:s.array(s.string()).optional(),id_token_signing_alg_values_supported:s.array(s.string()).optional(),display_values_supported:s.array(s.string()).optional(),request_object_signing_alg_values_supported:s.array(s.string()).optional(),authorization_response_iss_parameter_supported:s.boolean().optional(),authorization_details_types_supported:s.array(s.string()).optional(),request_object_encryption_alg_values_supported:s.array(s.string()).optional(),request_object_encryption_enc_values_supported:s.array(s.string()).optional(),jwks_uri:O.optional(),authorization_endpoint:O,token_endpoint:O,token_endpoint_auth_methods_supported:s.array(s.string()).default(["client_secret_basic"]),token_endpoint_auth_signing_alg_values_supported:s.array(s.string()).optional(),revocation_endpoint:O.optional(),introspection_endpoint:O.optional(),pushed_authorization_request_endpoint:O.optional(),require_pushed_authorization_requests:s.boolean().optional(),userinfo_endpoint:O.optional(),end_session_endpoint:O.optional(),registration_endpoint:O.optional(),dpop_signing_alg_values_supported:s.array(s.string()).optional(),protected_resources:s.array(O).optional(),client_id_metadata_document_supported:s.boolean().optional(),prompt_values_supported:s.array(Jo).optional()}),Vd=mw.superRefine((t,e)=>{t.require_pushed_authorization_requests&&!t.pushed_authorization_request_endpoint&&e.addIssue({code:s.ZodIssueCode.custom,message:'"pushed_authorization_request_endpoint" required when "require_pushed_authorization_requests" is true'})}).superRefine((t,e)=>{t.response_types_supported&&(t.response_types_supported.includes("code")||e.addIssue({code:s.ZodIssueCode.custom,message:'Response type "code" is required'}))}).superRefine((t,e)=>{t.token_endpoint_auth_signing_alg_values_supported?.includes("none")&&e.addIssue({code:s.ZodIssueCode.custom,message:'Client authentication method "none" is not allowed'})});var Zd=s.object({grant_type:s.literal("client_credentials")});var yw=s.object({client_id:re,client_assertion_type:s.literal(Ro),client_assertion:it}),gw=s.object({client_id:re,client_secret:s.string()}),ww=s.object({client_id:re}),PP=s.union([yw,gw,ww]);var Wo=s.intersection(re,cn).superRefine((t,e)=>{let r=new URL(t);return r.username||r.password?(e.addIssue({code:s.ZodIssueCode.custom,message:"ClientID must not contain credentials"}),!1):r.hash?(e.addIssue({code:s.ZodIssueCode.custom,message:"ClientID must not contain a fragment"}),!1):r.pathname==="/"?(e.addIssue({code:s.ZodIssueCode.custom,message:'ClientID must contain a path component (e.g. "/client-metadata.json")'}),!1):r.pathname.endsWith("/")?(e.addIssue({code:s.ZodIssueCode.custom,message:"ClientID path must not end with a trailing slash"}),!1):To(r.hostname)?(e.addIssue({code:s.ZodIssueCode.custom,message:"ClientID hostname must not be an IP address"}),!1):ad(t)!==r.pathname?(e.addIssue({code:s.ZodIssueCode.custom,message:`ClientID must be in canonical form ("${r.href}", got "${t}")`}),!1):!0});var $P=Wo.superRefine((t,e)=>{let r=new URL(t);return r.port?(e.addIssue({code:s.ZodIssueCode.custom,message:"ClientID must not contain a port"}),!1):r.search?(e.addIssue({code:s.ZodIssueCode.custom,message:"ClientID must not contain a query string"}),!1):r.pathname!=="/oauth-client-metadata.json"?(e.addIssue({code:s.ZodIssueCode.custom,message:'ClientID must be "/oauth-client-metadata.json"'}),!1):!0});function No(t){Wo.parse(t)}var Gd=s.enum(["client_secret_basic","client_secret_jwt","client_secret_post","none","private_key_jwt","self_signed_tls_client_auth","tls_client_auth"]);var Bd=s.enum(["authorization_code","implicit","refresh_token","password","client_credentials","urn:ietf:params:oauth:grant-type:jwt-bearer","urn:ietf:params:oauth:grant-type:saml2-bearer"]);var Lo=s.object({redirect_uris:s.array(ur).nonempty(),response_types:s.array($o).nonempty().default(["code"]),grant_types:s.array(Bd).nonempty().default(["authorization_code"]),scope:lr.optional(),token_endpoint_auth_method:Gd.default("client_secret_basic"),token_endpoint_auth_signing_alg:s.string().optional(),userinfo_signed_response_alg:s.string().optional(),userinfo_encrypted_response_alg:s.string().optional(),jwks_uri:O.optional(),jwks:Id.optional(),application_type:s.enum(["web","native"]).default("web"),subject_type:s.enum(["public","pairwise"]).default("public"),request_object_signing_alg:s.string().optional(),id_token_signed_response_alg:s.string().optional(),authorization_signed_response_alg:s.string().default("RS256"),authorization_encrypted_response_enc:s.enum(["A128CBC-HS256"]).optional(),authorization_encrypted_response_alg:s.string().optional(),client_id:re.optional(),client_name:s.string().optional(),client_uri:O.optional(),policy_uri:O.optional(),tos_uri:O.optional(),logo_uri:O.optional(),default_max_age:s.number().optional(),require_auth_time:s.boolean().optional(),contacts:s.array(s.string().email()).optional(),tls_client_certificate_bound_access_tokens:s.boolean().optional(),dpop_bound_access_tokens:s.boolean().optional(),authorization_details_types:s.array(s.string()).optional()});var Yd=s.object({request_uri:s.string(),expires_in:s.number().int().positive()});var Xd=s.object({grant_type:s.literal("password"),username:s.string(),password:s.string()});var Qd=s.object({resource:O.refine(t=>!t.includes("?"),{message:"Resource URL must not contain query parameters"}).refine(t=>!t.includes("#"),{message:"Resource URL must not contain a fragment"}),authorization_servers:s.array(at).optional(),jwks_uri:O.optional(),scopes_supported:s.array(s.string()).optional(),bearer_methods_supported:s.array(s.enum(["header","body","query"])).optional(),resource_signing_alg_values_supported:s.array(s.string()).optional(),resource_documentation:O.optional(),resource_policy_uri:O.optional(),resource_tos_uri:O.optional()});var zo=s.string().min(1);var ef=s.object({grant_type:s.literal("refresh_token"),refresh_token:zo});var yO=s.object({token:s.union([Ud,zo]),token_type_hint:s.enum(["access_token","refresh_token"]).optional()});var SO=s.discriminatedUnion("grant_type",[Wd,ef,Xd,Zd]);var AO=s.enum(["interaction_required","login_required","account_selection_required","consent_required","invalid_request_uri","invalid_request_object","request_not_supported","request_uri_not_supported","registration_not_supported"]);var IO=s.object({sub:s.string(),iss:s.string().url().optional(),aud:s.union([s.string(),s.array(s.string()).min(1)]).optional(),email:s.string().email().optional(),email_verified:s.boolean().optional(),name:s.string().optional(),preferred_username:s.string().optional(),picture:s.string().url().optional()});function Mo(t){return t.get("content-type")?.split(";")[0].trim()}var Ho=class extends de{constructor(e,r,n){super(async(o,i)=>this.fetchMetadata(o,i),rt(e,n?.onCacheError)),this.fetch=fe(r),this.allowHttpIssuer=n?.allowHttpIssuer===!0}async get(e,r){let n=at.parse(String(e));if(!this.allowHttpIssuer&&n.startsWith("http:"))throw new TypeError("Unsecure issuer URL protocol only allowed in development and test environments");return super.get(n,r)}async fetchMetadata(e,r){let n=new URL("/.well-known/oauth-authorization-server",e),o=new Request(n,{headers:{accept:"application/json"},cache:r?.noCache?"no-cache":void 0,signal:r?.signal,redirect:"manual"}),i=await this.fetch(o);if(i.status!==200)throw await ne(i,"log"),await J.from(i,`Unexpected status code ${i.status} for "${n}"`,void 0,{cause:o});if(Mo(i.headers)!=="application/json")throw await ne(i,"log"),await J.from(i,`Unexpected content type for "${n}"`,void 0,{cause:o});let a=Vd.parse(await i.json());if(a.issuer!==e)throw new TypeError(`Invalid issuer ${a.issuer}`);if(a.client_id_metadata_document_supported!==!0)throw new TypeError(`Authorization server "${e}" does not support client_id_metadata_document`);return a}};var Fo=class extends de{constructor(e,r=globalThis.fetch,n){super(async(o,i)=>this.fetchMetadata(o,i),rt(e,n?.onCacheError)),this.fetch=fe(r),this.allowHttpResource=n?.allowHttpResource===!0}async get(e,r){let{protocol:n,origin:o}=new URL(e);if(n!=="https:"&&n!=="http:")throw new TypeError(`Invalid protected resource metadata URL protocol: ${n}`);if(n==="http:"&&!this.allowHttpResource)throw new TypeError(`Unsecure resource metadata URL (${n}) only allowed in development and test environments`);return super.get(o,r)}async fetchMetadata(e,r){let n=new URL("/.well-known/oauth-protected-resource",e),o=new Request(n,{signal:r?.signal,headers:{accept:"application/json"},cache:r?.noCache?"no-cache":void 0,redirect:"manual"}),i=await this.fetch(o);if(i.status===404)return await ne(i,"log"),null;if(i.status!==200)throw await ne(i,"log"),await J.from(i,`Unexpected status code ${i.status} for "${n}"`,void 0,{cause:o});if(Mo(i.headers)!=="application/json")throw await ne(i,"log"),await J.from(i,`Unexpected content type for "${n}"`,void 0,{cause:o});let a=Qd.parse(await i.json());if(a.resource!==e)throw new TypeError(`Invalid issuer ${a.resource}`);return a}};var Fe=class t extends Error{constructor(e,r){super(e,r)}static from(e,r){if(e instanceof t)return e;let n=e instanceof W?`${e.errors[0].path} ${e.errors[0].message}`:null,o=(r??"Unable to resolve identity")+(n?` (${n})`:"");return new t(o,{cause:e})}};var qo=class{constructor(e,r,n){this.identityResolver=e,this.protectedResourceMetadataResolver=r,this.authorizationServerMetadataResolver=n}async resolve(e,r){return/^https?:\/\//.test(e)?this.resolveFromService(e,r):this.resolveFromIdentity(e,r)}async resolveFromService(e,r){try{return{metadata:await this.getResourceServerMetadata(e,r)}}catch(n){if(!r?.signal?.aborted&&n instanceof Fe)try{let o=at.safeParse(e);if(o.success)return{metadata:await this.getAuthorizationServerMetadata(o.data,r)}}catch{}throw n}}async resolveFromIdentity(e,r){let n=await this.resolveIdentity(e,r);r?.signal?.throwIfAborted();let o=Ru(n.didDoc),i=await this.getResourceServerMetadata(o,r);return{identityInfo:n,metadata:i,pds:o}}async resolveIdentity(e,r){try{return await this.identityResolver.resolve(e,r)}catch(n){throw Fe.from(n,`Failed to resolve identity: ${e}`)}}async getAuthorizationServerMetadata(e,r){try{return await this.authorizationServerMetadataResolver.get(e,r)}catch(n){throw Fe.from(n,`Failed to resolve OAuth server metadata for issuer: ${e}`)}}async getResourceServerMetadata(e,r){try{let n=await this.protectedResourceMetadataResolver.get(e,r);if(!n)return this.getAuthorizationServerMetadata(e,r);if(n.authorization_servers?.length!==1)throw new Fe(n.authorization_servers?.length?`Unable to determine authorization server for PDS: ${e}`:`No authorization servers found for PDS: ${e}`);let o=n.authorization_servers[0];r?.signal?.throwIfAborted();let i=await this.getAuthorizationServerMetadata(o,r);if(i.protected_resources&&!i.protected_resources.includes(n.resource))throw new Fe(`PDS "${e}" not protected by issuer "${o}"`);return i}catch(n){throw Fe.from(n,`Failed to resolve OAuth server metadata for resource: ${e}`)}}};function tf({fetch:t=globalThis.fetch,allowHttp:e=!1,protectedResourceMetadataCache:r=new _e({ttl:6e4,max:100}),authorizationServerMetadataCache:n=new _e({ttl:6e4,max:100}),onCacheError:o,...i}){let a=od({...i,allowHttp:e,fetch:t});return new qo(a,new Fo(r,t,{allowHttpResource:e,onCacheError:o}),new Ho(n,t,{allowHttpIssuer:e,onCacheError:o}))}var Vo=new Map;function _w(t){return new Promise(e=>{let n=(Vo.get(t)??Promise.resolve()).then(()=>new Promise(o=>{e(()=>{Vo.get(t)===n&&Vo.delete(t),o()})}));Vo.set(t,n)})}var rf=(t,e)=>_w(t).then(async r=>{try{return await e()}finally{r()}});var B=class t extends Error{static from(e,r,n){if(e instanceof t)return e;let o=e instanceof Error?e.message:void 0;return new t(r,o,n,e)}constructor(e,r=e.get("error_description")||"OAuth callback error",n,o){super(r,{cause:o}),this.params=e,this.state=n}};var Pe="ES256";var Oe=class extends Error{};var ct=class extends Error{constructor(e,r=`The session for "${e}" was successfully revoked`,n){super(r,n),this.sub=e}};function nf(t,e,r){let n=e.token_endpoint_auth_method,o=sf(t);if(!o.includes(n))throw new Error(`The server does not support "${n}" authentication. Supported methods are: ${o.join(", ")}.`);if(n==="private_key_jwt"){if(!r)throw new Error("A keyset is required for private_key_jwt");let i=af(t);for(let a of r.list({alg:i,usage:"sign"}))if(a.kid)return{method:"private_key_jwt",kid:a.kid};throw new Error(i.includes(Pe)?`Client authentication method "${n}" requires at least one "${Pe}" signing key with a "kid" property`:`Authorization server requires "${n}" authentication method, but does not support "${Pe}" algorithm.`)}if(n==="none")return{method:"none"};throw new Error('The ATProto OAuth spec requires that client use either "none" or "private_key_jwt" authentication method.'+(n==="client_secret_basic"?' You might want to explicitly set "token_endpoint_auth_method" to one of those values in the client metadata document.':` You set "${n}" which is not allowed.`))}function of(t,e,r,n,o){if(!sf(e).includes(t.method))throw new Oe(`Client authentication method "${t.method}" no longer supported`);if(t.method==="none")return()=>({payload:{client_id:r.client_id}});if(t.method==="private_key_jwt")try{if(!o)throw new Error("A keyset is required for private_key_jwt");let{key:i,alg:a}=o.findPrivateKey({usage:"sign",kid:t.kid,alg:af(e)});return async()=>({payload:{client_id:r.client_id,client_assertion_type:Ro,client_assertion:await i.createJwt({alg:a},{iss:r.client_id,sub:r.client_id,aud:e.issuer,jti:await n.generateNonce(),iat:Math.floor(Date.now()/1e3),exp:Math.floor(Date.now()/1e3)+60})}})}catch(i){throw new Oe("Failed to load private key",{cause:i})}throw new Oe(`Unsupported auth method ${t.method}`)}function sf(t){return t.token_endpoint_auth_methods_supported}function af(t){return t.token_endpoint_auth_signing_alg_values_supported??[Pe]}var me=class extends Error{constructor(e,r,n){super(r,n),this.sub=e}};var ca=globalThis.crypto?.subtle,cf=globalThis.ReadableStream;function Zo({key:t,supportedAlgs:e,nonces:r,sha256:n=typeof ca<"u"?Sw:void 0,isAuthServer:o,fetch:i=globalThis.fetch}){if(!n)throw new TypeError("crypto.subtle is not available in this environment. Please provide a sha256 function.");let a=xw(t,e);return async function(c,l){let u=l==null&&c instanceof Request?c:new Request(c,l),d=u.headers.get("Authorization"),f=d?.startsWith("DPoP ")?await n(d.slice(5)):void 0,{origin:p}=new URL(u.url),m=u.method,g=vw(u.url),y;try{y=await r.get(p)}catch{}let _=await lf(t,a,m,g,y,f);u.headers.set("DPoP",_);let w=await i.call(this,u),K=w.headers.get("DPoP-Nonce");if(!K||K===y)return w;try{await r.set(p,K)}catch{}let oe;try{oe=await bw(w,o)}catch(Ot){throw await ne(w,"log"),Ot}if(!oe||c===u||cf&&l?.body instanceof cf)return w;await ne(w,"log");let $=await lf(t,a,m,g,K,f),q=new Request(c,l);q.headers.set("DPoP",$);let De=await i.call(this,q),se=De.headers.get("DPoP-Nonce");if(!se||se===y)return De;try{await r.set(p,se)}catch{}return De}}function vw(t){let e=t.indexOf("#"),r=t.indexOf("?"),n=e===-1?r:r===-1?e:Math.min(e,r);return n===-1?t:t.slice(0,n)}async function lf(t,e,r,n,o,i){let a=t.bareJwk;if(!a)throw new Error("Only asymmetric keys can be used as DPoP proofs");let c=Math.floor(Date.now()/1e3);return t.createJwt({alg:e,typ:"dpop+jwt",jwk:a},{iat:c,jti:Math.random().toString(36).slice(2),htm:r,htu:n,nonce:o,ath:i})}async function bw(t,e){if((e===void 0||e===!1)&&t.status===401){let r=t.headers.get("WWW-Authenticate");if(r?.startsWith("DPoP"))return r.includes('error="use_dpop_nonce"')}if((e===void 0||e===!0)&&t.status===400)try{return(await zu(t,10240))?.error==="use_dpop_nonce"}catch(r){if(r instanceof J||r instanceof SyntaxError)return!1;throw r}return!1}function xw(t,e){if(e){let r=e.find(n=>t.algorithms.includes(n));if(r)return r}else{let[r]=t.algorithms;if(r)return r}throw new Error("Key does not match any alg supported by the server")}async function Sw(t){if(ca==null)throw new Error("crypto.subtle is not available in this environment. Please provide a sha256 function.");let e=new TextEncoder().encode(t),r=await ca.digest("SHA-256",e),n=new Uint8Array(r);return Q.baseEncode(n)}var ua=t=>typeof t=="string"?t:void 0;function Go(t){if(typeof AbortSignal.timeout=="function")return AbortSignal.timeout(t);let e=new AbortController;return setTimeout(()=>e.abort(kw(t)),t),e.signal}function kw(t){return Ew(`The operation timed out after ${t} ms`,"TimeoutError")}function Ew(t,e){return typeof DOMException!="function"?Object.assign(new Error(t),{name:e}):new DOMException(t,e)}function uf(t){let e=new la,r=function(n){let o=new Error("This operation was aborted",{cause:this.reason});e.abort(o)};try{for(let n of t)n&&(n.throwIfAborted(),n.addEventListener("abort",r,{signal:e.signal}));return e}catch(n){throw e.abort(n),n}}var la=class extends AbortController{[Symbol.dispose](){this.abort(new Error("AbortController was disposed"))}};var hr=class extends Error{constructor(e,r){let n=ua(r?.error),o=ua(r?.error_description),i=n?`"${n}"`:"unknown",a=o?`: ${o}`:"",c=`OAuth ${i} error${a}`;super(c),this.response=e,this.payload=r,this.error=n,this.errorDescription=o}get status(){return this.response.status}get headers(){return this.response.headers}};var Bo=class{constructor(e,r,n,o,i,a,c,l,u){this.authMethod=e,this.dpopKey=r,this.serverMetadata=n,this.clientMetadata=o,this.dpopNonces=i,this.oauthResolver=a,this.runtime=c,this.keyset=l,this.clientCredentialsFactory=of(e,n,o,c,l),this.dpopFetch=Zo({fetch:fe(u),key:r,supportedAlgs:n.dpop_signing_alg_values_supported,sha256:async d=>c.sha256(d),nonces:i,isAuthServer:!0})}get issuer(){return this.serverMetadata.issuer}async revoke(e){try{await this.request("revocation",{token:e})}catch{}}async exchangeCode(e,r,n){let o=Date.now(),i=await this.request("token",{grant_type:"authorization_code",redirect_uri:n??this.clientMetadata.redirect_uris[0],code:e,code_verifier:r});try{return{aud:await this.verifyIssuer(i.sub),sub:i.sub,iss:this.issuer,scope:i.scope,refresh_token:i.refresh_token,access_token:i.access_token,token_type:i.token_type,expires_at:typeof i.expires_in=="number"?new Date(o+i.expires_in*1e3).toISOString():void 0}}catch(a){throw await this.revoke(i.access_token),a}}async refresh(e){if(!e.refresh_token)throw new me(e.sub,"No refresh token available");let r=await this.verifyIssuer(e.sub),n=Date.now(),o=await this.request("token",{grant_type:"refresh_token",refresh_token:e.refresh_token});return{aud:r,sub:e.sub,iss:this.issuer,scope:o.scope,refresh_token:o.refresh_token,access_token:o.access_token,token_type:o.token_type,expires_at:typeof o.expires_in=="number"?new Date(n+o.expires_in*1e3).toISOString():void 0}}async verifyIssuer(e){let r=await this.oauthResolver.resolveFromIdentity(e,{noCache:!0,allowStale:!1,signal:Go(1e4)});if(this.issuer!==r.metadata.issuer)throw new TypeError("Issuer mismatch");return r.pds.href}async request(e,r){let n=this.serverMetadata[`${e}_endpoint`];if(!n)throw new Error(`No ${e} endpoint available`);let o=await this.clientCredentialsFactory(),{response:i,json:a}=await this.dpopFetch(n,{method:"POST",headers:{...o.headers,"Content-Type":"application/x-www-form-urlencoded"},body:Aw({...r,...o.payload})}).then(or());if(i.ok)switch(e){case"token":return $d.parse(a);case"pushed_authorization_request":return Yd.parse(a);default:return a}else throw new hr(i,a)}};function Aw(t){return new URLSearchParams(Object.entries(t).filter(Rw).map(Tw)).toString()}function Rw(t){return t[1]!==void 0}function Tw(t){let e=t[0],r=t[1];switch(typeof r){case"string":return[e,r];case"number":case"boolean":return[e,String(r)];default:{let n=JSON.stringify(r);if(n===void 0)throw new Error(`Unsupported value type for ${e}: ${String(r)}`);return[e,n]}}}var Yo=class{constructor(e,r,n,o,i,a){this.clientMetadata=e,this.runtime=r,this.resolver=n,this.fetch=o,this.keyset=i,this.dpopNonceCache=a}async fromIssuer(e,r,n,o){let i=await this.resolver.getAuthorizationServerMetadata(e,o);return this.fromMetadata(i,r,n)}async fromMetadata(e,r,n){return new Bo(r,n,e,this.clientMetadata,this.dpopNonceCache,this.resolver,this.runtime,this.keyset,this.fetch)}};var mr=class extends Error{constructor(e,r=`The session for "${e}" is invalid`,n){super(r,n),this.sub=e}};var df=globalThis.ReadableStream,Xo=class{constructor(e,r,n,o=globalThis.fetch){this.server=e,this.sub=r,this.sessionGetter=n,this.dpopFetch=Zo({fetch:fe(o),key:e.dpopKey,supportedAlgs:e.serverMetadata.dpop_signing_alg_values_supported,sha256:async i=>e.runtime.sha256(i),nonces:e.dpopNonces,isAuthServer:!1})}get did(){return this.sub}get serverMetadata(){return this.server.serverMetadata}async getTokenSet(e){let{tokenSet:r}=await this.sessionGetter.getSession(this.sub,e);return r}async getTokenInfo(e="auto"){let r=await this.getTokenSet(e),n=r.expires_at==null?void 0:new Date(r.expires_at);return{expiresAt:n,get expired(){return n==null?void 0:n.getTime()<Date.now()-5e3},scope:r.scope,iss:r.iss,aud:r.aud,sub:r.sub}}async signOut(){try{let e=await this.getTokenSet(!1);await this.server.revoke(e.access_token)}finally{await this.sessionGetter.delStored(this.sub,new ct(this.sub))}}async fetchHandler(e,r){let n=await this.getTokenSet("auto"),o=new URL(e,n.aud),i=`${n.token_type} ${n.access_token}`,a=new Headers(r?.headers);a.set("Authorization",i);let c=await this.dpopFetch(o,{...r,headers:a});if(!ff(c))return c;let l;try{l=await this.getTokenSet(!0)}catch{return c}if(df&&r?.body instanceof df)return c;let u=`${l.token_type} ${l.access_token}`,d=new URL(e,l.aud);a.set("Authorization",u);let f=await this.dpopFetch(d,{...r,headers:a});return ff(f)&&await this.sessionGetter.delStored(this.sub,new mr(this.sub)),f}};function ff(t){if(t.status!==401)return!1;let e=t.headers.get("WWW-Authenticate");return e!=null&&(e.startsWith("Bearer ")||e.startsWith("DPoP "))&&e.includes('error="invalid_token"')}var Qo=class{constructor(e){this.implementation=e;let{requestLock:r}=e;this.hasImplementationLock=r!=null,this.usingLock=r?.bind(e)||rf}async generateKey(e){let r=Array.from(e).sort(Cw);return this.implementation.createKey(r)}async sha256(e){let r=new TextEncoder().encode(e),n=await this.implementation.digest(r,{name:"sha256"});return Q.baseEncode(n)}async generateNonce(e=16){let r=await this.implementation.getRandomValues(e);return Q.baseEncode(r)}async generatePKCE(e){let r=await this.generateVerifier(e);return{verifier:r,challenge:await this.sha256(r),method:"S256"}}async calculateJwkThumbprint(e){let r=Iw(e),n=JSON.stringify(r);return this.sha256(n)}async generateVerifier(e=32){if(e<32||e>96)throw new TypeError("Invalid code_verifier length");let r=await this.implementation.getRandomValues(e);return Q.baseEncode(r)}};function Iw(t){let e=r=>{let n=t[r];if(typeof n!="string"||!n)throw new TypeError(`"${r}" Parameter missing or invalid`);return n};switch(t.kty){case"EC":return{crv:e("crv"),kty:e("kty"),x:e("x"),y:e("y")};case"OKP":return{crv:e("crv"),kty:e("kty"),x:e("x")};case"RSA":return{e:e("e"),kty:e("kty"),n:e("n")};case"oct":return{k:e("k"),kty:e("kty")};default:throw new TypeError('"kty" (Key Type) Parameter missing or unsupported')}}function Cw(t,e){if(t==="ES256K")return-1;if(e==="ES256K")return 1;for(let r of["ES","PS","RS"])if(t.startsWith(r)){if(e.startsWith(r)){let n=parseInt(t.slice(2,5)),o=parseInt(e.slice(2,5));return n-o}return-1}else if(e.startsWith(r))return 1;return 0}var Pw=function(t,e,r){if(e!=null){if(typeof e!="object"&&typeof e!="function")throw new TypeError("Object expected.");var n,o;if(r){if(!Symbol.asyncDispose)throw new TypeError("Symbol.asyncDispose is not defined.");n=e[Symbol.asyncDispose]}if(n===void 0){if(!Symbol.dispose)throw new TypeError("Symbol.dispose is not defined.");n=e[Symbol.dispose],r&&(o=n)}if(typeof n!="function")throw new TypeError("Object not disposable.");o&&(n=function(){try{o.call(this)}catch(i){return Promise.reject(i)}}),t.stack.push({value:e,dispose:n,async:r})}else r&&t.stack.push({async:!0});return e},Ow=function(t){return function(e){function r(a){e.error=e.hasError?new t(a,e.error,"An error was suppressed during disposal."):a,e.hasError=!0}var n,o=0;function i(){for(;n=e.stack.pop();)try{if(!n.async&&o===1)return o=0,e.stack.push(n),Promise.resolve().then(i);if(n.dispose){var a=n.dispose.call(n.value);if(n.async)return o|=2,Promise.resolve(a).then(i,function(c){return r(c),i()})}else o|=1}catch(c){r(c)}if(o===1)return e.hasError?Promise.reject(e.error):Promise.resolve();if(e.hasError)throw e.error}return i()}}(typeof SuppressedError=="function"?SuppressedError:function(t,e,r){var n=new Error(r);return n.name="SuppressedError",n.error=t,n.suppressed=e,n});function da(t){return t instanceof me||t instanceof ct||t instanceof mr||t instanceof Oe||t instanceof TypeError}var es=class extends de{#e;#o;#s;constructor(e,r,n,o={}){super(async(i,{signal:a},c)=>{if(c===void 0){let p="The session was deleted by another process",m=new me(i,p);throw await o.onSessionDeleted?.call(null,i,m),m}let{dpopKey:l,authMethod:u,tokenSet:d}=c;if(i!==d.sub)throw new me(i,"Stored session sub mismatch");if(!d.refresh_token)throw new me(i,"No refresh token available");let f=await r.fromIssuer(d.iss,u,l,{signal:a});a?.throwIfAborted();try{let p=await f.refresh(d);if(i!==p.sub)throw new me(i,"Token set sub mismatch");return{dpopKey:l,tokenSet:p,authMethod:f.authMethod}}catch(p){if(p instanceof hr&&p.status===400&&p.error==="invalid_grant"){if(!n.hasImplementationLock){await new Promise(y=>setTimeout(y,1e3));let g=await this.getStored(i);if(g===void 0){let y="The session was deleted by another process";throw new me(i,y,{cause:p})}else if(g.tokenSet.access_token!==d.access_token||g.tokenSet.refresh_token!==d.refresh_token)return g}let m=p.errorDescription??"The session was revoked";throw new me(i,m,{cause:p})}throw p}},e,{isStale:(i,{tokenSet:a})=>a.expires_at!=null&&new Date(a.expires_at).getTime()<Date.now()+1e4+3e4*Math.random(),deleteOnError:da}),this.#e=r,this.#o=n,this.#s=o}async setStored(e,r){if(e!==r.tokenSet.sub)throw new Error("Token set does not match the expected sub");try{await super.setStored(e,r)}catch(n){let o=[n];try{let{tokenSet:i,dpopKey:a,authMethod:c}=r;await(await this.#e.fromIssuer(i.iss,c,a)).revoke(i.refresh_token??i.access_token)}catch(i){o.push(i)}try{await this.delStored(e,n)}catch(i){o.push(i)}throw new AggregateError(o,`Failed to store session for ${e}`)}await this.#s.onSessionUpdated?.call(null,e,r)}async delStored(e,r){await super.delStored(e,r),await this.#s.onSessionDeleted?.call(null,e,r)}async get(e,r){let n=await this.#o.usingLock(`@atproto-oauth-client-${e}`,async()=>{let o={stack:[],error:void 0,hasError:!1};try{let i=Go(3e4),a=Pw(o,uf([r?.signal,i]),!1);return await super.get(e,{...r,signal:a.signal})}catch(i){o.error=i,o.hasError=!0}finally{Ow(o)}});if(e!==n.tokenSet.sub)throw new Error("Token set does not match the expected sub");return n}async getSession(e,r="auto"){return this.get(e,{noCache:r===!0,allowStale:r===!1})}};var pf=Lo.extend({client_id:s.union([Wo,yd])});function hf(t,e){!t.jwks&&!t.jwks_uri&&e?.size&&(t={...t,jwks:e.toJSON()});let r=pf.parse(t);if(r.client_id.startsWith("http:")?gd(r.client_id):No(r.client_id),!r.scope?.split(" ")?.includes("atproto"))throw new TypeError('Client metadata must include the "atproto" scope');if(!r.response_types.includes("code"))throw new TypeError('"response_types" must include "code"');if(!r.grant_types.includes("authorization_code"))throw new TypeError('"grant_types" must include "authorization_code"');let o=r.token_endpoint_auth_method,i=r.token_endpoint_auth_signing_alg;switch(o){case"none":if(i)throw new TypeError(`"token_endpoint_auth_signing_alg" must not be provided when "token_endpoint_auth_method" is "${o}"`);break;case"private_key_jwt":{if(!i)throw new TypeError(`"token_endpoint_auth_signing_alg" must be provided when "token_endpoint_auth_method" is "${o}"`);if(!e)throw new TypeError(`Client authentication method "${o}" requires a keyset`);let a=Array.from(e.list({usage:"sign"})).filter(c=>c.kid);if(!a.length)throw new TypeError(`Client authentication method "${o}" requires at least one active signing key with a "kid" property`);if(!a.some(c=>c.algorithms.includes(Pe)))throw new TypeError(`Client authentication method "${o}" requires at least one active "${Pe}" signing key`);if(r.jwks){for(let c of a)if(!r.jwks.keys.some(l=>l.kid===c.kid&&!l.revoked))throw new TypeError(`Missing or inactive key "${c.kid}" in jwks. Make sure that every signing key of the Keyset is declared as an active key in the Metadata's JWKS.`)}else if(!r.jwks_uri)throw new TypeError(`Client authentication method "${o}" requires a JWKS`);break}default:throw new TypeError(`Unsupported "token_endpoint_auth_method" value: ${o}`)}return r}var hn=class{static async fetchMetadata({clientId:e,fetch:r=globalThis.fetch,signal:n}){n?.throwIfAborted();let o=new Request(e,{redirect:"error",signal:n}),i=await r(o);if(i.status!==200)throw await i.body?.cancel?.(),new TypeError(`Failed to fetch client metadata: ${i.status}`);let a=i.headers.get("content-type")?.split(";")[0].trim();if(a!=="application/json")throw await i.body?.cancel?.(),new TypeError(`Invalid client metadata content type: ${a}`);let c=await i.json();return n?.throwIfAborted(),Lo.parse(c)}constructor(e){let{stateStore:r,sessionStore:n,dpopNonceCache:o=new _e({ttl:6e4,max:100}),responseMode:i,clientMetadata:a,runtimeImplementation:c,keyset:l}=e;this.keyset=l?l instanceof Mi?l:new Mi(l):void 0,this.clientMetadata=hf(a,this.keyset),this.responseMode=i,this.runtime=new Qo(c),this.fetch=e.fetch??globalThis.fetch,this.oauthResolver=tf(e),this.serverFactory=new Yo(this.clientMetadata,this.runtime,this.oauthResolver,this.fetch,this.keyset,o),this.stateStore=r,this.sessionGetter=new es(n,this.serverFactory,this.runtime,e)}get identityResolver(){return this.oauthResolver.identityResolver}get jwks(){return this.keyset?.publicJwks??{keys:[]}}async authorize(e,{signal:r,...n}={}){let o=n?.redirect_uri??this.clientMetadata.redirect_uris[0];if(!this.clientMetadata.redirect_uris.includes(o))throw new TypeError("Invalid redirect_uri");let{identityInfo:i,metadata:a}=await this.oauthResolver.resolve(e,{signal:r}),c=await this.runtime.generatePKCE(),l=await this.runtime.generateKey(a.dpop_signing_alg_values_supported||[Pe]),u=nf(a,this.clientMetadata,this.keyset),d=await this.runtime.generateNonce();await this.stateStore.set(d,{iss:a.issuer,dpopKey:l,authMethod:u,verifier:c.verifier,appState:n?.state});let f={...n,client_id:this.clientMetadata.client_id,redirect_uri:o,code_challenge:c.challenge,code_challenge_method:c.method,state:d,login_hint:i?i.handle!==on?i.handle:i.did:void 0,response_mode:this.responseMode,response_type:"code",scope:n?.scope??this.clientMetadata.scope},p=new URL(a.authorization_endpoint);if(p.protocol!=="https:"&&p.protocol!=="http:")throw new TypeError(`Invalid authorization endpoint protocol: ${p.protocol}`);if(a.pushed_authorization_request_endpoint){let g=await(await this.serverFactory.fromMetadata(a,u,l)).request("pushed_authorization_request",f);return p.searchParams.set("client_id",this.clientMetadata.client_id),p.searchParams.set("request_uri",g.request_uri),p}else{if(a.require_pushed_authorization_requests)throw new Error("Server requires pushed authorization requests (PAR) but no PAR endpoint is available");for(let[g,y]of Object.entries(f))y&&p.searchParams.set(g,String(y));if(p.pathname.length+p.search.length<2048)return p;if(!a.pushed_authorization_request_endpoint)throw new Error("Login URL too long")}throw new Error("Server does not support pushed authorization requests (PAR)")}async abortRequest(e){e.searchParams.get("request_uri")}async callback(e,r={}){if(e.get("response")!=null)throw new B(e,"JARM not supported");let o=e.get("iss"),i=e.get("state"),a=e.get("error"),c=e.get("code");if(!i)throw new B(e,'Missing "state" parameter');let l=await this.stateStore.get(i);if(l)await this.stateStore.del(i);else throw new B(e,`Unknown authorization session "${i}"`);try{if(a!=null)throw new B(e,void 0,l.appState);if(!c)throw new B(e,'Missing "code" query param',l.appState);let u=await this.serverFactory.fromIssuer(l.iss,l.authMethod,l.dpopKey);if(o!=null){if(!u.issuer)throw new B(e,"Issuer not found in metadata",l.appState);if(u.issuer!==o)throw new B(e,"Issuer mismatch",l.appState)}else if(u.serverMetadata.authorization_response_iss_parameter_supported)throw new B(e,"iss missing from the response",l.appState);let d=await u.exchangeCode(c,l.verifier,r?.redirect_uri??u.clientMetadata.redirect_uris[0]);try{await this.revoke(d.sub)}catch{}try{return await this.sessionGetter.setStored(d.sub,{dpopKey:l.dpopKey,authMethod:u.authMethod,tokenSet:d}),{session:this.createSession(u,d.sub),state:l.appState??null}}catch(f){throw await u.revoke(d.refresh_token||d.access_token),f}}catch(u){throw B.from(u,e,l.appState)}}async restore(e,r="auto"){Ei(e);let{dpopKey:n,authMethod:o,tokenSet:i}=await this.sessionGetter.getSession(e,r);try{let a=await this.serverFactory.fromIssuer(i.iss,o,n,{noCache:r===!0,allowStale:r===!1});return this.createSession(a,e)}catch(a){throw a instanceof Oe&&await this.sessionGetter.delStored(e,a),a}}async revoke(e){Ei(e);let r=await this.sessionGetter.getSession(e,!1).catch(a=>{if(da(a))return null;throw a});if(!r)return;let{dpopKey:n,authMethod:o,tokenSet:i}=r;try{await(await this.serverFactory.fromIssuer(i.iss,o,n)).revoke(i.access_token)}finally{await this.sessionGetter.delStored(e,new ct(e))}}createSession(e,r){return new Xo(e,r,this.sessionGetter,this.fetch)}};var V2=gr(Sr(),1);var H2=gr(Sr(),1);function Kw(t,e,r){let n=()=>{t.removeEventListener("success",o),t.removeEventListener("error",i)},o=()=>{e(t.result),n()},i=()=>{r(t.error||new Error("Unknown error")),n()};t.addEventListener("success",o),t.addEventListener("error",i)}function Y(t){return new Promise((e,r)=>{Kw(t,e,r)})}var ts=class{constructor(e){this.idbIndex=e}count(e){return Y(this.idbIndex.count(e))}get(e){return Y(this.idbIndex.get(e))}getKey(e){return Y(this.idbIndex.getKey(e))}getAll(e,r){return Y(this.idbIndex.getAll(e,r))}getAllKeys(e,r){return Y(this.idbIndex.getAllKeys(e,r))}deleteAll(e){return new Promise((r,n)=>{let o=this.idbIndex.openCursor(e);o.onsuccess=function(i){let a=i.target.result;a?(a.delete(),a.continue()):r()},o.onerror=function(i){n(i.target?.error||new Error("Unexpected error"))}})}};var rs=class{constructor(e){this.idbObjStore=e}get name(){return this.idbObjStore.name}index(e){return new ts(this.idbObjStore.index(e))}get(e){return Y(this.idbObjStore.get(e))}getKey(e){return Y(this.idbObjStore.getKey(e))}getAll(e,r){return Y(this.idbObjStore.getAll(e,r))}getAllKeys(e,r){return Y(this.idbObjStore.getAllKeys(e,r))}add(e,r){return Y(this.idbObjStore.add(e,r))}put(e,r){return Y(this.idbObjStore.put(e,r))}delete(e){return Y(this.idbObjStore.delete(e))}clear(){return Y(this.idbObjStore.clear())}};var ns=class{#e;constructor(e){this.#e=e;let r=()=>{o()},n=()=>{o()},o=()=>{this.#e=null,e.removeEventListener("abort",r),e.removeEventListener("complete",n)};e.addEventListener("abort",r),e.addEventListener("complete",n)}get tx(){if(!this.#e)throw new Error("Transaction already ended");return this.#e}async abort(){let{tx:e}=this;this.#e=null,e.abort()}async commit(){let{tx:e}=this;this.#e=null,e.commit?.()}objectStore(e){let r=this.tx.objectStore(e);return new rs(r)}[Symbol.dispose](){this.#e&&this.commit()}};var os=class t{static async open(e,r,n){let o=await new Promise((i,a)=>{let c=indexedDB.open(e,r.length);c.onerror=()=>a(c.error),c.onsuccess=()=>i(c.result),c.onupgradeneeded=({oldVersion:l,newVersion:u})=>{let d=c.result;try{for(let f=l;f<(u??r.length);++f){let p=r[f];if(p)p(d);else throw new Error(`Missing migration for version ${f}`)}}catch(f){d.close(),a(f)}}});return new t(o,n)}#e;constructor(e,r){this.txOptions=r,this.#e=e;let n=()=>{this.#e=null,e.removeEventListener("versionchange",n),e.removeEventListener("close",n),e.close()};e.addEventListener("versionchange",n),e.addEventListener("close",n)}get db(){if(!this.#e)throw new Error("Database closed");return this.#e}get name(){return this.db.name}get objectStoreNames(){return this.db.objectStoreNames}get version(){return this.db.version}async transaction(e,r,n){return new Promise(async(o,i)=>{try{let a=this.db.transaction(e,r,this.txOptions),c={done:!1};a.oncomplete=()=>{c.done?o(c.value):i(new Error("Transaction completed without result"))},a.onerror=()=>i(a.error),a.onabort=()=>i(a.error||new Error("Transaction aborted"));try{c={done:!0,value:await n(new ns(a))},a.commit()}catch(l){throw a.abort(),l}}catch(a){i(a)}})}close(){let{db:e}=this;this.#e=null,e.close()}async[Symbol.asyncDispose](){this.#e&&await this.close()}};function mf(t){if(!(t instanceof Ct)||!t.kid)throw new Error("Invalid key object");return{keyId:t.kid,keyPair:t.cryptoKeyPair}}async function yf(t){return Ct.fromKeypair(t.keyPair,t.keyId)}var gf=["state","session","didCache","dpopNonceCache","handleCache","authorizationServerMetadataCache","protectedResourceMetadataCache"],ss=class{#e;#o;constructor(e){this.#e=os.open(e?.name??"@atproto-oauth-client",[r=>{for(let n of gf)r.createObjectStore(n,{autoIncrement:!0}).createIndex("expiresAt","expiresAt",{unique:!1})}],{durability:e?.durability??"strict"}),this.#o=setInterval(()=>{this.cleanup()},e?.cleanupInterval??3e4)}async run(e,r,n){return await(await this.#e).transaction([e],r,i=>n(i.objectStore(e)))}createStore(e,{encode:r,decode:n,expiresAt:o}){return{get:async i=>{let a=await this.run(e,"readonly",c=>c.get(i));if(a!==void 0){if(a.expiresAt!=null&&new Date(a.expiresAt)<new Date){await this.run(e,"readwrite",c=>c.delete(i));return}return n(a.value)}},set:async(i,a)=>{let c={value:await r(a),expiresAt:o(a)?.toISOString()};await this.run(e,"readwrite",l=>l.put(c,i))},del:async i=>{await this.run(e,"readwrite",a=>a.delete(i))}}}getSessionStore(){return this.createStore("session",{expiresAt:({tokenSet:e})=>e.refresh_token||e.expires_at==null?null:new Date(e.expires_at),encode:({dpopKey:e,...r})=>({...r,dpopKey:mf(e)}),decode:async({dpopKey:e,...r})=>({...r,dpopKey:await yf(e)})})}getStateStore(){return this.createStore("state",{expiresAt:e=>new Date(Date.now()+10*6e4),encode:({dpopKey:e,...r})=>({...r,dpopKey:mf(e)}),decode:async({dpopKey:e,...r})=>({...r,dpopKey:await yf(e)})})}getDpopNonceCache(){return this.createStore("dpopNonceCache",{expiresAt:e=>new Date(Date.now()+6e5),encode:e=>e,decode:e=>e})}getDidCache(){return this.createStore("didCache",{expiresAt:e=>new Date(Date.now()+6e4),encode:e=>e,decode:e=>e})}getHandleCache(){return this.createStore("handleCache",{expiresAt:e=>new Date(Date.now()+6e4),encode:e=>e,decode:e=>e})}getAuthorizationServerMetadataCache(){return this.createStore("authorizationServerMetadataCache",{expiresAt:e=>new Date(Date.now()+6e4),encode:e=>e,decode:e=>e})}getProtectedResourceMetadataCache(){return this.createStore("protectedResourceMetadataCache",{expiresAt:e=>new Date(Date.now()+6e4),encode:e=>e,decode:e=>e})}async cleanup(){let e=await this.#e;for(let r of gf)await e.transaction([r],"readwrite",n=>n.objectStore(r).index("expiresAt").deleteAll(IDBKeyRange.upperBound(Date.now())))}async[Symbol.asyncDispose](){clearInterval(this.#o),this.#o=void 0;let e=this.#e;this.#e=Promise.reject(new Error("Database has been disposed")),this.#e.catch(()=>null);let r=await e.catch(()=>null);r&&await r[Symbol.asyncDispose]()}};var Dw=typeof navigator<"u"&&navigator.locks?.request?(t,e)=>navigator.locks.request(t,{mode:"exclusive"},async()=>e()):void 0,is=class{constructor(){if(this.requestLock=Dw,typeof crypto!="object"||!crypto?.subtle)throw new Error("Crypto with CryptoSubtle is required. If running in a browser, make sure the current page is loaded over HTTPS.");this.requestLock||console.warn("Locks API not available. You should consider using a more recent browser.")}async createKey(e){return Ct.generate(e)}getRandomValues(e){return crypto.getRandomValues(new Uint8Array(e))}async digest(e,{name:r}){switch(r){case"sha256":case"sha384":case"sha512":{let n=await crypto.subtle.digest(`SHA-${r.slice(3)}`,e);return new Uint8Array(n)}default:throw new Error(`Unsupported digest algorithm: ${r}`)}}};var yr=class extends Error{constructor(){super("Login complete, please close the popup window."),this.code="LOGIN_CONTINUED_IN_PARENT_WINDOW"}};function fa(t,e="127.0.0.1"){if(!sn(t.hostname))throw new TypeError(`Expected a loopback host, got ${t.hostname}`);let r=`http://${t.hostname==="localhost"?e:t.hostname}${t.port&&!t.port.startsWith(":")?`:${t.port}`:t.port}${t.pathname}`;return`http://localhost${t.pathname==="/"?"":t.pathname}?redirect_uri=${encodeURIComponent(r)}`}var Ke="@@atproto/oauth-client-browser",wf=`${Ke}(popup-channel)`,mn=`${Ke}(popup-state):`,pa=new BroadcastChannel(`${Ke}(synchronization-channel:2)`),jw=new is,as=class t extends hn{static async load({clientId:e,...r}){if(e.startsWith("http:")){let n=Xi(e);return new t({clientMetadata:n,...r})}else if(e.startsWith("https:")){No(e);let n=await hn.fetchMetadata({clientId:e,...r});return new t({...r,clientMetadata:n})}else throw new TypeError(`Invalid client id: ${e}`)}constructor({clientMetadata:e=Xi(fa(window.location)),responseMode:r="fragment",...n}){if(!globalThis.crypto?.subtle)throw new Error("WebCrypto API is required");if(!["query","fragment"].includes(r))throw new TypeError(`Invalid response mode: ${r}`);let o=new ss;super({...n,clientMetadata:e,responseMode:r,keyset:void 0,runtimeImplementation:jw,sessionStore:o.getSessionStore(),stateStore:o.getStateStore(),didCache:o.getDidCache(),handleCache:o.getHandleCache(),dpopNonceCache:o.getDpopNonceCache(),authorizationServerMetadataCache:o.getAuthorizationServerMetadataCache(),protectedResourceMetadataCache:o.getProtectedResourceMetadataCache(),onSessionDeleted:async(a,c)=>(localStorage.getItem(`${Ke}(sub)`)===a&&localStorage.removeItem(`${Ke}(sub)`),pa.postMessage({name:"onSessionDeleted",args:[a,c]}),n.onSessionDeleted?.call(null,a,c)),onSessionUpdated:async(a,c)=>(pa.postMessage({name:"onSessionUpdated",args:[a,c]}),n.onSessionUpdated?.call(null,a,c))}),this.ac=new AbortController,this.database=o;let{signal:i}=this.ac;pa.addEventListener("message",a=>{if(a.source===window)return;let{name:c,args:l}=a.data,u=n[c];u?.(...l)},{signal:i})}async init(e){let r=this.readCallbackParams();if(r){let n=this.findRedirectUrl();if(n)return this.initCallback(r,n)}return this.initRestore(e)}async initRestore(e){await Jw(this.clientMetadata);let r=localStorage.getItem(`${Ke}(sub)`);if(r)try{return{session:await this.restore(r,e)}}catch(n){throw localStorage.removeItem(`${Ke}(sub)`),n}}async restore(e,r){let n=await super.restore(e,r);return localStorage.setItem(`${Ke}(sub)`,n.sub),n}async revoke(e){return localStorage.removeItem(`${Ke}(sub)`),super.revoke(e)}async signIn(e,r){return r?.display==="popup"?this.signInPopup(e,r):this.signInRedirect(e,r)}async signInRedirect(e,r){let n=await this.authorize(e,r);return window.location.href=n.href,new Promise((o,i)=>{setTimeout(a=>{this.abortRequest(n).then(()=>i(a),c=>i(new AggregateError([a,c])))},5e3,new Error("User navigated back"))})}async signInPopup(e,r){let n=r?.popupName??"_blank",o=r?.popupFeatures??"width=600,height=600,menubar=no,toolbar=no",i=window.open("about:blank",n,o),a=`${Math.random().toString(36).slice(2)}`,c=await this.authorize(e,{...r,state:`${mn}${a}`,display:r?.display??"popup"});return r?.signal?.throwIfAborted(),i?i.window.location.href=c.href:i=window.open(c.href,n,o),i?.focus(),new Promise((l,u)=>{let d=new BroadcastChannel(wf),f=()=>{clearTimeout(m),d.removeEventListener("message",g),d.close(),r?.signal?.removeEventListener("abort",p),i?.close()},p=()=>{u(new Error(r?.signal?.aborted?"Aborted":"Timeout")),f()};r?.signal?.addEventListener("abort",p);let m=setTimeout(p,5*6e4),g=async({data:y})=>{if(y.key!==a||!("result"in y))return;d.postMessage({key:a,ack:!0}),f();let{result:_}=y;if(_.status==="fulfilled"){let w=_.value;try{r?.signal?.throwIfAborted(),l(await this.restore(w,!1))}catch(K){u(K),this.revoke(w)}}else{let{message:w,params:K}=_.reason;u(new B(new URLSearchParams(K),w))}};d.addEventListener("message",g)})}findRedirectUrl(){for(let e of this.clientMetadata.redirect_uris){let r=new URL(e);if(location.origin===r.origin&&location.pathname===r.pathname)return e}}readCallbackParams(){let e=this.responseMode==="fragment"?new URLSearchParams(location.hash.slice(1)):new URLSearchParams(location.search);return!e.has("state")||!(e.has("code")||e.has("error"))?null:e}async initCallback(e=this.readCallbackParams(),r=this.findRedirectUrl()){if(!e)throw new TypeError("No OAuth callback parameters found in the URL");this.responseMode==="fragment"?history.replaceState(null,"",location.pathname+location.search):this.responseMode==="query"&&history.replaceState(null,"",location.pathname);let n=o=>{let i=new BroadcastChannel(wf);return new Promise(a=>{let c=d=>{clearTimeout(u),i.removeEventListener("message",l),i.close(),a(d)},l=({data:d})=>{"ack"in d&&o.key===d.key&&c(!0)};i.addEventListener("message",l),i.postMessage(o);let u=setTimeout(c,500,!1)})};return this.callback(e,{redirect_uri:r}).then(async o=>{if(o.state?.startsWith(mn))throw await n({key:o.state.slice(mn.length),result:{status:"fulfilled",value:o.session.sub}})||await o.session.signOut(),new yr;return localStorage.setItem(`${Ke}(sub)`,o.session.sub),o}).catch(async o=>{throw o instanceof B&&o.state?.startsWith(mn)?(await n({key:o.state.slice(mn.length),result:{status:"rejected",reason:{message:o.message,params:Array.from(o.params.entries())}}}),new yr):o}).catch(o=>{throw o instanceof yr&&window.close(),o})}async[Symbol.asyncDispose](){try{this.ac.abort()}finally{await this.database[Symbol.asyncDispose]()}}async dispose(){await this[Symbol.asyncDispose]()}};function Jw(t){if(!wd(t.client_id)||window.location.hostname!=="localhost")return;let e=new URL(window.location.href);for(let r of t.redirect_uris){let n=new URL(r);if((n.hostname==="127.0.0.1"||n.hostname==="[::1]")&&(!n.port||n.port===e.port)&&n.protocol===e.protocol&&n.pathname===e.pathname)throw n.port=e.port,window.location.href=n.href,new Error("Redirecting to loopback IP...")}throw new Error(`Please use the loopback IP address instead of ${e}`)}var _f="https://also.here/polka/oauth-client-metadata.json",yn="here.also.polka.example",ls="here.also.polka.",D=t=>document.getElementById(t),U=t=>{D("status").textContent=t},ha=t=>{U(""),D("history").append(`${new Date().toLocaleTimeString()}  ${t}
-`)},$w={lat:34.0562,lng:-118.2365,label:"default: union station, los angeles"},z,gn=null;function xf({lat:t,lng:e,label:r}){let i=[e-.01,t-.006,e+.01,t+.006].map(a=>a.toFixed(6)).join(",");D("map").src=`https://www.openstreetmap.org/export/embed.html?bbox=${i}&layer=mapnik&marker=${t},${e}`,D("osm").href=`https://www.openstreetmap.org/?mlat=${t}&mlon=${e}#map=17/${t}/${e}`,D("where").textContent=`${t.toFixed(6)}, ${e.toFixed(6)} (${r})`}function vf(){return new Promise((t,e)=>{if(!navigator.geolocation)return e(new Error("geolocation is not available in this browser"));U("asking for location..."),navigator.geolocation.getCurrentPosition(({coords:r})=>{gn={lat:r.latitude,lng:r.longitude,accuracy:r.accuracy},xf({...gn,label:`current, \xB1${Math.round(gn.accuracy)} m`}),U(""),t(gn)},r=>e(new Error("location: "+r.message)),{enableHighAccuracy:!0,timeout:15e3})})}var cs=null;async function wn(t,e,r){let n=e?"?"+new URLSearchParams(e):"",o=await z.fetchHandler(`/xrpc/${t}${n}`,r?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(r)}:{method:"GET"}),i=await o.json().catch(()=>({}));if(!o.ok)throw new Error(`${o.status} ${i.error||""} ${i.message||""}`.trim());return i}async function Uw(){let{collections:t=[]}=await wn("com.atproto.repo.describeRepo",{repo:z.did}),e=[];for(let r of t.filter(n=>n.startsWith(ls))){let n;do{let o=await wn("com.atproto.repo.listRecords",{repo:z.did,collection:r,limit:"100",...n?{cursor:n}:{}});for(let i of o.records)e.push({collection:r,rkey:i.uri.split("/").pop()});n=o.cursor}while(n)}return e}function ma(){cs=null,D("delete").textContent=`[delete all records in ${ls}*]`,D("cancel").hidden=!0}function bf(){D("signed-out").hidden=!!z,D("signed-in").hidden=!z,z&&(D("who").textContent=z.did,wn("com.atproto.repo.describeRepo",{repo:z.did}).then(({handle:t,handleIsCorrect:e})=>{t&&e!==!1&&(D("who").textContent=`${t} with ${z.did}`)}).catch(()=>{}),D("browse").href=`https://pdsls.dev/at://${z.did}/${yn}`)}async function Ww(){if(xf($w),D("ask").onclick=()=>vf().catch(r=>U("error: "+r.message)),location.origin!==new URL(_f).origin){U("open https://also.here/polka/ to sign in");return}let t=await as.load({clientId:_f,handleResolver:"https://bsky.social"});z=(await t.init())?.session,bf(),D("login").onsubmit=async r=>{r.preventDefault();let n=D("handle").value.trim();if(n){U("redirecting...");try{await t.signIn(n)}catch(o){U("sign in failed: "+o.message)}}},D("write").onclick=async()=>{U("writing...");let r=await z.fetchHandler("/xrpc/com.atproto.repo.createRecord",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({repo:z.did,collection:yn,record:{$type:yn,createdAt:new Date().toISOString()}})}),n=await r.json();r.ok?ha("wrote "+n.uri):U("error: "+JSON.stringify(n))},D("write-location").onclick=async()=>{try{let r=gn||await vf();U("writing location...");let n=await wn("com.atproto.repo.createRecord",null,{repo:z.did,collection:yn,record:{$type:yn,createdAt:new Date().toISOString(),location:{$type:"community.lexicon.location.geo",latitude:r.lat.toFixed(6),longitude:r.lng.toFixed(6)}}});ha(`wrote location ${r.lat.toFixed(6)}, ${r.lng.toFixed(6)} ${n.uri}`)}catch(r){U("error: "+r.message)}},D("delete").onclick=async()=>{try{if(!cs){U("counting records...");let n=await Uw();if(!n.length){U(`no records in ${ls}*`);return}let o={};for(let i of n)o[i.collection]=(o[i.collection]||0)+1;cs=n,D("delete").textContent=`[confirm: delete ${n.length} records]`,D("cancel").hidden=!1,U(Object.entries(o).map(([i,a])=>`${i}: ${a}`).join(`
-`));return}let r=cs;ma();for(let n=0;n<r.length;n+=100)U(`deleting ${n+1}-${Math.min(n+100,r.length)} of ${r.length}...`),await wn("com.atproto.repo.applyWrites",null,{repo:z.did,writes:r.slice(n,n+100).map(({collection:o,rkey:i})=>({$type:"com.atproto.repo.applyWrites#delete",collection:o,rkey:i}))});ha(`deleted ${r.length} records in ${ls}*`)}catch(r){ma();let n=/403|scope|Forbidden/i.test(r.message)?`
-missing permission: sign out and sign in again to grant delete access`:"";U("error: "+r.message+n)}},D("cancel").onclick=()=>{ma(),U("cancelled")},D("logout").onclick=async()=>{await z.signOut(),z=void 0,bf(),U("signed out")}}Ww().catch(t=>U("error: "+t.message));
+var __create = Object.create;
+var __defProp = Object.defineProperty;
+var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+var __getOwnPropNames = Object.getOwnPropertyNames;
+var __getProtoOf = Object.getPrototypeOf;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __commonJS = (cb, mod) => function __require() {
+  return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
+};
+var __export = (target, all) => {
+  for (var name in all)
+    __defProp(target, name, { get: all[name], enumerable: true });
+};
+var __copyProps = (to, from2, except, desc) => {
+  if (from2 && typeof from2 === "object" || typeof from2 === "function") {
+    for (let key of __getOwnPropNames(from2))
+      if (!__hasOwnProp.call(to, key) && key !== except)
+        __defProp(to, key, { get: () => from2[key], enumerable: !(desc = __getOwnPropDesc(from2, key)) || desc.enumerable });
+  }
+  return to;
+};
+var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__getProtoOf(mod)) : {}, __copyProps(
+  // If the importer is in node compatibility mode or this is not an ESM
+  // file that has been converted to a CommonJS file using a Babel-
+  // compatible transform (i.e. "__esModule" has not been set), then set
+  // "default" to the CommonJS "module.exports" for node compatibility.
+  isNodeMode || !mod || !mod.__esModule ? __defProp(target, "default", { value: mod, enumerable: true }) : target,
+  mod
+));
+
+// node_modules/core-js/internals/global-this.js
+var require_global_this = __commonJS({
+  "node_modules/core-js/internals/global-this.js"(exports, module) {
+    "use strict";
+    var check2 = function(it) {
+      return it && it.Math === Math && it;
+    };
+    module.exports = // eslint-disable-next-line es/no-global-this -- safe
+    check2(typeof globalThis == "object" && globalThis) || check2(typeof window == "object" && window) || // eslint-disable-next-line no-restricted-globals -- safe
+    check2(typeof self == "object" && self) || check2(typeof global == "object" && global) || check2(typeof exports == "object" && exports) || // eslint-disable-next-line no-new-func -- fallback
+    /* @__PURE__ */ function() {
+      return this;
+    }() || Function("return this")();
+  }
+});
+
+// node_modules/core-js/internals/path.js
+var require_path = __commonJS({
+  "node_modules/core-js/internals/path.js"(exports, module) {
+    "use strict";
+    var globalThis2 = require_global_this();
+    module.exports = globalThis2;
+  }
+});
+
+// node_modules/core-js/internals/fails.js
+var require_fails = __commonJS({
+  "node_modules/core-js/internals/fails.js"(exports, module) {
+    "use strict";
+    module.exports = function(exec) {
+      try {
+        return !!exec();
+      } catch (error) {
+        return true;
+      }
+    };
+  }
+});
+
+// node_modules/core-js/internals/function-bind-native.js
+var require_function_bind_native = __commonJS({
+  "node_modules/core-js/internals/function-bind-native.js"(exports, module) {
+    "use strict";
+    var fails = require_fails();
+    module.exports = !fails(function() {
+      var test = function() {
+      }.bind();
+      return typeof test != "function" || test.hasOwnProperty("prototype");
+    });
+  }
+});
+
+// node_modules/core-js/internals/function-uncurry-this.js
+var require_function_uncurry_this = __commonJS({
+  "node_modules/core-js/internals/function-uncurry-this.js"(exports, module) {
+    "use strict";
+    var NATIVE_BIND = require_function_bind_native();
+    var FunctionPrototype = Function.prototype;
+    var call = FunctionPrototype.call;
+    var uncurryThisWithBind = NATIVE_BIND && FunctionPrototype.bind.bind(call, call);
+    module.exports = NATIVE_BIND ? uncurryThisWithBind : function(fn) {
+      return function() {
+        return call.apply(fn, arguments);
+      };
+    };
+  }
+});
+
+// node_modules/core-js/internals/is-null-or-undefined.js
+var require_is_null_or_undefined = __commonJS({
+  "node_modules/core-js/internals/is-null-or-undefined.js"(exports, module) {
+    "use strict";
+    module.exports = function(it) {
+      return it === null || it === void 0;
+    };
+  }
+});
+
+// node_modules/core-js/internals/require-object-coercible.js
+var require_require_object_coercible = __commonJS({
+  "node_modules/core-js/internals/require-object-coercible.js"(exports, module) {
+    "use strict";
+    var isNullOrUndefined = require_is_null_or_undefined();
+    var $TypeError = TypeError;
+    module.exports = function(it) {
+      if (isNullOrUndefined(it)) throw new $TypeError("Can't call method on " + it);
+      return it;
+    };
+  }
+});
+
+// node_modules/core-js/internals/to-object.js
+var require_to_object = __commonJS({
+  "node_modules/core-js/internals/to-object.js"(exports, module) {
+    "use strict";
+    var requireObjectCoercible = require_require_object_coercible();
+    var $Object = Object;
+    module.exports = function(argument) {
+      return $Object(requireObjectCoercible(argument));
+    };
+  }
+});
+
+// node_modules/core-js/internals/has-own-property.js
+var require_has_own_property = __commonJS({
+  "node_modules/core-js/internals/has-own-property.js"(exports, module) {
+    "use strict";
+    var uncurryThis = require_function_uncurry_this();
+    var toObject = require_to_object();
+    var hasOwnProperty = uncurryThis({}.hasOwnProperty);
+    module.exports = Object.hasOwn || function hasOwn(it, key) {
+      return hasOwnProperty(toObject(it), key);
+    };
+  }
+});
+
+// node_modules/core-js/internals/is-pure.js
+var require_is_pure = __commonJS({
+  "node_modules/core-js/internals/is-pure.js"(exports, module) {
+    "use strict";
+    module.exports = false;
+  }
+});
+
+// node_modules/core-js/internals/define-global-property.js
+var require_define_global_property = __commonJS({
+  "node_modules/core-js/internals/define-global-property.js"(exports, module) {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var defineProperty = Object.defineProperty;
+    module.exports = function(key, value) {
+      try {
+        defineProperty(globalThis2, key, { value, configurable: true, writable: true });
+      } catch (error) {
+        globalThis2[key] = value;
+      }
+      return value;
+    };
+  }
+});
+
+// node_modules/core-js/internals/shared-store.js
+var require_shared_store = __commonJS({
+  "node_modules/core-js/internals/shared-store.js"(exports, module) {
+    "use strict";
+    var IS_PURE = require_is_pure();
+    var globalThis2 = require_global_this();
+    var defineGlobalProperty = require_define_global_property();
+    var SHARED = "__core-js_shared__";
+    var store = module.exports = globalThis2[SHARED] || defineGlobalProperty(SHARED, {});
+    (store.versions || (store.versions = [])).push({
+      version: "3.51.0",
+      mode: IS_PURE ? "pure" : "global",
+      copyright: "\xA9 2013\u20132025 Denis Pushkarev (zloirock.ru), 2025\u20132026 CoreJS Company (core-js.io). All rights reserved.",
+      license: "https://github.com/zloirock/core-js/blob/v3.51.0/LICENSE",
+      source: "https://github.com/zloirock/core-js"
+    });
+  }
+});
+
+// node_modules/core-js/internals/shared.js
+var require_shared = __commonJS({
+  "node_modules/core-js/internals/shared.js"(exports, module) {
+    "use strict";
+    var store = require_shared_store();
+    var create = Object.create || Object;
+    module.exports = function(key, value) {
+      return store[key] || (store[key] = value || create(null));
+    };
+  }
+});
+
+// node_modules/core-js/internals/uid.js
+var require_uid = __commonJS({
+  "node_modules/core-js/internals/uid.js"(exports, module) {
+    "use strict";
+    var uncurryThis = require_function_uncurry_this();
+    var id = 0;
+    var postfix = Math.random();
+    var toString = uncurryThis(1.1.toString);
+    module.exports = function(key) {
+      return "Symbol(" + (key === void 0 ? "" : key) + ")_" + toString(++id + postfix, 36);
+    };
+  }
+});
+
+// node_modules/core-js/internals/environment-user-agent.js
+var require_environment_user_agent = __commonJS({
+  "node_modules/core-js/internals/environment-user-agent.js"(exports, module) {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var navigator2 = globalThis2.navigator;
+    var userAgent = navigator2 && navigator2.userAgent;
+    module.exports = userAgent ? String(userAgent) : "";
+  }
+});
+
+// node_modules/core-js/internals/environment-v8-version.js
+var require_environment_v8_version = __commonJS({
+  "node_modules/core-js/internals/environment-v8-version.js"(exports, module) {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var userAgent = require_environment_user_agent();
+    var process6 = globalThis2.process;
+    var Deno = globalThis2.Deno;
+    var versions = process6 && process6.versions || Deno && Deno.version;
+    var v8 = versions && versions.v8;
+    var match;
+    var version;
+    if (v8) {
+      match = v8.split(".");
+      version = match[0] > 0 && match[0] < 4 ? 1 : +(match[0] + match[1]);
+    }
+    if (!version && userAgent) {
+      match = userAgent.match(/Edge\/(\d+)/);
+      if (!match || match[1] >= 74) {
+        match = userAgent.match(/Chrome\/(\d+)/);
+        if (match) version = +match[1];
+      }
+    }
+    module.exports = version;
+  }
+});
+
+// node_modules/core-js/internals/symbol-constructor-detection.js
+var require_symbol_constructor_detection = __commonJS({
+  "node_modules/core-js/internals/symbol-constructor-detection.js"(exports, module) {
+    "use strict";
+    var V8_VERSION = require_environment_v8_version();
+    var fails = require_fails();
+    var globalThis2 = require_global_this();
+    var $String = globalThis2.String;
+    module.exports = !!Object.getOwnPropertySymbols && !fails(function() {
+      var symbol = Symbol("symbol detection");
+      return !$String(symbol) || !(Object(symbol) instanceof Symbol) || // Chrome 38-40 symbols are not inherited from DOM collections prototypes to instances
+      !Symbol.sham && V8_VERSION && V8_VERSION < 41;
+    });
+  }
+});
+
+// node_modules/core-js/internals/use-symbol-as-uid.js
+var require_use_symbol_as_uid = __commonJS({
+  "node_modules/core-js/internals/use-symbol-as-uid.js"(exports, module) {
+    "use strict";
+    var NATIVE_SYMBOL = require_symbol_constructor_detection();
+    module.exports = NATIVE_SYMBOL && !Symbol.sham && typeof Symbol.iterator == "symbol";
+  }
+});
+
+// node_modules/core-js/internals/well-known-symbol.js
+var require_well_known_symbol = __commonJS({
+  "node_modules/core-js/internals/well-known-symbol.js"(exports, module) {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var shared = require_shared();
+    var hasOwn = require_has_own_property();
+    var uid = require_uid();
+    var NATIVE_SYMBOL = require_symbol_constructor_detection();
+    var USE_SYMBOL_AS_UID = require_use_symbol_as_uid();
+    var Symbol2 = globalThis2.Symbol;
+    var WellKnownSymbolsStore = shared("wks");
+    var createWellKnownSymbol = USE_SYMBOL_AS_UID ? Symbol2["for"] || Symbol2 : Symbol2 && Symbol2.withoutSetter || uid;
+    module.exports = function(name) {
+      if (!hasOwn(WellKnownSymbolsStore, name)) {
+        WellKnownSymbolsStore[name] = NATIVE_SYMBOL && hasOwn(Symbol2, name) ? Symbol2[name] : createWellKnownSymbol("Symbol." + name);
+      }
+      return WellKnownSymbolsStore[name];
+    };
+  }
+});
+
+// node_modules/core-js/internals/well-known-symbol-wrapped.js
+var require_well_known_symbol_wrapped = __commonJS({
+  "node_modules/core-js/internals/well-known-symbol-wrapped.js"(exports) {
+    "use strict";
+    var wellKnownSymbol = require_well_known_symbol();
+    exports.f = wellKnownSymbol;
+  }
+});
+
+// node_modules/core-js/internals/descriptors.js
+var require_descriptors = __commonJS({
+  "node_modules/core-js/internals/descriptors.js"(exports, module) {
+    "use strict";
+    var fails = require_fails();
+    module.exports = !fails(function() {
+      return Object.defineProperty({}, 1, { get: function() {
+        return 7;
+      } })[1] !== 7;
+    });
+  }
+});
+
+// node_modules/core-js/internals/is-callable.js
+var require_is_callable = __commonJS({
+  "node_modules/core-js/internals/is-callable.js"(exports, module) {
+    "use strict";
+    var documentAll = typeof document == "object" && document.all;
+    module.exports = typeof documentAll == "undefined" && documentAll !== void 0 ? function(argument) {
+      return typeof argument == "function" || argument === documentAll;
+    } : function(argument) {
+      return typeof argument == "function";
+    };
+  }
+});
+
+// node_modules/core-js/internals/is-object.js
+var require_is_object = __commonJS({
+  "node_modules/core-js/internals/is-object.js"(exports, module) {
+    "use strict";
+    var isCallable = require_is_callable();
+    module.exports = function(it) {
+      return typeof it == "object" ? it !== null : isCallable(it);
+    };
+  }
+});
+
+// node_modules/core-js/internals/document-create-element.js
+var require_document_create_element = __commonJS({
+  "node_modules/core-js/internals/document-create-element.js"(exports, module) {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var isObject2 = require_is_object();
+    var document2 = globalThis2.document;
+    var EXISTS = isObject2(document2) && isObject2(document2.createElement);
+    module.exports = function(it) {
+      return EXISTS ? document2.createElement(it) : {};
+    };
+  }
+});
+
+// node_modules/core-js/internals/ie8-dom-define.js
+var require_ie8_dom_define = __commonJS({
+  "node_modules/core-js/internals/ie8-dom-define.js"(exports, module) {
+    "use strict";
+    var DESCRIPTORS = require_descriptors();
+    var fails = require_fails();
+    var createElement = require_document_create_element();
+    module.exports = !DESCRIPTORS && !fails(function() {
+      return Object.defineProperty(createElement("div"), "a", {
+        get: function() {
+          return 7;
+        }
+      }).a !== 7;
+    });
+  }
+});
+
+// node_modules/core-js/internals/v8-prototype-define-bug.js
+var require_v8_prototype_define_bug = __commonJS({
+  "node_modules/core-js/internals/v8-prototype-define-bug.js"(exports, module) {
+    "use strict";
+    var DESCRIPTORS = require_descriptors();
+    var fails = require_fails();
+    module.exports = DESCRIPTORS && fails(function() {
+      return Object.defineProperty(function() {
+      }, "prototype", {
+        value: 42,
+        writable: false
+      }).prototype !== 42;
+    });
+  }
+});
+
+// node_modules/core-js/internals/an-object.js
+var require_an_object = __commonJS({
+  "node_modules/core-js/internals/an-object.js"(exports, module) {
+    "use strict";
+    var isObject2 = require_is_object();
+    var $String = String;
+    var $TypeError = TypeError;
+    module.exports = function(argument) {
+      if (isObject2(argument)) return argument;
+      throw new $TypeError($String(argument) + " is not an object");
+    };
+  }
+});
+
+// node_modules/core-js/internals/function-call.js
+var require_function_call = __commonJS({
+  "node_modules/core-js/internals/function-call.js"(exports, module) {
+    "use strict";
+    var NATIVE_BIND = require_function_bind_native();
+    var call = Function.prototype.call;
+    module.exports = NATIVE_BIND ? call.bind(call) : function() {
+      return call.apply(call, arguments);
+    };
+  }
+});
+
+// node_modules/core-js/internals/get-built-in.js
+var require_get_built_in = __commonJS({
+  "node_modules/core-js/internals/get-built-in.js"(exports, module) {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var isCallable = require_is_callable();
+    var aFunction = function(argument) {
+      return isCallable(argument) ? argument : void 0;
+    };
+    module.exports = function(namespace, method) {
+      return arguments.length < 2 ? aFunction(globalThis2[namespace]) : globalThis2[namespace] && globalThis2[namespace][method];
+    };
+  }
+});
+
+// node_modules/core-js/internals/object-is-prototype-of.js
+var require_object_is_prototype_of = __commonJS({
+  "node_modules/core-js/internals/object-is-prototype-of.js"(exports, module) {
+    "use strict";
+    var uncurryThis = require_function_uncurry_this();
+    module.exports = uncurryThis({}.isPrototypeOf);
+  }
+});
+
+// node_modules/core-js/internals/is-symbol.js
+var require_is_symbol = __commonJS({
+  "node_modules/core-js/internals/is-symbol.js"(exports, module) {
+    "use strict";
+    var getBuiltIn = require_get_built_in();
+    var isCallable = require_is_callable();
+    var isPrototypeOf = require_object_is_prototype_of();
+    var USE_SYMBOL_AS_UID = require_use_symbol_as_uid();
+    var $Object = Object;
+    module.exports = USE_SYMBOL_AS_UID ? function(it) {
+      return typeof it == "symbol";
+    } : function(it) {
+      var $Symbol = getBuiltIn("Symbol");
+      return isCallable($Symbol) && isPrototypeOf($Symbol.prototype, $Object(it));
+    };
+  }
+});
+
+// node_modules/core-js/internals/try-to-string.js
+var require_try_to_string = __commonJS({
+  "node_modules/core-js/internals/try-to-string.js"(exports, module) {
+    "use strict";
+    var $String = String;
+    module.exports = function(argument) {
+      try {
+        return $String(argument);
+      } catch (error) {
+        return "Object";
+      }
+    };
+  }
+});
+
+// node_modules/core-js/internals/a-callable.js
+var require_a_callable = __commonJS({
+  "node_modules/core-js/internals/a-callable.js"(exports, module) {
+    "use strict";
+    var isCallable = require_is_callable();
+    var tryToString = require_try_to_string();
+    var $TypeError = TypeError;
+    module.exports = function(argument) {
+      if (isCallable(argument)) return argument;
+      throw new $TypeError(tryToString(argument) + " is not a function");
+    };
+  }
+});
+
+// node_modules/core-js/internals/get-method.js
+var require_get_method = __commonJS({
+  "node_modules/core-js/internals/get-method.js"(exports, module) {
+    "use strict";
+    var aCallable = require_a_callable();
+    var isNullOrUndefined = require_is_null_or_undefined();
+    module.exports = function(V, P) {
+      var func = V[P];
+      return isNullOrUndefined(func) ? void 0 : aCallable(func);
+    };
+  }
+});
+
+// node_modules/core-js/internals/ordinary-to-primitive.js
+var require_ordinary_to_primitive = __commonJS({
+  "node_modules/core-js/internals/ordinary-to-primitive.js"(exports, module) {
+    "use strict";
+    var call = require_function_call();
+    var isCallable = require_is_callable();
+    var isObject2 = require_is_object();
+    var $TypeError = TypeError;
+    module.exports = function(input, pref) {
+      var fn, val;
+      if (pref === "string" && isCallable(fn = input.toString) && !isObject2(val = call(fn, input))) return val;
+      if (isCallable(fn = input.valueOf) && !isObject2(val = call(fn, input))) return val;
+      if (pref !== "string" && isCallable(fn = input.toString) && !isObject2(val = call(fn, input))) return val;
+      throw new $TypeError("Can't convert object to primitive value");
+    };
+  }
+});
+
+// node_modules/core-js/internals/to-primitive.js
+var require_to_primitive = __commonJS({
+  "node_modules/core-js/internals/to-primitive.js"(exports, module) {
+    "use strict";
+    var call = require_function_call();
+    var isObject2 = require_is_object();
+    var isSymbol = require_is_symbol();
+    var getMethod = require_get_method();
+    var ordinaryToPrimitive = require_ordinary_to_primitive();
+    var wellKnownSymbol = require_well_known_symbol();
+    var $TypeError = TypeError;
+    var TO_PRIMITIVE = wellKnownSymbol("toPrimitive");
+    module.exports = function(input, pref) {
+      if (!isObject2(input) || isSymbol(input)) return input;
+      var exoticToPrim = getMethod(input, TO_PRIMITIVE);
+      var result;
+      if (exoticToPrim) {
+        if (pref === void 0) pref = "default";
+        result = call(exoticToPrim, input, pref);
+        if (!isObject2(result) || isSymbol(result)) return result;
+        throw new $TypeError("Can't convert object to primitive value");
+      }
+      if (pref === void 0) pref = "number";
+      return ordinaryToPrimitive(input, pref);
+    };
+  }
+});
+
+// node_modules/core-js/internals/to-property-key.js
+var require_to_property_key = __commonJS({
+  "node_modules/core-js/internals/to-property-key.js"(exports, module) {
+    "use strict";
+    var toPrimitive = require_to_primitive();
+    var isSymbol = require_is_symbol();
+    module.exports = function(argument) {
+      var key = toPrimitive(argument, "string");
+      return isSymbol(key) ? key : key + "";
+    };
+  }
+});
+
+// node_modules/core-js/internals/object-define-property.js
+var require_object_define_property = __commonJS({
+  "node_modules/core-js/internals/object-define-property.js"(exports) {
+    "use strict";
+    var DESCRIPTORS = require_descriptors();
+    var IE8_DOM_DEFINE = require_ie8_dom_define();
+    var V8_PROTOTYPE_DEFINE_BUG = require_v8_prototype_define_bug();
+    var anObject = require_an_object();
+    var toPropertyKey = require_to_property_key();
+    var $TypeError = TypeError;
+    var $defineProperty = Object.defineProperty;
+    var $getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
+    var ENUMERABLE = "enumerable";
+    var CONFIGURABLE = "configurable";
+    var WRITABLE = "writable";
+    exports.f = DESCRIPTORS ? V8_PROTOTYPE_DEFINE_BUG ? function defineProperty(O, P, Attributes) {
+      anObject(O);
+      P = toPropertyKey(P);
+      anObject(Attributes);
+      if (typeof O === "function" && P === "prototype" && "value" in Attributes && WRITABLE in Attributes && !Attributes[WRITABLE]) {
+        var current = $getOwnPropertyDescriptor(O, P);
+        if (current && current[WRITABLE]) {
+          O[P] = Attributes.value;
+          Attributes = {
+            configurable: CONFIGURABLE in Attributes ? Attributes[CONFIGURABLE] : current[CONFIGURABLE],
+            enumerable: ENUMERABLE in Attributes ? Attributes[ENUMERABLE] : current[ENUMERABLE],
+            writable: false
+          };
+        }
+      }
+      return $defineProperty(O, P, Attributes);
+    } : $defineProperty : function defineProperty(O, P, Attributes) {
+      anObject(O);
+      P = toPropertyKey(P);
+      anObject(Attributes);
+      if (IE8_DOM_DEFINE) try {
+        return $defineProperty(O, P, Attributes);
+      } catch (error) {
+      }
+      if ("get" in Attributes || "set" in Attributes) throw new $TypeError("Accessors not supported");
+      if ("value" in Attributes) O[P] = Attributes.value;
+      return O;
+    };
+  }
+});
+
+// node_modules/core-js/internals/well-known-symbol-define.js
+var require_well_known_symbol_define = __commonJS({
+  "node_modules/core-js/internals/well-known-symbol-define.js"(exports, module) {
+    "use strict";
+    var path = require_path();
+    var hasOwn = require_has_own_property();
+    var wrappedWellKnownSymbolModule = require_well_known_symbol_wrapped();
+    var defineProperty = require_object_define_property().f;
+    module.exports = function(NAME) {
+      var Symbol2 = path.Symbol || (path.Symbol = {});
+      if (!hasOwn(Symbol2, NAME)) defineProperty(Symbol2, NAME, {
+        value: wrappedWellKnownSymbolModule.f(NAME)
+      });
+    };
+  }
+});
+
+// node_modules/core-js/internals/object-property-is-enumerable.js
+var require_object_property_is_enumerable = __commonJS({
+  "node_modules/core-js/internals/object-property-is-enumerable.js"(exports) {
+    "use strict";
+    var $propertyIsEnumerable = {}.propertyIsEnumerable;
+    var getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
+    var NASHORN_BUG = getOwnPropertyDescriptor && !$propertyIsEnumerable.call({ 1: 2 }, 1);
+    exports.f = NASHORN_BUG ? function propertyIsEnumerable(V) {
+      var descriptor = getOwnPropertyDescriptor(this, V);
+      return !!descriptor && descriptor.enumerable;
+    } : $propertyIsEnumerable;
+  }
+});
+
+// node_modules/core-js/internals/create-property-descriptor.js
+var require_create_property_descriptor = __commonJS({
+  "node_modules/core-js/internals/create-property-descriptor.js"(exports, module) {
+    "use strict";
+    module.exports = function(bitmap, value) {
+      return {
+        enumerable: !(bitmap & 1),
+        configurable: !(bitmap & 2),
+        writable: !(bitmap & 4),
+        value
+      };
+    };
+  }
+});
+
+// node_modules/core-js/internals/classof-raw.js
+var require_classof_raw = __commonJS({
+  "node_modules/core-js/internals/classof-raw.js"(exports, module) {
+    "use strict";
+    var uncurryThis = require_function_uncurry_this();
+    var toString = uncurryThis({}.toString);
+    var stringSlice = uncurryThis("".slice);
+    module.exports = function(it) {
+      return stringSlice(toString(it), 8, -1);
+    };
+  }
+});
+
+// node_modules/core-js/internals/indexed-object.js
+var require_indexed_object = __commonJS({
+  "node_modules/core-js/internals/indexed-object.js"(exports, module) {
+    "use strict";
+    var uncurryThis = require_function_uncurry_this();
+    var fails = require_fails();
+    var classof = require_classof_raw();
+    var $Object = Object;
+    var split = uncurryThis("".split);
+    module.exports = fails(function() {
+      return !$Object("z").propertyIsEnumerable(0);
+    }) ? function(it) {
+      return classof(it) === "String" ? split(it, "") : $Object(it);
+    } : $Object;
+  }
+});
+
+// node_modules/core-js/internals/to-indexed-object.js
+var require_to_indexed_object = __commonJS({
+  "node_modules/core-js/internals/to-indexed-object.js"(exports, module) {
+    "use strict";
+    var IndexedObject = require_indexed_object();
+    var requireObjectCoercible = require_require_object_coercible();
+    module.exports = function(it) {
+      return IndexedObject(requireObjectCoercible(it));
+    };
+  }
+});
+
+// node_modules/core-js/internals/object-get-own-property-descriptor.js
+var require_object_get_own_property_descriptor = __commonJS({
+  "node_modules/core-js/internals/object-get-own-property-descriptor.js"(exports) {
+    "use strict";
+    var DESCRIPTORS = require_descriptors();
+    var call = require_function_call();
+    var propertyIsEnumerableModule = require_object_property_is_enumerable();
+    var createPropertyDescriptor = require_create_property_descriptor();
+    var toIndexedObject = require_to_indexed_object();
+    var toPropertyKey = require_to_property_key();
+    var hasOwn = require_has_own_property();
+    var IE8_DOM_DEFINE = require_ie8_dom_define();
+    var $getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
+    exports.f = DESCRIPTORS ? $getOwnPropertyDescriptor : function getOwnPropertyDescriptor(O, P) {
+      O = toIndexedObject(O);
+      P = toPropertyKey(P);
+      if (IE8_DOM_DEFINE) try {
+        return $getOwnPropertyDescriptor(O, P);
+      } catch (error) {
+      }
+      if (hasOwn(O, P)) return createPropertyDescriptor(!call(propertyIsEnumerableModule.f, O, P), O[P]);
+    };
+  }
+});
+
+// node_modules/core-js/modules/es.symbol.async-dispose.js
+var require_es_symbol_async_dispose = __commonJS({
+  "node_modules/core-js/modules/es.symbol.async-dispose.js"() {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var defineWellKnownSymbol = require_well_known_symbol_define();
+    var defineProperty = require_object_define_property().f;
+    var getOwnPropertyDescriptor = require_object_get_own_property_descriptor().f;
+    var Symbol2 = globalThis2.Symbol;
+    defineWellKnownSymbol("asyncDispose");
+    if (Symbol2) {
+      descriptor = getOwnPropertyDescriptor(Symbol2, "asyncDispose");
+      if (descriptor.enumerable && descriptor.configurable && descriptor.writable) {
+        defineProperty(Symbol2, "asyncDispose", { value: descriptor.value, enumerable: false, configurable: false, writable: false });
+      }
+    }
+    var descriptor;
+  }
+});
+
+// node_modules/core-js/es/symbol/async-dispose.js
+var require_async_dispose = __commonJS({
+  "node_modules/core-js/es/symbol/async-dispose.js"(exports, module) {
+    "use strict";
+    require_es_symbol_async_dispose();
+    var WrappedWellKnownSymbolModule = require_well_known_symbol_wrapped();
+    module.exports = WrappedWellKnownSymbolModule.f("asyncDispose");
+  }
+});
+
+// node_modules/core-js/modules/es.symbol.dispose.js
+var require_es_symbol_dispose = __commonJS({
+  "node_modules/core-js/modules/es.symbol.dispose.js"() {
+    "use strict";
+    var globalThis2 = require_global_this();
+    var defineWellKnownSymbol = require_well_known_symbol_define();
+    var defineProperty = require_object_define_property().f;
+    var getOwnPropertyDescriptor = require_object_get_own_property_descriptor().f;
+    var Symbol2 = globalThis2.Symbol;
+    defineWellKnownSymbol("dispose");
+    if (Symbol2) {
+      descriptor = getOwnPropertyDescriptor(Symbol2, "dispose");
+      if (descriptor.enumerable && descriptor.configurable && descriptor.writable) {
+        defineProperty(Symbol2, "dispose", { value: descriptor.value, enumerable: false, configurable: false, writable: false });
+      }
+    }
+    var descriptor;
+  }
+});
+
+// node_modules/core-js/es/symbol/dispose.js
+var require_dispose = __commonJS({
+  "node_modules/core-js/es/symbol/dispose.js"(exports, module) {
+    "use strict";
+    require_es_symbol_dispose();
+    var WrappedWellKnownSymbolModule = require_well_known_symbol_wrapped();
+    module.exports = WrappedWellKnownSymbolModule.f("dispose");
+  }
+});
+
+// node_modules/@atproto/oauth-client-browser/dist/index.js
+var import_async_dispose = __toESM(require_async_dispose(), 1);
+var import_dispose4 = __toESM(require_dispose(), 1);
+
+// node_modules/zod/v3/external.js
+var external_exports = {};
+__export(external_exports, {
+  BRAND: () => BRAND,
+  DIRTY: () => DIRTY,
+  EMPTY_PATH: () => EMPTY_PATH,
+  INVALID: () => INVALID,
+  NEVER: () => NEVER,
+  OK: () => OK,
+  ParseStatus: () => ParseStatus,
+  Schema: () => ZodType,
+  ZodAny: () => ZodAny,
+  ZodArray: () => ZodArray,
+  ZodBigInt: () => ZodBigInt,
+  ZodBoolean: () => ZodBoolean,
+  ZodBranded: () => ZodBranded,
+  ZodCatch: () => ZodCatch,
+  ZodDate: () => ZodDate,
+  ZodDefault: () => ZodDefault,
+  ZodDiscriminatedUnion: () => ZodDiscriminatedUnion,
+  ZodEffects: () => ZodEffects,
+  ZodEnum: () => ZodEnum,
+  ZodError: () => ZodError,
+  ZodFirstPartyTypeKind: () => ZodFirstPartyTypeKind,
+  ZodFunction: () => ZodFunction,
+  ZodIntersection: () => ZodIntersection,
+  ZodIssueCode: () => ZodIssueCode,
+  ZodLazy: () => ZodLazy,
+  ZodLiteral: () => ZodLiteral,
+  ZodMap: () => ZodMap,
+  ZodNaN: () => ZodNaN,
+  ZodNativeEnum: () => ZodNativeEnum,
+  ZodNever: () => ZodNever,
+  ZodNull: () => ZodNull,
+  ZodNullable: () => ZodNullable,
+  ZodNumber: () => ZodNumber,
+  ZodObject: () => ZodObject,
+  ZodOptional: () => ZodOptional,
+  ZodParsedType: () => ZodParsedType,
+  ZodPipeline: () => ZodPipeline,
+  ZodPromise: () => ZodPromise,
+  ZodReadonly: () => ZodReadonly,
+  ZodRecord: () => ZodRecord,
+  ZodSchema: () => ZodType,
+  ZodSet: () => ZodSet,
+  ZodString: () => ZodString,
+  ZodSymbol: () => ZodSymbol,
+  ZodTransformer: () => ZodEffects,
+  ZodTuple: () => ZodTuple,
+  ZodType: () => ZodType,
+  ZodUndefined: () => ZodUndefined,
+  ZodUnion: () => ZodUnion,
+  ZodUnknown: () => ZodUnknown,
+  ZodVoid: () => ZodVoid,
+  addIssueToContext: () => addIssueToContext,
+  any: () => anyType,
+  array: () => arrayType,
+  bigint: () => bigIntType,
+  boolean: () => booleanType,
+  coerce: () => coerce,
+  custom: () => custom,
+  date: () => dateType,
+  datetimeRegex: () => datetimeRegex,
+  defaultErrorMap: () => en_default,
+  discriminatedUnion: () => discriminatedUnionType,
+  effect: () => effectsType,
+  enum: () => enumType,
+  function: () => functionType,
+  getErrorMap: () => getErrorMap,
+  getParsedType: () => getParsedType,
+  instanceof: () => instanceOfType,
+  intersection: () => intersectionType,
+  isAborted: () => isAborted,
+  isAsync: () => isAsync,
+  isDirty: () => isDirty,
+  isValid: () => isValid,
+  late: () => late,
+  lazy: () => lazyType,
+  literal: () => literalType,
+  makeIssue: () => makeIssue,
+  map: () => mapType,
+  nan: () => nanType,
+  nativeEnum: () => nativeEnumType,
+  never: () => neverType,
+  null: () => nullType,
+  nullable: () => nullableType,
+  number: () => numberType,
+  object: () => objectType,
+  objectUtil: () => objectUtil,
+  oboolean: () => oboolean,
+  onumber: () => onumber,
+  optional: () => optionalType,
+  ostring: () => ostring,
+  pipeline: () => pipelineType,
+  preprocess: () => preprocessType,
+  promise: () => promiseType,
+  quotelessJson: () => quotelessJson,
+  record: () => recordType,
+  set: () => setType,
+  setErrorMap: () => setErrorMap,
+  strictObject: () => strictObjectType,
+  string: () => stringType,
+  symbol: () => symbolType,
+  transformer: () => effectsType,
+  tuple: () => tupleType,
+  undefined: () => undefinedType,
+  union: () => unionType,
+  unknown: () => unknownType,
+  util: () => util,
+  void: () => voidType
+});
+
+// node_modules/zod/v3/helpers/util.js
+var util;
+(function(util2) {
+  util2.assertEqual = (_) => {
+  };
+  function assertIs(_arg) {
+  }
+  util2.assertIs = assertIs;
+  function assertNever(_x) {
+    throw new Error();
+  }
+  util2.assertNever = assertNever;
+  util2.arrayToEnum = (items) => {
+    const obj = {};
+    for (const item of items) {
+      obj[item] = item;
+    }
+    return obj;
+  };
+  util2.getValidEnumValues = (obj) => {
+    const validKeys = util2.objectKeys(obj).filter((k) => typeof obj[obj[k]] !== "number");
+    const filtered = {};
+    for (const k of validKeys) {
+      filtered[k] = obj[k];
+    }
+    return util2.objectValues(filtered);
+  };
+  util2.objectValues = (obj) => {
+    return util2.objectKeys(obj).map(function(e) {
+      return obj[e];
+    });
+  };
+  util2.objectKeys = typeof Object.keys === "function" ? (obj) => Object.keys(obj) : (object) => {
+    const keys = [];
+    for (const key in object) {
+      if (Object.prototype.hasOwnProperty.call(object, key)) {
+        keys.push(key);
+      }
+    }
+    return keys;
+  };
+  util2.find = (arr, checker) => {
+    for (const item of arr) {
+      if (checker(item))
+        return item;
+    }
+    return void 0;
+  };
+  util2.isInteger = typeof Number.isInteger === "function" ? (val) => Number.isInteger(val) : (val) => typeof val === "number" && Number.isFinite(val) && Math.floor(val) === val;
+  function joinValues(array, separator = " | ") {
+    return array.map((val) => typeof val === "string" ? `'${val}'` : val).join(separator);
+  }
+  util2.joinValues = joinValues;
+  util2.jsonStringifyReplacer = (_, value) => {
+    if (typeof value === "bigint") {
+      return value.toString();
+    }
+    return value;
+  };
+})(util || (util = {}));
+var objectUtil;
+(function(objectUtil2) {
+  objectUtil2.mergeShapes = (first, second) => {
+    return {
+      ...first,
+      ...second
+      // second overwrites first
+    };
+  };
+})(objectUtil || (objectUtil = {}));
+var ZodParsedType = util.arrayToEnum([
+  "string",
+  "nan",
+  "number",
+  "integer",
+  "float",
+  "boolean",
+  "date",
+  "bigint",
+  "symbol",
+  "function",
+  "undefined",
+  "null",
+  "array",
+  "object",
+  "unknown",
+  "promise",
+  "void",
+  "never",
+  "map",
+  "set"
+]);
+var getParsedType = (data) => {
+  const t = typeof data;
+  switch (t) {
+    case "undefined":
+      return ZodParsedType.undefined;
+    case "string":
+      return ZodParsedType.string;
+    case "number":
+      return Number.isNaN(data) ? ZodParsedType.nan : ZodParsedType.number;
+    case "boolean":
+      return ZodParsedType.boolean;
+    case "function":
+      return ZodParsedType.function;
+    case "bigint":
+      return ZodParsedType.bigint;
+    case "symbol":
+      return ZodParsedType.symbol;
+    case "object":
+      if (Array.isArray(data)) {
+        return ZodParsedType.array;
+      }
+      if (data === null) {
+        return ZodParsedType.null;
+      }
+      if (data.then && typeof data.then === "function" && data.catch && typeof data.catch === "function") {
+        return ZodParsedType.promise;
+      }
+      if (typeof Map !== "undefined" && data instanceof Map) {
+        return ZodParsedType.map;
+      }
+      if (typeof Set !== "undefined" && data instanceof Set) {
+        return ZodParsedType.set;
+      }
+      if (typeof Date !== "undefined" && data instanceof Date) {
+        return ZodParsedType.date;
+      }
+      return ZodParsedType.object;
+    default:
+      return ZodParsedType.unknown;
+  }
+};
+
+// node_modules/zod/v3/ZodError.js
+var ZodIssueCode = util.arrayToEnum([
+  "invalid_type",
+  "invalid_literal",
+  "custom",
+  "invalid_union",
+  "invalid_union_discriminator",
+  "invalid_enum_value",
+  "unrecognized_keys",
+  "invalid_arguments",
+  "invalid_return_type",
+  "invalid_date",
+  "invalid_string",
+  "too_small",
+  "too_big",
+  "invalid_intersection_types",
+  "not_multiple_of",
+  "not_finite"
+]);
+var quotelessJson = (obj) => {
+  const json = JSON.stringify(obj, null, 2);
+  return json.replace(/"([^"]+)":/g, "$1:");
+};
+var ZodError = class _ZodError extends Error {
+  get errors() {
+    return this.issues;
+  }
+  constructor(issues) {
+    super();
+    this.issues = [];
+    this.addIssue = (sub) => {
+      this.issues = [...this.issues, sub];
+    };
+    this.addIssues = (subs = []) => {
+      this.issues = [...this.issues, ...subs];
+    };
+    const actualProto = new.target.prototype;
+    if (Object.setPrototypeOf) {
+      Object.setPrototypeOf(this, actualProto);
+    } else {
+      this.__proto__ = actualProto;
+    }
+    this.name = "ZodError";
+    this.issues = issues;
+  }
+  format(_mapper) {
+    const mapper = _mapper || function(issue) {
+      return issue.message;
+    };
+    const fieldErrors = { _errors: [] };
+    const processError = (error) => {
+      for (const issue of error.issues) {
+        if (issue.code === "invalid_union") {
+          issue.unionErrors.map(processError);
+        } else if (issue.code === "invalid_return_type") {
+          processError(issue.returnTypeError);
+        } else if (issue.code === "invalid_arguments") {
+          processError(issue.argumentsError);
+        } else if (issue.path.length === 0) {
+          fieldErrors._errors.push(mapper(issue));
+        } else {
+          let curr = fieldErrors;
+          let i = 0;
+          while (i < issue.path.length) {
+            const el = issue.path[i];
+            const terminal = i === issue.path.length - 1;
+            if (!terminal) {
+              curr[el] = curr[el] || { _errors: [] };
+            } else {
+              curr[el] = curr[el] || { _errors: [] };
+              curr[el]._errors.push(mapper(issue));
+            }
+            curr = curr[el];
+            i++;
+          }
+        }
+      }
+    };
+    processError(this);
+    return fieldErrors;
+  }
+  static assert(value) {
+    if (!(value instanceof _ZodError)) {
+      throw new Error(`Not a ZodError: ${value}`);
+    }
+  }
+  toString() {
+    return this.message;
+  }
+  get message() {
+    return JSON.stringify(this.issues, util.jsonStringifyReplacer, 2);
+  }
+  get isEmpty() {
+    return this.issues.length === 0;
+  }
+  flatten(mapper = (issue) => issue.message) {
+    const fieldErrors = {};
+    const formErrors = [];
+    for (const sub of this.issues) {
+      if (sub.path.length > 0) {
+        const firstEl = sub.path[0];
+        fieldErrors[firstEl] = fieldErrors[firstEl] || [];
+        fieldErrors[firstEl].push(mapper(sub));
+      } else {
+        formErrors.push(mapper(sub));
+      }
+    }
+    return { formErrors, fieldErrors };
+  }
+  get formErrors() {
+    return this.flatten();
+  }
+};
+ZodError.create = (issues) => {
+  const error = new ZodError(issues);
+  return error;
+};
+
+// node_modules/zod/v3/locales/en.js
+var errorMap = (issue, _ctx) => {
+  let message2;
+  switch (issue.code) {
+    case ZodIssueCode.invalid_type:
+      if (issue.received === ZodParsedType.undefined) {
+        message2 = "Required";
+      } else {
+        message2 = `Expected ${issue.expected}, received ${issue.received}`;
+      }
+      break;
+    case ZodIssueCode.invalid_literal:
+      message2 = `Invalid literal value, expected ${JSON.stringify(issue.expected, util.jsonStringifyReplacer)}`;
+      break;
+    case ZodIssueCode.unrecognized_keys:
+      message2 = `Unrecognized key(s) in object: ${util.joinValues(issue.keys, ", ")}`;
+      break;
+    case ZodIssueCode.invalid_union:
+      message2 = `Invalid input`;
+      break;
+    case ZodIssueCode.invalid_union_discriminator:
+      message2 = `Invalid discriminator value. Expected ${util.joinValues(issue.options)}`;
+      break;
+    case ZodIssueCode.invalid_enum_value:
+      message2 = `Invalid enum value. Expected ${util.joinValues(issue.options)}, received '${issue.received}'`;
+      break;
+    case ZodIssueCode.invalid_arguments:
+      message2 = `Invalid function arguments`;
+      break;
+    case ZodIssueCode.invalid_return_type:
+      message2 = `Invalid function return type`;
+      break;
+    case ZodIssueCode.invalid_date:
+      message2 = `Invalid date`;
+      break;
+    case ZodIssueCode.invalid_string:
+      if (typeof issue.validation === "object") {
+        if ("includes" in issue.validation) {
+          message2 = `Invalid input: must include "${issue.validation.includes}"`;
+          if (typeof issue.validation.position === "number") {
+            message2 = `${message2} at one or more positions greater than or equal to ${issue.validation.position}`;
+          }
+        } else if ("startsWith" in issue.validation) {
+          message2 = `Invalid input: must start with "${issue.validation.startsWith}"`;
+        } else if ("endsWith" in issue.validation) {
+          message2 = `Invalid input: must end with "${issue.validation.endsWith}"`;
+        } else {
+          util.assertNever(issue.validation);
+        }
+      } else if (issue.validation !== "regex") {
+        message2 = `Invalid ${issue.validation}`;
+      } else {
+        message2 = "Invalid";
+      }
+      break;
+    case ZodIssueCode.too_small:
+      if (issue.type === "array")
+        message2 = `Array must contain ${issue.exact ? "exactly" : issue.inclusive ? `at least` : `more than`} ${issue.minimum} element(s)`;
+      else if (issue.type === "string")
+        message2 = `String must contain ${issue.exact ? "exactly" : issue.inclusive ? `at least` : `over`} ${issue.minimum} character(s)`;
+      else if (issue.type === "number")
+        message2 = `Number must be ${issue.exact ? `exactly equal to ` : issue.inclusive ? `greater than or equal to ` : `greater than `}${issue.minimum}`;
+      else if (issue.type === "bigint")
+        message2 = `Number must be ${issue.exact ? `exactly equal to ` : issue.inclusive ? `greater than or equal to ` : `greater than `}${issue.minimum}`;
+      else if (issue.type === "date")
+        message2 = `Date must be ${issue.exact ? `exactly equal to ` : issue.inclusive ? `greater than or equal to ` : `greater than `}${new Date(Number(issue.minimum))}`;
+      else
+        message2 = "Invalid input";
+      break;
+    case ZodIssueCode.too_big:
+      if (issue.type === "array")
+        message2 = `Array must contain ${issue.exact ? `exactly` : issue.inclusive ? `at most` : `less than`} ${issue.maximum} element(s)`;
+      else if (issue.type === "string")
+        message2 = `String must contain ${issue.exact ? `exactly` : issue.inclusive ? `at most` : `under`} ${issue.maximum} character(s)`;
+      else if (issue.type === "number")
+        message2 = `Number must be ${issue.exact ? `exactly` : issue.inclusive ? `less than or equal to` : `less than`} ${issue.maximum}`;
+      else if (issue.type === "bigint")
+        message2 = `BigInt must be ${issue.exact ? `exactly` : issue.inclusive ? `less than or equal to` : `less than`} ${issue.maximum}`;
+      else if (issue.type === "date")
+        message2 = `Date must be ${issue.exact ? `exactly` : issue.inclusive ? `smaller than or equal to` : `smaller than`} ${new Date(Number(issue.maximum))}`;
+      else
+        message2 = "Invalid input";
+      break;
+    case ZodIssueCode.custom:
+      message2 = `Invalid input`;
+      break;
+    case ZodIssueCode.invalid_intersection_types:
+      message2 = `Intersection results could not be merged`;
+      break;
+    case ZodIssueCode.not_multiple_of:
+      message2 = `Number must be a multiple of ${issue.multipleOf}`;
+      break;
+    case ZodIssueCode.not_finite:
+      message2 = "Number must be finite";
+      break;
+    default:
+      message2 = _ctx.defaultError;
+      util.assertNever(issue);
+  }
+  return { message: message2 };
+};
+var en_default = errorMap;
+
+// node_modules/zod/v3/errors.js
+var overrideErrorMap = en_default;
+function setErrorMap(map) {
+  overrideErrorMap = map;
+}
+function getErrorMap() {
+  return overrideErrorMap;
+}
+
+// node_modules/zod/v3/helpers/parseUtil.js
+var makeIssue = (params) => {
+  const { data, path, errorMaps, issueData } = params;
+  const fullPath = [...path, ...issueData.path || []];
+  const fullIssue = {
+    ...issueData,
+    path: fullPath
+  };
+  if (issueData.message !== void 0) {
+    return {
+      ...issueData,
+      path: fullPath,
+      message: issueData.message
+    };
+  }
+  let errorMessage = "";
+  const maps = errorMaps.filter((m) => !!m).slice().reverse();
+  for (const map of maps) {
+    errorMessage = map(fullIssue, { data, defaultError: errorMessage }).message;
+  }
+  return {
+    ...issueData,
+    path: fullPath,
+    message: errorMessage
+  };
+};
+var EMPTY_PATH = [];
+function addIssueToContext(ctx, issueData) {
+  const overrideMap = getErrorMap();
+  const issue = makeIssue({
+    issueData,
+    data: ctx.data,
+    path: ctx.path,
+    errorMaps: [
+      ctx.common.contextualErrorMap,
+      // contextual error map is first priority
+      ctx.schemaErrorMap,
+      // then schema-bound map if available
+      overrideMap,
+      // then global override map
+      overrideMap === en_default ? void 0 : en_default
+      // then global default map
+    ].filter((x) => !!x)
+  });
+  ctx.common.issues.push(issue);
+}
+var ParseStatus = class _ParseStatus {
+  constructor() {
+    this.value = "valid";
+  }
+  dirty() {
+    if (this.value === "valid")
+      this.value = "dirty";
+  }
+  abort() {
+    if (this.value !== "aborted")
+      this.value = "aborted";
+  }
+  static mergeArray(status, results) {
+    const arrayValue = [];
+    for (const s of results) {
+      if (s.status === "aborted")
+        return INVALID;
+      if (s.status === "dirty")
+        status.dirty();
+      arrayValue.push(s.value);
+    }
+    return { status: status.value, value: arrayValue };
+  }
+  static async mergeObjectAsync(status, pairs) {
+    const syncPairs = [];
+    for (const pair of pairs) {
+      const key = await pair.key;
+      const value = await pair.value;
+      syncPairs.push({
+        key,
+        value
+      });
+    }
+    return _ParseStatus.mergeObjectSync(status, syncPairs);
+  }
+  static mergeObjectSync(status, pairs) {
+    const finalObject = {};
+    for (const pair of pairs) {
+      const { key, value } = pair;
+      if (key.status === "aborted")
+        return INVALID;
+      if (value.status === "aborted")
+        return INVALID;
+      if (key.status === "dirty")
+        status.dirty();
+      if (value.status === "dirty")
+        status.dirty();
+      if (key.value !== "__proto__" && (typeof value.value !== "undefined" || pair.alwaysSet)) {
+        finalObject[key.value] = value.value;
+      }
+    }
+    return { status: status.value, value: finalObject };
+  }
+};
+var INVALID = Object.freeze({
+  status: "aborted"
+});
+var DIRTY = (value) => ({ status: "dirty", value });
+var OK = (value) => ({ status: "valid", value });
+var isAborted = (x) => x.status === "aborted";
+var isDirty = (x) => x.status === "dirty";
+var isValid = (x) => x.status === "valid";
+var isAsync = (x) => typeof Promise !== "undefined" && x instanceof Promise;
+
+// node_modules/zod/v3/helpers/errorUtil.js
+var errorUtil;
+(function(errorUtil2) {
+  errorUtil2.errToObj = (message2) => typeof message2 === "string" ? { message: message2 } : message2 || {};
+  errorUtil2.toString = (message2) => typeof message2 === "string" ? message2 : message2?.message;
+})(errorUtil || (errorUtil = {}));
+
+// node_modules/zod/v3/types.js
+var ParseInputLazyPath = class {
+  constructor(parent, value, path, key) {
+    this._cachedPath = [];
+    this.parent = parent;
+    this.data = value;
+    this._path = path;
+    this._key = key;
+  }
+  get path() {
+    if (!this._cachedPath.length) {
+      if (Array.isArray(this._key)) {
+        this._cachedPath.push(...this._path, ...this._key);
+      } else {
+        this._cachedPath.push(...this._path, this._key);
+      }
+    }
+    return this._cachedPath;
+  }
+};
+var handleResult = (ctx, result) => {
+  if (isValid(result)) {
+    return { success: true, data: result.value };
+  } else {
+    if (!ctx.common.issues.length) {
+      throw new Error("Validation failed but no issues detected.");
+    }
+    return {
+      success: false,
+      get error() {
+        if (this._error)
+          return this._error;
+        const error = new ZodError(ctx.common.issues);
+        this._error = error;
+        return this._error;
+      }
+    };
+  }
+};
+function processCreateParams(params) {
+  if (!params)
+    return {};
+  const { errorMap: errorMap2, invalid_type_error, required_error, description } = params;
+  if (errorMap2 && (invalid_type_error || required_error)) {
+    throw new Error(`Can't use "invalid_type_error" or "required_error" in conjunction with custom error map.`);
+  }
+  if (errorMap2)
+    return { errorMap: errorMap2, description };
+  const customMap = (iss, ctx) => {
+    const { message: message2 } = params;
+    if (iss.code === "invalid_enum_value") {
+      return { message: message2 ?? ctx.defaultError };
+    }
+    if (typeof ctx.data === "undefined") {
+      return { message: message2 ?? required_error ?? ctx.defaultError };
+    }
+    if (iss.code !== "invalid_type")
+      return { message: ctx.defaultError };
+    return { message: message2 ?? invalid_type_error ?? ctx.defaultError };
+  };
+  return { errorMap: customMap, description };
+}
+var ZodType = class {
+  get description() {
+    return this._def.description;
+  }
+  _getType(input) {
+    return getParsedType(input.data);
+  }
+  _getOrReturnCtx(input, ctx) {
+    return ctx || {
+      common: input.parent.common,
+      data: input.data,
+      parsedType: getParsedType(input.data),
+      schemaErrorMap: this._def.errorMap,
+      path: input.path,
+      parent: input.parent
+    };
+  }
+  _processInputParams(input) {
+    return {
+      status: new ParseStatus(),
+      ctx: {
+        common: input.parent.common,
+        data: input.data,
+        parsedType: getParsedType(input.data),
+        schemaErrorMap: this._def.errorMap,
+        path: input.path,
+        parent: input.parent
+      }
+    };
+  }
+  _parseSync(input) {
+    const result = this._parse(input);
+    if (isAsync(result)) {
+      throw new Error("Synchronous parse encountered promise.");
+    }
+    return result;
+  }
+  _parseAsync(input) {
+    const result = this._parse(input);
+    return Promise.resolve(result);
+  }
+  parse(data, params) {
+    const result = this.safeParse(data, params);
+    if (result.success)
+      return result.data;
+    throw result.error;
+  }
+  safeParse(data, params) {
+    const ctx = {
+      common: {
+        issues: [],
+        async: params?.async ?? false,
+        contextualErrorMap: params?.errorMap
+      },
+      path: params?.path || [],
+      schemaErrorMap: this._def.errorMap,
+      parent: null,
+      data,
+      parsedType: getParsedType(data)
+    };
+    const result = this._parseSync({ data, path: ctx.path, parent: ctx });
+    return handleResult(ctx, result);
+  }
+  "~validate"(data) {
+    const ctx = {
+      common: {
+        issues: [],
+        async: !!this["~standard"].async
+      },
+      path: [],
+      schemaErrorMap: this._def.errorMap,
+      parent: null,
+      data,
+      parsedType: getParsedType(data)
+    };
+    if (!this["~standard"].async) {
+      try {
+        const result = this._parseSync({ data, path: [], parent: ctx });
+        return isValid(result) ? {
+          value: result.value
+        } : {
+          issues: ctx.common.issues
+        };
+      } catch (err) {
+        if (err?.message?.toLowerCase()?.includes("encountered")) {
+          this["~standard"].async = true;
+        }
+        ctx.common = {
+          issues: [],
+          async: true
+        };
+      }
+    }
+    return this._parseAsync({ data, path: [], parent: ctx }).then((result) => isValid(result) ? {
+      value: result.value
+    } : {
+      issues: ctx.common.issues
+    });
+  }
+  async parseAsync(data, params) {
+    const result = await this.safeParseAsync(data, params);
+    if (result.success)
+      return result.data;
+    throw result.error;
+  }
+  async safeParseAsync(data, params) {
+    const ctx = {
+      common: {
+        issues: [],
+        contextualErrorMap: params?.errorMap,
+        async: true
+      },
+      path: params?.path || [],
+      schemaErrorMap: this._def.errorMap,
+      parent: null,
+      data,
+      parsedType: getParsedType(data)
+    };
+    const maybeAsyncResult = this._parse({ data, path: ctx.path, parent: ctx });
+    const result = await (isAsync(maybeAsyncResult) ? maybeAsyncResult : Promise.resolve(maybeAsyncResult));
+    return handleResult(ctx, result);
+  }
+  refine(check2, message2) {
+    const getIssueProperties = (val) => {
+      if (typeof message2 === "string" || typeof message2 === "undefined") {
+        return { message: message2 };
+      } else if (typeof message2 === "function") {
+        return message2(val);
+      } else {
+        return message2;
+      }
+    };
+    return this._refinement((val, ctx) => {
+      const result = check2(val);
+      const setError = () => ctx.addIssue({
+        code: ZodIssueCode.custom,
+        ...getIssueProperties(val)
+      });
+      if (typeof Promise !== "undefined" && result instanceof Promise) {
+        return result.then((data) => {
+          if (!data) {
+            setError();
+            return false;
+          } else {
+            return true;
+          }
+        });
+      }
+      if (!result) {
+        setError();
+        return false;
+      } else {
+        return true;
+      }
+    });
+  }
+  refinement(check2, refinementData) {
+    return this._refinement((val, ctx) => {
+      if (!check2(val)) {
+        ctx.addIssue(typeof refinementData === "function" ? refinementData(val, ctx) : refinementData);
+        return false;
+      } else {
+        return true;
+      }
+    });
+  }
+  _refinement(refinement) {
+    return new ZodEffects({
+      schema: this,
+      typeName: ZodFirstPartyTypeKind.ZodEffects,
+      effect: { type: "refinement", refinement }
+    });
+  }
+  superRefine(refinement) {
+    return this._refinement(refinement);
+  }
+  constructor(def) {
+    this.spa = this.safeParseAsync;
+    this._def = def;
+    this.parse = this.parse.bind(this);
+    this.safeParse = this.safeParse.bind(this);
+    this.parseAsync = this.parseAsync.bind(this);
+    this.safeParseAsync = this.safeParseAsync.bind(this);
+    this.spa = this.spa.bind(this);
+    this.refine = this.refine.bind(this);
+    this.refinement = this.refinement.bind(this);
+    this.superRefine = this.superRefine.bind(this);
+    this.optional = this.optional.bind(this);
+    this.nullable = this.nullable.bind(this);
+    this.nullish = this.nullish.bind(this);
+    this.array = this.array.bind(this);
+    this.promise = this.promise.bind(this);
+    this.or = this.or.bind(this);
+    this.and = this.and.bind(this);
+    this.transform = this.transform.bind(this);
+    this.brand = this.brand.bind(this);
+    this.default = this.default.bind(this);
+    this.catch = this.catch.bind(this);
+    this.describe = this.describe.bind(this);
+    this.pipe = this.pipe.bind(this);
+    this.readonly = this.readonly.bind(this);
+    this.isNullable = this.isNullable.bind(this);
+    this.isOptional = this.isOptional.bind(this);
+    this["~standard"] = {
+      version: 1,
+      vendor: "zod",
+      validate: (data) => this["~validate"](data)
+    };
+  }
+  optional() {
+    return ZodOptional.create(this, this._def);
+  }
+  nullable() {
+    return ZodNullable.create(this, this._def);
+  }
+  nullish() {
+    return this.nullable().optional();
+  }
+  array() {
+    return ZodArray.create(this);
+  }
+  promise() {
+    return ZodPromise.create(this, this._def);
+  }
+  or(option) {
+    return ZodUnion.create([this, option], this._def);
+  }
+  and(incoming) {
+    return ZodIntersection.create(this, incoming, this._def);
+  }
+  transform(transform) {
+    return new ZodEffects({
+      ...processCreateParams(this._def),
+      schema: this,
+      typeName: ZodFirstPartyTypeKind.ZodEffects,
+      effect: { type: "transform", transform }
+    });
+  }
+  default(def) {
+    const defaultValueFunc = typeof def === "function" ? def : () => def;
+    return new ZodDefault({
+      ...processCreateParams(this._def),
+      innerType: this,
+      defaultValue: defaultValueFunc,
+      typeName: ZodFirstPartyTypeKind.ZodDefault
+    });
+  }
+  brand() {
+    return new ZodBranded({
+      typeName: ZodFirstPartyTypeKind.ZodBranded,
+      type: this,
+      ...processCreateParams(this._def)
+    });
+  }
+  catch(def) {
+    const catchValueFunc = typeof def === "function" ? def : () => def;
+    return new ZodCatch({
+      ...processCreateParams(this._def),
+      innerType: this,
+      catchValue: catchValueFunc,
+      typeName: ZodFirstPartyTypeKind.ZodCatch
+    });
+  }
+  describe(description) {
+    const This = this.constructor;
+    return new This({
+      ...this._def,
+      description
+    });
+  }
+  pipe(target) {
+    return ZodPipeline.create(this, target);
+  }
+  readonly() {
+    return ZodReadonly.create(this);
+  }
+  isOptional() {
+    return this.safeParse(void 0).success;
+  }
+  isNullable() {
+    return this.safeParse(null).success;
+  }
+};
+var cuidRegex = /^c[^\s-]{8,}$/i;
+var cuid2Regex = /^[0-9a-z]+$/;
+var ulidRegex = /^[0-9A-HJKMNP-TV-Z]{26}$/i;
+var uuidRegex = /^[0-9a-fA-F]{8}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{12}$/i;
+var nanoidRegex = /^[a-z0-9_-]{21}$/i;
+var jwtRegex = /^[A-Za-z0-9-_]+\.[A-Za-z0-9-_]+\.[A-Za-z0-9-_]*$/;
+var durationRegex = /^[-+]?P(?!$)(?:(?:[-+]?\d+Y)|(?:[-+]?\d+[.,]\d+Y$))?(?:(?:[-+]?\d+M)|(?:[-+]?\d+[.,]\d+M$))?(?:(?:[-+]?\d+W)|(?:[-+]?\d+[.,]\d+W$))?(?:(?:[-+]?\d+D)|(?:[-+]?\d+[.,]\d+D$))?(?:T(?=[\d+-])(?:(?:[-+]?\d+H)|(?:[-+]?\d+[.,]\d+H$))?(?:(?:[-+]?\d+M)|(?:[-+]?\d+[.,]\d+M$))?(?:[-+]?\d+(?:[.,]\d+)?S)?)??$/;
+var emailRegex = /^(?!\.)(?!.*\.\.)([A-Z0-9_'+\-\.]*)[A-Z0-9_+-]@([A-Z0-9][A-Z0-9\-]*\.)+[A-Z]{2,}$/i;
+var _emojiRegex = `^(\\p{Extended_Pictographic}|\\p{Emoji_Component})+$`;
+var emojiRegex;
+var ipv4Regex = /^(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])$/;
+var ipv4CidrRegex = /^(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\/(3[0-2]|[12]?[0-9])$/;
+var ipv6Regex = /^(([0-9a-fA-F]{1,4}:){7,7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:)|fe80:(:[0-9a-fA-F]{0,4}){0,4}%[0-9a-zA-Z]{1,}|::(ffff(:0{1,4}){0,1}:){0,1}((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])|([0-9a-fA-F]{1,4}:){1,4}:((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9]))$/;
+var ipv6CidrRegex = /^(([0-9a-fA-F]{1,4}:){7,7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:)|fe80:(:[0-9a-fA-F]{0,4}){0,4}%[0-9a-zA-Z]{1,}|::(ffff(:0{1,4}){0,1}:){0,1}((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])|([0-9a-fA-F]{1,4}:){1,4}:((25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9])\.){3,3}(25[0-5]|(2[0-4]|1{0,1}[0-9]){0,1}[0-9]))\/(12[0-8]|1[01][0-9]|[1-9]?[0-9])$/;
+var base64Regex = /^([0-9a-zA-Z+/]{4})*(([0-9a-zA-Z+/]{2}==)|([0-9a-zA-Z+/]{3}=))?$/;
+var base64urlRegex = /^([0-9a-zA-Z-_]{4})*(([0-9a-zA-Z-_]{2}(==)?)|([0-9a-zA-Z-_]{3}(=)?))?$/;
+var dateRegexSource = `((\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-((0[13578]|1[02])-(0[1-9]|[12]\\d|3[01])|(0[469]|11)-(0[1-9]|[12]\\d|30)|(02)-(0[1-9]|1\\d|2[0-8])))`;
+var dateRegex = new RegExp(`^${dateRegexSource}$`);
+function timeRegexSource(args) {
+  let secondsRegexSource = `[0-5]\\d`;
+  if (args.precision) {
+    secondsRegexSource = `${secondsRegexSource}\\.\\d{${args.precision}}`;
+  } else if (args.precision == null) {
+    secondsRegexSource = `${secondsRegexSource}(\\.\\d+)?`;
+  }
+  const secondsQuantifier = args.precision ? "+" : "?";
+  return `([01]\\d|2[0-3]):[0-5]\\d(:${secondsRegexSource})${secondsQuantifier}`;
+}
+function timeRegex(args) {
+  return new RegExp(`^${timeRegexSource(args)}$`);
+}
+function datetimeRegex(args) {
+  let regex = `${dateRegexSource}T${timeRegexSource(args)}`;
+  const opts = [];
+  opts.push(args.local ? `Z?` : `Z`);
+  if (args.offset)
+    opts.push(`([+-]\\d{2}:?\\d{2})`);
+  regex = `${regex}(${opts.join("|")})`;
+  return new RegExp(`^${regex}$`);
+}
+function isValidIP(ip, version) {
+  if ((version === "v4" || !version) && ipv4Regex.test(ip)) {
+    return true;
+  }
+  if ((version === "v6" || !version) && ipv6Regex.test(ip)) {
+    return true;
+  }
+  return false;
+}
+function isValidJWT(jwt, alg) {
+  if (!jwtRegex.test(jwt))
+    return false;
+  try {
+    const [header] = jwt.split(".");
+    if (!header)
+      return false;
+    const base642 = header.replace(/-/g, "+").replace(/_/g, "/").padEnd(header.length + (4 - header.length % 4) % 4, "=");
+    const decoded = JSON.parse(atob(base642));
+    if (typeof decoded !== "object" || decoded === null)
+      return false;
+    if ("typ" in decoded && decoded?.typ !== "JWT")
+      return false;
+    if (!decoded.alg)
+      return false;
+    if (alg && decoded.alg !== alg)
+      return false;
+    return true;
+  } catch {
+    return false;
+  }
+}
+function isValidCidr(ip, version) {
+  if ((version === "v4" || !version) && ipv4CidrRegex.test(ip)) {
+    return true;
+  }
+  if ((version === "v6" || !version) && ipv6CidrRegex.test(ip)) {
+    return true;
+  }
+  return false;
+}
+var ZodString = class _ZodString extends ZodType {
+  _parse(input) {
+    if (this._def.coerce) {
+      input.data = String(input.data);
+    }
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.string) {
+      const ctx2 = this._getOrReturnCtx(input);
+      addIssueToContext(ctx2, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.string,
+        received: ctx2.parsedType
+      });
+      return INVALID;
+    }
+    const status = new ParseStatus();
+    let ctx = void 0;
+    for (const check2 of this._def.checks) {
+      if (check2.kind === "min") {
+        if (input.data.length < check2.value) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_small,
+            minimum: check2.value,
+            type: "string",
+            inclusive: true,
+            exact: false,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "max") {
+        if (input.data.length > check2.value) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_big,
+            maximum: check2.value,
+            type: "string",
+            inclusive: true,
+            exact: false,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "length") {
+        const tooBig = input.data.length > check2.value;
+        const tooSmall = input.data.length < check2.value;
+        if (tooBig || tooSmall) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          if (tooBig) {
+            addIssueToContext(ctx, {
+              code: ZodIssueCode.too_big,
+              maximum: check2.value,
+              type: "string",
+              inclusive: true,
+              exact: true,
+              message: check2.message
+            });
+          } else if (tooSmall) {
+            addIssueToContext(ctx, {
+              code: ZodIssueCode.too_small,
+              minimum: check2.value,
+              type: "string",
+              inclusive: true,
+              exact: true,
+              message: check2.message
+            });
+          }
+          status.dirty();
+        }
+      } else if (check2.kind === "email") {
+        if (!emailRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "email",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "emoji") {
+        if (!emojiRegex) {
+          emojiRegex = new RegExp(_emojiRegex, "u");
+        }
+        if (!emojiRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "emoji",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "uuid") {
+        if (!uuidRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "uuid",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "nanoid") {
+        if (!nanoidRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "nanoid",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "cuid") {
+        if (!cuidRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "cuid",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "cuid2") {
+        if (!cuid2Regex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "cuid2",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "ulid") {
+        if (!ulidRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "ulid",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "url") {
+        try {
+          new URL(input.data);
+        } catch {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "url",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "regex") {
+        check2.regex.lastIndex = 0;
+        const testResult = check2.regex.test(input.data);
+        if (!testResult) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "regex",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "trim") {
+        input.data = input.data.trim();
+      } else if (check2.kind === "includes") {
+        if (!input.data.includes(check2.value, check2.position)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.invalid_string,
+            validation: { includes: check2.value, position: check2.position },
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "toLowerCase") {
+        input.data = input.data.toLowerCase();
+      } else if (check2.kind === "toUpperCase") {
+        input.data = input.data.toUpperCase();
+      } else if (check2.kind === "startsWith") {
+        if (!input.data.startsWith(check2.value)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.invalid_string,
+            validation: { startsWith: check2.value },
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "endsWith") {
+        if (!input.data.endsWith(check2.value)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.invalid_string,
+            validation: { endsWith: check2.value },
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "datetime") {
+        const regex = datetimeRegex(check2);
+        if (!regex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.invalid_string,
+            validation: "datetime",
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "date") {
+        const regex = dateRegex;
+        if (!regex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.invalid_string,
+            validation: "date",
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "time") {
+        const regex = timeRegex(check2);
+        if (!regex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.invalid_string,
+            validation: "time",
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "duration") {
+        if (!durationRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "duration",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "ip") {
+        if (!isValidIP(input.data, check2.version)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "ip",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "jwt") {
+        if (!isValidJWT(input.data, check2.alg)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "jwt",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "cidr") {
+        if (!isValidCidr(input.data, check2.version)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "cidr",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "base64") {
+        if (!base64Regex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "base64",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "base64url") {
+        if (!base64urlRegex.test(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            validation: "base64url",
+            code: ZodIssueCode.invalid_string,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else {
+        util.assertNever(check2);
+      }
+    }
+    return { status: status.value, value: input.data };
+  }
+  _regex(regex, validation, message2) {
+    return this.refinement((data) => regex.test(data), {
+      validation,
+      code: ZodIssueCode.invalid_string,
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  _addCheck(check2) {
+    return new _ZodString({
+      ...this._def,
+      checks: [...this._def.checks, check2]
+    });
+  }
+  email(message2) {
+    return this._addCheck({ kind: "email", ...errorUtil.errToObj(message2) });
+  }
+  url(message2) {
+    return this._addCheck({ kind: "url", ...errorUtil.errToObj(message2) });
+  }
+  emoji(message2) {
+    return this._addCheck({ kind: "emoji", ...errorUtil.errToObj(message2) });
+  }
+  uuid(message2) {
+    return this._addCheck({ kind: "uuid", ...errorUtil.errToObj(message2) });
+  }
+  nanoid(message2) {
+    return this._addCheck({ kind: "nanoid", ...errorUtil.errToObj(message2) });
+  }
+  cuid(message2) {
+    return this._addCheck({ kind: "cuid", ...errorUtil.errToObj(message2) });
+  }
+  cuid2(message2) {
+    return this._addCheck({ kind: "cuid2", ...errorUtil.errToObj(message2) });
+  }
+  ulid(message2) {
+    return this._addCheck({ kind: "ulid", ...errorUtil.errToObj(message2) });
+  }
+  base64(message2) {
+    return this._addCheck({ kind: "base64", ...errorUtil.errToObj(message2) });
+  }
+  base64url(message2) {
+    return this._addCheck({
+      kind: "base64url",
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  jwt(options) {
+    return this._addCheck({ kind: "jwt", ...errorUtil.errToObj(options) });
+  }
+  ip(options) {
+    return this._addCheck({ kind: "ip", ...errorUtil.errToObj(options) });
+  }
+  cidr(options) {
+    return this._addCheck({ kind: "cidr", ...errorUtil.errToObj(options) });
+  }
+  datetime(options) {
+    if (typeof options === "string") {
+      return this._addCheck({
+        kind: "datetime",
+        precision: null,
+        offset: false,
+        local: false,
+        message: options
+      });
+    }
+    return this._addCheck({
+      kind: "datetime",
+      precision: typeof options?.precision === "undefined" ? null : options?.precision,
+      offset: options?.offset ?? false,
+      local: options?.local ?? false,
+      ...errorUtil.errToObj(options?.message)
+    });
+  }
+  date(message2) {
+    return this._addCheck({ kind: "date", message: message2 });
+  }
+  time(options) {
+    if (typeof options === "string") {
+      return this._addCheck({
+        kind: "time",
+        precision: null,
+        message: options
+      });
+    }
+    return this._addCheck({
+      kind: "time",
+      precision: typeof options?.precision === "undefined" ? null : options?.precision,
+      ...errorUtil.errToObj(options?.message)
+    });
+  }
+  duration(message2) {
+    return this._addCheck({ kind: "duration", ...errorUtil.errToObj(message2) });
+  }
+  regex(regex, message2) {
+    return this._addCheck({
+      kind: "regex",
+      regex,
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  includes(value, options) {
+    return this._addCheck({
+      kind: "includes",
+      value,
+      position: options?.position,
+      ...errorUtil.errToObj(options?.message)
+    });
+  }
+  startsWith(value, message2) {
+    return this._addCheck({
+      kind: "startsWith",
+      value,
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  endsWith(value, message2) {
+    return this._addCheck({
+      kind: "endsWith",
+      value,
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  min(minLength, message2) {
+    return this._addCheck({
+      kind: "min",
+      value: minLength,
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  max(maxLength, message2) {
+    return this._addCheck({
+      kind: "max",
+      value: maxLength,
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  length(len, message2) {
+    return this._addCheck({
+      kind: "length",
+      value: len,
+      ...errorUtil.errToObj(message2)
+    });
+  }
+  /**
+   * Equivalent to `.min(1)`
+   */
+  nonempty(message2) {
+    return this.min(1, errorUtil.errToObj(message2));
+  }
+  trim() {
+    return new _ZodString({
+      ...this._def,
+      checks: [...this._def.checks, { kind: "trim" }]
+    });
+  }
+  toLowerCase() {
+    return new _ZodString({
+      ...this._def,
+      checks: [...this._def.checks, { kind: "toLowerCase" }]
+    });
+  }
+  toUpperCase() {
+    return new _ZodString({
+      ...this._def,
+      checks: [...this._def.checks, { kind: "toUpperCase" }]
+    });
+  }
+  get isDatetime() {
+    return !!this._def.checks.find((ch) => ch.kind === "datetime");
+  }
+  get isDate() {
+    return !!this._def.checks.find((ch) => ch.kind === "date");
+  }
+  get isTime() {
+    return !!this._def.checks.find((ch) => ch.kind === "time");
+  }
+  get isDuration() {
+    return !!this._def.checks.find((ch) => ch.kind === "duration");
+  }
+  get isEmail() {
+    return !!this._def.checks.find((ch) => ch.kind === "email");
+  }
+  get isURL() {
+    return !!this._def.checks.find((ch) => ch.kind === "url");
+  }
+  get isEmoji() {
+    return !!this._def.checks.find((ch) => ch.kind === "emoji");
+  }
+  get isUUID() {
+    return !!this._def.checks.find((ch) => ch.kind === "uuid");
+  }
+  get isNANOID() {
+    return !!this._def.checks.find((ch) => ch.kind === "nanoid");
+  }
+  get isCUID() {
+    return !!this._def.checks.find((ch) => ch.kind === "cuid");
+  }
+  get isCUID2() {
+    return !!this._def.checks.find((ch) => ch.kind === "cuid2");
+  }
+  get isULID() {
+    return !!this._def.checks.find((ch) => ch.kind === "ulid");
+  }
+  get isIP() {
+    return !!this._def.checks.find((ch) => ch.kind === "ip");
+  }
+  get isCIDR() {
+    return !!this._def.checks.find((ch) => ch.kind === "cidr");
+  }
+  get isBase64() {
+    return !!this._def.checks.find((ch) => ch.kind === "base64");
+  }
+  get isBase64url() {
+    return !!this._def.checks.find((ch) => ch.kind === "base64url");
+  }
+  get minLength() {
+    let min = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "min") {
+        if (min === null || ch.value > min)
+          min = ch.value;
+      }
+    }
+    return min;
+  }
+  get maxLength() {
+    let max = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "max") {
+        if (max === null || ch.value < max)
+          max = ch.value;
+      }
+    }
+    return max;
+  }
+};
+ZodString.create = (params) => {
+  return new ZodString({
+    checks: [],
+    typeName: ZodFirstPartyTypeKind.ZodString,
+    coerce: params?.coerce ?? false,
+    ...processCreateParams(params)
+  });
+};
+function floatSafeRemainder(val, step) {
+  const valDecCount = (val.toString().split(".")[1] || "").length;
+  const stepDecCount = (step.toString().split(".")[1] || "").length;
+  const decCount = valDecCount > stepDecCount ? valDecCount : stepDecCount;
+  const valInt = Number.parseInt(val.toFixed(decCount).replace(".", ""));
+  const stepInt = Number.parseInt(step.toFixed(decCount).replace(".", ""));
+  return valInt % stepInt / 10 ** decCount;
+}
+var ZodNumber = class _ZodNumber extends ZodType {
+  constructor() {
+    super(...arguments);
+    this.min = this.gte;
+    this.max = this.lte;
+    this.step = this.multipleOf;
+  }
+  _parse(input) {
+    if (this._def.coerce) {
+      input.data = Number(input.data);
+    }
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.number) {
+      const ctx2 = this._getOrReturnCtx(input);
+      addIssueToContext(ctx2, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.number,
+        received: ctx2.parsedType
+      });
+      return INVALID;
+    }
+    let ctx = void 0;
+    const status = new ParseStatus();
+    for (const check2 of this._def.checks) {
+      if (check2.kind === "int") {
+        if (!util.isInteger(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.invalid_type,
+            expected: "integer",
+            received: "float",
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "min") {
+        const tooSmall = check2.inclusive ? input.data < check2.value : input.data <= check2.value;
+        if (tooSmall) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_small,
+            minimum: check2.value,
+            type: "number",
+            inclusive: check2.inclusive,
+            exact: false,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "max") {
+        const tooBig = check2.inclusive ? input.data > check2.value : input.data >= check2.value;
+        if (tooBig) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_big,
+            maximum: check2.value,
+            type: "number",
+            inclusive: check2.inclusive,
+            exact: false,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "multipleOf") {
+        if (floatSafeRemainder(input.data, check2.value) !== 0) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.not_multiple_of,
+            multipleOf: check2.value,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "finite") {
+        if (!Number.isFinite(input.data)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.not_finite,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else {
+        util.assertNever(check2);
+      }
+    }
+    return { status: status.value, value: input.data };
+  }
+  gte(value, message2) {
+    return this.setLimit("min", value, true, errorUtil.toString(message2));
+  }
+  gt(value, message2) {
+    return this.setLimit("min", value, false, errorUtil.toString(message2));
+  }
+  lte(value, message2) {
+    return this.setLimit("max", value, true, errorUtil.toString(message2));
+  }
+  lt(value, message2) {
+    return this.setLimit("max", value, false, errorUtil.toString(message2));
+  }
+  setLimit(kind, value, inclusive, message2) {
+    return new _ZodNumber({
+      ...this._def,
+      checks: [
+        ...this._def.checks,
+        {
+          kind,
+          value,
+          inclusive,
+          message: errorUtil.toString(message2)
+        }
+      ]
+    });
+  }
+  _addCheck(check2) {
+    return new _ZodNumber({
+      ...this._def,
+      checks: [...this._def.checks, check2]
+    });
+  }
+  int(message2) {
+    return this._addCheck({
+      kind: "int",
+      message: errorUtil.toString(message2)
+    });
+  }
+  positive(message2) {
+    return this._addCheck({
+      kind: "min",
+      value: 0,
+      inclusive: false,
+      message: errorUtil.toString(message2)
+    });
+  }
+  negative(message2) {
+    return this._addCheck({
+      kind: "max",
+      value: 0,
+      inclusive: false,
+      message: errorUtil.toString(message2)
+    });
+  }
+  nonpositive(message2) {
+    return this._addCheck({
+      kind: "max",
+      value: 0,
+      inclusive: true,
+      message: errorUtil.toString(message2)
+    });
+  }
+  nonnegative(message2) {
+    return this._addCheck({
+      kind: "min",
+      value: 0,
+      inclusive: true,
+      message: errorUtil.toString(message2)
+    });
+  }
+  multipleOf(value, message2) {
+    return this._addCheck({
+      kind: "multipleOf",
+      value,
+      message: errorUtil.toString(message2)
+    });
+  }
+  finite(message2) {
+    return this._addCheck({
+      kind: "finite",
+      message: errorUtil.toString(message2)
+    });
+  }
+  safe(message2) {
+    return this._addCheck({
+      kind: "min",
+      inclusive: true,
+      value: Number.MIN_SAFE_INTEGER,
+      message: errorUtil.toString(message2)
+    })._addCheck({
+      kind: "max",
+      inclusive: true,
+      value: Number.MAX_SAFE_INTEGER,
+      message: errorUtil.toString(message2)
+    });
+  }
+  get minValue() {
+    let min = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "min") {
+        if (min === null || ch.value > min)
+          min = ch.value;
+      }
+    }
+    return min;
+  }
+  get maxValue() {
+    let max = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "max") {
+        if (max === null || ch.value < max)
+          max = ch.value;
+      }
+    }
+    return max;
+  }
+  get isInt() {
+    return !!this._def.checks.find((ch) => ch.kind === "int" || ch.kind === "multipleOf" && util.isInteger(ch.value));
+  }
+  get isFinite() {
+    let max = null;
+    let min = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "finite" || ch.kind === "int" || ch.kind === "multipleOf") {
+        return true;
+      } else if (ch.kind === "min") {
+        if (min === null || ch.value > min)
+          min = ch.value;
+      } else if (ch.kind === "max") {
+        if (max === null || ch.value < max)
+          max = ch.value;
+      }
+    }
+    return Number.isFinite(min) && Number.isFinite(max);
+  }
+};
+ZodNumber.create = (params) => {
+  return new ZodNumber({
+    checks: [],
+    typeName: ZodFirstPartyTypeKind.ZodNumber,
+    coerce: params?.coerce || false,
+    ...processCreateParams(params)
+  });
+};
+var ZodBigInt = class _ZodBigInt extends ZodType {
+  constructor() {
+    super(...arguments);
+    this.min = this.gte;
+    this.max = this.lte;
+  }
+  _parse(input) {
+    if (this._def.coerce) {
+      try {
+        input.data = BigInt(input.data);
+      } catch {
+        return this._getInvalidInput(input);
+      }
+    }
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.bigint) {
+      return this._getInvalidInput(input);
+    }
+    let ctx = void 0;
+    const status = new ParseStatus();
+    for (const check2 of this._def.checks) {
+      if (check2.kind === "min") {
+        const tooSmall = check2.inclusive ? input.data < check2.value : input.data <= check2.value;
+        if (tooSmall) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_small,
+            type: "bigint",
+            minimum: check2.value,
+            inclusive: check2.inclusive,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "max") {
+        const tooBig = check2.inclusive ? input.data > check2.value : input.data >= check2.value;
+        if (tooBig) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_big,
+            type: "bigint",
+            maximum: check2.value,
+            inclusive: check2.inclusive,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "multipleOf") {
+        if (input.data % check2.value !== BigInt(0)) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.not_multiple_of,
+            multipleOf: check2.value,
+            message: check2.message
+          });
+          status.dirty();
+        }
+      } else {
+        util.assertNever(check2);
+      }
+    }
+    return { status: status.value, value: input.data };
+  }
+  _getInvalidInput(input) {
+    const ctx = this._getOrReturnCtx(input);
+    addIssueToContext(ctx, {
+      code: ZodIssueCode.invalid_type,
+      expected: ZodParsedType.bigint,
+      received: ctx.parsedType
+    });
+    return INVALID;
+  }
+  gte(value, message2) {
+    return this.setLimit("min", value, true, errorUtil.toString(message2));
+  }
+  gt(value, message2) {
+    return this.setLimit("min", value, false, errorUtil.toString(message2));
+  }
+  lte(value, message2) {
+    return this.setLimit("max", value, true, errorUtil.toString(message2));
+  }
+  lt(value, message2) {
+    return this.setLimit("max", value, false, errorUtil.toString(message2));
+  }
+  setLimit(kind, value, inclusive, message2) {
+    return new _ZodBigInt({
+      ...this._def,
+      checks: [
+        ...this._def.checks,
+        {
+          kind,
+          value,
+          inclusive,
+          message: errorUtil.toString(message2)
+        }
+      ]
+    });
+  }
+  _addCheck(check2) {
+    return new _ZodBigInt({
+      ...this._def,
+      checks: [...this._def.checks, check2]
+    });
+  }
+  positive(message2) {
+    return this._addCheck({
+      kind: "min",
+      value: BigInt(0),
+      inclusive: false,
+      message: errorUtil.toString(message2)
+    });
+  }
+  negative(message2) {
+    return this._addCheck({
+      kind: "max",
+      value: BigInt(0),
+      inclusive: false,
+      message: errorUtil.toString(message2)
+    });
+  }
+  nonpositive(message2) {
+    return this._addCheck({
+      kind: "max",
+      value: BigInt(0),
+      inclusive: true,
+      message: errorUtil.toString(message2)
+    });
+  }
+  nonnegative(message2) {
+    return this._addCheck({
+      kind: "min",
+      value: BigInt(0),
+      inclusive: true,
+      message: errorUtil.toString(message2)
+    });
+  }
+  multipleOf(value, message2) {
+    return this._addCheck({
+      kind: "multipleOf",
+      value,
+      message: errorUtil.toString(message2)
+    });
+  }
+  get minValue() {
+    let min = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "min") {
+        if (min === null || ch.value > min)
+          min = ch.value;
+      }
+    }
+    return min;
+  }
+  get maxValue() {
+    let max = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "max") {
+        if (max === null || ch.value < max)
+          max = ch.value;
+      }
+    }
+    return max;
+  }
+};
+ZodBigInt.create = (params) => {
+  return new ZodBigInt({
+    checks: [],
+    typeName: ZodFirstPartyTypeKind.ZodBigInt,
+    coerce: params?.coerce ?? false,
+    ...processCreateParams(params)
+  });
+};
+var ZodBoolean = class extends ZodType {
+  _parse(input) {
+    if (this._def.coerce) {
+      input.data = Boolean(input.data);
+    }
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.boolean) {
+      const ctx = this._getOrReturnCtx(input);
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.boolean,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    return OK(input.data);
+  }
+};
+ZodBoolean.create = (params) => {
+  return new ZodBoolean({
+    typeName: ZodFirstPartyTypeKind.ZodBoolean,
+    coerce: params?.coerce || false,
+    ...processCreateParams(params)
+  });
+};
+var ZodDate = class _ZodDate extends ZodType {
+  _parse(input) {
+    if (this._def.coerce) {
+      input.data = new Date(input.data);
+    }
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.date) {
+      const ctx2 = this._getOrReturnCtx(input);
+      addIssueToContext(ctx2, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.date,
+        received: ctx2.parsedType
+      });
+      return INVALID;
+    }
+    if (Number.isNaN(input.data.getTime())) {
+      const ctx2 = this._getOrReturnCtx(input);
+      addIssueToContext(ctx2, {
+        code: ZodIssueCode.invalid_date
+      });
+      return INVALID;
+    }
+    const status = new ParseStatus();
+    let ctx = void 0;
+    for (const check2 of this._def.checks) {
+      if (check2.kind === "min") {
+        if (input.data.getTime() < check2.value) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_small,
+            message: check2.message,
+            inclusive: true,
+            exact: false,
+            minimum: check2.value,
+            type: "date"
+          });
+          status.dirty();
+        }
+      } else if (check2.kind === "max") {
+        if (input.data.getTime() > check2.value) {
+          ctx = this._getOrReturnCtx(input, ctx);
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.too_big,
+            message: check2.message,
+            inclusive: true,
+            exact: false,
+            maximum: check2.value,
+            type: "date"
+          });
+          status.dirty();
+        }
+      } else {
+        util.assertNever(check2);
+      }
+    }
+    return {
+      status: status.value,
+      value: new Date(input.data.getTime())
+    };
+  }
+  _addCheck(check2) {
+    return new _ZodDate({
+      ...this._def,
+      checks: [...this._def.checks, check2]
+    });
+  }
+  min(minDate, message2) {
+    return this._addCheck({
+      kind: "min",
+      value: minDate.getTime(),
+      message: errorUtil.toString(message2)
+    });
+  }
+  max(maxDate, message2) {
+    return this._addCheck({
+      kind: "max",
+      value: maxDate.getTime(),
+      message: errorUtil.toString(message2)
+    });
+  }
+  get minDate() {
+    let min = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "min") {
+        if (min === null || ch.value > min)
+          min = ch.value;
+      }
+    }
+    return min != null ? new Date(min) : null;
+  }
+  get maxDate() {
+    let max = null;
+    for (const ch of this._def.checks) {
+      if (ch.kind === "max") {
+        if (max === null || ch.value < max)
+          max = ch.value;
+      }
+    }
+    return max != null ? new Date(max) : null;
+  }
+};
+ZodDate.create = (params) => {
+  return new ZodDate({
+    checks: [],
+    coerce: params?.coerce || false,
+    typeName: ZodFirstPartyTypeKind.ZodDate,
+    ...processCreateParams(params)
+  });
+};
+var ZodSymbol = class extends ZodType {
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.symbol) {
+      const ctx = this._getOrReturnCtx(input);
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.symbol,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    return OK(input.data);
+  }
+};
+ZodSymbol.create = (params) => {
+  return new ZodSymbol({
+    typeName: ZodFirstPartyTypeKind.ZodSymbol,
+    ...processCreateParams(params)
+  });
+};
+var ZodUndefined = class extends ZodType {
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.undefined) {
+      const ctx = this._getOrReturnCtx(input);
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.undefined,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    return OK(input.data);
+  }
+};
+ZodUndefined.create = (params) => {
+  return new ZodUndefined({
+    typeName: ZodFirstPartyTypeKind.ZodUndefined,
+    ...processCreateParams(params)
+  });
+};
+var ZodNull = class extends ZodType {
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.null) {
+      const ctx = this._getOrReturnCtx(input);
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.null,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    return OK(input.data);
+  }
+};
+ZodNull.create = (params) => {
+  return new ZodNull({
+    typeName: ZodFirstPartyTypeKind.ZodNull,
+    ...processCreateParams(params)
+  });
+};
+var ZodAny = class extends ZodType {
+  constructor() {
+    super(...arguments);
+    this._any = true;
+  }
+  _parse(input) {
+    return OK(input.data);
+  }
+};
+ZodAny.create = (params) => {
+  return new ZodAny({
+    typeName: ZodFirstPartyTypeKind.ZodAny,
+    ...processCreateParams(params)
+  });
+};
+var ZodUnknown = class extends ZodType {
+  constructor() {
+    super(...arguments);
+    this._unknown = true;
+  }
+  _parse(input) {
+    return OK(input.data);
+  }
+};
+ZodUnknown.create = (params) => {
+  return new ZodUnknown({
+    typeName: ZodFirstPartyTypeKind.ZodUnknown,
+    ...processCreateParams(params)
+  });
+};
+var ZodNever = class extends ZodType {
+  _parse(input) {
+    const ctx = this._getOrReturnCtx(input);
+    addIssueToContext(ctx, {
+      code: ZodIssueCode.invalid_type,
+      expected: ZodParsedType.never,
+      received: ctx.parsedType
+    });
+    return INVALID;
+  }
+};
+ZodNever.create = (params) => {
+  return new ZodNever({
+    typeName: ZodFirstPartyTypeKind.ZodNever,
+    ...processCreateParams(params)
+  });
+};
+var ZodVoid = class extends ZodType {
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.undefined) {
+      const ctx = this._getOrReturnCtx(input);
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.void,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    return OK(input.data);
+  }
+};
+ZodVoid.create = (params) => {
+  return new ZodVoid({
+    typeName: ZodFirstPartyTypeKind.ZodVoid,
+    ...processCreateParams(params)
+  });
+};
+var ZodArray = class _ZodArray extends ZodType {
+  _parse(input) {
+    const { ctx, status } = this._processInputParams(input);
+    const def = this._def;
+    if (ctx.parsedType !== ZodParsedType.array) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.array,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    if (def.exactLength !== null) {
+      const tooBig = ctx.data.length > def.exactLength.value;
+      const tooSmall = ctx.data.length < def.exactLength.value;
+      if (tooBig || tooSmall) {
+        addIssueToContext(ctx, {
+          code: tooBig ? ZodIssueCode.too_big : ZodIssueCode.too_small,
+          minimum: tooSmall ? def.exactLength.value : void 0,
+          maximum: tooBig ? def.exactLength.value : void 0,
+          type: "array",
+          inclusive: true,
+          exact: true,
+          message: def.exactLength.message
+        });
+        status.dirty();
+      }
+    }
+    if (def.minLength !== null) {
+      if (ctx.data.length < def.minLength.value) {
+        addIssueToContext(ctx, {
+          code: ZodIssueCode.too_small,
+          minimum: def.minLength.value,
+          type: "array",
+          inclusive: true,
+          exact: false,
+          message: def.minLength.message
+        });
+        status.dirty();
+      }
+    }
+    if (def.maxLength !== null) {
+      if (ctx.data.length > def.maxLength.value) {
+        addIssueToContext(ctx, {
+          code: ZodIssueCode.too_big,
+          maximum: def.maxLength.value,
+          type: "array",
+          inclusive: true,
+          exact: false,
+          message: def.maxLength.message
+        });
+        status.dirty();
+      }
+    }
+    if (ctx.common.async) {
+      return Promise.all([...ctx.data].map((item, i) => {
+        return def.type._parseAsync(new ParseInputLazyPath(ctx, item, ctx.path, i));
+      })).then((result2) => {
+        return ParseStatus.mergeArray(status, result2);
+      });
+    }
+    const result = [...ctx.data].map((item, i) => {
+      return def.type._parseSync(new ParseInputLazyPath(ctx, item, ctx.path, i));
+    });
+    return ParseStatus.mergeArray(status, result);
+  }
+  get element() {
+    return this._def.type;
+  }
+  min(minLength, message2) {
+    return new _ZodArray({
+      ...this._def,
+      minLength: { value: minLength, message: errorUtil.toString(message2) }
+    });
+  }
+  max(maxLength, message2) {
+    return new _ZodArray({
+      ...this._def,
+      maxLength: { value: maxLength, message: errorUtil.toString(message2) }
+    });
+  }
+  length(len, message2) {
+    return new _ZodArray({
+      ...this._def,
+      exactLength: { value: len, message: errorUtil.toString(message2) }
+    });
+  }
+  nonempty(message2) {
+    return this.min(1, message2);
+  }
+};
+ZodArray.create = (schema, params) => {
+  return new ZodArray({
+    type: schema,
+    minLength: null,
+    maxLength: null,
+    exactLength: null,
+    typeName: ZodFirstPartyTypeKind.ZodArray,
+    ...processCreateParams(params)
+  });
+};
+function deepPartialify(schema) {
+  if (schema instanceof ZodObject) {
+    const newShape = {};
+    for (const key in schema.shape) {
+      const fieldSchema = schema.shape[key];
+      newShape[key] = ZodOptional.create(deepPartialify(fieldSchema));
+    }
+    return new ZodObject({
+      ...schema._def,
+      shape: () => newShape
+    });
+  } else if (schema instanceof ZodArray) {
+    return new ZodArray({
+      ...schema._def,
+      type: deepPartialify(schema.element)
+    });
+  } else if (schema instanceof ZodOptional) {
+    return ZodOptional.create(deepPartialify(schema.unwrap()));
+  } else if (schema instanceof ZodNullable) {
+    return ZodNullable.create(deepPartialify(schema.unwrap()));
+  } else if (schema instanceof ZodTuple) {
+    return ZodTuple.create(schema.items.map((item) => deepPartialify(item)));
+  } else {
+    return schema;
+  }
+}
+var ZodObject = class _ZodObject extends ZodType {
+  constructor() {
+    super(...arguments);
+    this._cached = null;
+    this.nonstrict = this.passthrough;
+    this.augment = this.extend;
+  }
+  _getCached() {
+    if (this._cached !== null)
+      return this._cached;
+    const shape = this._def.shape();
+    const keys = util.objectKeys(shape);
+    this._cached = { shape, keys };
+    return this._cached;
+  }
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.object) {
+      const ctx2 = this._getOrReturnCtx(input);
+      addIssueToContext(ctx2, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.object,
+        received: ctx2.parsedType
+      });
+      return INVALID;
+    }
+    const { status, ctx } = this._processInputParams(input);
+    const { shape, keys: shapeKeys } = this._getCached();
+    const extraKeys = [];
+    if (!(this._def.catchall instanceof ZodNever && this._def.unknownKeys === "strip")) {
+      for (const key in ctx.data) {
+        if (!shapeKeys.includes(key)) {
+          extraKeys.push(key);
+        }
+      }
+    }
+    const pairs = [];
+    for (const key of shapeKeys) {
+      const keyValidator = shape[key];
+      const value = ctx.data[key];
+      pairs.push({
+        key: { status: "valid", value: key },
+        value: keyValidator._parse(new ParseInputLazyPath(ctx, value, ctx.path, key)),
+        alwaysSet: key in ctx.data
+      });
+    }
+    if (this._def.catchall instanceof ZodNever) {
+      const unknownKeys = this._def.unknownKeys;
+      if (unknownKeys === "passthrough") {
+        for (const key of extraKeys) {
+          pairs.push({
+            key: { status: "valid", value: key },
+            value: { status: "valid", value: ctx.data[key] }
+          });
+        }
+      } else if (unknownKeys === "strict") {
+        if (extraKeys.length > 0) {
+          addIssueToContext(ctx, {
+            code: ZodIssueCode.unrecognized_keys,
+            keys: extraKeys
+          });
+          status.dirty();
+        }
+      } else if (unknownKeys === "strip") {
+      } else {
+        throw new Error(`Internal ZodObject error: invalid unknownKeys value.`);
+      }
+    } else {
+      const catchall = this._def.catchall;
+      for (const key of extraKeys) {
+        const value = ctx.data[key];
+        pairs.push({
+          key: { status: "valid", value: key },
+          value: catchall._parse(
+            new ParseInputLazyPath(ctx, value, ctx.path, key)
+            //, ctx.child(key), value, getParsedType(value)
+          ),
+          alwaysSet: key in ctx.data
+        });
+      }
+    }
+    if (ctx.common.async) {
+      return Promise.resolve().then(async () => {
+        const syncPairs = [];
+        for (const pair of pairs) {
+          const key = await pair.key;
+          const value = await pair.value;
+          syncPairs.push({
+            key,
+            value,
+            alwaysSet: pair.alwaysSet
+          });
+        }
+        return syncPairs;
+      }).then((syncPairs) => {
+        return ParseStatus.mergeObjectSync(status, syncPairs);
+      });
+    } else {
+      return ParseStatus.mergeObjectSync(status, pairs);
+    }
+  }
+  get shape() {
+    return this._def.shape();
+  }
+  strict(message2) {
+    errorUtil.errToObj;
+    return new _ZodObject({
+      ...this._def,
+      unknownKeys: "strict",
+      ...message2 !== void 0 ? {
+        errorMap: (issue, ctx) => {
+          const defaultError = this._def.errorMap?.(issue, ctx).message ?? ctx.defaultError;
+          if (issue.code === "unrecognized_keys")
+            return {
+              message: errorUtil.errToObj(message2).message ?? defaultError
+            };
+          return {
+            message: defaultError
+          };
+        }
+      } : {}
+    });
+  }
+  strip() {
+    return new _ZodObject({
+      ...this._def,
+      unknownKeys: "strip"
+    });
+  }
+  passthrough() {
+    return new _ZodObject({
+      ...this._def,
+      unknownKeys: "passthrough"
+    });
+  }
+  // const AugmentFactory =
+  //   <Def extends ZodObjectDef>(def: Def) =>
+  //   <Augmentation extends ZodRawShape>(
+  //     augmentation: Augmentation
+  //   ): ZodObject<
+  //     extendShape<ReturnType<Def["shape"]>, Augmentation>,
+  //     Def["unknownKeys"],
+  //     Def["catchall"]
+  //   > => {
+  //     return new ZodObject({
+  //       ...def,
+  //       shape: () => ({
+  //         ...def.shape(),
+  //         ...augmentation,
+  //       }),
+  //     }) as any;
+  //   };
+  extend(augmentation) {
+    return new _ZodObject({
+      ...this._def,
+      shape: () => ({
+        ...this._def.shape(),
+        ...augmentation
+      })
+    });
+  }
+  /**
+   * Prior to zod@1.0.12 there was a bug in the
+   * inferred type of merged objects. Please
+   * upgrade if you are experiencing issues.
+   */
+  merge(merging) {
+    const merged = new _ZodObject({
+      unknownKeys: merging._def.unknownKeys,
+      catchall: merging._def.catchall,
+      shape: () => ({
+        ...this._def.shape(),
+        ...merging._def.shape()
+      }),
+      typeName: ZodFirstPartyTypeKind.ZodObject
+    });
+    return merged;
+  }
+  // merge<
+  //   Incoming extends AnyZodObject,
+  //   Augmentation extends Incoming["shape"],
+  //   NewOutput extends {
+  //     [k in keyof Augmentation | keyof Output]: k extends keyof Augmentation
+  //       ? Augmentation[k]["_output"]
+  //       : k extends keyof Output
+  //       ? Output[k]
+  //       : never;
+  //   },
+  //   NewInput extends {
+  //     [k in keyof Augmentation | keyof Input]: k extends keyof Augmentation
+  //       ? Augmentation[k]["_input"]
+  //       : k extends keyof Input
+  //       ? Input[k]
+  //       : never;
+  //   }
+  // >(
+  //   merging: Incoming
+  // ): ZodObject<
+  //   extendShape<T, ReturnType<Incoming["_def"]["shape"]>>,
+  //   Incoming["_def"]["unknownKeys"],
+  //   Incoming["_def"]["catchall"],
+  //   NewOutput,
+  //   NewInput
+  // > {
+  //   const merged: any = new ZodObject({
+  //     unknownKeys: merging._def.unknownKeys,
+  //     catchall: merging._def.catchall,
+  //     shape: () =>
+  //       objectUtil.mergeShapes(this._def.shape(), merging._def.shape()),
+  //     typeName: ZodFirstPartyTypeKind.ZodObject,
+  //   }) as any;
+  //   return merged;
+  // }
+  setKey(key, schema) {
+    return this.augment({ [key]: schema });
+  }
+  // merge<Incoming extends AnyZodObject>(
+  //   merging: Incoming
+  // ): //ZodObject<T & Incoming["_shape"], UnknownKeys, Catchall> = (merging) => {
+  // ZodObject<
+  //   extendShape<T, ReturnType<Incoming["_def"]["shape"]>>,
+  //   Incoming["_def"]["unknownKeys"],
+  //   Incoming["_def"]["catchall"]
+  // > {
+  //   // const mergedShape = objectUtil.mergeShapes(
+  //   //   this._def.shape(),
+  //   //   merging._def.shape()
+  //   // );
+  //   const merged: any = new ZodObject({
+  //     unknownKeys: merging._def.unknownKeys,
+  //     catchall: merging._def.catchall,
+  //     shape: () =>
+  //       objectUtil.mergeShapes(this._def.shape(), merging._def.shape()),
+  //     typeName: ZodFirstPartyTypeKind.ZodObject,
+  //   }) as any;
+  //   return merged;
+  // }
+  catchall(index) {
+    return new _ZodObject({
+      ...this._def,
+      catchall: index
+    });
+  }
+  pick(mask) {
+    const shape = {};
+    for (const key of util.objectKeys(mask)) {
+      if (mask[key] && this.shape[key]) {
+        shape[key] = this.shape[key];
+      }
+    }
+    return new _ZodObject({
+      ...this._def,
+      shape: () => shape
+    });
+  }
+  omit(mask) {
+    const shape = {};
+    for (const key of util.objectKeys(this.shape)) {
+      if (!mask[key]) {
+        shape[key] = this.shape[key];
+      }
+    }
+    return new _ZodObject({
+      ...this._def,
+      shape: () => shape
+    });
+  }
+  /**
+   * @deprecated
+   */
+  deepPartial() {
+    return deepPartialify(this);
+  }
+  partial(mask) {
+    const newShape = {};
+    for (const key of util.objectKeys(this.shape)) {
+      const fieldSchema = this.shape[key];
+      if (mask && !mask[key]) {
+        newShape[key] = fieldSchema;
+      } else {
+        newShape[key] = fieldSchema.optional();
+      }
+    }
+    return new _ZodObject({
+      ...this._def,
+      shape: () => newShape
+    });
+  }
+  required(mask) {
+    const newShape = {};
+    for (const key of util.objectKeys(this.shape)) {
+      if (mask && !mask[key]) {
+        newShape[key] = this.shape[key];
+      } else {
+        const fieldSchema = this.shape[key];
+        let newField = fieldSchema;
+        while (newField instanceof ZodOptional) {
+          newField = newField._def.innerType;
+        }
+        newShape[key] = newField;
+      }
+    }
+    return new _ZodObject({
+      ...this._def,
+      shape: () => newShape
+    });
+  }
+  keyof() {
+    return createZodEnum(util.objectKeys(this.shape));
+  }
+};
+ZodObject.create = (shape, params) => {
+  return new ZodObject({
+    shape: () => shape,
+    unknownKeys: "strip",
+    catchall: ZodNever.create(),
+    typeName: ZodFirstPartyTypeKind.ZodObject,
+    ...processCreateParams(params)
+  });
+};
+ZodObject.strictCreate = (shape, params) => {
+  return new ZodObject({
+    shape: () => shape,
+    unknownKeys: "strict",
+    catchall: ZodNever.create(),
+    typeName: ZodFirstPartyTypeKind.ZodObject,
+    ...processCreateParams(params)
+  });
+};
+ZodObject.lazycreate = (shape, params) => {
+  return new ZodObject({
+    shape,
+    unknownKeys: "strip",
+    catchall: ZodNever.create(),
+    typeName: ZodFirstPartyTypeKind.ZodObject,
+    ...processCreateParams(params)
+  });
+};
+var ZodUnion = class extends ZodType {
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    const options = this._def.options;
+    function handleResults(results) {
+      for (const result of results) {
+        if (result.result.status === "valid") {
+          return result.result;
+        }
+      }
+      for (const result of results) {
+        if (result.result.status === "dirty") {
+          ctx.common.issues.push(...result.ctx.common.issues);
+          return result.result;
+        }
+      }
+      const unionErrors = results.map((result) => new ZodError(result.ctx.common.issues));
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_union,
+        unionErrors
+      });
+      return INVALID;
+    }
+    if (ctx.common.async) {
+      return Promise.all(options.map(async (option) => {
+        const childCtx = {
+          ...ctx,
+          common: {
+            ...ctx.common,
+            issues: []
+          },
+          parent: null
+        };
+        return {
+          result: await option._parseAsync({
+            data: ctx.data,
+            path: ctx.path,
+            parent: childCtx
+          }),
+          ctx: childCtx
+        };
+      })).then(handleResults);
+    } else {
+      let dirty = void 0;
+      const issues = [];
+      for (const option of options) {
+        const childCtx = {
+          ...ctx,
+          common: {
+            ...ctx.common,
+            issues: []
+          },
+          parent: null
+        };
+        const result = option._parseSync({
+          data: ctx.data,
+          path: ctx.path,
+          parent: childCtx
+        });
+        if (result.status === "valid") {
+          return result;
+        } else if (result.status === "dirty" && !dirty) {
+          dirty = { result, ctx: childCtx };
+        }
+        if (childCtx.common.issues.length) {
+          issues.push(childCtx.common.issues);
+        }
+      }
+      if (dirty) {
+        ctx.common.issues.push(...dirty.ctx.common.issues);
+        return dirty.result;
+      }
+      const unionErrors = issues.map((issues2) => new ZodError(issues2));
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_union,
+        unionErrors
+      });
+      return INVALID;
+    }
+  }
+  get options() {
+    return this._def.options;
+  }
+};
+ZodUnion.create = (types2, params) => {
+  return new ZodUnion({
+    options: types2,
+    typeName: ZodFirstPartyTypeKind.ZodUnion,
+    ...processCreateParams(params)
+  });
+};
+var getDiscriminator = (type) => {
+  if (type instanceof ZodLazy) {
+    return getDiscriminator(type.schema);
+  } else if (type instanceof ZodEffects) {
+    return getDiscriminator(type.innerType());
+  } else if (type instanceof ZodLiteral) {
+    return [type.value];
+  } else if (type instanceof ZodEnum) {
+    return type.options;
+  } else if (type instanceof ZodNativeEnum) {
+    return util.objectValues(type.enum);
+  } else if (type instanceof ZodDefault) {
+    return getDiscriminator(type._def.innerType);
+  } else if (type instanceof ZodUndefined) {
+    return [void 0];
+  } else if (type instanceof ZodNull) {
+    return [null];
+  } else if (type instanceof ZodOptional) {
+    return [void 0, ...getDiscriminator(type.unwrap())];
+  } else if (type instanceof ZodNullable) {
+    return [null, ...getDiscriminator(type.unwrap())];
+  } else if (type instanceof ZodBranded) {
+    return getDiscriminator(type.unwrap());
+  } else if (type instanceof ZodReadonly) {
+    return getDiscriminator(type.unwrap());
+  } else if (type instanceof ZodCatch) {
+    return getDiscriminator(type._def.innerType);
+  } else {
+    return [];
+  }
+};
+var ZodDiscriminatedUnion = class _ZodDiscriminatedUnion extends ZodType {
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    if (ctx.parsedType !== ZodParsedType.object) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.object,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    const discriminator = this.discriminator;
+    const discriminatorValue = ctx.data[discriminator];
+    const option = this.optionsMap.get(discriminatorValue);
+    if (!option) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_union_discriminator,
+        options: Array.from(this.optionsMap.keys()),
+        path: [discriminator]
+      });
+      return INVALID;
+    }
+    if (ctx.common.async) {
+      return option._parseAsync({
+        data: ctx.data,
+        path: ctx.path,
+        parent: ctx
+      });
+    } else {
+      return option._parseSync({
+        data: ctx.data,
+        path: ctx.path,
+        parent: ctx
+      });
+    }
+  }
+  get discriminator() {
+    return this._def.discriminator;
+  }
+  get options() {
+    return this._def.options;
+  }
+  get optionsMap() {
+    return this._def.optionsMap;
+  }
+  /**
+   * The constructor of the discriminated union schema. Its behaviour is very similar to that of the normal z.union() constructor.
+   * However, it only allows a union of objects, all of which need to share a discriminator property. This property must
+   * have a different value for each object in the union.
+   * @param discriminator the name of the discriminator property
+   * @param types an array of object schemas
+   * @param params
+   */
+  static create(discriminator, options, params) {
+    const optionsMap = /* @__PURE__ */ new Map();
+    for (const type of options) {
+      const discriminatorValues = getDiscriminator(type.shape[discriminator]);
+      if (!discriminatorValues.length) {
+        throw new Error(`A discriminator value for key \`${discriminator}\` could not be extracted from all schema options`);
+      }
+      for (const value of discriminatorValues) {
+        if (optionsMap.has(value)) {
+          throw new Error(`Discriminator property ${String(discriminator)} has duplicate value ${String(value)}`);
+        }
+        optionsMap.set(value, type);
+      }
+    }
+    return new _ZodDiscriminatedUnion({
+      typeName: ZodFirstPartyTypeKind.ZodDiscriminatedUnion,
+      discriminator,
+      options,
+      optionsMap,
+      ...processCreateParams(params)
+    });
+  }
+};
+function mergeValues(a, b) {
+  const aType = getParsedType(a);
+  const bType = getParsedType(b);
+  if (a === b) {
+    return { valid: true, data: a };
+  } else if (aType === ZodParsedType.object && bType === ZodParsedType.object) {
+    const bKeys = util.objectKeys(b);
+    const sharedKeys = util.objectKeys(a).filter((key) => bKeys.indexOf(key) !== -1);
+    const newObj = { ...a, ...b };
+    for (const key of sharedKeys) {
+      const sharedValue = mergeValues(a[key], b[key]);
+      if (!sharedValue.valid) {
+        return { valid: false };
+      }
+      newObj[key] = sharedValue.data;
+    }
+    return { valid: true, data: newObj };
+  } else if (aType === ZodParsedType.array && bType === ZodParsedType.array) {
+    if (a.length !== b.length) {
+      return { valid: false };
+    }
+    const newArray = [];
+    for (let index = 0; index < a.length; index++) {
+      const itemA = a[index];
+      const itemB = b[index];
+      const sharedValue = mergeValues(itemA, itemB);
+      if (!sharedValue.valid) {
+        return { valid: false };
+      }
+      newArray.push(sharedValue.data);
+    }
+    return { valid: true, data: newArray };
+  } else if (aType === ZodParsedType.date && bType === ZodParsedType.date && +a === +b) {
+    return { valid: true, data: a };
+  } else {
+    return { valid: false };
+  }
+}
+var ZodIntersection = class extends ZodType {
+  _parse(input) {
+    const { status, ctx } = this._processInputParams(input);
+    const handleParsed = (parsedLeft, parsedRight) => {
+      if (isAborted(parsedLeft) || isAborted(parsedRight)) {
+        return INVALID;
+      }
+      const merged = mergeValues(parsedLeft.value, parsedRight.value);
+      if (!merged.valid) {
+        addIssueToContext(ctx, {
+          code: ZodIssueCode.invalid_intersection_types
+        });
+        return INVALID;
+      }
+      if (isDirty(parsedLeft) || isDirty(parsedRight)) {
+        status.dirty();
+      }
+      return { status: status.value, value: merged.data };
+    };
+    if (ctx.common.async) {
+      return Promise.all([
+        this._def.left._parseAsync({
+          data: ctx.data,
+          path: ctx.path,
+          parent: ctx
+        }),
+        this._def.right._parseAsync({
+          data: ctx.data,
+          path: ctx.path,
+          parent: ctx
+        })
+      ]).then(([left, right]) => handleParsed(left, right));
+    } else {
+      return handleParsed(this._def.left._parseSync({
+        data: ctx.data,
+        path: ctx.path,
+        parent: ctx
+      }), this._def.right._parseSync({
+        data: ctx.data,
+        path: ctx.path,
+        parent: ctx
+      }));
+    }
+  }
+};
+ZodIntersection.create = (left, right, params) => {
+  return new ZodIntersection({
+    left,
+    right,
+    typeName: ZodFirstPartyTypeKind.ZodIntersection,
+    ...processCreateParams(params)
+  });
+};
+var ZodTuple = class _ZodTuple extends ZodType {
+  _parse(input) {
+    const { status, ctx } = this._processInputParams(input);
+    if (ctx.parsedType !== ZodParsedType.array) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.array,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    if (ctx.data.length < this._def.items.length) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.too_small,
+        minimum: this._def.items.length,
+        inclusive: true,
+        exact: false,
+        type: "array"
+      });
+      return INVALID;
+    }
+    const rest = this._def.rest;
+    if (!rest && ctx.data.length > this._def.items.length) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.too_big,
+        maximum: this._def.items.length,
+        inclusive: true,
+        exact: false,
+        type: "array"
+      });
+      status.dirty();
+    }
+    const items = [...ctx.data].map((item, itemIndex) => {
+      const schema = this._def.items[itemIndex] || this._def.rest;
+      if (!schema)
+        return null;
+      return schema._parse(new ParseInputLazyPath(ctx, item, ctx.path, itemIndex));
+    }).filter((x) => !!x);
+    if (ctx.common.async) {
+      return Promise.all(items).then((results) => {
+        return ParseStatus.mergeArray(status, results);
+      });
+    } else {
+      return ParseStatus.mergeArray(status, items);
+    }
+  }
+  get items() {
+    return this._def.items;
+  }
+  rest(rest) {
+    return new _ZodTuple({
+      ...this._def,
+      rest
+    });
+  }
+};
+ZodTuple.create = (schemas, params) => {
+  if (!Array.isArray(schemas)) {
+    throw new Error("You must pass an array of schemas to z.tuple([ ... ])");
+  }
+  return new ZodTuple({
+    items: schemas,
+    typeName: ZodFirstPartyTypeKind.ZodTuple,
+    rest: null,
+    ...processCreateParams(params)
+  });
+};
+var ZodRecord = class _ZodRecord extends ZodType {
+  get keySchema() {
+    return this._def.keyType;
+  }
+  get valueSchema() {
+    return this._def.valueType;
+  }
+  _parse(input) {
+    const { status, ctx } = this._processInputParams(input);
+    if (ctx.parsedType !== ZodParsedType.object) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.object,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    const pairs = [];
+    const keyType = this._def.keyType;
+    const valueType = this._def.valueType;
+    for (const key in ctx.data) {
+      pairs.push({
+        key: keyType._parse(new ParseInputLazyPath(ctx, key, ctx.path, key)),
+        value: valueType._parse(new ParseInputLazyPath(ctx, ctx.data[key], ctx.path, key)),
+        alwaysSet: key in ctx.data
+      });
+    }
+    if (ctx.common.async) {
+      return ParseStatus.mergeObjectAsync(status, pairs);
+    } else {
+      return ParseStatus.mergeObjectSync(status, pairs);
+    }
+  }
+  get element() {
+    return this._def.valueType;
+  }
+  static create(first, second, third) {
+    if (second instanceof ZodType) {
+      return new _ZodRecord({
+        keyType: first,
+        valueType: second,
+        typeName: ZodFirstPartyTypeKind.ZodRecord,
+        ...processCreateParams(third)
+      });
+    }
+    return new _ZodRecord({
+      keyType: ZodString.create(),
+      valueType: first,
+      typeName: ZodFirstPartyTypeKind.ZodRecord,
+      ...processCreateParams(second)
+    });
+  }
+};
+var ZodMap = class extends ZodType {
+  get keySchema() {
+    return this._def.keyType;
+  }
+  get valueSchema() {
+    return this._def.valueType;
+  }
+  _parse(input) {
+    const { status, ctx } = this._processInputParams(input);
+    if (ctx.parsedType !== ZodParsedType.map) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.map,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    const keyType = this._def.keyType;
+    const valueType = this._def.valueType;
+    const pairs = [...ctx.data.entries()].map(([key, value], index) => {
+      return {
+        key: keyType._parse(new ParseInputLazyPath(ctx, key, ctx.path, [index, "key"])),
+        value: valueType._parse(new ParseInputLazyPath(ctx, value, ctx.path, [index, "value"]))
+      };
+    });
+    if (ctx.common.async) {
+      const finalMap = /* @__PURE__ */ new Map();
+      return Promise.resolve().then(async () => {
+        for (const pair of pairs) {
+          const key = await pair.key;
+          const value = await pair.value;
+          if (key.status === "aborted" || value.status === "aborted") {
+            return INVALID;
+          }
+          if (key.status === "dirty" || value.status === "dirty") {
+            status.dirty();
+          }
+          finalMap.set(key.value, value.value);
+        }
+        return { status: status.value, value: finalMap };
+      });
+    } else {
+      const finalMap = /* @__PURE__ */ new Map();
+      for (const pair of pairs) {
+        const key = pair.key;
+        const value = pair.value;
+        if (key.status === "aborted" || value.status === "aborted") {
+          return INVALID;
+        }
+        if (key.status === "dirty" || value.status === "dirty") {
+          status.dirty();
+        }
+        finalMap.set(key.value, value.value);
+      }
+      return { status: status.value, value: finalMap };
+    }
+  }
+};
+ZodMap.create = (keyType, valueType, params) => {
+  return new ZodMap({
+    valueType,
+    keyType,
+    typeName: ZodFirstPartyTypeKind.ZodMap,
+    ...processCreateParams(params)
+  });
+};
+var ZodSet = class _ZodSet extends ZodType {
+  _parse(input) {
+    const { status, ctx } = this._processInputParams(input);
+    if (ctx.parsedType !== ZodParsedType.set) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.set,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    const def = this._def;
+    if (def.minSize !== null) {
+      if (ctx.data.size < def.minSize.value) {
+        addIssueToContext(ctx, {
+          code: ZodIssueCode.too_small,
+          minimum: def.minSize.value,
+          type: "set",
+          inclusive: true,
+          exact: false,
+          message: def.minSize.message
+        });
+        status.dirty();
+      }
+    }
+    if (def.maxSize !== null) {
+      if (ctx.data.size > def.maxSize.value) {
+        addIssueToContext(ctx, {
+          code: ZodIssueCode.too_big,
+          maximum: def.maxSize.value,
+          type: "set",
+          inclusive: true,
+          exact: false,
+          message: def.maxSize.message
+        });
+        status.dirty();
+      }
+    }
+    const valueType = this._def.valueType;
+    function finalizeSet(elements2) {
+      const parsedSet = /* @__PURE__ */ new Set();
+      for (const element of elements2) {
+        if (element.status === "aborted")
+          return INVALID;
+        if (element.status === "dirty")
+          status.dirty();
+        parsedSet.add(element.value);
+      }
+      return { status: status.value, value: parsedSet };
+    }
+    const elements = [...ctx.data.values()].map((item, i) => valueType._parse(new ParseInputLazyPath(ctx, item, ctx.path, i)));
+    if (ctx.common.async) {
+      return Promise.all(elements).then((elements2) => finalizeSet(elements2));
+    } else {
+      return finalizeSet(elements);
+    }
+  }
+  min(minSize, message2) {
+    return new _ZodSet({
+      ...this._def,
+      minSize: { value: minSize, message: errorUtil.toString(message2) }
+    });
+  }
+  max(maxSize, message2) {
+    return new _ZodSet({
+      ...this._def,
+      maxSize: { value: maxSize, message: errorUtil.toString(message2) }
+    });
+  }
+  size(size, message2) {
+    return this.min(size, message2).max(size, message2);
+  }
+  nonempty(message2) {
+    return this.min(1, message2);
+  }
+};
+ZodSet.create = (valueType, params) => {
+  return new ZodSet({
+    valueType,
+    minSize: null,
+    maxSize: null,
+    typeName: ZodFirstPartyTypeKind.ZodSet,
+    ...processCreateParams(params)
+  });
+};
+var ZodFunction = class _ZodFunction extends ZodType {
+  constructor() {
+    super(...arguments);
+    this.validate = this.implement;
+  }
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    if (ctx.parsedType !== ZodParsedType.function) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.function,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    function makeArgsIssue(args, error) {
+      return makeIssue({
+        data: args,
+        path: ctx.path,
+        errorMaps: [ctx.common.contextualErrorMap, ctx.schemaErrorMap, getErrorMap(), en_default].filter((x) => !!x),
+        issueData: {
+          code: ZodIssueCode.invalid_arguments,
+          argumentsError: error
+        }
+      });
+    }
+    function makeReturnsIssue(returns, error) {
+      return makeIssue({
+        data: returns,
+        path: ctx.path,
+        errorMaps: [ctx.common.contextualErrorMap, ctx.schemaErrorMap, getErrorMap(), en_default].filter((x) => !!x),
+        issueData: {
+          code: ZodIssueCode.invalid_return_type,
+          returnTypeError: error
+        }
+      });
+    }
+    const params = { errorMap: ctx.common.contextualErrorMap };
+    const fn = ctx.data;
+    if (this._def.returns instanceof ZodPromise) {
+      const me = this;
+      return OK(async function(...args) {
+        const error = new ZodError([]);
+        const parsedArgs = await me._def.args.parseAsync(args, params).catch((e) => {
+          error.addIssue(makeArgsIssue(args, e));
+          throw error;
+        });
+        const result = await Reflect.apply(fn, this, parsedArgs);
+        const parsedReturns = await me._def.returns._def.type.parseAsync(result, params).catch((e) => {
+          error.addIssue(makeReturnsIssue(result, e));
+          throw error;
+        });
+        return parsedReturns;
+      });
+    } else {
+      const me = this;
+      return OK(function(...args) {
+        const parsedArgs = me._def.args.safeParse(args, params);
+        if (!parsedArgs.success) {
+          throw new ZodError([makeArgsIssue(args, parsedArgs.error)]);
+        }
+        const result = Reflect.apply(fn, this, parsedArgs.data);
+        const parsedReturns = me._def.returns.safeParse(result, params);
+        if (!parsedReturns.success) {
+          throw new ZodError([makeReturnsIssue(result, parsedReturns.error)]);
+        }
+        return parsedReturns.data;
+      });
+    }
+  }
+  parameters() {
+    return this._def.args;
+  }
+  returnType() {
+    return this._def.returns;
+  }
+  args(...items) {
+    return new _ZodFunction({
+      ...this._def,
+      args: ZodTuple.create(items).rest(ZodUnknown.create())
+    });
+  }
+  returns(returnType) {
+    return new _ZodFunction({
+      ...this._def,
+      returns: returnType
+    });
+  }
+  implement(func) {
+    const validatedFunc = this.parse(func);
+    return validatedFunc;
+  }
+  strictImplement(func) {
+    const validatedFunc = this.parse(func);
+    return validatedFunc;
+  }
+  static create(args, returns, params) {
+    return new _ZodFunction({
+      args: args ? args : ZodTuple.create([]).rest(ZodUnknown.create()),
+      returns: returns || ZodUnknown.create(),
+      typeName: ZodFirstPartyTypeKind.ZodFunction,
+      ...processCreateParams(params)
+    });
+  }
+};
+var ZodLazy = class extends ZodType {
+  get schema() {
+    return this._def.getter();
+  }
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    const lazySchema = this._def.getter();
+    return lazySchema._parse({ data: ctx.data, path: ctx.path, parent: ctx });
+  }
+};
+ZodLazy.create = (getter, params) => {
+  return new ZodLazy({
+    getter,
+    typeName: ZodFirstPartyTypeKind.ZodLazy,
+    ...processCreateParams(params)
+  });
+};
+var ZodLiteral = class extends ZodType {
+  _parse(input) {
+    if (input.data !== this._def.value) {
+      const ctx = this._getOrReturnCtx(input);
+      addIssueToContext(ctx, {
+        received: ctx.data,
+        code: ZodIssueCode.invalid_literal,
+        expected: this._def.value
+      });
+      return INVALID;
+    }
+    return { status: "valid", value: input.data };
+  }
+  get value() {
+    return this._def.value;
+  }
+};
+ZodLiteral.create = (value, params) => {
+  return new ZodLiteral({
+    value,
+    typeName: ZodFirstPartyTypeKind.ZodLiteral,
+    ...processCreateParams(params)
+  });
+};
+function createZodEnum(values, params) {
+  return new ZodEnum({
+    values,
+    typeName: ZodFirstPartyTypeKind.ZodEnum,
+    ...processCreateParams(params)
+  });
+}
+var ZodEnum = class _ZodEnum extends ZodType {
+  _parse(input) {
+    if (typeof input.data !== "string") {
+      const ctx = this._getOrReturnCtx(input);
+      const expectedValues = this._def.values;
+      addIssueToContext(ctx, {
+        expected: util.joinValues(expectedValues),
+        received: ctx.parsedType,
+        code: ZodIssueCode.invalid_type
+      });
+      return INVALID;
+    }
+    if (!this._cache) {
+      this._cache = new Set(this._def.values);
+    }
+    if (!this._cache.has(input.data)) {
+      const ctx = this._getOrReturnCtx(input);
+      const expectedValues = this._def.values;
+      addIssueToContext(ctx, {
+        received: ctx.data,
+        code: ZodIssueCode.invalid_enum_value,
+        options: expectedValues
+      });
+      return INVALID;
+    }
+    return OK(input.data);
+  }
+  get options() {
+    return this._def.values;
+  }
+  get enum() {
+    const enumValues = {};
+    for (const val of this._def.values) {
+      enumValues[val] = val;
+    }
+    return enumValues;
+  }
+  get Values() {
+    const enumValues = {};
+    for (const val of this._def.values) {
+      enumValues[val] = val;
+    }
+    return enumValues;
+  }
+  get Enum() {
+    const enumValues = {};
+    for (const val of this._def.values) {
+      enumValues[val] = val;
+    }
+    return enumValues;
+  }
+  extract(values, newDef = this._def) {
+    return _ZodEnum.create(values, {
+      ...this._def,
+      ...newDef
+    });
+  }
+  exclude(values, newDef = this._def) {
+    return _ZodEnum.create(this.options.filter((opt) => !values.includes(opt)), {
+      ...this._def,
+      ...newDef
+    });
+  }
+};
+ZodEnum.create = createZodEnum;
+var ZodNativeEnum = class extends ZodType {
+  _parse(input) {
+    const nativeEnumValues = util.getValidEnumValues(this._def.values);
+    const ctx = this._getOrReturnCtx(input);
+    if (ctx.parsedType !== ZodParsedType.string && ctx.parsedType !== ZodParsedType.number) {
+      const expectedValues = util.objectValues(nativeEnumValues);
+      addIssueToContext(ctx, {
+        expected: util.joinValues(expectedValues),
+        received: ctx.parsedType,
+        code: ZodIssueCode.invalid_type
+      });
+      return INVALID;
+    }
+    if (!this._cache) {
+      this._cache = new Set(util.getValidEnumValues(this._def.values));
+    }
+    if (!this._cache.has(input.data)) {
+      const expectedValues = util.objectValues(nativeEnumValues);
+      addIssueToContext(ctx, {
+        received: ctx.data,
+        code: ZodIssueCode.invalid_enum_value,
+        options: expectedValues
+      });
+      return INVALID;
+    }
+    return OK(input.data);
+  }
+  get enum() {
+    return this._def.values;
+  }
+};
+ZodNativeEnum.create = (values, params) => {
+  return new ZodNativeEnum({
+    values,
+    typeName: ZodFirstPartyTypeKind.ZodNativeEnum,
+    ...processCreateParams(params)
+  });
+};
+var ZodPromise = class extends ZodType {
+  unwrap() {
+    return this._def.type;
+  }
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    if (ctx.parsedType !== ZodParsedType.promise && ctx.common.async === false) {
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.promise,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    const promisified = ctx.parsedType === ZodParsedType.promise ? ctx.data : Promise.resolve(ctx.data);
+    return OK(promisified.then((data) => {
+      return this._def.type.parseAsync(data, {
+        path: ctx.path,
+        errorMap: ctx.common.contextualErrorMap
+      });
+    }));
+  }
+};
+ZodPromise.create = (schema, params) => {
+  return new ZodPromise({
+    type: schema,
+    typeName: ZodFirstPartyTypeKind.ZodPromise,
+    ...processCreateParams(params)
+  });
+};
+var ZodEffects = class extends ZodType {
+  innerType() {
+    return this._def.schema;
+  }
+  sourceType() {
+    return this._def.schema._def.typeName === ZodFirstPartyTypeKind.ZodEffects ? this._def.schema.sourceType() : this._def.schema;
+  }
+  _parse(input) {
+    const { status, ctx } = this._processInputParams(input);
+    const effect = this._def.effect || null;
+    const checkCtx = {
+      addIssue: (arg) => {
+        addIssueToContext(ctx, arg);
+        if (arg.fatal) {
+          status.abort();
+        } else {
+          status.dirty();
+        }
+      },
+      get path() {
+        return ctx.path;
+      }
+    };
+    checkCtx.addIssue = checkCtx.addIssue.bind(checkCtx);
+    if (effect.type === "preprocess") {
+      const processed = effect.transform(ctx.data, checkCtx);
+      if (ctx.common.async) {
+        return Promise.resolve(processed).then(async (processed2) => {
+          if (status.value === "aborted")
+            return INVALID;
+          const result = await this._def.schema._parseAsync({
+            data: processed2,
+            path: ctx.path,
+            parent: ctx
+          });
+          if (result.status === "aborted")
+            return INVALID;
+          if (result.status === "dirty")
+            return DIRTY(result.value);
+          if (status.value === "dirty")
+            return DIRTY(result.value);
+          return result;
+        });
+      } else {
+        if (status.value === "aborted")
+          return INVALID;
+        const result = this._def.schema._parseSync({
+          data: processed,
+          path: ctx.path,
+          parent: ctx
+        });
+        if (result.status === "aborted")
+          return INVALID;
+        if (result.status === "dirty")
+          return DIRTY(result.value);
+        if (status.value === "dirty")
+          return DIRTY(result.value);
+        return result;
+      }
+    }
+    if (effect.type === "refinement") {
+      const executeRefinement = (acc) => {
+        const result = effect.refinement(acc, checkCtx);
+        if (ctx.common.async) {
+          return Promise.resolve(result);
+        }
+        if (result instanceof Promise) {
+          throw new Error("Async refinement encountered during synchronous parse operation. Use .parseAsync instead.");
+        }
+        return acc;
+      };
+      if (ctx.common.async === false) {
+        const inner = this._def.schema._parseSync({
+          data: ctx.data,
+          path: ctx.path,
+          parent: ctx
+        });
+        if (inner.status === "aborted")
+          return INVALID;
+        if (inner.status === "dirty")
+          status.dirty();
+        executeRefinement(inner.value);
+        return { status: status.value, value: inner.value };
+      } else {
+        return this._def.schema._parseAsync({ data: ctx.data, path: ctx.path, parent: ctx }).then((inner) => {
+          if (inner.status === "aborted")
+            return INVALID;
+          if (inner.status === "dirty")
+            status.dirty();
+          return executeRefinement(inner.value).then(() => {
+            return { status: status.value, value: inner.value };
+          });
+        });
+      }
+    }
+    if (effect.type === "transform") {
+      if (ctx.common.async === false) {
+        const base = this._def.schema._parseSync({
+          data: ctx.data,
+          path: ctx.path,
+          parent: ctx
+        });
+        if (!isValid(base))
+          return INVALID;
+        const result = effect.transform(base.value, checkCtx);
+        if (result instanceof Promise) {
+          throw new Error(`Asynchronous transform encountered during synchronous parse operation. Use .parseAsync instead.`);
+        }
+        return { status: status.value, value: result };
+      } else {
+        return this._def.schema._parseAsync({ data: ctx.data, path: ctx.path, parent: ctx }).then((base) => {
+          if (!isValid(base))
+            return INVALID;
+          return Promise.resolve(effect.transform(base.value, checkCtx)).then((result) => ({
+            status: status.value,
+            value: result
+          }));
+        });
+      }
+    }
+    util.assertNever(effect);
+  }
+};
+ZodEffects.create = (schema, effect, params) => {
+  return new ZodEffects({
+    schema,
+    typeName: ZodFirstPartyTypeKind.ZodEffects,
+    effect,
+    ...processCreateParams(params)
+  });
+};
+ZodEffects.createWithPreprocess = (preprocess, schema, params) => {
+  return new ZodEffects({
+    schema,
+    effect: { type: "preprocess", transform: preprocess },
+    typeName: ZodFirstPartyTypeKind.ZodEffects,
+    ...processCreateParams(params)
+  });
+};
+var ZodOptional = class extends ZodType {
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType === ZodParsedType.undefined) {
+      return OK(void 0);
+    }
+    return this._def.innerType._parse(input);
+  }
+  unwrap() {
+    return this._def.innerType;
+  }
+};
+ZodOptional.create = (type, params) => {
+  return new ZodOptional({
+    innerType: type,
+    typeName: ZodFirstPartyTypeKind.ZodOptional,
+    ...processCreateParams(params)
+  });
+};
+var ZodNullable = class extends ZodType {
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType === ZodParsedType.null) {
+      return OK(null);
+    }
+    return this._def.innerType._parse(input);
+  }
+  unwrap() {
+    return this._def.innerType;
+  }
+};
+ZodNullable.create = (type, params) => {
+  return new ZodNullable({
+    innerType: type,
+    typeName: ZodFirstPartyTypeKind.ZodNullable,
+    ...processCreateParams(params)
+  });
+};
+var ZodDefault = class extends ZodType {
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    let data = ctx.data;
+    if (ctx.parsedType === ZodParsedType.undefined) {
+      data = this._def.defaultValue();
+    }
+    return this._def.innerType._parse({
+      data,
+      path: ctx.path,
+      parent: ctx
+    });
+  }
+  removeDefault() {
+    return this._def.innerType;
+  }
+};
+ZodDefault.create = (type, params) => {
+  return new ZodDefault({
+    innerType: type,
+    typeName: ZodFirstPartyTypeKind.ZodDefault,
+    defaultValue: typeof params.default === "function" ? params.default : () => params.default,
+    ...processCreateParams(params)
+  });
+};
+var ZodCatch = class extends ZodType {
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    const newCtx = {
+      ...ctx,
+      common: {
+        ...ctx.common,
+        issues: []
+      }
+    };
+    const result = this._def.innerType._parse({
+      data: newCtx.data,
+      path: newCtx.path,
+      parent: {
+        ...newCtx
+      }
+    });
+    if (isAsync(result)) {
+      return result.then((result2) => {
+        return {
+          status: "valid",
+          value: result2.status === "valid" ? result2.value : this._def.catchValue({
+            get error() {
+              return new ZodError(newCtx.common.issues);
+            },
+            input: newCtx.data
+          })
+        };
+      });
+    } else {
+      return {
+        status: "valid",
+        value: result.status === "valid" ? result.value : this._def.catchValue({
+          get error() {
+            return new ZodError(newCtx.common.issues);
+          },
+          input: newCtx.data
+        })
+      };
+    }
+  }
+  removeCatch() {
+    return this._def.innerType;
+  }
+};
+ZodCatch.create = (type, params) => {
+  return new ZodCatch({
+    innerType: type,
+    typeName: ZodFirstPartyTypeKind.ZodCatch,
+    catchValue: typeof params.catch === "function" ? params.catch : () => params.catch,
+    ...processCreateParams(params)
+  });
+};
+var ZodNaN = class extends ZodType {
+  _parse(input) {
+    const parsedType = this._getType(input);
+    if (parsedType !== ZodParsedType.nan) {
+      const ctx = this._getOrReturnCtx(input);
+      addIssueToContext(ctx, {
+        code: ZodIssueCode.invalid_type,
+        expected: ZodParsedType.nan,
+        received: ctx.parsedType
+      });
+      return INVALID;
+    }
+    return { status: "valid", value: input.data };
+  }
+};
+ZodNaN.create = (params) => {
+  return new ZodNaN({
+    typeName: ZodFirstPartyTypeKind.ZodNaN,
+    ...processCreateParams(params)
+  });
+};
+var BRAND = Symbol("zod_brand");
+var ZodBranded = class extends ZodType {
+  _parse(input) {
+    const { ctx } = this._processInputParams(input);
+    const data = ctx.data;
+    return this._def.type._parse({
+      data,
+      path: ctx.path,
+      parent: ctx
+    });
+  }
+  unwrap() {
+    return this._def.type;
+  }
+};
+var ZodPipeline = class _ZodPipeline extends ZodType {
+  _parse(input) {
+    const { status, ctx } = this._processInputParams(input);
+    if (ctx.common.async) {
+      const handleAsync = async () => {
+        const inResult = await this._def.in._parseAsync({
+          data: ctx.data,
+          path: ctx.path,
+          parent: ctx
+        });
+        if (inResult.status === "aborted")
+          return INVALID;
+        if (inResult.status === "dirty") {
+          status.dirty();
+          return DIRTY(inResult.value);
+        } else {
+          return this._def.out._parseAsync({
+            data: inResult.value,
+            path: ctx.path,
+            parent: ctx
+          });
+        }
+      };
+      return handleAsync();
+    } else {
+      const inResult = this._def.in._parseSync({
+        data: ctx.data,
+        path: ctx.path,
+        parent: ctx
+      });
+      if (inResult.status === "aborted")
+        return INVALID;
+      if (inResult.status === "dirty") {
+        status.dirty();
+        return {
+          status: "dirty",
+          value: inResult.value
+        };
+      } else {
+        return this._def.out._parseSync({
+          data: inResult.value,
+          path: ctx.path,
+          parent: ctx
+        });
+      }
+    }
+  }
+  static create(a, b) {
+    return new _ZodPipeline({
+      in: a,
+      out: b,
+      typeName: ZodFirstPartyTypeKind.ZodPipeline
+    });
+  }
+};
+var ZodReadonly = class extends ZodType {
+  _parse(input) {
+    const result = this._def.innerType._parse(input);
+    const freeze = (data) => {
+      if (isValid(data)) {
+        data.value = Object.freeze(data.value);
+      }
+      return data;
+    };
+    return isAsync(result) ? result.then((data) => freeze(data)) : freeze(result);
+  }
+  unwrap() {
+    return this._def.innerType;
+  }
+};
+ZodReadonly.create = (type, params) => {
+  return new ZodReadonly({
+    innerType: type,
+    typeName: ZodFirstPartyTypeKind.ZodReadonly,
+    ...processCreateParams(params)
+  });
+};
+function cleanParams(params, data) {
+  const p = typeof params === "function" ? params(data) : typeof params === "string" ? { message: params } : params;
+  const p2 = typeof p === "string" ? { message: p } : p;
+  return p2;
+}
+function custom(check2, _params = {}, fatal) {
+  if (check2)
+    return ZodAny.create().superRefine((data, ctx) => {
+      const r = check2(data);
+      if (r instanceof Promise) {
+        return r.then((r2) => {
+          if (!r2) {
+            const params = cleanParams(_params, data);
+            const _fatal = params.fatal ?? fatal ?? true;
+            ctx.addIssue({ code: "custom", ...params, fatal: _fatal });
+          }
+        });
+      }
+      if (!r) {
+        const params = cleanParams(_params, data);
+        const _fatal = params.fatal ?? fatal ?? true;
+        ctx.addIssue({ code: "custom", ...params, fatal: _fatal });
+      }
+      return;
+    });
+  return ZodAny.create();
+}
+var late = {
+  object: ZodObject.lazycreate
+};
+var ZodFirstPartyTypeKind;
+(function(ZodFirstPartyTypeKind2) {
+  ZodFirstPartyTypeKind2["ZodString"] = "ZodString";
+  ZodFirstPartyTypeKind2["ZodNumber"] = "ZodNumber";
+  ZodFirstPartyTypeKind2["ZodNaN"] = "ZodNaN";
+  ZodFirstPartyTypeKind2["ZodBigInt"] = "ZodBigInt";
+  ZodFirstPartyTypeKind2["ZodBoolean"] = "ZodBoolean";
+  ZodFirstPartyTypeKind2["ZodDate"] = "ZodDate";
+  ZodFirstPartyTypeKind2["ZodSymbol"] = "ZodSymbol";
+  ZodFirstPartyTypeKind2["ZodUndefined"] = "ZodUndefined";
+  ZodFirstPartyTypeKind2["ZodNull"] = "ZodNull";
+  ZodFirstPartyTypeKind2["ZodAny"] = "ZodAny";
+  ZodFirstPartyTypeKind2["ZodUnknown"] = "ZodUnknown";
+  ZodFirstPartyTypeKind2["ZodNever"] = "ZodNever";
+  ZodFirstPartyTypeKind2["ZodVoid"] = "ZodVoid";
+  ZodFirstPartyTypeKind2["ZodArray"] = "ZodArray";
+  ZodFirstPartyTypeKind2["ZodObject"] = "ZodObject";
+  ZodFirstPartyTypeKind2["ZodUnion"] = "ZodUnion";
+  ZodFirstPartyTypeKind2["ZodDiscriminatedUnion"] = "ZodDiscriminatedUnion";
+  ZodFirstPartyTypeKind2["ZodIntersection"] = "ZodIntersection";
+  ZodFirstPartyTypeKind2["ZodTuple"] = "ZodTuple";
+  ZodFirstPartyTypeKind2["ZodRecord"] = "ZodRecord";
+  ZodFirstPartyTypeKind2["ZodMap"] = "ZodMap";
+  ZodFirstPartyTypeKind2["ZodSet"] = "ZodSet";
+  ZodFirstPartyTypeKind2["ZodFunction"] = "ZodFunction";
+  ZodFirstPartyTypeKind2["ZodLazy"] = "ZodLazy";
+  ZodFirstPartyTypeKind2["ZodLiteral"] = "ZodLiteral";
+  ZodFirstPartyTypeKind2["ZodEnum"] = "ZodEnum";
+  ZodFirstPartyTypeKind2["ZodEffects"] = "ZodEffects";
+  ZodFirstPartyTypeKind2["ZodNativeEnum"] = "ZodNativeEnum";
+  ZodFirstPartyTypeKind2["ZodOptional"] = "ZodOptional";
+  ZodFirstPartyTypeKind2["ZodNullable"] = "ZodNullable";
+  ZodFirstPartyTypeKind2["ZodDefault"] = "ZodDefault";
+  ZodFirstPartyTypeKind2["ZodCatch"] = "ZodCatch";
+  ZodFirstPartyTypeKind2["ZodPromise"] = "ZodPromise";
+  ZodFirstPartyTypeKind2["ZodBranded"] = "ZodBranded";
+  ZodFirstPartyTypeKind2["ZodPipeline"] = "ZodPipeline";
+  ZodFirstPartyTypeKind2["ZodReadonly"] = "ZodReadonly";
+})(ZodFirstPartyTypeKind || (ZodFirstPartyTypeKind = {}));
+var instanceOfType = (cls, params = {
+  message: `Input not instance of ${cls.name}`
+}) => custom((data) => data instanceof cls, params);
+var stringType = ZodString.create;
+var numberType = ZodNumber.create;
+var nanType = ZodNaN.create;
+var bigIntType = ZodBigInt.create;
+var booleanType = ZodBoolean.create;
+var dateType = ZodDate.create;
+var symbolType = ZodSymbol.create;
+var undefinedType = ZodUndefined.create;
+var nullType = ZodNull.create;
+var anyType = ZodAny.create;
+var unknownType = ZodUnknown.create;
+var neverType = ZodNever.create;
+var voidType = ZodVoid.create;
+var arrayType = ZodArray.create;
+var objectType = ZodObject.create;
+var strictObjectType = ZodObject.strictCreate;
+var unionType = ZodUnion.create;
+var discriminatedUnionType = ZodDiscriminatedUnion.create;
+var intersectionType = ZodIntersection.create;
+var tupleType = ZodTuple.create;
+var recordType = ZodRecord.create;
+var mapType = ZodMap.create;
+var setType = ZodSet.create;
+var functionType = ZodFunction.create;
+var lazyType = ZodLazy.create;
+var literalType = ZodLiteral.create;
+var enumType = ZodEnum.create;
+var nativeEnumType = ZodNativeEnum.create;
+var promiseType = ZodPromise.create;
+var effectsType = ZodEffects.create;
+var optionalType = ZodOptional.create;
+var nullableType = ZodNullable.create;
+var preprocessType = ZodEffects.createWithPreprocess;
+var pipelineType = ZodPipeline.create;
+var ostring = () => stringType().optional();
+var onumber = () => numberType().optional();
+var oboolean = () => booleanType().optional();
+var coerce = {
+  string: (arg) => ZodString.create({ ...arg, coerce: true }),
+  number: (arg) => ZodNumber.create({ ...arg, coerce: true }),
+  boolean: (arg) => ZodBoolean.create({
+    ...arg,
+    coerce: true
+  }),
+  bigint: (arg) => ZodBigInt.create({ ...arg, coerce: true }),
+  date: (arg) => ZodDate.create({ ...arg, coerce: true })
+};
+var NEVER = INVALID;
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/errors.js
+var ERR_JWKS_NO_MATCHING_KEY = "ERR_JWKS_NO_MATCHING_KEY";
+var ERR_JWK_INVALID = "ERR_JWK_INVALID";
+var ERR_JWK_NOT_FOUND = "ERR_JWK_NOT_FOUND";
+var ERR_JWT_INVALID = "ERR_JWT_INVALID";
+var ERR_JWT_CREATE = "ERR_JWT_CREATE";
+var ERR_JWT_VERIFY = "ERR_JWT_VERIFY";
+var JwkError = class extends TypeError {
+  constructor(message2 = "JWK error", code = ERR_JWK_INVALID, options) {
+    super(message2, options);
+    this.code = code;
+  }
+};
+var JwtCreateError = class _JwtCreateError extends Error {
+  constructor(message2 = "Unable to create JWT", code = ERR_JWT_CREATE, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtCreateError)
+      return cause;
+    if (cause instanceof JwkError) {
+      return new _JwtCreateError(message2, cause.code, { cause });
+    }
+    return new _JwtCreateError(message2, code, { cause });
+  }
+};
+var JwtVerifyError = class _JwtVerifyError extends Error {
+  constructor(message2 = "Invalid JWT", code = ERR_JWT_VERIFY, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtVerifyError)
+      return cause;
+    if (cause instanceof JwkError) {
+      return new _JwtVerifyError(message2, cause.code, { cause });
+    }
+    return new _JwtVerifyError(message2, code, { cause });
+  }
+};
+
+// node_modules/multiformats/dist/src/bytes.js
+var empty = new Uint8Array(0);
+
+// node_modules/multiformats/dist/src/bases/base.js
+var Encoder = class {
+  name;
+  prefix;
+  baseEncode;
+  constructor(name, prefix, baseEncode) {
+    this.name = name;
+    this.prefix = prefix;
+    this.baseEncode = baseEncode;
+  }
+  encode(bytes) {
+    if (bytes instanceof Uint8Array) {
+      return `${this.prefix}${this.baseEncode(bytes)}`;
+    } else {
+      throw Error("Unknown type, must be binary type");
+    }
+  }
+};
+var Decoder = class {
+  name;
+  prefix;
+  baseDecode;
+  prefixCodePoint;
+  constructor(name, prefix, baseDecode) {
+    this.name = name;
+    this.prefix = prefix;
+    const prefixCodePoint = prefix.codePointAt(0);
+    if (prefixCodePoint === void 0) {
+      throw new Error("Invalid prefix character");
+    }
+    this.prefixCodePoint = prefixCodePoint;
+    this.baseDecode = baseDecode;
+  }
+  decode(text) {
+    if (typeof text === "string") {
+      if (text.codePointAt(0) !== this.prefixCodePoint) {
+        throw Error(`Unable to decode multibase string ${JSON.stringify(text)}, ${this.name} decoder only supports inputs prefixed with ${this.prefix}`);
+      }
+      return this.baseDecode(text.slice(this.prefix.length));
+    } else {
+      throw Error("Can only multibase decode strings");
+    }
+  }
+  or(decoder6) {
+    return or(this, decoder6);
+  }
+};
+var ComposedDecoder = class {
+  decoders;
+  constructor(decoders) {
+    this.decoders = decoders;
+  }
+  or(decoder6) {
+    return or(this, decoder6);
+  }
+  decode(input) {
+    const prefix = input[0];
+    const decoder6 = this.decoders[prefix];
+    if (decoder6 != null) {
+      return decoder6.decode(input);
+    } else {
+      throw RangeError(`Unable to decode multibase string ${JSON.stringify(input)}, only inputs prefixed with ${Object.keys(this.decoders)} are supported`);
+    }
+  }
+};
+function or(left, right) {
+  return new ComposedDecoder({
+    ...left.decoders ?? { [left.prefix]: left },
+    ...right.decoders ?? { [right.prefix]: right }
+  });
+}
+var Codec = class {
+  name;
+  prefix;
+  baseEncode;
+  baseDecode;
+  encoder;
+  decoder;
+  constructor(name, prefix, baseEncode, baseDecode) {
+    this.name = name;
+    this.prefix = prefix;
+    this.baseEncode = baseEncode;
+    this.baseDecode = baseDecode;
+    this.encoder = new Encoder(name, prefix, baseEncode);
+    this.decoder = new Decoder(name, prefix, baseDecode);
+  }
+  encode(input) {
+    return this.encoder.encode(input);
+  }
+  decode(input) {
+    return this.decoder.decode(input);
+  }
+};
+function from({ name, prefix, encode: encode3, decode: decode3 }) {
+  return new Codec(name, prefix, encode3, decode3);
+}
+function decode(string, alphabetIdx, bitsPerChar, name) {
+  let end = string.length;
+  while (string[end - 1] === "=") {
+    --end;
+  }
+  const out = new Uint8Array(end * bitsPerChar / 8 | 0);
+  let bits = 0;
+  let buffer = 0;
+  let written = 0;
+  for (let i = 0; i < end; ++i) {
+    const value = alphabetIdx[string[i]];
+    if (value === void 0) {
+      throw new SyntaxError(`Non-${name} character`);
+    }
+    buffer = buffer << bitsPerChar | value;
+    bits += bitsPerChar;
+    if (bits >= 8) {
+      bits -= 8;
+      out[written++] = 255 & buffer >> bits;
+    }
+  }
+  if (bits >= bitsPerChar || (255 & buffer << 8 - bits) !== 0) {
+    throw new SyntaxError("Unexpected end of data");
+  }
+  return out;
+}
+function encode(data, alphabet, bitsPerChar) {
+  const pad = alphabet[alphabet.length - 1] === "=";
+  const mask = (1 << bitsPerChar) - 1;
+  let out = "";
+  let bits = 0;
+  let buffer = 0;
+  for (let i = 0; i < data.length; ++i) {
+    buffer = buffer << 8 | data[i];
+    bits += 8;
+    while (bits > bitsPerChar) {
+      bits -= bitsPerChar;
+      out += alphabet[mask & buffer >> bits];
+    }
+  }
+  if (bits !== 0) {
+    out += alphabet[mask & buffer << bitsPerChar - bits];
+  }
+  if (pad) {
+    while ((out.length * bitsPerChar & 7) !== 0) {
+      out += "=";
+    }
+  }
+  return out;
+}
+function createAlphabetIdx(alphabet) {
+  const alphabetIdx = {};
+  for (let i = 0; i < alphabet.length; ++i) {
+    alphabetIdx[alphabet[i]] = i;
+  }
+  return alphabetIdx;
+}
+function rfc4648({ name, prefix, bitsPerChar, alphabet }) {
+  const alphabetIdx = createAlphabetIdx(alphabet);
+  return from({
+    prefix,
+    name,
+    encode(input) {
+      return encode(input, alphabet, bitsPerChar);
+    },
+    decode(input) {
+      return decode(input, alphabetIdx, bitsPerChar, name);
+    }
+  });
+}
+
+// node_modules/multiformats/dist/src/bases/base64.js
+var base64 = rfc4648({
+  prefix: "m",
+  name: "base64",
+  alphabet: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",
+  bitsPerChar: 6
+});
+var base64pad = rfc4648({
+  prefix: "M",
+  name: "base64pad",
+  alphabet: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=",
+  bitsPerChar: 6
+});
+var base64url = rfc4648({
+  prefix: "u",
+  name: "base64url",
+  alphabet: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",
+  bitsPerChar: 6
+});
+var base64urlpad = rfc4648({
+  prefix: "U",
+  name: "base64urlpad",
+  alphabet: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_=",
+  bitsPerChar: 6
+});
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/util.js
+var isDefined = (i) => i !== void 0;
+var preferredOrderCmp = (order) => (a, b) => {
+  const aIdx = order.indexOf(a);
+  const bIdx = order.indexOf(b);
+  if (aIdx === bIdx)
+    return 0;
+  if (aIdx === -1)
+    return 1;
+  if (bIdx === -1)
+    return -1;
+  return aIdx - bIdx;
+};
+function matchesAny(value) {
+  return value == null ? (v) => true : Array.isArray(value) ? (v) => value.includes(v) : (v) => v === value;
+}
+var cachedGetter = (target, _context) => {
+  return function() {
+    const value = target.call(this);
+    Object.defineProperty(this, target.name, {
+      get: () => value,
+      enumerable: true,
+      configurable: true
+    });
+    return value;
+  };
+};
+var decoder = new TextDecoder();
+function parseB64uJson(input) {
+  const inputBytes = base64url.baseDecode(input);
+  const json = decoder.decode(inputBytes);
+  return JSON.parse(json);
+}
+var jwtCharsRefinement = (data, ctx) => {
+  let char;
+  for (let i = 0; i < data.length; i++) {
+    char = data.charCodeAt(i);
+    if (
+      // Base64 URL encoding (most frequent)
+      65 <= char && char <= 90 || // A-Z
+      97 <= char && char <= 122 || // a-z
+      48 <= char && char <= 57 || // 0-9
+      char === 45 || // -
+      char === 95 || // _
+      // Boundary (least frequent, check last)
+      char === 46
+    ) {
+    } else {
+      const invalidChar = String.fromCodePoint(data.codePointAt(i));
+      return ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `Invalid character "${invalidChar}" in JWT at position ${i}`
+      });
+    }
+  }
+};
+var segmentedStringRefinementFactory = (count, minPartLength = 2) => {
+  if (!Number.isFinite(count) || count < 1 || (count | 0) !== count) {
+    throw new TypeError(`Count must be a natural number (got ${count})`);
+  }
+  const minTotalLength = count * minPartLength + (count - 1);
+  const errorPrefix = `Invalid JWT format`;
+  return (data, ctx) => {
+    if (data.length < minTotalLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too short`
+      });
+      return false;
+    }
+    let currentStart = 0;
+    for (let i = 0; i < count - 1; i++) {
+      const nextDot = data.indexOf(".", currentStart);
+      if (nextDot === -1) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: expected ${count} segments, got ${i + 1}`
+        });
+        return false;
+      }
+      if (nextDot - currentStart < minPartLength) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: segment ${i + 1} is too short`
+        });
+        return false;
+      }
+      currentStart = nextDot + 1;
+    }
+    if (data.indexOf(".", currentStart) !== -1) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too many segments`
+      });
+      return false;
+    }
+    if (data.length - currentStart < minPartLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: last segment is too short`
+      });
+      return false;
+    }
+    return true;
+  };
+};
+function isLastOccurrence(v, i, arr) {
+  return arr.indexOf(v, i + 1) === -1;
+}
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/jwk.js
+var PUBLIC_KEY_USAGE = ["verify", "encrypt", "wrapKey"];
+var publicKeyUsageSchema = external_exports.enum(PUBLIC_KEY_USAGE);
+function isPublicKeyUsage(usage) {
+  return PUBLIC_KEY_USAGE.includes(usage);
+}
+function isSigKeyUsage(v) {
+  return v === "verify";
+}
+function isEncKeyUsage(v) {
+  return v === "encrypt" || v === "wrapKey";
+}
+var PRIVATE_KEY_USAGE = [
+  "sign",
+  "decrypt",
+  "unwrapKey",
+  "deriveKey",
+  "deriveBits"
+];
+var privateKeyUsageSchema = external_exports.enum(PRIVATE_KEY_USAGE);
+function isPrivateKeyUsage(usage) {
+  return PRIVATE_KEY_USAGE.includes(usage);
+}
+var KEY_USAGE = [...PRIVATE_KEY_USAGE, ...PUBLIC_KEY_USAGE];
+var keyUsageSchema = external_exports.enum(KEY_USAGE);
+var jwkBaseSchema = external_exports.object({
+  kty: external_exports.string().min(1),
+  alg: external_exports.string().min(1).optional(),
+  kid: external_exports.string().min(1).optional(),
+  use: external_exports.enum(["sig", "enc"]).optional(),
+  key_ops: external_exports.array(keyUsageSchema).min(1, { message: "At least one key usage must be specified" }).refine((ops) => ops.every(isLastOccurrence), {
+    message: "key_ops must not contain duplicates"
+  }).optional(),
+  x5c: external_exports.array(external_exports.string()).optional(),
+  // X.509 Certificate Chain
+  x5t: external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-1 Thumbprint
+  "x5t#S256": external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-256 Thumbprint
+  x5u: external_exports.string().url().optional(),
+  // X.509 URL
+  // https://www.w3.org/TR/webcrypto/
+  ext: external_exports.boolean().optional(),
+  // Extractable
+  // Federation Historical Keys Response
+  // https://openid.net/specs/openid-federation-1_0.html#name-federation-historical-keys-res
+  iat: external_exports.number().int().optional(),
+  // Issued At (timestamp)
+  exp: external_exports.number().int().optional(),
+  // Expiration Time (timestamp)
+  nbf: external_exports.number().int().optional(),
+  // Not Before (timestamp)
+  revoked: external_exports.object({
+    revoked_at: external_exports.number().int(),
+    reason: external_exports.string().optional()
+  }).optional()
+});
+var jwkRsaKeySchema = jwkBaseSchema.extend({
+  kty: external_exports.literal("RSA"),
+  alg: external_exports.enum(["RS256", "RS384", "RS512", "PS256", "PS384", "PS512"]).optional(),
+  n: external_exports.string().min(1),
+  // Modulus
+  e: external_exports.string().min(1),
+  // Exponent
+  d: external_exports.string().min(1).optional(),
+  // Private Exponent
+  p: external_exports.string().min(1).optional(),
+  // First Prime Factor
+  q: external_exports.string().min(1).optional(),
+  // Second Prime Factor
+  dp: external_exports.string().min(1).optional(),
+  // First Factor CRT Exponent
+  dq: external_exports.string().min(1).optional(),
+  // Second Factor CRT Exponent
+  qi: external_exports.string().min(1).optional(),
+  // First CRT Coefficient
+  oth: external_exports.array(external_exports.object({
+    r: external_exports.string().optional(),
+    d: external_exports.string().optional(),
+    t: external_exports.string().optional()
+  })).min(1).optional()
+  // Other Primes Info
+});
+var jwkEcKeySchema = jwkBaseSchema.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256", "ES384", "ES512"]).optional(),
+  crv: external_exports.enum(["P-256", "P-384", "P-521"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkEcSecp256k1KeySchema = jwkBaseSchema.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256K"]).optional(),
+  crv: external_exports.enum(["secp256k1"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkOkpKeySchema = jwkBaseSchema.extend({
+  kty: external_exports.literal("OKP"),
+  alg: external_exports.enum(["EdDSA"]).optional(),
+  crv: external_exports.enum(["Ed25519", "Ed448"]),
+  x: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkSymKeySchema = jwkBaseSchema.extend({
+  kty: external_exports.literal("oct"),
+  // Octet Sequence (used to represent symmetric keys)
+  alg: external_exports.enum(["HS256", "HS384", "HS512"]).optional(),
+  k: external_exports.string()
+  // Key Value (base64url encoded)
+});
+var jwkSchema = external_exports.union([
+  jwkRsaKeySchema,
+  jwkEcKeySchema,
+  jwkEcSecp256k1KeySchema,
+  jwkOkpKeySchema,
+  jwkSymKeySchema
+]).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.2
+  // > The "use" (public key use) parameter identifies the intended use of the
+  // > public key
+  (k) => k.use == null || isPublicJwk(k),
+  {
+    message: '"use" can only be used with public keys',
+    path: ["use"]
+  }
+).refine((k) => !k.key_ops?.some(isPrivateKeyUsage) || isPrivateJwk(k), {
+  message: "private key usage not allowed for public keys",
+  path: ["key_ops"]
+}).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.3
+  // > The "use" and "key_ops" JWK members SHOULD NOT be used together;
+  // > however, if both are used, the information they convey MUST be
+  // > consistent.
+  (k) => k.use == null || k.key_ops == null || k.use === "sig" && k.key_ops.every(isSigKeyUsage) || k.use === "enc" && k.key_ops.every(isEncKeyUsage),
+  {
+    message: '"key_ops" must be consistent with "use"',
+    path: ["key_ops"]
+  }
+);
+var jwkPubSchema = jwkSchema.refine(hasKid, {
+  message: '"kid" is required',
+  path: ["kid"]
+}).refine(isPublicJwk, {
+  message: "private key not allowed"
+}).refine((k) => !k.key_ops || k.key_ops.every(isPublicKeyUsage), {
+  message: '"key_ops" must not contain private key usage for public keys',
+  path: ["key_ops"]
+});
+var jwkPrivateSchema = jwkSchema.refine(isPrivateJwk, {
+  message: "private key required"
+});
+function hasKid(jwk) {
+  return "kid" in jwk && jwk.kid != null;
+}
+function hasSharedSecretJwk(jwk) {
+  return "k" in jwk && jwk.k != null;
+}
+function hasPrivateSecretJwk(jwk) {
+  return "d" in jwk && jwk.d != null;
+}
+function isPrivateJwk(jwk) {
+  return hasPrivateSecretJwk(jwk) || hasSharedSecretJwk(jwk);
+}
+function isPublicJwk(jwk) {
+  return !hasPrivateSecretJwk(jwk) && !hasSharedSecretJwk(jwk);
+}
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/alg.js
+var { process: process2 } = globalThis;
+var IS_NODE_RUNTIME = typeof process2 !== "undefined" && typeof process2?.versions?.node === "string";
+function* jwkAlgorithms(jwk) {
+  if (typeof jwk.alg === "string") {
+    yield jwk.alg;
+    return;
+  }
+  switch (jwk.kty) {
+    case "EC": {
+      if (jwkSupportsEnc(jwk)) {
+        yield "ECDH-ES";
+        yield "ECDH-ES+A128KW";
+        yield "ECDH-ES+A192KW";
+        yield "ECDH-ES+A256KW";
+      }
+      if (jwkSupportsSig(jwk)) {
+        const crv = "crv" in jwk ? jwk.crv : void 0;
+        switch (crv) {
+          case "P-256":
+          case "P-384":
+            yield `ES${crv.slice(-3)}`;
+            break;
+          case "P-521":
+            yield "ES512";
+            break;
+          case "secp256k1":
+            if (IS_NODE_RUNTIME)
+              yield "ES256K";
+            break;
+          default:
+            throw new JwkError(`Unsupported crv "${crv}"`);
+        }
+      }
+      return;
+    }
+    case "OKP": {
+      if (!jwk.use)
+        throw new JwkError('Missing "use" Parameter value');
+      yield "ECDH-ES";
+      yield "ECDH-ES+A128KW";
+      yield "ECDH-ES+A192KW";
+      yield "ECDH-ES+A256KW";
+      return;
+    }
+    case "RSA": {
+      if (jwkSupportsEnc(jwk)) {
+        yield "RSA-OAEP";
+        yield "RSA-OAEP-256";
+        yield "RSA-OAEP-384";
+        yield "RSA-OAEP-512";
+        if (IS_NODE_RUNTIME)
+          yield "RSA1_5";
+      }
+      if (jwkSupportsSig(jwk)) {
+        yield "PS256";
+        yield "PS384";
+        yield "PS512";
+        yield "RS256";
+        yield "RS384";
+        yield "RS512";
+      }
+      return;
+    }
+    case "oct": {
+      if (jwkSupportsEnc(jwk)) {
+        yield "A128GCMKW";
+        yield "A192GCMKW";
+        yield "A256GCMKW";
+        yield "A128KW";
+        yield "A192KW";
+        yield "A256KW";
+      }
+      if (jwkSupportsSig(jwk)) {
+        yield "HS256";
+        yield "HS384";
+        yield "HS512";
+      }
+      return;
+    }
+    default:
+      throw new JwkError(`Unsupported kty "${jwk.kty}"`);
+  }
+}
+function jwkSupportsEnc(jwk) {
+  return jwk.key_ops?.some(isEncKeyUsage) ?? (jwk.use == null || jwk.use === "enc");
+}
+function jwkSupportsSig(jwk) {
+  return jwk.key_ops?.some(isSigKeyUsage) ?? (jwk.use == null || jwk.use === "sig");
+}
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/jwks.js
+var jwksSchema = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkSchema.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+var jwksPubSchema = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkPubSchema.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/jwt.js
+var signedJwtSchema = external_exports.string().superRefine(jwtCharsRefinement).superRefine(segmentedStringRefinementFactory(3));
+var unsignedJwtSchema = external_exports.string().superRefine(jwtCharsRefinement).superRefine(segmentedStringRefinementFactory(2));
+var jwtHeaderSchema = external_exports.object({
+  /** "alg" (Algorithm) Header Parameter */
+  alg: external_exports.string(),
+  /** "jku" (JWK Set URL) Header Parameter */
+  jku: external_exports.string().url().optional(),
+  /** "jwk" (JSON Web Key) Header Parameter */
+  jwk: external_exports.object({
+    kty: external_exports.string(),
+    crv: external_exports.string().optional(),
+    x: external_exports.string().optional(),
+    y: external_exports.string().optional(),
+    e: external_exports.string().optional(),
+    n: external_exports.string().optional()
+  }).optional(),
+  /** "kid" (Key ID) Header Parameter */
+  kid: external_exports.string().optional(),
+  /** "x5u" (X.509 URL) Header Parameter */
+  x5u: external_exports.string().optional(),
+  /** "x5c" (X.509 Certificate Chain) Header Parameter */
+  x5c: external_exports.array(external_exports.string()).optional(),
+  /** "x5t" (X.509 Certificate SHA-1 Thumbprint) Header Parameter */
+  x5t: external_exports.string().optional(),
+  /** "x5t#S256" (X.509 Certificate SHA-256 Thumbprint) Header Parameter */
+  "x5t#S256": external_exports.string().optional(),
+  /** "typ" (Type) Header Parameter */
+  typ: external_exports.string().optional(),
+  /** "cty" (Content Type) Header Parameter */
+  cty: external_exports.string().optional(),
+  /** "crit" (Critical) Header Parameter */
+  crit: external_exports.array(external_exports.string()).optional()
+}).passthrough();
+var htuSchema = external_exports.string().superRefine((value, ctx) => {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "http:" && url.protocol !== "https:") {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Only http: and https: protocols are allowed"
+      });
+    }
+    if (url.username || url.password) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Credentials not allowed"
+      });
+    }
+    if (url.search) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Query string not allowed"
+      });
+    }
+    if (url.hash) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Fragment not allowed"
+      });
+    }
+  } catch (err) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.invalid_string,
+      validation: "url"
+    });
+  }
+  return value;
+});
+var jwtPayloadSchema = external_exports.object({
+  iss: external_exports.string().optional(),
+  aud: external_exports.union([external_exports.string(), external_exports.array(external_exports.string()).nonempty()]).optional(),
+  sub: external_exports.string().optional(),
+  exp: external_exports.number().int().optional(),
+  nbf: external_exports.number().int().optional(),
+  iat: external_exports.number().int().optional(),
+  jti: external_exports.string().optional(),
+  htm: external_exports.string().optional(),
+  htu: htuSchema.optional(),
+  ath: external_exports.string().optional(),
+  acr: external_exports.string().optional(),
+  azp: external_exports.string().optional(),
+  amr: external_exports.array(external_exports.string()).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc7800
+  cnf: external_exports.object({
+    kid: external_exports.string().optional(),
+    // Key ID
+    jwk: jwkPubSchema.optional(),
+    // JWK
+    jwe: external_exports.string().optional(),
+    // Encrypted key
+    jku: external_exports.string().url().optional(),
+    // JWK Set URI ("kid" should also be provided)
+    // https://datatracker.ietf.org/doc/html/rfc9449#section-6.1
+    jkt: external_exports.string().optional(),
+    // https://datatracker.ietf.org/doc/html/rfc8705
+    "x5t#S256": external_exports.string().optional(),
+    // X.509 Certificate SHA-256 Thumbprint
+    // https://datatracker.ietf.org/doc/html/rfc9203
+    osc: external_exports.string().optional()
+    // OSCORE_Input_Material carrying the parameters for using OSCORE per-message security with implicit key confirmation
+  }).optional(),
+  client_id: external_exports.string().optional(),
+  scope: external_exports.string().optional(),
+  nonce: external_exports.string().optional(),
+  at_hash: external_exports.string().optional(),
+  c_hash: external_exports.string().optional(),
+  s_hash: external_exports.string().optional(),
+  auth_time: external_exports.number().int().optional(),
+  // https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims
+  // OpenID: "profile" scope
+  name: external_exports.string().optional(),
+  family_name: external_exports.string().optional(),
+  given_name: external_exports.string().optional(),
+  middle_name: external_exports.string().optional(),
+  nickname: external_exports.string().optional(),
+  preferred_username: external_exports.string().optional(),
+  gender: external_exports.string().optional(),
+  // OpenID only defines "male" and "female" without forbidding other values
+  picture: external_exports.string().url().optional(),
+  profile: external_exports.string().url().optional(),
+  website: external_exports.string().url().optional(),
+  birthdate: external_exports.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),
+  zoneinfo: external_exports.string().regex(/^[A-Za-z0-9_/]+$/).optional(),
+  locale: external_exports.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),
+  updated_at: external_exports.number().int().optional(),
+  // OpenID: "email" scope
+  email: external_exports.string().optional(),
+  email_verified: external_exports.boolean().optional(),
+  // OpenID: "phone" scope
+  phone_number: external_exports.string().optional(),
+  phone_number_verified: external_exports.boolean().optional(),
+  // OpenID: "address" scope
+  // https://openid.net/specs/openid-connect-core-1_0.html#AddressClaim
+  address: external_exports.object({
+    formatted: external_exports.string().optional(),
+    street_address: external_exports.string().optional(),
+    locality: external_exports.string().optional(),
+    region: external_exports.string().optional(),
+    postal_code: external_exports.string().optional(),
+    country: external_exports.string().optional()
+  }).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9396#section-14.2
+  authorization_details: external_exports.array(external_exports.object({
+    type: external_exports.string(),
+    // https://datatracker.ietf.org/doc/html/rfc9396#section-2.2
+    locations: external_exports.array(external_exports.string()).optional(),
+    actions: external_exports.array(external_exports.string()).optional(),
+    datatypes: external_exports.array(external_exports.string()).optional(),
+    identifier: external_exports.string().optional(),
+    privileges: external_exports.array(external_exports.string()).optional()
+  }).passthrough()).optional()
+}).passthrough();
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/jwt-decode.js
+function unsafeDecodeJwt(jwt) {
+  const { 0: headerEnc, 1: payloadEnc, length } = jwt.split(".");
+  if (length > 3 || length < 2) {
+    throw new JwtVerifyError(void 0, ERR_JWT_INVALID);
+  }
+  const header = jwtHeaderSchema.parse(parseB64uJson(headerEnc));
+  if (length === 2 && header?.alg !== "none") {
+    throw new JwtVerifyError(void 0, ERR_JWT_INVALID);
+  }
+  const payload = jwtPayloadSchema.parse(parseB64uJson(payloadEnc));
+  return { header, payload };
+}
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/key.js
+var __runInitializers = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var Key = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_isPrivate_decorators;
+  let _get_isSymetric_decorators;
+  let _get_publicJwk_decorators;
+  let _get_bareJwk_decorators;
+  let _get_algorithms_decorators;
+  return class Key {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      _get_isPrivate_decorators = [cachedGetter];
+      _get_isSymetric_decorators = [cachedGetter];
+      _get_publicJwk_decorators = [cachedGetter];
+      _get_bareJwk_decorators = [cachedGetter];
+      _get_algorithms_decorators = [cachedGetter];
+      __esDecorate(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(jwk) {
+      this.jwk = (__runInitializers(this, _instanceExtraInitializers), jwk);
+    }
+    get isPrivate() {
+      return isPrivateJwk(this.jwk);
+    }
+    get isSymetric() {
+      return hasSharedSecretJwk(this.jwk);
+    }
+    get privateJwk() {
+      if (!this.isPrivate)
+        return void 0;
+      return this.jwk;
+    }
+    get publicJwk() {
+      if (this.isSymetric)
+        return void 0;
+      if (!this.isPrivate)
+        return this.jwk;
+      const validated = jwkPubSchema.safeParse({
+        ...this.jwk,
+        d: void 0,
+        k: void 0,
+        use: void 0,
+        key_ops: buildPublicKeyOps(this.keyOps) ?? PUBLIC_KEY_USAGE
+      });
+      if (!validated.success)
+        return void 0;
+      return Object.freeze(validated.data);
+    }
+    get bareJwk() {
+      if (this.isSymetric)
+        return void 0;
+      const { kty, crv, e, n, x, y } = this.jwk;
+      return Object.freeze(jwkSchema.parse({ crv, e, kty, n, x, y }));
+    }
+    /**
+     * @note Only defined on public keys
+     */
+    get use() {
+      return this.jwk.use;
+    }
+    get keyOps() {
+      return this.jwk.key_ops;
+    }
+    /**
+     * The (forced) algorithm to use. If not provided, the key will be usable with
+     * any of the algorithms in {@link algorithms}.
+     *
+     * @see {@link https://datatracker.ietf.org/doc/html/rfc7518#section-3.1 | "alg" (Algorithm) Header Parameter Values for JWS}
+     */
+    get alg() {
+      return this.jwk.alg;
+    }
+    get kid() {
+      return this.jwk.kid;
+    }
+    get crv() {
+      return this.jwk.crv;
+    }
+    /**
+     * All the algorithms that this key can be used with. If `alg` is provided,
+     * this set will only contain that algorithm.
+     */
+    get algorithms() {
+      return Object.freeze(Array.from(jwkAlgorithms(this.jwk)));
+    }
+    get isRevoked() {
+      return this.jwk.revoked != null;
+    }
+    isActive(options) {
+      if (!options?.allowRevoked && this.isRevoked)
+        return false;
+      const tolerance = options?.clockTolerance ?? 0;
+      if (tolerance !== Infinity) {
+        const now = options?.currentDate?.getTime() ?? Date.now();
+        const { exp, nbf } = this.jwk;
+        if (nbf != null && !(now >= nbf * 1e3 - tolerance))
+          return false;
+        if (exp != null && !(now < exp * 1e3 + tolerance))
+          return false;
+      }
+      return true;
+    }
+    matches(opts) {
+      if (opts.kid != null) {
+        const matchesKid = Array.isArray(opts.kid) ? this.kid != null && opts.kid.includes(this.kid) : this.kid === opts.kid;
+        if (!matchesKid)
+          return false;
+      }
+      if (opts.alg != null) {
+        const matchesAlg = Array.isArray(opts.alg) ? opts.alg.some((a) => this.algorithms.includes(a)) : this.algorithms.includes(opts.alg);
+        if (!matchesAlg)
+          return false;
+      }
+      if (opts.usage != null) {
+        const matchesOps = this.keyOps == null || this.keyOps.includes(opts.usage) || // @NOTE Because this.jwk represents the private key (typically used for
+        // private operations), the public counterpart operations are allowed.
+        opts.usage === "verify" && this.keyOps.includes("sign") || opts.usage === "encrypt" && this.keyOps.includes("decrypt") || opts.usage === "wrapKey" && this.keyOps.includes("unwrapKey");
+        if (!matchesOps)
+          return false;
+        const matchesUse = this.use == null || this.use === "sig" && isSigKeyUsage(opts.usage) || this.use === "enc" && isEncKeyUsage(opts.usage);
+        if (!matchesUse)
+          return false;
+        const matchesKeyType = this.isPrivate || isPublicKeyUsage(opts.usage);
+        if (!matchesKeyType)
+          return false;
+      }
+      return true;
+    }
+  };
+})();
+function buildPublicKeyOps(keyUsages) {
+  if (keyUsages == null)
+    return void 0;
+  const publicOps = new Set(keyUsages.filter(isPublicKeyUsage));
+  if (keyUsages.includes("sign"))
+    publicOps.add("verify");
+  if (keyUsages.includes("decrypt"))
+    publicOps.add("encrypt");
+  if (keyUsages.includes("unwrapKey"))
+    publicOps.add("wrapKey");
+  return Array.from(publicOps);
+}
+
+// node_modules/@atproto/jwk-webcrypto/node_modules/@atproto/jwk/dist/keyset.js
+var __runInitializers2 = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate2 = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var extractPrivateJwk = (key) => key.privateJwk;
+var extractPublicJwk = (key) => key.publicJwk;
+var Keyset = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_signAlgorithms_decorators;
+  let _get_publicJwks_decorators;
+  let _get_privateJwks_decorators;
+  return class Keyset5 {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      __esDecorate2(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate2(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate2(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+      // Prefer elliptic curve algorithms
+      "EdDSA",
+      "ES256K",
+      "ES256",
+      // https://datatracker.ietf.org/doc/html/rfc7518#section-3.5
+      "PS256",
+      "PS384",
+      "PS512",
+      "HS256",
+      "HS384",
+      "HS512"
+    ]) {
+      this.preferredSigningAlgorithms = (__runInitializers2(this, _instanceExtraInitializers), preferredSigningAlgorithms);
+      const keys = [];
+      const keyIds = /* @__PURE__ */ new Set();
+      for (const key of iterable) {
+        if (!key)
+          continue;
+        keys.push(key);
+        if (key.kid) {
+          if (keyIds.has(key.kid))
+            throw new JwkError(`Duplicate key: ${key.kid}`);
+          else
+            keyIds.add(key.kid);
+        }
+      }
+      this.keys = Object.freeze(keys);
+    }
+    get size() {
+      return this.keys.length;
+    }
+    get signAlgorithms() {
+      const algorithms = /* @__PURE__ */ new Set();
+      for (const key of this) {
+        if (key.use !== "sig")
+          continue;
+        for (const alg of key.algorithms) {
+          algorithms.add(alg);
+        }
+      }
+      return Object.freeze([...algorithms].sort(preferredOrderCmp(this.preferredSigningAlgorithms)));
+    }
+    get publicJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPublicJwk).filter(isDefined))
+      });
+    }
+    get privateJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPrivateJwk).filter(isDefined))
+      });
+    }
+    has(kid) {
+      return this.keys.some((key) => key.kid === kid);
+    }
+    get(options) {
+      const key = this.find(options);
+      if (key)
+        return key;
+      throw new JwkError(`Key not found ${options.kid ?? options.alg ?? options.usage ?? "<unknown>"}`, ERR_JWK_NOT_FOUND);
+    }
+    find(options) {
+      for (const key of this.list(options)) {
+        return key;
+      }
+      return void 0;
+    }
+    *list(options) {
+      for (const key of this) {
+        if (key.isActive(options) && key.matches(options)) {
+          yield key;
+        }
+      }
+    }
+    findPrivateKey({ kid, alg, usage, ...options }) {
+      const matchingKeys = [];
+      if (Array.isArray(alg) && alg.length === 1)
+        alg = alg[0];
+      for (const key of this.list({ ...options, kid, alg, usage })) {
+        if (typeof alg === "string")
+          return { key, alg };
+        matchingKeys.push(key);
+      }
+      const isAllowedAlg = matchesAny(alg);
+      const candidates = matchingKeys.map((key) => [key, key.algorithms.filter(isAllowedAlg)]);
+      for (const prefAlg of this.preferredSigningAlgorithms) {
+        for (const [matchingKey, matchingAlgs] of candidates) {
+          if (matchingAlgs.includes(prefAlg)) {
+            return { key: matchingKey, alg: prefAlg };
+          }
+        }
+      }
+      for (const [matchingKey, matchingAlgs] of candidates) {
+        for (const alg2 of matchingAlgs) {
+          return { key: matchingKey, alg: alg2 };
+        }
+      }
+      throw new JwkError(`No private key found for ${kid || alg || usage}`, ERR_JWK_NOT_FOUND);
+    }
+    [(_get_signAlgorithms_decorators = [cachedGetter], _get_publicJwks_decorators = [cachedGetter], _get_privateJwks_decorators = [cachedGetter], Symbol.iterator)]() {
+      return this.keys.values();
+    }
+    async createJwt({ alg: sAlg, kid: sKid, ...header }, payload) {
+      try {
+        const { key, alg } = this.findPrivateKey({
+          alg: sAlg,
+          kid: sKid,
+          usage: "sign",
+          allowRevoked: false
+          // For explicitness (default value is false)
+        });
+        const protectedHeader = { ...header, alg, kid: key.kid };
+        if (typeof payload === "function") {
+          payload = await payload(protectedHeader, key);
+        }
+        return await key.createJwt(protectedHeader, payload);
+      } catch (err) {
+        throw JwtCreateError.from(err);
+      }
+    }
+    async verifyJwt(token, options) {
+      const { header } = unsafeDecodeJwt(token);
+      const { kid, alg } = header;
+      const errors = [];
+      for (const key of this.list({ ...options, kid, alg, usage: "verify" })) {
+        try {
+          const result = await key.verifyJwt(token, options);
+          return { ...result, key };
+        } catch (err) {
+          errors.push(err);
+        }
+      }
+      switch (errors.length) {
+        case 0:
+          throw new JwtVerifyError("No key matched", ERR_JWKS_NO_MATCHING_KEY);
+        case 1:
+          throw JwtVerifyError.from(errors[0], ERR_JWT_INVALID);
+        default:
+          throw JwtVerifyError.from(errors, ERR_JWT_INVALID);
+      }
+    }
+    toJSON() {
+      return structuredClone(this.publicJwks);
+    }
+  };
+})();
+
+// node_modules/jose/dist/browser/runtime/webcrypto.js
+var webcrypto_default = crypto;
+var isCryptoKey = (key) => key instanceof CryptoKey;
+
+// node_modules/jose/dist/browser/runtime/digest.js
+var digest = async (algorithm, data) => {
+  const subtleDigest = `SHA-${algorithm.slice(-3)}`;
+  return new Uint8Array(await webcrypto_default.subtle.digest(subtleDigest, data));
+};
+var digest_default = digest;
+
+// node_modules/jose/dist/browser/lib/buffer_utils.js
+var encoder = new TextEncoder();
+var decoder2 = new TextDecoder();
+var MAX_INT32 = 2 ** 32;
+function concat(...buffers) {
+  const size = buffers.reduce((acc, { length }) => acc + length, 0);
+  const buf = new Uint8Array(size);
+  let i = 0;
+  for (const buffer of buffers) {
+    buf.set(buffer, i);
+    i += buffer.length;
+  }
+  return buf;
+}
+
+// node_modules/jose/dist/browser/runtime/base64url.js
+var encodeBase64 = (input) => {
+  let unencoded = input;
+  if (typeof unencoded === "string") {
+    unencoded = encoder.encode(unencoded);
+  }
+  const CHUNK_SIZE = 32768;
+  const arr = [];
+  for (let i = 0; i < unencoded.length; i += CHUNK_SIZE) {
+    arr.push(String.fromCharCode.apply(null, unencoded.subarray(i, i + CHUNK_SIZE)));
+  }
+  return btoa(arr.join(""));
+};
+var encode2 = (input) => {
+  return encodeBase64(input).replace(/=/g, "").replace(/\+/g, "-").replace(/\//g, "_");
+};
+var decodeBase64 = (encoded) => {
+  const binary = atob(encoded);
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i++) {
+    bytes[i] = binary.charCodeAt(i);
+  }
+  return bytes;
+};
+var decode2 = (input) => {
+  let encoded = input;
+  if (encoded instanceof Uint8Array) {
+    encoded = decoder2.decode(encoded);
+  }
+  encoded = encoded.replace(/-/g, "+").replace(/_/g, "/").replace(/\s/g, "");
+  try {
+    return decodeBase64(encoded);
+  } catch {
+    throw new TypeError("The input to be decoded is not correctly encoded.");
+  }
+};
+
+// node_modules/jose/dist/browser/util/errors.js
+var errors_exports = {};
+__export(errors_exports, {
+  JOSEAlgNotAllowed: () => JOSEAlgNotAllowed,
+  JOSEError: () => JOSEError,
+  JOSENotSupported: () => JOSENotSupported,
+  JWEDecryptionFailed: () => JWEDecryptionFailed,
+  JWEInvalid: () => JWEInvalid,
+  JWKInvalid: () => JWKInvalid,
+  JWKSInvalid: () => JWKSInvalid,
+  JWKSMultipleMatchingKeys: () => JWKSMultipleMatchingKeys,
+  JWKSNoMatchingKey: () => JWKSNoMatchingKey,
+  JWKSTimeout: () => JWKSTimeout,
+  JWSInvalid: () => JWSInvalid,
+  JWSSignatureVerificationFailed: () => JWSSignatureVerificationFailed,
+  JWTClaimValidationFailed: () => JWTClaimValidationFailed,
+  JWTExpired: () => JWTExpired,
+  JWTInvalid: () => JWTInvalid
+});
+var JOSEError = class extends Error {
+  constructor(message2, options) {
+    super(message2, options);
+    this.code = "ERR_JOSE_GENERIC";
+    this.name = this.constructor.name;
+    Error.captureStackTrace?.(this, this.constructor);
+  }
+};
+JOSEError.code = "ERR_JOSE_GENERIC";
+var JWTClaimValidationFailed = class extends JOSEError {
+  constructor(message2, payload, claim = "unspecified", reason = "unspecified") {
+    super(message2, { cause: { claim, reason, payload } });
+    this.code = "ERR_JWT_CLAIM_VALIDATION_FAILED";
+    this.claim = claim;
+    this.reason = reason;
+    this.payload = payload;
+  }
+};
+JWTClaimValidationFailed.code = "ERR_JWT_CLAIM_VALIDATION_FAILED";
+var JWTExpired = class extends JOSEError {
+  constructor(message2, payload, claim = "unspecified", reason = "unspecified") {
+    super(message2, { cause: { claim, reason, payload } });
+    this.code = "ERR_JWT_EXPIRED";
+    this.claim = claim;
+    this.reason = reason;
+    this.payload = payload;
+  }
+};
+JWTExpired.code = "ERR_JWT_EXPIRED";
+var JOSEAlgNotAllowed = class extends JOSEError {
+  constructor() {
+    super(...arguments);
+    this.code = "ERR_JOSE_ALG_NOT_ALLOWED";
+  }
+};
+JOSEAlgNotAllowed.code = "ERR_JOSE_ALG_NOT_ALLOWED";
+var JOSENotSupported = class extends JOSEError {
+  constructor() {
+    super(...arguments);
+    this.code = "ERR_JOSE_NOT_SUPPORTED";
+  }
+};
+JOSENotSupported.code = "ERR_JOSE_NOT_SUPPORTED";
+var JWEDecryptionFailed = class extends JOSEError {
+  constructor(message2 = "decryption operation failed", options) {
+    super(message2, options);
+    this.code = "ERR_JWE_DECRYPTION_FAILED";
+  }
+};
+JWEDecryptionFailed.code = "ERR_JWE_DECRYPTION_FAILED";
+var JWEInvalid = class extends JOSEError {
+  constructor() {
+    super(...arguments);
+    this.code = "ERR_JWE_INVALID";
+  }
+};
+JWEInvalid.code = "ERR_JWE_INVALID";
+var JWSInvalid = class extends JOSEError {
+  constructor() {
+    super(...arguments);
+    this.code = "ERR_JWS_INVALID";
+  }
+};
+JWSInvalid.code = "ERR_JWS_INVALID";
+var JWTInvalid = class extends JOSEError {
+  constructor() {
+    super(...arguments);
+    this.code = "ERR_JWT_INVALID";
+  }
+};
+JWTInvalid.code = "ERR_JWT_INVALID";
+var JWKInvalid = class extends JOSEError {
+  constructor() {
+    super(...arguments);
+    this.code = "ERR_JWK_INVALID";
+  }
+};
+JWKInvalid.code = "ERR_JWK_INVALID";
+var JWKSInvalid = class extends JOSEError {
+  constructor() {
+    super(...arguments);
+    this.code = "ERR_JWKS_INVALID";
+  }
+};
+JWKSInvalid.code = "ERR_JWKS_INVALID";
+var JWKSNoMatchingKey = class extends JOSEError {
+  constructor(message2 = "no applicable key found in the JSON Web Key Set", options) {
+    super(message2, options);
+    this.code = "ERR_JWKS_NO_MATCHING_KEY";
+  }
+};
+JWKSNoMatchingKey.code = "ERR_JWKS_NO_MATCHING_KEY";
+var JWKSMultipleMatchingKeys = class extends JOSEError {
+  constructor(message2 = "multiple matching keys found in the JSON Web Key Set", options) {
+    super(message2, options);
+    this.code = "ERR_JWKS_MULTIPLE_MATCHING_KEYS";
+  }
+};
+JWKSMultipleMatchingKeys.code = "ERR_JWKS_MULTIPLE_MATCHING_KEYS";
+var JWKSTimeout = class extends JOSEError {
+  constructor(message2 = "request timed out", options) {
+    super(message2, options);
+    this.code = "ERR_JWKS_TIMEOUT";
+  }
+};
+JWKSTimeout.code = "ERR_JWKS_TIMEOUT";
+var JWSSignatureVerificationFailed = class extends JOSEError {
+  constructor(message2 = "signature verification failed", options) {
+    super(message2, options);
+    this.code = "ERR_JWS_SIGNATURE_VERIFICATION_FAILED";
+  }
+};
+JWSSignatureVerificationFailed.code = "ERR_JWS_SIGNATURE_VERIFICATION_FAILED";
+
+// node_modules/jose/dist/browser/lib/crypto_key.js
+function unusable(name, prop = "algorithm.name") {
+  return new TypeError(`CryptoKey does not support this operation, its ${prop} must be ${name}`);
+}
+function isAlgorithm(algorithm, name) {
+  return algorithm.name === name;
+}
+function getHashLength(hash) {
+  return parseInt(hash.name.slice(4), 10);
+}
+function getNamedCurve(alg) {
+  switch (alg) {
+    case "ES256":
+      return "P-256";
+    case "ES384":
+      return "P-384";
+    case "ES512":
+      return "P-521";
+    default:
+      throw new Error("unreachable");
+  }
+}
+function checkUsage(key, usages) {
+  if (usages.length && !usages.some((expected) => key.usages.includes(expected))) {
+    let msg = "CryptoKey does not support this operation, its usages must include ";
+    if (usages.length > 2) {
+      const last = usages.pop();
+      msg += `one of ${usages.join(", ")}, or ${last}.`;
+    } else if (usages.length === 2) {
+      msg += `one of ${usages[0]} or ${usages[1]}.`;
+    } else {
+      msg += `${usages[0]}.`;
+    }
+    throw new TypeError(msg);
+  }
+}
+function checkSigCryptoKey(key, alg, ...usages) {
+  switch (alg) {
+    case "HS256":
+    case "HS384":
+    case "HS512": {
+      if (!isAlgorithm(key.algorithm, "HMAC"))
+        throw unusable("HMAC");
+      const expected = parseInt(alg.slice(2), 10);
+      const actual = getHashLength(key.algorithm.hash);
+      if (actual !== expected)
+        throw unusable(`SHA-${expected}`, "algorithm.hash");
+      break;
+    }
+    case "RS256":
+    case "RS384":
+    case "RS512": {
+      if (!isAlgorithm(key.algorithm, "RSASSA-PKCS1-v1_5"))
+        throw unusable("RSASSA-PKCS1-v1_5");
+      const expected = parseInt(alg.slice(2), 10);
+      const actual = getHashLength(key.algorithm.hash);
+      if (actual !== expected)
+        throw unusable(`SHA-${expected}`, "algorithm.hash");
+      break;
+    }
+    case "PS256":
+    case "PS384":
+    case "PS512": {
+      if (!isAlgorithm(key.algorithm, "RSA-PSS"))
+        throw unusable("RSA-PSS");
+      const expected = parseInt(alg.slice(2), 10);
+      const actual = getHashLength(key.algorithm.hash);
+      if (actual !== expected)
+        throw unusable(`SHA-${expected}`, "algorithm.hash");
+      break;
+    }
+    case "EdDSA": {
+      if (key.algorithm.name !== "Ed25519" && key.algorithm.name !== "Ed448") {
+        throw unusable("Ed25519 or Ed448");
+      }
+      break;
+    }
+    case "Ed25519": {
+      if (!isAlgorithm(key.algorithm, "Ed25519"))
+        throw unusable("Ed25519");
+      break;
+    }
+    case "ES256":
+    case "ES384":
+    case "ES512": {
+      if (!isAlgorithm(key.algorithm, "ECDSA"))
+        throw unusable("ECDSA");
+      const expected = getNamedCurve(alg);
+      const actual = key.algorithm.namedCurve;
+      if (actual !== expected)
+        throw unusable(expected, "algorithm.namedCurve");
+      break;
+    }
+    default:
+      throw new TypeError("CryptoKey does not support this operation");
+  }
+  checkUsage(key, usages);
+}
+
+// node_modules/jose/dist/browser/lib/invalid_key_input.js
+function message(msg, actual, ...types2) {
+  types2 = types2.filter(Boolean);
+  if (types2.length > 2) {
+    const last = types2.pop();
+    msg += `one of type ${types2.join(", ")}, or ${last}.`;
+  } else if (types2.length === 2) {
+    msg += `one of type ${types2[0]} or ${types2[1]}.`;
+  } else {
+    msg += `of type ${types2[0]}.`;
+  }
+  if (actual == null) {
+    msg += ` Received ${actual}`;
+  } else if (typeof actual === "function" && actual.name) {
+    msg += ` Received function ${actual.name}`;
+  } else if (typeof actual === "object" && actual != null) {
+    if (actual.constructor?.name) {
+      msg += ` Received an instance of ${actual.constructor.name}`;
+    }
+  }
+  return msg;
+}
+var invalid_key_input_default = (actual, ...types2) => {
+  return message("Key must be ", actual, ...types2);
+};
+function withAlg(alg, actual, ...types2) {
+  return message(`Key for the ${alg} algorithm must be `, actual, ...types2);
+}
+
+// node_modules/jose/dist/browser/runtime/is_key_like.js
+var is_key_like_default = (key) => {
+  if (isCryptoKey(key)) {
+    return true;
+  }
+  return key?.[Symbol.toStringTag] === "KeyObject";
+};
+var types = ["CryptoKey"];
+
+// node_modules/jose/dist/browser/lib/is_disjoint.js
+var isDisjoint = (...headers) => {
+  const sources = headers.filter(Boolean);
+  if (sources.length === 0 || sources.length === 1) {
+    return true;
+  }
+  let acc;
+  for (const header of sources) {
+    const parameters = Object.keys(header);
+    if (!acc || acc.size === 0) {
+      acc = new Set(parameters);
+      continue;
+    }
+    for (const parameter of parameters) {
+      if (acc.has(parameter)) {
+        return false;
+      }
+      acc.add(parameter);
+    }
+  }
+  return true;
+};
+var is_disjoint_default = isDisjoint;
+
+// node_modules/jose/dist/browser/lib/is_object.js
+function isObjectLike(value) {
+  return typeof value === "object" && value !== null;
+}
+function isObject(input) {
+  if (!isObjectLike(input) || Object.prototype.toString.call(input) !== "[object Object]") {
+    return false;
+  }
+  if (Object.getPrototypeOf(input) === null) {
+    return true;
+  }
+  let proto = input;
+  while (Object.getPrototypeOf(proto) !== null) {
+    proto = Object.getPrototypeOf(proto);
+  }
+  return Object.getPrototypeOf(input) === proto;
+}
+
+// node_modules/jose/dist/browser/runtime/check_key_length.js
+var check_key_length_default = (alg, key) => {
+  if (alg.startsWith("RS") || alg.startsWith("PS")) {
+    const { modulusLength } = key.algorithm;
+    if (typeof modulusLength !== "number" || modulusLength < 2048) {
+      throw new TypeError(`${alg} requires key modulusLength to be 2048 bits or larger`);
+    }
+  }
+};
+
+// node_modules/jose/dist/browser/lib/is_jwk.js
+function isJWK(key) {
+  return isObject(key) && typeof key.kty === "string";
+}
+function isPrivateJWK(key) {
+  return key.kty !== "oct" && typeof key.d === "string";
+}
+function isPublicJWK(key) {
+  return key.kty !== "oct" && typeof key.d === "undefined";
+}
+function isSecretJWK(key) {
+  return isJWK(key) && key.kty === "oct" && typeof key.k === "string";
+}
+
+// node_modules/jose/dist/browser/runtime/jwk_to_key.js
+function subtleMapping(jwk) {
+  let algorithm;
+  let keyUsages;
+  switch (jwk.kty) {
+    case "RSA": {
+      switch (jwk.alg) {
+        case "PS256":
+        case "PS384":
+        case "PS512":
+          algorithm = { name: "RSA-PSS", hash: `SHA-${jwk.alg.slice(-3)}` };
+          keyUsages = jwk.d ? ["sign"] : ["verify"];
+          break;
+        case "RS256":
+        case "RS384":
+        case "RS512":
+          algorithm = { name: "RSASSA-PKCS1-v1_5", hash: `SHA-${jwk.alg.slice(-3)}` };
+          keyUsages = jwk.d ? ["sign"] : ["verify"];
+          break;
+        case "RSA-OAEP":
+        case "RSA-OAEP-256":
+        case "RSA-OAEP-384":
+        case "RSA-OAEP-512":
+          algorithm = {
+            name: "RSA-OAEP",
+            hash: `SHA-${parseInt(jwk.alg.slice(-3), 10) || 1}`
+          };
+          keyUsages = jwk.d ? ["decrypt", "unwrapKey"] : ["encrypt", "wrapKey"];
+          break;
+        default:
+          throw new JOSENotSupported('Invalid or unsupported JWK "alg" (Algorithm) Parameter value');
+      }
+      break;
+    }
+    case "EC": {
+      switch (jwk.alg) {
+        case "ES256":
+          algorithm = { name: "ECDSA", namedCurve: "P-256" };
+          keyUsages = jwk.d ? ["sign"] : ["verify"];
+          break;
+        case "ES384":
+          algorithm = { name: "ECDSA", namedCurve: "P-384" };
+          keyUsages = jwk.d ? ["sign"] : ["verify"];
+          break;
+        case "ES512":
+          algorithm = { name: "ECDSA", namedCurve: "P-521" };
+          keyUsages = jwk.d ? ["sign"] : ["verify"];
+          break;
+        case "ECDH-ES":
+        case "ECDH-ES+A128KW":
+        case "ECDH-ES+A192KW":
+        case "ECDH-ES+A256KW":
+          algorithm = { name: "ECDH", namedCurve: jwk.crv };
+          keyUsages = jwk.d ? ["deriveBits"] : [];
+          break;
+        default:
+          throw new JOSENotSupported('Invalid or unsupported JWK "alg" (Algorithm) Parameter value');
+      }
+      break;
+    }
+    case "OKP": {
+      switch (jwk.alg) {
+        case "Ed25519":
+          algorithm = { name: "Ed25519" };
+          keyUsages = jwk.d ? ["sign"] : ["verify"];
+          break;
+        case "EdDSA":
+          algorithm = { name: jwk.crv };
+          keyUsages = jwk.d ? ["sign"] : ["verify"];
+          break;
+        case "ECDH-ES":
+        case "ECDH-ES+A128KW":
+        case "ECDH-ES+A192KW":
+        case "ECDH-ES+A256KW":
+          algorithm = { name: jwk.crv };
+          keyUsages = jwk.d ? ["deriveBits"] : [];
+          break;
+        default:
+          throw new JOSENotSupported('Invalid or unsupported JWK "alg" (Algorithm) Parameter value');
+      }
+      break;
+    }
+    default:
+      throw new JOSENotSupported('Invalid or unsupported JWK "kty" (Key Type) Parameter value');
+  }
+  return { algorithm, keyUsages };
+}
+var parse = async (jwk) => {
+  if (!jwk.alg) {
+    throw new TypeError('"alg" argument is required when "jwk.alg" is not present');
+  }
+  const { algorithm, keyUsages } = subtleMapping(jwk);
+  const rest = [
+    algorithm,
+    jwk.ext ?? false,
+    jwk.key_ops ?? keyUsages
+  ];
+  const keyData = { ...jwk };
+  delete keyData.alg;
+  delete keyData.use;
+  return webcrypto_default.subtle.importKey("jwk", keyData, ...rest);
+};
+var jwk_to_key_default = parse;
+
+// node_modules/jose/dist/browser/runtime/normalize_key.js
+var exportKeyValue = (k) => decode2(k);
+var privCache;
+var pubCache;
+var isKeyObject = (key) => {
+  return key?.[Symbol.toStringTag] === "KeyObject";
+};
+var importAndCache = async (cache, key, jwk, alg, freeze = false) => {
+  let cached = cache.get(key);
+  if (cached?.[alg]) {
+    return cached[alg];
+  }
+  const cryptoKey = await jwk_to_key_default({ ...jwk, alg });
+  if (freeze)
+    Object.freeze(key);
+  if (!cached) {
+    cache.set(key, { [alg]: cryptoKey });
+  } else {
+    cached[alg] = cryptoKey;
+  }
+  return cryptoKey;
+};
+var normalizePublicKey = (key, alg) => {
+  if (isKeyObject(key)) {
+    let jwk = key.export({ format: "jwk" });
+    delete jwk.d;
+    delete jwk.dp;
+    delete jwk.dq;
+    delete jwk.p;
+    delete jwk.q;
+    delete jwk.qi;
+    if (jwk.k) {
+      return exportKeyValue(jwk.k);
+    }
+    pubCache || (pubCache = /* @__PURE__ */ new WeakMap());
+    return importAndCache(pubCache, key, jwk, alg);
+  }
+  if (isJWK(key)) {
+    if (key.k)
+      return decode2(key.k);
+    pubCache || (pubCache = /* @__PURE__ */ new WeakMap());
+    const cryptoKey = importAndCache(pubCache, key, key, alg, true);
+    return cryptoKey;
+  }
+  return key;
+};
+var normalizePrivateKey = (key, alg) => {
+  if (isKeyObject(key)) {
+    let jwk = key.export({ format: "jwk" });
+    if (jwk.k) {
+      return exportKeyValue(jwk.k);
+    }
+    privCache || (privCache = /* @__PURE__ */ new WeakMap());
+    return importAndCache(privCache, key, jwk, alg);
+  }
+  if (isJWK(key)) {
+    if (key.k)
+      return decode2(key.k);
+    privCache || (privCache = /* @__PURE__ */ new WeakMap());
+    const cryptoKey = importAndCache(privCache, key, key, alg, true);
+    return cryptoKey;
+  }
+  return key;
+};
+var normalize_key_default = { normalizePublicKey, normalizePrivateKey };
+
+// node_modules/jose/dist/browser/runtime/asn1.js
+var findOid = (keyData, oid, from2 = 0) => {
+  if (from2 === 0) {
+    oid.unshift(oid.length);
+    oid.unshift(6);
+  }
+  const i = keyData.indexOf(oid[0], from2);
+  if (i === -1)
+    return false;
+  const sub = keyData.subarray(i, i + oid.length);
+  if (sub.length !== oid.length)
+    return false;
+  return sub.every((value, index) => value === oid[index]) || findOid(keyData, oid, i + 1);
+};
+var getNamedCurve2 = (keyData) => {
+  switch (true) {
+    case findOid(keyData, [42, 134, 72, 206, 61, 3, 1, 7]):
+      return "P-256";
+    case findOid(keyData, [43, 129, 4, 0, 34]):
+      return "P-384";
+    case findOid(keyData, [43, 129, 4, 0, 35]):
+      return "P-521";
+    case findOid(keyData, [43, 101, 110]):
+      return "X25519";
+    case findOid(keyData, [43, 101, 111]):
+      return "X448";
+    case findOid(keyData, [43, 101, 112]):
+      return "Ed25519";
+    case findOid(keyData, [43, 101, 113]):
+      return "Ed448";
+    default:
+      throw new JOSENotSupported("Invalid or unsupported EC Key Curve or OKP Key Sub Type");
+  }
+};
+var genericImport = async (replace, keyFormat, pem, alg, options) => {
+  let algorithm;
+  let keyUsages;
+  const keyData = new Uint8Array(atob(pem.replace(replace, "")).split("").map((c) => c.charCodeAt(0)));
+  const isPublic = keyFormat === "spki";
+  switch (alg) {
+    case "PS256":
+    case "PS384":
+    case "PS512":
+      algorithm = { name: "RSA-PSS", hash: `SHA-${alg.slice(-3)}` };
+      keyUsages = isPublic ? ["verify"] : ["sign"];
+      break;
+    case "RS256":
+    case "RS384":
+    case "RS512":
+      algorithm = { name: "RSASSA-PKCS1-v1_5", hash: `SHA-${alg.slice(-3)}` };
+      keyUsages = isPublic ? ["verify"] : ["sign"];
+      break;
+    case "RSA-OAEP":
+    case "RSA-OAEP-256":
+    case "RSA-OAEP-384":
+    case "RSA-OAEP-512":
+      algorithm = {
+        name: "RSA-OAEP",
+        hash: `SHA-${parseInt(alg.slice(-3), 10) || 1}`
+      };
+      keyUsages = isPublic ? ["encrypt", "wrapKey"] : ["decrypt", "unwrapKey"];
+      break;
+    case "ES256":
+      algorithm = { name: "ECDSA", namedCurve: "P-256" };
+      keyUsages = isPublic ? ["verify"] : ["sign"];
+      break;
+    case "ES384":
+      algorithm = { name: "ECDSA", namedCurve: "P-384" };
+      keyUsages = isPublic ? ["verify"] : ["sign"];
+      break;
+    case "ES512":
+      algorithm = { name: "ECDSA", namedCurve: "P-521" };
+      keyUsages = isPublic ? ["verify"] : ["sign"];
+      break;
+    case "ECDH-ES":
+    case "ECDH-ES+A128KW":
+    case "ECDH-ES+A192KW":
+    case "ECDH-ES+A256KW": {
+      const namedCurve = getNamedCurve2(keyData);
+      algorithm = namedCurve.startsWith("P-") ? { name: "ECDH", namedCurve } : { name: namedCurve };
+      keyUsages = isPublic ? [] : ["deriveBits"];
+      break;
+    }
+    case "Ed25519":
+      algorithm = { name: "Ed25519" };
+      keyUsages = isPublic ? ["verify"] : ["sign"];
+      break;
+    case "EdDSA":
+      algorithm = { name: getNamedCurve2(keyData) };
+      keyUsages = isPublic ? ["verify"] : ["sign"];
+      break;
+    default:
+      throw new JOSENotSupported('Invalid or unsupported "alg" (Algorithm) value');
+  }
+  return webcrypto_default.subtle.importKey(keyFormat, keyData, algorithm, options?.extractable ?? false, keyUsages);
+};
+var fromPKCS8 = (pem, alg, options) => {
+  return genericImport(/(?:-----(?:BEGIN|END) PRIVATE KEY-----|\s)/g, "pkcs8", pem, alg, options);
+};
+
+// node_modules/jose/dist/browser/key/import.js
+async function importPKCS8(pkcs8, alg, options) {
+  if (typeof pkcs8 !== "string" || pkcs8.indexOf("-----BEGIN PRIVATE KEY-----") !== 0) {
+    throw new TypeError('"pkcs8" must be PKCS#8 formatted string');
+  }
+  return fromPKCS8(pkcs8, alg, options);
+}
+async function importJWK(jwk, alg) {
+  if (!isObject(jwk)) {
+    throw new TypeError("JWK must be an object");
+  }
+  alg || (alg = jwk.alg);
+  switch (jwk.kty) {
+    case "oct":
+      if (typeof jwk.k !== "string" || !jwk.k) {
+        throw new TypeError('missing "k" (Key Value) Parameter value');
+      }
+      return decode2(jwk.k);
+    case "RSA":
+      if ("oth" in jwk && jwk.oth !== void 0) {
+        throw new JOSENotSupported('RSA JWK "oth" (Other Primes Info) Parameter value is not supported');
+      }
+    case "EC":
+    case "OKP":
+      return jwk_to_key_default({ ...jwk, alg });
+    default:
+      throw new JOSENotSupported('Unsupported "kty" (Key Type) Parameter value');
+  }
+}
+
+// node_modules/jose/dist/browser/lib/check_key_type.js
+var tag = (key) => key?.[Symbol.toStringTag];
+var jwkMatchesOp = (alg, key, usage) => {
+  if (key.use !== void 0 && key.use !== "sig") {
+    throw new TypeError("Invalid key for this operation, when present its use must be sig");
+  }
+  if (key.key_ops !== void 0 && key.key_ops.includes?.(usage) !== true) {
+    throw new TypeError(`Invalid key for this operation, when present its key_ops must include ${usage}`);
+  }
+  if (key.alg !== void 0 && key.alg !== alg) {
+    throw new TypeError(`Invalid key for this operation, when present its alg must be ${alg}`);
+  }
+  return true;
+};
+var symmetricTypeCheck = (alg, key, usage, allowJwk) => {
+  if (key instanceof Uint8Array)
+    return;
+  if (allowJwk && isJWK(key)) {
+    if (isSecretJWK(key) && jwkMatchesOp(alg, key, usage))
+      return;
+    throw new TypeError(`JSON Web Key for symmetric algorithms must have JWK "kty" (Key Type) equal to "oct" and the JWK "k" (Key Value) present`);
+  }
+  if (!is_key_like_default(key)) {
+    throw new TypeError(withAlg(alg, key, ...types, "Uint8Array", allowJwk ? "JSON Web Key" : null));
+  }
+  if (key.type !== "secret") {
+    throw new TypeError(`${tag(key)} instances for symmetric algorithms must be of type "secret"`);
+  }
+};
+var asymmetricTypeCheck = (alg, key, usage, allowJwk) => {
+  if (allowJwk && isJWK(key)) {
+    switch (usage) {
+      case "sign":
+        if (isPrivateJWK(key) && jwkMatchesOp(alg, key, usage))
+          return;
+        throw new TypeError(`JSON Web Key for this operation be a private JWK`);
+      case "verify":
+        if (isPublicJWK(key) && jwkMatchesOp(alg, key, usage))
+          return;
+        throw new TypeError(`JSON Web Key for this operation be a public JWK`);
+    }
+  }
+  if (!is_key_like_default(key)) {
+    throw new TypeError(withAlg(alg, key, ...types, allowJwk ? "JSON Web Key" : null));
+  }
+  if (key.type === "secret") {
+    throw new TypeError(`${tag(key)} instances for asymmetric algorithms must not be of type "secret"`);
+  }
+  if (usage === "sign" && key.type === "public") {
+    throw new TypeError(`${tag(key)} instances for asymmetric algorithm signing must be of type "private"`);
+  }
+  if (usage === "decrypt" && key.type === "public") {
+    throw new TypeError(`${tag(key)} instances for asymmetric algorithm decryption must be of type "private"`);
+  }
+  if (key.algorithm && usage === "verify" && key.type === "private") {
+    throw new TypeError(`${tag(key)} instances for asymmetric algorithm verifying must be of type "public"`);
+  }
+  if (key.algorithm && usage === "encrypt" && key.type === "private") {
+    throw new TypeError(`${tag(key)} instances for asymmetric algorithm encryption must be of type "public"`);
+  }
+};
+function checkKeyType(allowJwk, alg, key, usage) {
+  const symmetric = alg.startsWith("HS") || alg === "dir" || alg.startsWith("PBES2") || /^A\d{3}(?:GCM)?KW$/.test(alg);
+  if (symmetric) {
+    symmetricTypeCheck(alg, key, usage, allowJwk);
+  } else {
+    asymmetricTypeCheck(alg, key, usage, allowJwk);
+  }
+}
+var check_key_type_default = checkKeyType.bind(void 0, false);
+var checkKeyTypeWithJwk = checkKeyType.bind(void 0, true);
+
+// node_modules/jose/dist/browser/lib/validate_crit.js
+function validateCrit(Err, recognizedDefault, recognizedOption, protectedHeader, joseHeader) {
+  if (joseHeader.crit !== void 0 && protectedHeader?.crit === void 0) {
+    throw new Err('"crit" (Critical) Header Parameter MUST be integrity protected');
+  }
+  if (!protectedHeader || protectedHeader.crit === void 0) {
+    return /* @__PURE__ */ new Set();
+  }
+  if (!Array.isArray(protectedHeader.crit) || protectedHeader.crit.length === 0 || protectedHeader.crit.some((input) => typeof input !== "string" || input.length === 0)) {
+    throw new Err('"crit" (Critical) Header Parameter MUST be an array of non-empty strings when present');
+  }
+  let recognized;
+  if (recognizedOption !== void 0) {
+    recognized = new Map([...Object.entries(recognizedOption), ...recognizedDefault.entries()]);
+  } else {
+    recognized = recognizedDefault;
+  }
+  for (const parameter of protectedHeader.crit) {
+    if (!recognized.has(parameter)) {
+      throw new JOSENotSupported(`Extension Header Parameter "${parameter}" is not recognized`);
+    }
+    if (joseHeader[parameter] === void 0) {
+      throw new Err(`Extension Header Parameter "${parameter}" is missing`);
+    }
+    if (recognized.get(parameter) && protectedHeader[parameter] === void 0) {
+      throw new Err(`Extension Header Parameter "${parameter}" MUST be integrity protected`);
+    }
+  }
+  return new Set(protectedHeader.crit);
+}
+var validate_crit_default = validateCrit;
+
+// node_modules/jose/dist/browser/lib/validate_algorithms.js
+var validateAlgorithms = (option, algorithms) => {
+  if (algorithms !== void 0 && (!Array.isArray(algorithms) || algorithms.some((s) => typeof s !== "string"))) {
+    throw new TypeError(`"${option}" option must be an array of strings`);
+  }
+  if (!algorithms) {
+    return void 0;
+  }
+  return new Set(algorithms);
+};
+var validate_algorithms_default = validateAlgorithms;
+
+// node_modules/jose/dist/browser/runtime/key_to_jwk.js
+var keyToJWK = async (key) => {
+  if (key instanceof Uint8Array) {
+    return {
+      kty: "oct",
+      k: encode2(key)
+    };
+  }
+  if (!isCryptoKey(key)) {
+    throw new TypeError(invalid_key_input_default(key, ...types, "Uint8Array"));
+  }
+  if (!key.extractable) {
+    throw new TypeError("non-extractable CryptoKey cannot be exported as a JWK");
+  }
+  const { ext, key_ops, alg, use, ...jwk } = await webcrypto_default.subtle.exportKey("jwk", key);
+  return jwk;
+};
+var key_to_jwk_default = keyToJWK;
+
+// node_modules/jose/dist/browser/key/export.js
+async function exportJWK(key) {
+  return key_to_jwk_default(key);
+}
+
+// node_modules/jose/dist/browser/runtime/subtle_dsa.js
+function subtleDsa(alg, algorithm) {
+  const hash = `SHA-${alg.slice(-3)}`;
+  switch (alg) {
+    case "HS256":
+    case "HS384":
+    case "HS512":
+      return { hash, name: "HMAC" };
+    case "PS256":
+    case "PS384":
+    case "PS512":
+      return { hash, name: "RSA-PSS", saltLength: alg.slice(-3) >> 3 };
+    case "RS256":
+    case "RS384":
+    case "RS512":
+      return { hash, name: "RSASSA-PKCS1-v1_5" };
+    case "ES256":
+    case "ES384":
+    case "ES512":
+      return { hash, name: "ECDSA", namedCurve: algorithm.namedCurve };
+    case "Ed25519":
+      return { name: "Ed25519" };
+    case "EdDSA":
+      return { name: algorithm.name };
+    default:
+      throw new JOSENotSupported(`alg ${alg} is not supported either by JOSE or your javascript runtime`);
+  }
+}
+
+// node_modules/jose/dist/browser/runtime/get_sign_verify_key.js
+async function getCryptoKey(alg, key, usage) {
+  if (usage === "sign") {
+    key = await normalize_key_default.normalizePrivateKey(key, alg);
+  }
+  if (usage === "verify") {
+    key = await normalize_key_default.normalizePublicKey(key, alg);
+  }
+  if (isCryptoKey(key)) {
+    checkSigCryptoKey(key, alg, usage);
+    return key;
+  }
+  if (key instanceof Uint8Array) {
+    if (!alg.startsWith("HS")) {
+      throw new TypeError(invalid_key_input_default(key, ...types));
+    }
+    return webcrypto_default.subtle.importKey("raw", key, { hash: `SHA-${alg.slice(-3)}`, name: "HMAC" }, false, [usage]);
+  }
+  throw new TypeError(invalid_key_input_default(key, ...types, "Uint8Array", "JSON Web Key"));
+}
+
+// node_modules/jose/dist/browser/runtime/verify.js
+var verify = async (alg, key, signature, data) => {
+  const cryptoKey = await getCryptoKey(alg, key, "verify");
+  check_key_length_default(alg, cryptoKey);
+  const algorithm = subtleDsa(alg, cryptoKey.algorithm);
+  try {
+    return await webcrypto_default.subtle.verify(algorithm, cryptoKey, signature, data);
+  } catch {
+    return false;
+  }
+};
+var verify_default = verify;
+
+// node_modules/jose/dist/browser/jws/flattened/verify.js
+async function flattenedVerify(jws, key, options) {
+  if (!isObject(jws)) {
+    throw new JWSInvalid("Flattened JWS must be an object");
+  }
+  if (jws.protected === void 0 && jws.header === void 0) {
+    throw new JWSInvalid('Flattened JWS must have either of the "protected" or "header" members');
+  }
+  if (jws.protected !== void 0 && typeof jws.protected !== "string") {
+    throw new JWSInvalid("JWS Protected Header incorrect type");
+  }
+  if (jws.payload === void 0) {
+    throw new JWSInvalid("JWS Payload missing");
+  }
+  if (typeof jws.signature !== "string") {
+    throw new JWSInvalid("JWS Signature missing or incorrect type");
+  }
+  if (jws.header !== void 0 && !isObject(jws.header)) {
+    throw new JWSInvalid("JWS Unprotected Header incorrect type");
+  }
+  let parsedProt = {};
+  if (jws.protected) {
+    try {
+      const protectedHeader = decode2(jws.protected);
+      parsedProt = JSON.parse(decoder2.decode(protectedHeader));
+    } catch {
+      throw new JWSInvalid("JWS Protected Header is invalid");
+    }
+  }
+  if (!is_disjoint_default(parsedProt, jws.header)) {
+    throw new JWSInvalid("JWS Protected and JWS Unprotected Header Parameter names must be disjoint");
+  }
+  const joseHeader = {
+    ...parsedProt,
+    ...jws.header
+  };
+  const extensions = validate_crit_default(JWSInvalid, /* @__PURE__ */ new Map([["b64", true]]), options?.crit, parsedProt, joseHeader);
+  let b64 = true;
+  if (extensions.has("b64")) {
+    b64 = parsedProt.b64;
+    if (typeof b64 !== "boolean") {
+      throw new JWSInvalid('The "b64" (base64url-encode payload) Header Parameter must be a boolean');
+    }
+  }
+  const { alg } = joseHeader;
+  if (typeof alg !== "string" || !alg) {
+    throw new JWSInvalid('JWS "alg" (Algorithm) Header Parameter missing or invalid');
+  }
+  const algorithms = options && validate_algorithms_default("algorithms", options.algorithms);
+  if (algorithms && !algorithms.has(alg)) {
+    throw new JOSEAlgNotAllowed('"alg" (Algorithm) Header Parameter value not allowed');
+  }
+  if (b64) {
+    if (typeof jws.payload !== "string") {
+      throw new JWSInvalid("JWS Payload must be a string");
+    }
+  } else if (typeof jws.payload !== "string" && !(jws.payload instanceof Uint8Array)) {
+    throw new JWSInvalid("JWS Payload must be a string or an Uint8Array instance");
+  }
+  let resolvedKey = false;
+  if (typeof key === "function") {
+    key = await key(parsedProt, jws);
+    resolvedKey = true;
+    checkKeyTypeWithJwk(alg, key, "verify");
+    if (isJWK(key)) {
+      key = await importJWK(key, alg);
+    }
+  } else {
+    checkKeyTypeWithJwk(alg, key, "verify");
+  }
+  const data = concat(encoder.encode(jws.protected ?? ""), encoder.encode("."), typeof jws.payload === "string" ? encoder.encode(jws.payload) : jws.payload);
+  let signature;
+  try {
+    signature = decode2(jws.signature);
+  } catch {
+    throw new JWSInvalid("Failed to base64url decode the signature");
+  }
+  const verified = await verify_default(alg, key, signature, data);
+  if (!verified) {
+    throw new JWSSignatureVerificationFailed();
+  }
+  let payload;
+  if (b64) {
+    try {
+      payload = decode2(jws.payload);
+    } catch {
+      throw new JWSInvalid("Failed to base64url decode the payload");
+    }
+  } else if (typeof jws.payload === "string") {
+    payload = encoder.encode(jws.payload);
+  } else {
+    payload = jws.payload;
+  }
+  const result = { payload };
+  if (jws.protected !== void 0) {
+    result.protectedHeader = parsedProt;
+  }
+  if (jws.header !== void 0) {
+    result.unprotectedHeader = jws.header;
+  }
+  if (resolvedKey) {
+    return { ...result, key };
+  }
+  return result;
+}
+
+// node_modules/jose/dist/browser/jws/compact/verify.js
+async function compactVerify(jws, key, options) {
+  if (jws instanceof Uint8Array) {
+    jws = decoder2.decode(jws);
+  }
+  if (typeof jws !== "string") {
+    throw new JWSInvalid("Compact JWS must be a string or Uint8Array");
+  }
+  const { 0: protectedHeader, 1: payload, 2: signature, length } = jws.split(".");
+  if (length !== 3) {
+    throw new JWSInvalid("Invalid Compact JWS");
+  }
+  const verified = await flattenedVerify({ payload, protected: protectedHeader, signature }, key, options);
+  const result = { payload: verified.payload, protectedHeader: verified.protectedHeader };
+  if (typeof key === "function") {
+    return { ...result, key: verified.key };
+  }
+  return result;
+}
+
+// node_modules/jose/dist/browser/lib/epoch.js
+var epoch_default = (date) => Math.floor(date.getTime() / 1e3);
+
+// node_modules/jose/dist/browser/lib/secs.js
+var minute = 60;
+var hour = minute * 60;
+var day = hour * 24;
+var week = day * 7;
+var year = day * 365.25;
+var REGEX = /^(\+|\-)? ?(\d+|\d+\.\d+) ?(seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|weeks?|w|years?|yrs?|y)(?: (ago|from now))?$/i;
+var secs_default = (str) => {
+  const matched = REGEX.exec(str);
+  if (!matched || matched[4] && matched[1]) {
+    throw new TypeError("Invalid time period format");
+  }
+  const value = parseFloat(matched[2]);
+  const unit = matched[3].toLowerCase();
+  let numericDate;
+  switch (unit) {
+    case "sec":
+    case "secs":
+    case "second":
+    case "seconds":
+    case "s":
+      numericDate = Math.round(value);
+      break;
+    case "minute":
+    case "minutes":
+    case "min":
+    case "mins":
+    case "m":
+      numericDate = Math.round(value * minute);
+      break;
+    case "hour":
+    case "hours":
+    case "hr":
+    case "hrs":
+    case "h":
+      numericDate = Math.round(value * hour);
+      break;
+    case "day":
+    case "days":
+    case "d":
+      numericDate = Math.round(value * day);
+      break;
+    case "week":
+    case "weeks":
+    case "w":
+      numericDate = Math.round(value * week);
+      break;
+    default:
+      numericDate = Math.round(value * year);
+      break;
+  }
+  if (matched[1] === "-" || matched[4] === "ago") {
+    return -numericDate;
+  }
+  return numericDate;
+};
+
+// node_modules/jose/dist/browser/lib/jwt_claims_set.js
+var normalizeTyp = (value) => value.toLowerCase().replace(/^application\//, "");
+var checkAudiencePresence = (audPayload, audOption) => {
+  if (typeof audPayload === "string") {
+    return audOption.includes(audPayload);
+  }
+  if (Array.isArray(audPayload)) {
+    return audOption.some(Set.prototype.has.bind(new Set(audPayload)));
+  }
+  return false;
+};
+var jwt_claims_set_default = (protectedHeader, encodedPayload, options = {}) => {
+  let payload;
+  try {
+    payload = JSON.parse(decoder2.decode(encodedPayload));
+  } catch {
+  }
+  if (!isObject(payload)) {
+    throw new JWTInvalid("JWT Claims Set must be a top-level JSON object");
+  }
+  const { typ } = options;
+  if (typ && (typeof protectedHeader.typ !== "string" || normalizeTyp(protectedHeader.typ) !== normalizeTyp(typ))) {
+    throw new JWTClaimValidationFailed('unexpected "typ" JWT header value', payload, "typ", "check_failed");
+  }
+  const { requiredClaims = [], issuer, subject, audience, maxTokenAge } = options;
+  const presenceCheck = [...requiredClaims];
+  if (maxTokenAge !== void 0)
+    presenceCheck.push("iat");
+  if (audience !== void 0)
+    presenceCheck.push("aud");
+  if (subject !== void 0)
+    presenceCheck.push("sub");
+  if (issuer !== void 0)
+    presenceCheck.push("iss");
+  for (const claim of new Set(presenceCheck.reverse())) {
+    if (!(claim in payload)) {
+      throw new JWTClaimValidationFailed(`missing required "${claim}" claim`, payload, claim, "missing");
+    }
+  }
+  if (issuer && !(Array.isArray(issuer) ? issuer : [issuer]).includes(payload.iss)) {
+    throw new JWTClaimValidationFailed('unexpected "iss" claim value', payload, "iss", "check_failed");
+  }
+  if (subject && payload.sub !== subject) {
+    throw new JWTClaimValidationFailed('unexpected "sub" claim value', payload, "sub", "check_failed");
+  }
+  if (audience && !checkAudiencePresence(payload.aud, typeof audience === "string" ? [audience] : audience)) {
+    throw new JWTClaimValidationFailed('unexpected "aud" claim value', payload, "aud", "check_failed");
+  }
+  let tolerance;
+  switch (typeof options.clockTolerance) {
+    case "string":
+      tolerance = secs_default(options.clockTolerance);
+      break;
+    case "number":
+      tolerance = options.clockTolerance;
+      break;
+    case "undefined":
+      tolerance = 0;
+      break;
+    default:
+      throw new TypeError("Invalid clockTolerance option type");
+  }
+  const { currentDate } = options;
+  const now = epoch_default(currentDate || /* @__PURE__ */ new Date());
+  if ((payload.iat !== void 0 || maxTokenAge) && typeof payload.iat !== "number") {
+    throw new JWTClaimValidationFailed('"iat" claim must be a number', payload, "iat", "invalid");
+  }
+  if (payload.nbf !== void 0) {
+    if (typeof payload.nbf !== "number") {
+      throw new JWTClaimValidationFailed('"nbf" claim must be a number', payload, "nbf", "invalid");
+    }
+    if (payload.nbf > now + tolerance) {
+      throw new JWTClaimValidationFailed('"nbf" claim timestamp check failed', payload, "nbf", "check_failed");
+    }
+  }
+  if (payload.exp !== void 0) {
+    if (typeof payload.exp !== "number") {
+      throw new JWTClaimValidationFailed('"exp" claim must be a number', payload, "exp", "invalid");
+    }
+    if (payload.exp <= now - tolerance) {
+      throw new JWTExpired('"exp" claim timestamp check failed', payload, "exp", "check_failed");
+    }
+  }
+  if (maxTokenAge) {
+    const age = now - payload.iat;
+    const max = typeof maxTokenAge === "number" ? maxTokenAge : secs_default(maxTokenAge);
+    if (age - tolerance > max) {
+      throw new JWTExpired('"iat" claim timestamp check failed (too far in the past)', payload, "iat", "check_failed");
+    }
+    if (age < 0 - tolerance) {
+      throw new JWTClaimValidationFailed('"iat" claim timestamp check failed (it should be in the past)', payload, "iat", "check_failed");
+    }
+  }
+  return payload;
+};
+
+// node_modules/jose/dist/browser/jwt/verify.js
+async function jwtVerify(jwt, key, options) {
+  const verified = await compactVerify(jwt, key, options);
+  if (verified.protectedHeader.crit?.includes("b64") && verified.protectedHeader.b64 === false) {
+    throw new JWTInvalid("JWTs MUST NOT use unencoded payload");
+  }
+  const payload = jwt_claims_set_default(verified.protectedHeader, verified.payload, options);
+  const result = { payload, protectedHeader: verified.protectedHeader };
+  if (typeof key === "function") {
+    return { ...result, key: verified.key };
+  }
+  return result;
+}
+
+// node_modules/jose/dist/browser/runtime/sign.js
+var sign = async (alg, key, data) => {
+  const cryptoKey = await getCryptoKey(alg, key, "sign");
+  check_key_length_default(alg, cryptoKey);
+  const signature = await webcrypto_default.subtle.sign(subtleDsa(alg, cryptoKey.algorithm), cryptoKey, data);
+  return new Uint8Array(signature);
+};
+var sign_default = sign;
+
+// node_modules/jose/dist/browser/jws/flattened/sign.js
+var FlattenedSign = class {
+  constructor(payload) {
+    if (!(payload instanceof Uint8Array)) {
+      throw new TypeError("payload must be an instance of Uint8Array");
+    }
+    this._payload = payload;
+  }
+  setProtectedHeader(protectedHeader) {
+    if (this._protectedHeader) {
+      throw new TypeError("setProtectedHeader can only be called once");
+    }
+    this._protectedHeader = protectedHeader;
+    return this;
+  }
+  setUnprotectedHeader(unprotectedHeader) {
+    if (this._unprotectedHeader) {
+      throw new TypeError("setUnprotectedHeader can only be called once");
+    }
+    this._unprotectedHeader = unprotectedHeader;
+    return this;
+  }
+  async sign(key, options) {
+    if (!this._protectedHeader && !this._unprotectedHeader) {
+      throw new JWSInvalid("either setProtectedHeader or setUnprotectedHeader must be called before #sign()");
+    }
+    if (!is_disjoint_default(this._protectedHeader, this._unprotectedHeader)) {
+      throw new JWSInvalid("JWS Protected and JWS Unprotected Header Parameter names must be disjoint");
+    }
+    const joseHeader = {
+      ...this._protectedHeader,
+      ...this._unprotectedHeader
+    };
+    const extensions = validate_crit_default(JWSInvalid, /* @__PURE__ */ new Map([["b64", true]]), options?.crit, this._protectedHeader, joseHeader);
+    let b64 = true;
+    if (extensions.has("b64")) {
+      b64 = this._protectedHeader.b64;
+      if (typeof b64 !== "boolean") {
+        throw new JWSInvalid('The "b64" (base64url-encode payload) Header Parameter must be a boolean');
+      }
+    }
+    const { alg } = joseHeader;
+    if (typeof alg !== "string" || !alg) {
+      throw new JWSInvalid('JWS "alg" (Algorithm) Header Parameter missing or invalid');
+    }
+    checkKeyTypeWithJwk(alg, key, "sign");
+    let payload = this._payload;
+    if (b64) {
+      payload = encoder.encode(encode2(payload));
+    }
+    let protectedHeader;
+    if (this._protectedHeader) {
+      protectedHeader = encoder.encode(encode2(JSON.stringify(this._protectedHeader)));
+    } else {
+      protectedHeader = encoder.encode("");
+    }
+    const data = concat(protectedHeader, encoder.encode("."), payload);
+    const signature = await sign_default(alg, key, data);
+    const jws = {
+      signature: encode2(signature),
+      payload: ""
+    };
+    if (b64) {
+      jws.payload = decoder2.decode(payload);
+    }
+    if (this._unprotectedHeader) {
+      jws.header = this._unprotectedHeader;
+    }
+    if (this._protectedHeader) {
+      jws.protected = decoder2.decode(protectedHeader);
+    }
+    return jws;
+  }
+};
+
+// node_modules/jose/dist/browser/jws/compact/sign.js
+var CompactSign = class {
+  constructor(payload) {
+    this._flattened = new FlattenedSign(payload);
+  }
+  setProtectedHeader(protectedHeader) {
+    this._flattened.setProtectedHeader(protectedHeader);
+    return this;
+  }
+  async sign(key, options) {
+    const jws = await this._flattened.sign(key, options);
+    if (jws.payload === void 0) {
+      throw new TypeError("use the flattened module for creating JWS with b64: false");
+    }
+    return `${jws.protected}.${jws.payload}.${jws.signature}`;
+  }
+};
+
+// node_modules/jose/dist/browser/jwt/produce.js
+function validateInput(label, input) {
+  if (!Number.isFinite(input)) {
+    throw new TypeError(`Invalid ${label} input`);
+  }
+  return input;
+}
+var ProduceJWT = class {
+  constructor(payload = {}) {
+    if (!isObject(payload)) {
+      throw new TypeError("JWT Claims Set MUST be an object");
+    }
+    this._payload = payload;
+  }
+  setIssuer(issuer) {
+    this._payload = { ...this._payload, iss: issuer };
+    return this;
+  }
+  setSubject(subject) {
+    this._payload = { ...this._payload, sub: subject };
+    return this;
+  }
+  setAudience(audience) {
+    this._payload = { ...this._payload, aud: audience };
+    return this;
+  }
+  setJti(jwtId) {
+    this._payload = { ...this._payload, jti: jwtId };
+    return this;
+  }
+  setNotBefore(input) {
+    if (typeof input === "number") {
+      this._payload = { ...this._payload, nbf: validateInput("setNotBefore", input) };
+    } else if (input instanceof Date) {
+      this._payload = { ...this._payload, nbf: validateInput("setNotBefore", epoch_default(input)) };
+    } else {
+      this._payload = { ...this._payload, nbf: epoch_default(/* @__PURE__ */ new Date()) + secs_default(input) };
+    }
+    return this;
+  }
+  setExpirationTime(input) {
+    if (typeof input === "number") {
+      this._payload = { ...this._payload, exp: validateInput("setExpirationTime", input) };
+    } else if (input instanceof Date) {
+      this._payload = { ...this._payload, exp: validateInput("setExpirationTime", epoch_default(input)) };
+    } else {
+      this._payload = { ...this._payload, exp: epoch_default(/* @__PURE__ */ new Date()) + secs_default(input) };
+    }
+    return this;
+  }
+  setIssuedAt(input) {
+    if (typeof input === "undefined") {
+      this._payload = { ...this._payload, iat: epoch_default(/* @__PURE__ */ new Date()) };
+    } else if (input instanceof Date) {
+      this._payload = { ...this._payload, iat: validateInput("setIssuedAt", epoch_default(input)) };
+    } else if (typeof input === "string") {
+      this._payload = {
+        ...this._payload,
+        iat: validateInput("setIssuedAt", epoch_default(/* @__PURE__ */ new Date()) + secs_default(input))
+      };
+    } else {
+      this._payload = { ...this._payload, iat: validateInput("setIssuedAt", input) };
+    }
+    return this;
+  }
+};
+
+// node_modules/jose/dist/browser/jwt/sign.js
+var SignJWT = class extends ProduceJWT {
+  setProtectedHeader(protectedHeader) {
+    this._protectedHeader = protectedHeader;
+    return this;
+  }
+  async sign(key, options) {
+    const sig = new CompactSign(encoder.encode(JSON.stringify(this._payload)));
+    sig.setProtectedHeader(this._protectedHeader);
+    if (Array.isArray(this._protectedHeader?.crit) && this._protectedHeader.crit.includes("b64") && this._protectedHeader.b64 === false) {
+      throw new JWTInvalid("JWTs MUST NOT use unencoded payload");
+    }
+    return sig.sign(key, options);
+  }
+};
+
+// node_modules/jose/dist/browser/jwk/thumbprint.js
+var check = (value, description) => {
+  if (typeof value !== "string" || !value) {
+    throw new JWKInvalid(`${description} missing or invalid`);
+  }
+};
+async function calculateJwkThumbprint(jwk, digestAlgorithm) {
+  if (!isObject(jwk)) {
+    throw new TypeError("JWK must be an object");
+  }
+  digestAlgorithm ?? (digestAlgorithm = "sha256");
+  if (digestAlgorithm !== "sha256" && digestAlgorithm !== "sha384" && digestAlgorithm !== "sha512") {
+    throw new TypeError('digestAlgorithm must one of "sha256", "sha384", or "sha512"');
+  }
+  let components;
+  switch (jwk.kty) {
+    case "EC":
+      check(jwk.crv, '"crv" (Curve) Parameter');
+      check(jwk.x, '"x" (X Coordinate) Parameter');
+      check(jwk.y, '"y" (Y Coordinate) Parameter');
+      components = { crv: jwk.crv, kty: jwk.kty, x: jwk.x, y: jwk.y };
+      break;
+    case "OKP":
+      check(jwk.crv, '"crv" (Subtype of Key Pair) Parameter');
+      check(jwk.x, '"x" (Public Key) Parameter');
+      components = { crv: jwk.crv, kty: jwk.kty, x: jwk.x };
+      break;
+    case "RSA":
+      check(jwk.e, '"e" (Exponent) Parameter');
+      check(jwk.n, '"n" (Modulus) Parameter');
+      components = { e: jwk.e, kty: jwk.kty, n: jwk.n };
+      break;
+    case "oct":
+      check(jwk.k, '"k" (Key Value) Parameter');
+      components = { k: jwk.k, kty: jwk.kty };
+      break;
+    default:
+      throw new JOSENotSupported('"kty" (Key Type) Parameter missing or unsupported');
+  }
+  const data = encoder.encode(JSON.stringify(components));
+  return encode2(await digest_default(digestAlgorithm, data));
+}
+
+// node_modules/jose/dist/browser/runtime/generate.js
+function getModulusLengthOption(options) {
+  const modulusLength = options?.modulusLength ?? 2048;
+  if (typeof modulusLength !== "number" || modulusLength < 2048) {
+    throw new JOSENotSupported("Invalid or unsupported modulusLength option provided, 2048 bits or larger keys must be used");
+  }
+  return modulusLength;
+}
+async function generateKeyPair(alg, options) {
+  let algorithm;
+  let keyUsages;
+  switch (alg) {
+    case "PS256":
+    case "PS384":
+    case "PS512":
+      algorithm = {
+        name: "RSA-PSS",
+        hash: `SHA-${alg.slice(-3)}`,
+        publicExponent: new Uint8Array([1, 0, 1]),
+        modulusLength: getModulusLengthOption(options)
+      };
+      keyUsages = ["sign", "verify"];
+      break;
+    case "RS256":
+    case "RS384":
+    case "RS512":
+      algorithm = {
+        name: "RSASSA-PKCS1-v1_5",
+        hash: `SHA-${alg.slice(-3)}`,
+        publicExponent: new Uint8Array([1, 0, 1]),
+        modulusLength: getModulusLengthOption(options)
+      };
+      keyUsages = ["sign", "verify"];
+      break;
+    case "RSA-OAEP":
+    case "RSA-OAEP-256":
+    case "RSA-OAEP-384":
+    case "RSA-OAEP-512":
+      algorithm = {
+        name: "RSA-OAEP",
+        hash: `SHA-${parseInt(alg.slice(-3), 10) || 1}`,
+        publicExponent: new Uint8Array([1, 0, 1]),
+        modulusLength: getModulusLengthOption(options)
+      };
+      keyUsages = ["decrypt", "unwrapKey", "encrypt", "wrapKey"];
+      break;
+    case "ES256":
+      algorithm = { name: "ECDSA", namedCurve: "P-256" };
+      keyUsages = ["sign", "verify"];
+      break;
+    case "ES384":
+      algorithm = { name: "ECDSA", namedCurve: "P-384" };
+      keyUsages = ["sign", "verify"];
+      break;
+    case "ES512":
+      algorithm = { name: "ECDSA", namedCurve: "P-521" };
+      keyUsages = ["sign", "verify"];
+      break;
+    case "Ed25519":
+      algorithm = { name: "Ed25519" };
+      keyUsages = ["sign", "verify"];
+      break;
+    case "EdDSA": {
+      keyUsages = ["sign", "verify"];
+      const crv = options?.crv ?? "Ed25519";
+      switch (crv) {
+        case "Ed25519":
+        case "Ed448":
+          algorithm = { name: crv };
+          break;
+        default:
+          throw new JOSENotSupported("Invalid or unsupported crv option provided");
+      }
+      break;
+    }
+    case "ECDH-ES":
+    case "ECDH-ES+A128KW":
+    case "ECDH-ES+A192KW":
+    case "ECDH-ES+A256KW": {
+      keyUsages = ["deriveKey", "deriveBits"];
+      const crv = options?.crv ?? "P-256";
+      switch (crv) {
+        case "P-256":
+        case "P-384":
+        case "P-521": {
+          algorithm = { name: "ECDH", namedCurve: crv };
+          break;
+        }
+        case "X25519":
+        case "X448":
+          algorithm = { name: crv };
+          break;
+        default:
+          throw new JOSENotSupported("Invalid or unsupported crv option provided, supported values are P-256, P-384, P-521, X25519, and X448");
+      }
+      break;
+    }
+    default:
+      throw new JOSENotSupported('Invalid or unsupported JWK "alg" (Algorithm) Parameter value');
+  }
+  return webcrypto_default.subtle.generateKey(algorithm, options?.extractable ?? false, keyUsages);
+}
+
+// node_modules/jose/dist/browser/key/generate_key_pair.js
+async function generateKeyPair2(alg, options) {
+  return generateKeyPair(alg, options);
+}
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/errors.js
+var ERR_JWKS_NO_MATCHING_KEY2 = "ERR_JWKS_NO_MATCHING_KEY";
+var ERR_JWK_INVALID2 = "ERR_JWK_INVALID";
+var ERR_JWK_NOT_FOUND2 = "ERR_JWK_NOT_FOUND";
+var ERR_JWT_INVALID2 = "ERR_JWT_INVALID";
+var ERR_JWT_CREATE2 = "ERR_JWT_CREATE";
+var ERR_JWT_VERIFY2 = "ERR_JWT_VERIFY";
+var JwkError2 = class extends TypeError {
+  constructor(message2 = "JWK error", code = ERR_JWK_INVALID2, options) {
+    super(message2, options);
+    this.code = code;
+  }
+};
+var JwtCreateError2 = class _JwtCreateError extends Error {
+  constructor(message2 = "Unable to create JWT", code = ERR_JWT_CREATE2, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtCreateError)
+      return cause;
+    if (cause instanceof JwkError2) {
+      return new _JwtCreateError(message2, cause.code, { cause });
+    }
+    return new _JwtCreateError(message2, code, { cause });
+  }
+};
+var JwtVerifyError2 = class _JwtVerifyError extends Error {
+  constructor(message2 = "Invalid JWT", code = ERR_JWT_VERIFY2, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtVerifyError)
+      return cause;
+    if (cause instanceof JwkError2) {
+      return new _JwtVerifyError(message2, cause.code, { cause });
+    }
+    return new _JwtVerifyError(message2, code, { cause });
+  }
+};
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/util.js
+var isDefined2 = (i) => i !== void 0;
+var preferredOrderCmp2 = (order) => (a, b) => {
+  const aIdx = order.indexOf(a);
+  const bIdx = order.indexOf(b);
+  if (aIdx === bIdx)
+    return 0;
+  if (aIdx === -1)
+    return 1;
+  if (bIdx === -1)
+    return -1;
+  return aIdx - bIdx;
+};
+function matchesAny2(value) {
+  return value == null ? (v) => true : Array.isArray(value) ? (v) => value.includes(v) : (v) => v === value;
+}
+var cachedGetter2 = (target, _context) => {
+  return function() {
+    const value = target.call(this);
+    Object.defineProperty(this, target.name, {
+      get: () => value,
+      enumerable: true,
+      configurable: true
+    });
+    return value;
+  };
+};
+var decoder3 = new TextDecoder();
+function parseB64uJson2(input) {
+  const inputBytes = base64url.baseDecode(input);
+  const json = decoder3.decode(inputBytes);
+  return JSON.parse(json);
+}
+var jwtCharsRefinement2 = (data, ctx) => {
+  let char;
+  for (let i = 0; i < data.length; i++) {
+    char = data.charCodeAt(i);
+    if (
+      // Base64 URL encoding (most frequent)
+      65 <= char && char <= 90 || // A-Z
+      97 <= char && char <= 122 || // a-z
+      48 <= char && char <= 57 || // 0-9
+      char === 45 || // -
+      char === 95 || // _
+      // Boundary (least frequent, check last)
+      char === 46
+    ) {
+    } else {
+      const invalidChar = String.fromCodePoint(data.codePointAt(i));
+      return ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `Invalid character "${invalidChar}" in JWT at position ${i}`
+      });
+    }
+  }
+};
+var segmentedStringRefinementFactory2 = (count, minPartLength = 2) => {
+  if (!Number.isFinite(count) || count < 1 || (count | 0) !== count) {
+    throw new TypeError(`Count must be a natural number (got ${count})`);
+  }
+  const minTotalLength = count * minPartLength + (count - 1);
+  const errorPrefix = `Invalid JWT format`;
+  return (data, ctx) => {
+    if (data.length < minTotalLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too short`
+      });
+      return false;
+    }
+    let currentStart = 0;
+    for (let i = 0; i < count - 1; i++) {
+      const nextDot = data.indexOf(".", currentStart);
+      if (nextDot === -1) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: expected ${count} segments, got ${i + 1}`
+        });
+        return false;
+      }
+      if (nextDot - currentStart < minPartLength) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: segment ${i + 1} is too short`
+        });
+        return false;
+      }
+      currentStart = nextDot + 1;
+    }
+    if (data.indexOf(".", currentStart) !== -1) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too many segments`
+      });
+      return false;
+    }
+    if (data.length - currentStart < minPartLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: last segment is too short`
+      });
+      return false;
+    }
+    return true;
+  };
+};
+function isLastOccurrence2(v, i, arr) {
+  return arr.indexOf(v, i + 1) === -1;
+}
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/jwk.js
+var PUBLIC_KEY_USAGE2 = ["verify", "encrypt", "wrapKey"];
+var publicKeyUsageSchema2 = external_exports.enum(PUBLIC_KEY_USAGE2);
+function isPublicKeyUsage2(usage) {
+  return PUBLIC_KEY_USAGE2.includes(usage);
+}
+function isSigKeyUsage2(v) {
+  return v === "verify";
+}
+function isEncKeyUsage2(v) {
+  return v === "encrypt" || v === "wrapKey";
+}
+var PRIVATE_KEY_USAGE2 = [
+  "sign",
+  "decrypt",
+  "unwrapKey",
+  "deriveKey",
+  "deriveBits"
+];
+var privateKeyUsageSchema2 = external_exports.enum(PRIVATE_KEY_USAGE2);
+function isPrivateKeyUsage2(usage) {
+  return PRIVATE_KEY_USAGE2.includes(usage);
+}
+var KEY_USAGE2 = [...PRIVATE_KEY_USAGE2, ...PUBLIC_KEY_USAGE2];
+var keyUsageSchema2 = external_exports.enum(KEY_USAGE2);
+var jwkBaseSchema2 = external_exports.object({
+  kty: external_exports.string().min(1),
+  alg: external_exports.string().min(1).optional(),
+  kid: external_exports.string().min(1).optional(),
+  use: external_exports.enum(["sig", "enc"]).optional(),
+  key_ops: external_exports.array(keyUsageSchema2).min(1, { message: "At least one key usage must be specified" }).refine((ops) => ops.every(isLastOccurrence2), {
+    message: "key_ops must not contain duplicates"
+  }).optional(),
+  x5c: external_exports.array(external_exports.string()).optional(),
+  // X.509 Certificate Chain
+  x5t: external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-1 Thumbprint
+  "x5t#S256": external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-256 Thumbprint
+  x5u: external_exports.string().url().optional(),
+  // X.509 URL
+  // https://www.w3.org/TR/webcrypto/
+  ext: external_exports.boolean().optional(),
+  // Extractable
+  // Federation Historical Keys Response
+  // https://openid.net/specs/openid-federation-1_0.html#name-federation-historical-keys-res
+  iat: external_exports.number().int().optional(),
+  // Issued At (timestamp)
+  exp: external_exports.number().int().optional(),
+  // Expiration Time (timestamp)
+  nbf: external_exports.number().int().optional(),
+  // Not Before (timestamp)
+  revoked: external_exports.object({
+    revoked_at: external_exports.number().int(),
+    reason: external_exports.string().optional()
+  }).optional()
+});
+var jwkRsaKeySchema2 = jwkBaseSchema2.extend({
+  kty: external_exports.literal("RSA"),
+  alg: external_exports.enum(["RS256", "RS384", "RS512", "PS256", "PS384", "PS512"]).optional(),
+  n: external_exports.string().min(1),
+  // Modulus
+  e: external_exports.string().min(1),
+  // Exponent
+  d: external_exports.string().min(1).optional(),
+  // Private Exponent
+  p: external_exports.string().min(1).optional(),
+  // First Prime Factor
+  q: external_exports.string().min(1).optional(),
+  // Second Prime Factor
+  dp: external_exports.string().min(1).optional(),
+  // First Factor CRT Exponent
+  dq: external_exports.string().min(1).optional(),
+  // Second Factor CRT Exponent
+  qi: external_exports.string().min(1).optional(),
+  // First CRT Coefficient
+  oth: external_exports.array(external_exports.object({
+    r: external_exports.string().optional(),
+    d: external_exports.string().optional(),
+    t: external_exports.string().optional()
+  })).min(1).optional()
+  // Other Primes Info
+});
+var jwkEcKeySchema2 = jwkBaseSchema2.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256", "ES384", "ES512"]).optional(),
+  crv: external_exports.enum(["P-256", "P-384", "P-521"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkEcSecp256k1KeySchema2 = jwkBaseSchema2.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256K"]).optional(),
+  crv: external_exports.enum(["secp256k1"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkOkpKeySchema2 = jwkBaseSchema2.extend({
+  kty: external_exports.literal("OKP"),
+  alg: external_exports.enum(["EdDSA"]).optional(),
+  crv: external_exports.enum(["Ed25519", "Ed448"]),
+  x: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkSymKeySchema2 = jwkBaseSchema2.extend({
+  kty: external_exports.literal("oct"),
+  // Octet Sequence (used to represent symmetric keys)
+  alg: external_exports.enum(["HS256", "HS384", "HS512"]).optional(),
+  k: external_exports.string()
+  // Key Value (base64url encoded)
+});
+var jwkSchema2 = external_exports.union([
+  jwkRsaKeySchema2,
+  jwkEcKeySchema2,
+  jwkEcSecp256k1KeySchema2,
+  jwkOkpKeySchema2,
+  jwkSymKeySchema2
+]).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.2
+  // > The "use" (public key use) parameter identifies the intended use of the
+  // > public key
+  (k) => k.use == null || isPublicJwk2(k),
+  {
+    message: '"use" can only be used with public keys',
+    path: ["use"]
+  }
+).refine((k) => !k.key_ops?.some(isPrivateKeyUsage2) || isPrivateJwk2(k), {
+  message: "private key usage not allowed for public keys",
+  path: ["key_ops"]
+}).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.3
+  // > The "use" and "key_ops" JWK members SHOULD NOT be used together;
+  // > however, if both are used, the information they convey MUST be
+  // > consistent.
+  (k) => k.use == null || k.key_ops == null || k.use === "sig" && k.key_ops.every(isSigKeyUsage2) || k.use === "enc" && k.key_ops.every(isEncKeyUsage2),
+  {
+    message: '"key_ops" must be consistent with "use"',
+    path: ["key_ops"]
+  }
+);
+var jwkPubSchema2 = jwkSchema2.refine(hasKid2, {
+  message: '"kid" is required',
+  path: ["kid"]
+}).refine(isPublicJwk2, {
+  message: "private key not allowed"
+}).refine((k) => !k.key_ops || k.key_ops.every(isPublicKeyUsage2), {
+  message: '"key_ops" must not contain private key usage for public keys',
+  path: ["key_ops"]
+});
+var jwkPrivateSchema2 = jwkSchema2.refine(isPrivateJwk2, {
+  message: "private key required"
+});
+function hasKid2(jwk) {
+  return "kid" in jwk && jwk.kid != null;
+}
+function hasSharedSecretJwk2(jwk) {
+  return "k" in jwk && jwk.k != null;
+}
+function hasPrivateSecretJwk2(jwk) {
+  return "d" in jwk && jwk.d != null;
+}
+function isPrivateJwk2(jwk) {
+  return hasPrivateSecretJwk2(jwk) || hasSharedSecretJwk2(jwk);
+}
+function isPublicJwk2(jwk) {
+  return !hasPrivateSecretJwk2(jwk) && !hasSharedSecretJwk2(jwk);
+}
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/alg.js
+var { process: process3 } = globalThis;
+var IS_NODE_RUNTIME2 = typeof process3 !== "undefined" && typeof process3?.versions?.node === "string";
+function* jwkAlgorithms2(jwk) {
+  if (typeof jwk.alg === "string") {
+    yield jwk.alg;
+    return;
+  }
+  switch (jwk.kty) {
+    case "EC": {
+      if (jwkSupportsEnc2(jwk)) {
+        yield "ECDH-ES";
+        yield "ECDH-ES+A128KW";
+        yield "ECDH-ES+A192KW";
+        yield "ECDH-ES+A256KW";
+      }
+      if (jwkSupportsSig2(jwk)) {
+        const crv = "crv" in jwk ? jwk.crv : void 0;
+        switch (crv) {
+          case "P-256":
+          case "P-384":
+            yield `ES${crv.slice(-3)}`;
+            break;
+          case "P-521":
+            yield "ES512";
+            break;
+          case "secp256k1":
+            if (IS_NODE_RUNTIME2)
+              yield "ES256K";
+            break;
+          default:
+            throw new JwkError2(`Unsupported crv "${crv}"`);
+        }
+      }
+      return;
+    }
+    case "OKP": {
+      if (!jwk.use)
+        throw new JwkError2('Missing "use" Parameter value');
+      yield "ECDH-ES";
+      yield "ECDH-ES+A128KW";
+      yield "ECDH-ES+A192KW";
+      yield "ECDH-ES+A256KW";
+      return;
+    }
+    case "RSA": {
+      if (jwkSupportsEnc2(jwk)) {
+        yield "RSA-OAEP";
+        yield "RSA-OAEP-256";
+        yield "RSA-OAEP-384";
+        yield "RSA-OAEP-512";
+        if (IS_NODE_RUNTIME2)
+          yield "RSA1_5";
+      }
+      if (jwkSupportsSig2(jwk)) {
+        yield "PS256";
+        yield "PS384";
+        yield "PS512";
+        yield "RS256";
+        yield "RS384";
+        yield "RS512";
+      }
+      return;
+    }
+    case "oct": {
+      if (jwkSupportsEnc2(jwk)) {
+        yield "A128GCMKW";
+        yield "A192GCMKW";
+        yield "A256GCMKW";
+        yield "A128KW";
+        yield "A192KW";
+        yield "A256KW";
+      }
+      if (jwkSupportsSig2(jwk)) {
+        yield "HS256";
+        yield "HS384";
+        yield "HS512";
+      }
+      return;
+    }
+    default:
+      throw new JwkError2(`Unsupported kty "${jwk.kty}"`);
+  }
+}
+function jwkSupportsEnc2(jwk) {
+  return jwk.key_ops?.some(isEncKeyUsage2) ?? (jwk.use == null || jwk.use === "enc");
+}
+function jwkSupportsSig2(jwk) {
+  return jwk.key_ops?.some(isSigKeyUsage2) ?? (jwk.use == null || jwk.use === "sig");
+}
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/jwks.js
+var jwksSchema2 = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkSchema2.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+var jwksPubSchema2 = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkPubSchema2.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/jwt.js
+var signedJwtSchema2 = external_exports.string().superRefine(jwtCharsRefinement2).superRefine(segmentedStringRefinementFactory2(3));
+var unsignedJwtSchema2 = external_exports.string().superRefine(jwtCharsRefinement2).superRefine(segmentedStringRefinementFactory2(2));
+var jwtHeaderSchema2 = external_exports.object({
+  /** "alg" (Algorithm) Header Parameter */
+  alg: external_exports.string(),
+  /** "jku" (JWK Set URL) Header Parameter */
+  jku: external_exports.string().url().optional(),
+  /** "jwk" (JSON Web Key) Header Parameter */
+  jwk: external_exports.object({
+    kty: external_exports.string(),
+    crv: external_exports.string().optional(),
+    x: external_exports.string().optional(),
+    y: external_exports.string().optional(),
+    e: external_exports.string().optional(),
+    n: external_exports.string().optional()
+  }).optional(),
+  /** "kid" (Key ID) Header Parameter */
+  kid: external_exports.string().optional(),
+  /** "x5u" (X.509 URL) Header Parameter */
+  x5u: external_exports.string().optional(),
+  /** "x5c" (X.509 Certificate Chain) Header Parameter */
+  x5c: external_exports.array(external_exports.string()).optional(),
+  /** "x5t" (X.509 Certificate SHA-1 Thumbprint) Header Parameter */
+  x5t: external_exports.string().optional(),
+  /** "x5t#S256" (X.509 Certificate SHA-256 Thumbprint) Header Parameter */
+  "x5t#S256": external_exports.string().optional(),
+  /** "typ" (Type) Header Parameter */
+  typ: external_exports.string().optional(),
+  /** "cty" (Content Type) Header Parameter */
+  cty: external_exports.string().optional(),
+  /** "crit" (Critical) Header Parameter */
+  crit: external_exports.array(external_exports.string()).optional()
+}).passthrough();
+var htuSchema2 = external_exports.string().superRefine((value, ctx) => {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "http:" && url.protocol !== "https:") {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Only http: and https: protocols are allowed"
+      });
+    }
+    if (url.username || url.password) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Credentials not allowed"
+      });
+    }
+    if (url.search) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Query string not allowed"
+      });
+    }
+    if (url.hash) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Fragment not allowed"
+      });
+    }
+  } catch (err) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.invalid_string,
+      validation: "url"
+    });
+  }
+  return value;
+});
+var jwtPayloadSchema2 = external_exports.object({
+  iss: external_exports.string().optional(),
+  aud: external_exports.union([external_exports.string(), external_exports.array(external_exports.string()).nonempty()]).optional(),
+  sub: external_exports.string().optional(),
+  exp: external_exports.number().int().optional(),
+  nbf: external_exports.number().int().optional(),
+  iat: external_exports.number().int().optional(),
+  jti: external_exports.string().optional(),
+  htm: external_exports.string().optional(),
+  htu: htuSchema2.optional(),
+  ath: external_exports.string().optional(),
+  acr: external_exports.string().optional(),
+  azp: external_exports.string().optional(),
+  amr: external_exports.array(external_exports.string()).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc7800
+  cnf: external_exports.object({
+    kid: external_exports.string().optional(),
+    // Key ID
+    jwk: jwkPubSchema2.optional(),
+    // JWK
+    jwe: external_exports.string().optional(),
+    // Encrypted key
+    jku: external_exports.string().url().optional(),
+    // JWK Set URI ("kid" should also be provided)
+    // https://datatracker.ietf.org/doc/html/rfc9449#section-6.1
+    jkt: external_exports.string().optional(),
+    // https://datatracker.ietf.org/doc/html/rfc8705
+    "x5t#S256": external_exports.string().optional(),
+    // X.509 Certificate SHA-256 Thumbprint
+    // https://datatracker.ietf.org/doc/html/rfc9203
+    osc: external_exports.string().optional()
+    // OSCORE_Input_Material carrying the parameters for using OSCORE per-message security with implicit key confirmation
+  }).optional(),
+  client_id: external_exports.string().optional(),
+  scope: external_exports.string().optional(),
+  nonce: external_exports.string().optional(),
+  at_hash: external_exports.string().optional(),
+  c_hash: external_exports.string().optional(),
+  s_hash: external_exports.string().optional(),
+  auth_time: external_exports.number().int().optional(),
+  // https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims
+  // OpenID: "profile" scope
+  name: external_exports.string().optional(),
+  family_name: external_exports.string().optional(),
+  given_name: external_exports.string().optional(),
+  middle_name: external_exports.string().optional(),
+  nickname: external_exports.string().optional(),
+  preferred_username: external_exports.string().optional(),
+  gender: external_exports.string().optional(),
+  // OpenID only defines "male" and "female" without forbidding other values
+  picture: external_exports.string().url().optional(),
+  profile: external_exports.string().url().optional(),
+  website: external_exports.string().url().optional(),
+  birthdate: external_exports.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),
+  zoneinfo: external_exports.string().regex(/^[A-Za-z0-9_/]+$/).optional(),
+  locale: external_exports.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),
+  updated_at: external_exports.number().int().optional(),
+  // OpenID: "email" scope
+  email: external_exports.string().optional(),
+  email_verified: external_exports.boolean().optional(),
+  // OpenID: "phone" scope
+  phone_number: external_exports.string().optional(),
+  phone_number_verified: external_exports.boolean().optional(),
+  // OpenID: "address" scope
+  // https://openid.net/specs/openid-connect-core-1_0.html#AddressClaim
+  address: external_exports.object({
+    formatted: external_exports.string().optional(),
+    street_address: external_exports.string().optional(),
+    locality: external_exports.string().optional(),
+    region: external_exports.string().optional(),
+    postal_code: external_exports.string().optional(),
+    country: external_exports.string().optional()
+  }).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9396#section-14.2
+  authorization_details: external_exports.array(external_exports.object({
+    type: external_exports.string(),
+    // https://datatracker.ietf.org/doc/html/rfc9396#section-2.2
+    locations: external_exports.array(external_exports.string()).optional(),
+    actions: external_exports.array(external_exports.string()).optional(),
+    datatypes: external_exports.array(external_exports.string()).optional(),
+    identifier: external_exports.string().optional(),
+    privileges: external_exports.array(external_exports.string()).optional()
+  }).passthrough()).optional()
+}).passthrough();
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/jwt-decode.js
+function unsafeDecodeJwt2(jwt) {
+  const { 0: headerEnc, 1: payloadEnc, length } = jwt.split(".");
+  if (length > 3 || length < 2) {
+    throw new JwtVerifyError2(void 0, ERR_JWT_INVALID2);
+  }
+  const header = jwtHeaderSchema2.parse(parseB64uJson2(headerEnc));
+  if (length === 2 && header?.alg !== "none") {
+    throw new JwtVerifyError2(void 0, ERR_JWT_INVALID2);
+  }
+  const payload = jwtPayloadSchema2.parse(parseB64uJson2(payloadEnc));
+  return { header, payload };
+}
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/key.js
+var __runInitializers3 = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate3 = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var Key2 = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_isPrivate_decorators;
+  let _get_isSymetric_decorators;
+  let _get_publicJwk_decorators;
+  let _get_bareJwk_decorators;
+  let _get_algorithms_decorators;
+  return class Key {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      _get_isPrivate_decorators = [cachedGetter2];
+      _get_isSymetric_decorators = [cachedGetter2];
+      _get_publicJwk_decorators = [cachedGetter2];
+      _get_bareJwk_decorators = [cachedGetter2];
+      _get_algorithms_decorators = [cachedGetter2];
+      __esDecorate3(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate3(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate3(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate3(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate3(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(jwk) {
+      this.jwk = (__runInitializers3(this, _instanceExtraInitializers), jwk);
+    }
+    get isPrivate() {
+      return isPrivateJwk2(this.jwk);
+    }
+    get isSymetric() {
+      return hasSharedSecretJwk2(this.jwk);
+    }
+    get privateJwk() {
+      if (!this.isPrivate)
+        return void 0;
+      return this.jwk;
+    }
+    get publicJwk() {
+      if (this.isSymetric)
+        return void 0;
+      if (!this.isPrivate)
+        return this.jwk;
+      const validated = jwkPubSchema2.safeParse({
+        ...this.jwk,
+        d: void 0,
+        k: void 0,
+        use: void 0,
+        key_ops: buildPublicKeyOps2(this.keyOps) ?? PUBLIC_KEY_USAGE2
+      });
+      if (!validated.success)
+        return void 0;
+      return Object.freeze(validated.data);
+    }
+    get bareJwk() {
+      if (this.isSymetric)
+        return void 0;
+      const { kty, crv, e, n, x, y } = this.jwk;
+      return Object.freeze(jwkSchema2.parse({ crv, e, kty, n, x, y }));
+    }
+    /**
+     * @note Only defined on public keys
+     */
+    get use() {
+      return this.jwk.use;
+    }
+    get keyOps() {
+      return this.jwk.key_ops;
+    }
+    /**
+     * The (forced) algorithm to use. If not provided, the key will be usable with
+     * any of the algorithms in {@link algorithms}.
+     *
+     * @see {@link https://datatracker.ietf.org/doc/html/rfc7518#section-3.1 | "alg" (Algorithm) Header Parameter Values for JWS}
+     */
+    get alg() {
+      return this.jwk.alg;
+    }
+    get kid() {
+      return this.jwk.kid;
+    }
+    get crv() {
+      return this.jwk.crv;
+    }
+    /**
+     * All the algorithms that this key can be used with. If `alg` is provided,
+     * this set will only contain that algorithm.
+     */
+    get algorithms() {
+      return Object.freeze(Array.from(jwkAlgorithms2(this.jwk)));
+    }
+    get isRevoked() {
+      return this.jwk.revoked != null;
+    }
+    isActive(options) {
+      if (!options?.allowRevoked && this.isRevoked)
+        return false;
+      const tolerance = options?.clockTolerance ?? 0;
+      if (tolerance !== Infinity) {
+        const now = options?.currentDate?.getTime() ?? Date.now();
+        const { exp, nbf } = this.jwk;
+        if (nbf != null && !(now >= nbf * 1e3 - tolerance))
+          return false;
+        if (exp != null && !(now < exp * 1e3 + tolerance))
+          return false;
+      }
+      return true;
+    }
+    matches(opts) {
+      if (opts.kid != null) {
+        const matchesKid = Array.isArray(opts.kid) ? this.kid != null && opts.kid.includes(this.kid) : this.kid === opts.kid;
+        if (!matchesKid)
+          return false;
+      }
+      if (opts.alg != null) {
+        const matchesAlg = Array.isArray(opts.alg) ? opts.alg.some((a) => this.algorithms.includes(a)) : this.algorithms.includes(opts.alg);
+        if (!matchesAlg)
+          return false;
+      }
+      if (opts.usage != null) {
+        const matchesOps = this.keyOps == null || this.keyOps.includes(opts.usage) || // @NOTE Because this.jwk represents the private key (typically used for
+        // private operations), the public counterpart operations are allowed.
+        opts.usage === "verify" && this.keyOps.includes("sign") || opts.usage === "encrypt" && this.keyOps.includes("decrypt") || opts.usage === "wrapKey" && this.keyOps.includes("unwrapKey");
+        if (!matchesOps)
+          return false;
+        const matchesUse = this.use == null || this.use === "sig" && isSigKeyUsage2(opts.usage) || this.use === "enc" && isEncKeyUsage2(opts.usage);
+        if (!matchesUse)
+          return false;
+        const matchesKeyType = this.isPrivate || isPublicKeyUsage2(opts.usage);
+        if (!matchesKeyType)
+          return false;
+      }
+      return true;
+    }
+  };
+})();
+function buildPublicKeyOps2(keyUsages) {
+  if (keyUsages == null)
+    return void 0;
+  const publicOps = new Set(keyUsages.filter(isPublicKeyUsage2));
+  if (keyUsages.includes("sign"))
+    publicOps.add("verify");
+  if (keyUsages.includes("decrypt"))
+    publicOps.add("encrypt");
+  if (keyUsages.includes("unwrapKey"))
+    publicOps.add("wrapKey");
+  return Array.from(publicOps);
+}
+
+// node_modules/@atproto/jwk-jose/node_modules/@atproto/jwk/dist/keyset.js
+var __runInitializers4 = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate4 = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var extractPrivateJwk2 = (key) => key.privateJwk;
+var extractPublicJwk2 = (key) => key.publicJwk;
+var Keyset2 = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_signAlgorithms_decorators;
+  let _get_publicJwks_decorators;
+  let _get_privateJwks_decorators;
+  return class Keyset5 {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      __esDecorate4(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate4(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate4(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+      // Prefer elliptic curve algorithms
+      "EdDSA",
+      "ES256K",
+      "ES256",
+      // https://datatracker.ietf.org/doc/html/rfc7518#section-3.5
+      "PS256",
+      "PS384",
+      "PS512",
+      "HS256",
+      "HS384",
+      "HS512"
+    ]) {
+      this.preferredSigningAlgorithms = (__runInitializers4(this, _instanceExtraInitializers), preferredSigningAlgorithms);
+      const keys = [];
+      const keyIds = /* @__PURE__ */ new Set();
+      for (const key of iterable) {
+        if (!key)
+          continue;
+        keys.push(key);
+        if (key.kid) {
+          if (keyIds.has(key.kid))
+            throw new JwkError2(`Duplicate key: ${key.kid}`);
+          else
+            keyIds.add(key.kid);
+        }
+      }
+      this.keys = Object.freeze(keys);
+    }
+    get size() {
+      return this.keys.length;
+    }
+    get signAlgorithms() {
+      const algorithms = /* @__PURE__ */ new Set();
+      for (const key of this) {
+        if (key.use !== "sig")
+          continue;
+        for (const alg of key.algorithms) {
+          algorithms.add(alg);
+        }
+      }
+      return Object.freeze([...algorithms].sort(preferredOrderCmp2(this.preferredSigningAlgorithms)));
+    }
+    get publicJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPublicJwk2).filter(isDefined2))
+      });
+    }
+    get privateJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPrivateJwk2).filter(isDefined2))
+      });
+    }
+    has(kid) {
+      return this.keys.some((key) => key.kid === kid);
+    }
+    get(options) {
+      const key = this.find(options);
+      if (key)
+        return key;
+      throw new JwkError2(`Key not found ${options.kid ?? options.alg ?? options.usage ?? "<unknown>"}`, ERR_JWK_NOT_FOUND2);
+    }
+    find(options) {
+      for (const key of this.list(options)) {
+        return key;
+      }
+      return void 0;
+    }
+    *list(options) {
+      for (const key of this) {
+        if (key.isActive(options) && key.matches(options)) {
+          yield key;
+        }
+      }
+    }
+    findPrivateKey({ kid, alg, usage, ...options }) {
+      const matchingKeys = [];
+      if (Array.isArray(alg) && alg.length === 1)
+        alg = alg[0];
+      for (const key of this.list({ ...options, kid, alg, usage })) {
+        if (typeof alg === "string")
+          return { key, alg };
+        matchingKeys.push(key);
+      }
+      const isAllowedAlg = matchesAny2(alg);
+      const candidates = matchingKeys.map((key) => [key, key.algorithms.filter(isAllowedAlg)]);
+      for (const prefAlg of this.preferredSigningAlgorithms) {
+        for (const [matchingKey, matchingAlgs] of candidates) {
+          if (matchingAlgs.includes(prefAlg)) {
+            return { key: matchingKey, alg: prefAlg };
+          }
+        }
+      }
+      for (const [matchingKey, matchingAlgs] of candidates) {
+        for (const alg2 of matchingAlgs) {
+          return { key: matchingKey, alg: alg2 };
+        }
+      }
+      throw new JwkError2(`No private key found for ${kid || alg || usage}`, ERR_JWK_NOT_FOUND2);
+    }
+    [(_get_signAlgorithms_decorators = [cachedGetter2], _get_publicJwks_decorators = [cachedGetter2], _get_privateJwks_decorators = [cachedGetter2], Symbol.iterator)]() {
+      return this.keys.values();
+    }
+    async createJwt({ alg: sAlg, kid: sKid, ...header }, payload) {
+      try {
+        const { key, alg } = this.findPrivateKey({
+          alg: sAlg,
+          kid: sKid,
+          usage: "sign",
+          allowRevoked: false
+          // For explicitness (default value is false)
+        });
+        const protectedHeader = { ...header, alg, kid: key.kid };
+        if (typeof payload === "function") {
+          payload = await payload(protectedHeader, key);
+        }
+        return await key.createJwt(protectedHeader, payload);
+      } catch (err) {
+        throw JwtCreateError2.from(err);
+      }
+    }
+    async verifyJwt(token, options) {
+      const { header } = unsafeDecodeJwt2(token);
+      const { kid, alg } = header;
+      const errors = [];
+      for (const key of this.list({ ...options, kid, alg, usage: "verify" })) {
+        try {
+          const result = await key.verifyJwt(token, options);
+          return { ...result, key };
+        } catch (err) {
+          errors.push(err);
+        }
+      }
+      switch (errors.length) {
+        case 0:
+          throw new JwtVerifyError2("No key matched", ERR_JWKS_NO_MATCHING_KEY2);
+        case 1:
+          throw JwtVerifyError2.from(errors[0], ERR_JWT_INVALID2);
+        default:
+          throw JwtVerifyError2.from(errors, ERR_JWT_INVALID2);
+      }
+    }
+    toJSON() {
+      return structuredClone(this.publicJwks);
+    }
+  };
+})();
+
+// node_modules/@atproto/jwk-jose/dist/util.js
+function either(a, b) {
+  if (a != null && b != null && a !== b) {
+    throw new TypeError(`Expected "${b}", got "${a}"`);
+  }
+  return a ?? b ?? void 0;
+}
+
+// node_modules/@atproto/jwk-jose/dist/jose-key.js
+var { JOSEError: JOSEError2 } = errors_exports;
+var JoseKey = class _JoseKey extends Key2 {
+  /**
+   * Some runtimes (e.g. Bun) require an `alg` second argument to be set when
+   * invoking `importJWK`. In order to be compatible with these runtimes, we
+   * provide the following method to ensure the `alg` is always set. We also
+   * take the opportunity to ensure that the `alg` is compatible with this key.
+   */
+  async getKeyObj(alg) {
+    if (!this.algorithms.includes(alg)) {
+      throw new JwkError2(`Key cannot be used with algorithm "${alg}"`);
+    }
+    try {
+      return await importJWK(this.jwk, alg);
+    } catch (cause) {
+      throw new JwkError2("Failed to import JWK", void 0, { cause });
+    }
+  }
+  async deriveJwkThumbprint(digestAlgorithm = "sha256") {
+    return calculateJwkThumbprint(this.jwk, digestAlgorithm);
+  }
+  async createJwt(header, payload) {
+    try {
+      const { kid } = header;
+      if (kid && kid !== this.kid) {
+        throw new JwtCreateError2(`Invalid "kid" (${kid}) used to sign with key "${this.kid}"`);
+      }
+      const { alg } = header;
+      if (!alg) {
+        throw new JwtCreateError2('Missing "alg" in JWT header');
+      }
+      const keyObj = await this.getKeyObj(alg);
+      const jwtBuilder = new SignJWT(payload).setProtectedHeader({
+        ...header,
+        alg,
+        kid: this.kid
+      });
+      const signedJwt = await jwtBuilder.sign(keyObj);
+      return signedJwt;
+    } catch (cause) {
+      if (cause instanceof JOSEError2) {
+        throw new JwtCreateError2(cause.message, cause.code, { cause });
+      } else {
+        throw JwtCreateError2.from(cause);
+      }
+    }
+  }
+  async verifyJwt(token, options) {
+    try {
+      const result = await jwtVerify(token, async ({ alg }) => this.getKeyObj(alg), { ...options, algorithms: this.algorithms });
+      const headerParsed = jwtHeaderSchema2.safeParse(result.protectedHeader);
+      if (!headerParsed.success) {
+        throw new JwtVerifyError2("Invalid JWT header", void 0, {
+          cause: headerParsed.error
+        });
+      }
+      const payloadParsed = jwtPayloadSchema2.safeParse(result.payload);
+      if (!payloadParsed.success) {
+        throw new JwtVerifyError2("Invalid JWT payload", void 0, {
+          cause: payloadParsed.error
+        });
+      }
+      return {
+        protectedHeader: headerParsed.data,
+        // "requiredClaims" enforced by jwtVerify()
+        payload: payloadParsed.data
+      };
+    } catch (cause) {
+      if (cause instanceof JOSEError2) {
+        throw new JwtVerifyError2(cause.message, cause.code, { cause });
+      } else {
+        throw JwtVerifyError2.from(cause);
+      }
+    }
+  }
+  static async generateKeyPair(allowedAlgos = ["ES256"], options) {
+    if (!allowedAlgos.length) {
+      throw new JwkError2("No algorithms provided for key generation");
+    }
+    const errors = [];
+    for (const alg of allowedAlgos) {
+      try {
+        return await generateKeyPair2(alg, options);
+      } catch (err) {
+        errors.push(err);
+      }
+    }
+    throw new JwkError2("Failed to generate key pair", void 0, {
+      cause: new AggregateError(errors, "None of the algorithms worked")
+    });
+  }
+  static async generate(allowedAlgos = ["ES256"], kid, options) {
+    const kp = await this.generateKeyPair(allowedAlgos, {
+      ...options,
+      extractable: true
+    });
+    return this.fromKeyLike(kp.privateKey, kid);
+  }
+  static async fromImportable(input, kid) {
+    if (typeof input === "string") {
+      if (input.startsWith("-----")) {
+        return this.fromPKCS8(input, "", kid);
+      }
+      if (input.startsWith("{")) {
+        return this.fromJWK(input, kid);
+      }
+      throw new JwkError2("Invalid input");
+    }
+    if (typeof input === "object") {
+      if ("kty" in input || "alg" in input) {
+        return this.fromJWK(input, kid);
+      }
+      return this.fromKeyLike(input, kid);
+    }
+    throw new JwkError2("Invalid input");
+  }
+  /**
+   * @see {@link exportJWK}
+   */
+  static async fromKeyLike(keyLike, kid, alg) {
+    const jwk = await exportJWK(keyLike);
+    if (alg) {
+      if (!jwk.alg)
+        jwk.alg = alg;
+      else if (jwk.alg !== alg)
+        throw new JwkError2('Invalid "alg" in JWK');
+    }
+    return this.fromJWK(jwk, kid);
+  }
+  /**
+   * @see {@link importPKCS8}
+   */
+  static async fromPKCS8(pem, alg, kid) {
+    const keyLike = await importPKCS8(pem, alg, { extractable: true });
+    return this.fromKeyLike(keyLike, kid);
+  }
+  static async fromJWK(input, inputKid) {
+    const jwk = typeof input === "string" ? JSON.parse(input) : input;
+    if (!jwk || typeof jwk !== "object")
+      throw new JwkError2("Invalid JWK");
+    const kid = either(jwk.kid, inputKid);
+    if (jwk.use != null && isPrivateJwk2(jwk)) {
+      console.warn('Deprecation warning: Private JWK with a "use" property will be rejected in the future. Please remove replace "use" with (valid) "key_ops".');
+      jwk.key_ops ??= jwk.use === "sig" ? ["sign"] : ["encrypt"];
+      delete jwk.use;
+    }
+    return new _JoseKey(jwkSchema2.parse({ ...jwk, kid }));
+  }
+};
+
+// node_modules/@atproto/jwk-webcrypto/dist/util.js
+function fromSubtleAlgorithm(algorithm) {
+  switch (algorithm.name) {
+    case "RSA-PSS":
+    case "RSASSA-PKCS1-v1_5": {
+      const hash = algorithm.hash.name;
+      switch (hash) {
+        case "SHA-256":
+        case "SHA-384":
+        case "SHA-512": {
+          const prefix = algorithm.name === "RSA-PSS" ? "PS" : "RS";
+          return `${prefix}${hash.slice(-3)}`;
+        }
+        default:
+          throw new TypeError("unsupported RsaHashedKeyAlgorithm hash");
+      }
+    }
+    case "ECDSA": {
+      const namedCurve = algorithm.namedCurve;
+      switch (namedCurve) {
+        case "P-256":
+        case "P-384":
+        case "P-512":
+          return `ES${namedCurve.slice(-3)}`;
+        case "P-521":
+          return "ES512";
+        default:
+          throw new TypeError("unsupported EcKeyAlgorithm namedCurve");
+      }
+    }
+    case "Ed448":
+    case "Ed25519":
+      return "EdDSA";
+    default:
+      throw new TypeError(`Unexpected algorithm "${algorithm.name}"`);
+  }
+}
+function isCryptoKeyPair(v, extractable) {
+  return typeof v === "object" && v !== null && "privateKey" in v && v.privateKey instanceof CryptoKey && v.privateKey.type === "private" && (extractable == null || v.privateKey.extractable === extractable) && v.privateKey.usages.includes("sign") && "publicKey" in v && v.publicKey instanceof CryptoKey && v.publicKey.type === "public" && v.publicKey.extractable === true && v.publicKey.usages.includes("verify");
+}
+
+// node_modules/@atproto/jwk-webcrypto/dist/webcrypto-key.js
+var WebcryptoKey = class _WebcryptoKey extends JoseKey {
+  // We need to override the static method generate from JoseKey because
+  // the browser needs both the private and public keys
+  static async generate(allowedAlgos = ["ES256"], kid = crypto.randomUUID(), options) {
+    const keyPair = await this.generateKeyPair(allowedAlgos, options);
+    if (!isCryptoKeyPair(keyPair)) {
+      throw new TypeError("Invalid CryptoKeyPair");
+    }
+    return this.fromKeypair(keyPair, kid);
+  }
+  static async fromKeypair(cryptoKeyPair, kid) {
+    const { alg = fromSubtleAlgorithm(cryptoKeyPair.privateKey.algorithm), ...jwk } = await crypto.subtle.exportKey("jwk", cryptoKeyPair.privateKey.extractable ? cryptoKeyPair.privateKey : cryptoKeyPair.publicKey);
+    return new _WebcryptoKey(jwkSchema.parse({ ...jwk, kid, alg }), cryptoKeyPair);
+  }
+  constructor(jwk, cryptoKeyPair) {
+    if (!jwk.alg)
+      throw new JwkError('JWK "alg" is required for Webcrypto keys');
+    super(jwk);
+    this.cryptoKeyPair = cryptoKeyPair;
+  }
+  get isPrivate() {
+    return true;
+  }
+  async getKeyObj(alg) {
+    if (this.jwk.alg !== alg) {
+      throw new JwkError(`Key cannot be used with algorithm "${alg}"`);
+    }
+    return this.cryptoKeyPair.privateKey;
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/index.js
+var import_dispose = __toESM(require_dispose(), 1);
+
+// node_modules/@atproto/did/dist/lib/number.js
+var ifNumber = (value) => typeof value === "number" ? value : void 0;
+
+// node_modules/@atproto/did/dist/did-error.js
+var DidError = class _DidError extends Error {
+  constructor(did, message2, code, status = 400, cause) {
+    super(message2, { cause });
+    this.did = did;
+    this.code = code;
+    this.status = status;
+  }
+  /**
+   * For compatibility with error handlers in common HTTP frameworks.
+   */
+  get statusCode() {
+    return this.status;
+  }
+  toString() {
+    return `${this.constructor.name} ${this.code} (${this.did}): ${this.message}`;
+  }
+  static from(cause, did) {
+    if (cause instanceof _DidError) {
+      return cause;
+    }
+    const message2 = cause instanceof Error ? cause.message : typeof cause === "string" ? cause : "An unknown error occurred";
+    const status = typeof cause === "object" && cause != null ? ("statusCode" in cause ? ifNumber(cause.statusCode) : void 0) ?? ("status" in cause ? ifNumber(cause.status) : void 0) : void 0;
+    return new _DidError(did, message2, "did-unknown-error", status, cause);
+  }
+};
+var InvalidDidError = class extends DidError {
+  constructor(did, message2, cause) {
+    super(did, message2, "did-invalid", 400, cause);
+  }
+};
+
+// node_modules/@atproto/did/dist/did.js
+var DID_PREFIX = "did:";
+var DID_PREFIX_LENGTH = DID_PREFIX.length;
+function assertDidMethod(input, start = 0, end = input.length) {
+  if (!Number.isFinite(end) || !Number.isFinite(start) || end < start || end > input.length) {
+    throw new TypeError("Invalid start or end position");
+  }
+  if (end === start) {
+    throw new InvalidDidError(input, `Empty method name`);
+  }
+  let c;
+  for (let i = start; i < end; i++) {
+    c = input.charCodeAt(i);
+    if ((c < 97 || c > 122) && // a-z
+    (c < 48 || c > 57)) {
+      throw new InvalidDidError(input, `Invalid character at position ${i} in DID method name`);
+    }
+  }
+}
+function extractDidMethod(did) {
+  const msidSep = did.indexOf(":", DID_PREFIX_LENGTH);
+  const method = did.slice(DID_PREFIX_LENGTH, msidSep);
+  return method;
+}
+function assertDidMsid(input, start = 0, end = input.length) {
+  if (!Number.isFinite(end) || !Number.isFinite(start) || end < start || end > input.length) {
+    throw new TypeError("Invalid start or end position");
+  }
+  if (end === start) {
+    throw new InvalidDidError(input, `DID method-specific id must not be empty`);
+  }
+  let c;
+  for (let i = start; i < end; i++) {
+    c = input.charCodeAt(i);
+    if ((c < 97 || c > 122) && // a-z
+    (c < 65 || c > 90) && // A-Z
+    (c < 48 || c > 57) && // 0-9
+    c !== 46 && // .
+    c !== 45 && // -
+    c !== 95) {
+      if (c === 58) {
+        if (i === end - 1) {
+          throw new InvalidDidError(input, `DID cannot end with ":"`);
+        }
+        continue;
+      }
+      if (c === 37) {
+        c = input.charCodeAt(++i);
+        if ((c < 48 || c > 57) && (c < 65 || c > 70)) {
+          throw new InvalidDidError(input, `Invalid pct-encoded character at position ${i}`);
+        }
+        c = input.charCodeAt(++i);
+        if ((c < 48 || c > 57) && (c < 65 || c > 70)) {
+          throw new InvalidDidError(input, `Invalid pct-encoded character at position ${i}`);
+        }
+        if (i >= end) {
+          throw new InvalidDidError(input, `Incomplete pct-encoded character at position ${i - 2}`);
+        }
+        continue;
+      }
+      throw new InvalidDidError(input, `Disallowed character in DID at position ${i}`);
+    }
+  }
+}
+function assertDid(input) {
+  if (typeof input !== "string") {
+    throw new InvalidDidError(typeof input, `DID must be a string`);
+  }
+  const { length } = input;
+  if (length > 2048) {
+    throw new InvalidDidError(input, `DID is too long (2048 chars max)`);
+  }
+  if (!input.startsWith(DID_PREFIX)) {
+    throw new InvalidDidError(input, `DID requires "${DID_PREFIX}" prefix`);
+  }
+  const idSep = input.indexOf(":", DID_PREFIX_LENGTH);
+  if (idSep === -1) {
+    throw new InvalidDidError(input, `Missing colon after method name`);
+  }
+  assertDidMethod(input, DID_PREFIX_LENGTH, idSep);
+  assertDidMsid(input, idSep + 1, length);
+}
+var didSchema = external_exports.string().superRefine((value, ctx) => {
+  try {
+    assertDid(value);
+    return true;
+  } catch (err) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: err instanceof Error ? err.message : "Unexpected error"
+    });
+    return false;
+  }
+});
+
+// node_modules/@atproto/did/dist/lib/uri.js
+function isFragment(value, startIdx = 0, endIdx = value.length) {
+  let charCode;
+  for (let i = startIdx; i < endIdx; i++) {
+    charCode = value.charCodeAt(i);
+    if (charCode >= 65 && charCode <= 90 || charCode >= 97 && charCode <= 122 || charCode >= 48 && charCode <= 57 || charCode === 45 || charCode === 46 || charCode === 95 || charCode === 126) {
+    } else if (charCode === 33 || charCode === 36 || charCode === 38 || charCode === 39 || charCode === 40 || charCode === 41 || charCode === 42 || charCode === 43 || charCode === 44 || charCode === 59 || charCode === 61) {
+    } else if (charCode === 58 || charCode === 64) {
+    } else if (charCode === 47 || charCode === 63) {
+    } else if (charCode === 37) {
+      if (i + 2 >= endIdx)
+        return false;
+      if (!isHexDigit(value.charCodeAt(i + 1)))
+        return false;
+      if (!isHexDigit(value.charCodeAt(i + 2)))
+        return false;
+      i += 2;
+    } else {
+      return false;
+    }
+  }
+  return true;
+}
+function isHexDigit(code) {
+  return code >= 48 && code <= 57 || // 0-9
+  code >= 65 && code <= 70 || // A-F
+  code >= 97 && code <= 102;
+}
+var canParse = URL.canParse?.bind(URL) ?? ((url, base) => {
+  try {
+    new URL(url, base);
+    return true;
+  } catch {
+    return false;
+  }
+});
+
+// node_modules/@atproto/did/dist/methods/plc.js
+var DID_PLC_PREFIX = `did:plc:`;
+var DID_PLC_PREFIX_LENGTH = DID_PLC_PREFIX.length;
+var DID_PLC_LENGTH = 32;
+function isDidPlc(input) {
+  if (typeof input !== "string")
+    return false;
+  if (input.length !== DID_PLC_LENGTH)
+    return false;
+  if (!input.startsWith(DID_PLC_PREFIX))
+    return false;
+  for (let i = DID_PLC_PREFIX_LENGTH; i < DID_PLC_LENGTH; i++) {
+    if (!isBase32Char(input.charCodeAt(i)))
+      return false;
+  }
+  return true;
+}
+function assertDidPlc(input) {
+  if (typeof input !== "string") {
+    throw new InvalidDidError(typeof input, `DID must be a string`);
+  }
+  if (!input.startsWith(DID_PLC_PREFIX)) {
+    throw new InvalidDidError(input, `Invalid did:plc prefix`);
+  }
+  if (input.length !== DID_PLC_LENGTH) {
+    throw new InvalidDidError(input, `did:plc must be ${DID_PLC_LENGTH} characters long`);
+  }
+  for (let i = DID_PLC_PREFIX_LENGTH; i < DID_PLC_LENGTH; i++) {
+    if (!isBase32Char(input.charCodeAt(i))) {
+      throw new InvalidDidError(input, `Invalid character at position ${i}`);
+    }
+  }
+}
+var isBase32Char = (c) => c >= 97 && c <= 122 || c >= 50 && c <= 55;
+
+// node_modules/@atproto/did/dist/methods/web.js
+var DID_WEB_PREFIX = `did:web:`;
+function isDidWeb(input) {
+  if (typeof input !== "string")
+    return false;
+  if (!input.startsWith(DID_WEB_PREFIX))
+    return false;
+  if (input.charAt(DID_WEB_PREFIX.length) === ":")
+    return false;
+  try {
+    assertDidMsid(input, DID_WEB_PREFIX.length);
+  } catch {
+    return false;
+  }
+  return canParse(buildDidWebUrl(input));
+}
+function assertDidWeb(input) {
+  if (typeof input !== "string") {
+    throw new InvalidDidError(typeof input, `DID must be a string`);
+  }
+  if (!input.startsWith(DID_WEB_PREFIX)) {
+    throw new InvalidDidError(input, `Invalid did:web prefix`);
+  }
+  if (input.charAt(DID_WEB_PREFIX.length) === ":") {
+    throw new InvalidDidError(input, "did:web MSID must not start with a colon");
+  }
+  assertDidMsid(input, DID_WEB_PREFIX.length);
+  if (!canParse(buildDidWebUrl(input))) {
+    throw new InvalidDidError(input, "Invalid Web DID");
+  }
+}
+function didWebToUrl(did) {
+  try {
+    return new URL(buildDidWebUrl(did));
+  } catch (cause) {
+    throw new InvalidDidError(did, "Invalid Web DID", cause);
+  }
+}
+function buildDidWebUrl(did) {
+  const hostIdx = DID_WEB_PREFIX.length;
+  const pathIdx = did.indexOf(":", hostIdx);
+  const hostEnc = pathIdx === -1 ? did.slice(hostIdx) : did.slice(hostIdx, pathIdx);
+  const host = hostEnc.replaceAll("%3A", ":");
+  const path = pathIdx === -1 ? "" : did.slice(pathIdx).replaceAll(":", "/");
+  const proto = host.startsWith("localhost") && (host.length === 9 || host.charCodeAt(9) === 58) ? "http" : "https";
+  return `${proto}://${host}${path}`;
+}
+
+// node_modules/@atproto/did/dist/utils.js
+function matchesIdentifier(did, id, candidate) {
+  return candidate.charCodeAt(0) === 35 ? candidate.length === id.length + 1 && candidate.endsWith(id) : candidate.length === id.length + 1 + did.length && candidate.charCodeAt(did.length) === 35 && // '#'
+  candidate.startsWith(did) && candidate.endsWith(id);
+}
+
+// node_modules/@atproto/did/dist/atproto.js
+var atprotoDidSchema = external_exports.string().refine(isAtprotoDid, `Atproto only allows "plc" and "web" DID methods`);
+function isAtprotoDid(input) {
+  return isDidPlc(input) || isAtprotoDidWeb(input);
+}
+function assertAtprotoDid(input) {
+  if (typeof input !== "string") {
+    throw new InvalidDidError(typeof input, `DID must be a string`);
+  } else if (input.startsWith(DID_PLC_PREFIX)) {
+    assertDidPlc(input);
+  } else if (input.startsWith(DID_WEB_PREFIX)) {
+    assertAtprotoDidWeb(input);
+  } else {
+    throw new InvalidDidError(input, `Atproto only allows "plc" and "web" DID methods`);
+  }
+}
+function assertAtprotoDidWeb(input) {
+  assertDidWeb(input);
+  if (isDidWebWithPath(input)) {
+    throw new InvalidDidError(input, `Atproto does not allow path components in Web DIDs`);
+  }
+  if (isDidWebWithHttpsPort(input)) {
+    throw new InvalidDidError(input, `Atproto does not allow port numbers in Web DIDs, except for localhost`);
+  }
+}
+function isAtprotoDidWeb(input) {
+  if (!isDidWeb(input)) {
+    return false;
+  }
+  if (isDidWebWithPath(input)) {
+    return false;
+  }
+  if (isDidWebWithHttpsPort(input)) {
+    return false;
+  }
+  return true;
+}
+function isDidWebWithPath(did) {
+  return did.includes(":", DID_WEB_PREFIX.length);
+}
+function isLocalhostDid(did) {
+  return did === "did:web:localhost" || did.startsWith("did:web:localhost:") || did.startsWith("did:web:localhost%3A");
+}
+function isDidWebWithHttpsPort(did) {
+  if (isLocalhostDid(did))
+    return false;
+  const pathIdx = did.indexOf(":", DID_WEB_PREFIX.length);
+  const hasPort = pathIdx === -1 ? (
+    // No path component, check if there's a port separator anywhere after
+    // the "did:web:" prefix
+    did.includes("%3A", DID_WEB_PREFIX.length)
+  ) : (
+    // There is a path component; if there is an encoded colon *before* it,
+    // then there is a port number
+    did.lastIndexOf("%3A", pathIdx) !== -1
+  );
+  return hasPort;
+}
+function extractPdsUrl(document2) {
+  const service = document2.service?.find(isAtprotoPersonalDataServerService, document2);
+  if (!service) {
+    throw new DidError(document2.id, `Document ${document2.id} does not contain a (valid) #atproto_pds service URL`, "did-service-not-found");
+  }
+  return new URL(service.serviceEndpoint);
+}
+function isAtprotoPersonalDataServerService(service) {
+  return service?.type === "AtprotoPersonalDataServer" && typeof service.serviceEndpoint === "string" && canParse(service.serviceEndpoint) && matchesIdentifier(this.id, "atproto_pds", service.id);
+}
+var ATPROTO_VERIFICATION_METHOD_TYPES = Object.freeze([
+  "EcdsaSecp256r1VerificationKey2019",
+  "EcdsaSecp256k1VerificationKey2019",
+  "Multikey"
+]);
+var ATPROTO_KEM_VERIFICATION_METHOD_TYPES = Object.freeze([
+  "EcdsaSecp256r1VerificationKey2019",
+  "Multikey"
+]);
+
+// node_modules/@atproto/did/dist/did-document.js
+var rfc3968UriSchema = external_exports.string().url("RFC3968 compliant URI");
+var didControllerSchema = external_exports.union([didSchema, external_exports.array(didSchema)]);
+var didRelativeUriSchema = external_exports.union([
+  rfc3968UriSchema.refine((value) => {
+    const fragmentIndex = value.indexOf("#");
+    if (fragmentIndex === -1)
+      return false;
+    return isFragment(value, fragmentIndex + 1);
+  }, {
+    message: "Missing or invalid fragment in RFC3968 URI"
+  }),
+  external_exports.string().refine((value) => value.charCodeAt(0) === 35, {
+    message: "Fragment must start with #"
+  }).refine((value) => isFragment(value, 1), {
+    message: "Invalid char in URI fragment"
+  })
+]);
+var didVerificationMethodSchema = external_exports.object({
+  id: didRelativeUriSchema,
+  type: external_exports.string().min(1),
+  controller: didControllerSchema,
+  publicKeyJwk: external_exports.record(external_exports.string(), external_exports.unknown()).optional(),
+  publicKeyMultibase: external_exports.string().optional()
+});
+var didServiceIdSchema = didRelativeUriSchema;
+var didServiceTypeSchema = external_exports.union([external_exports.string(), external_exports.array(external_exports.string())]);
+var didServiceEndpointSchema = external_exports.union([
+  rfc3968UriSchema,
+  external_exports.record(external_exports.string(), rfc3968UriSchema),
+  external_exports.array(external_exports.union([rfc3968UriSchema, external_exports.record(external_exports.string(), rfc3968UriSchema)])).nonempty()
+]);
+var didServiceSchema = external_exports.object({
+  id: didServiceIdSchema,
+  type: didServiceTypeSchema,
+  serviceEndpoint: didServiceEndpointSchema
+});
+var verificationMethodReference = external_exports.union([
+  //
+  didRelativeUriSchema,
+  didVerificationMethodSchema
+]);
+var didDocumentSchema = external_exports.object({
+  "@context": external_exports.union([
+    external_exports.literal("https://www.w3.org/ns/did/v1"),
+    external_exports.array(external_exports.string().url()).nonempty().refine((data) => data[0] === "https://www.w3.org/ns/did/v1", {
+      message: "First @context must be https://www.w3.org/ns/did/v1"
+    })
+  ]).optional(),
+  id: didSchema,
+  controller: didControllerSchema.optional(),
+  alsoKnownAs: external_exports.array(rfc3968UriSchema).optional(),
+  service: external_exports.array(didServiceSchema).optional(),
+  authentication: external_exports.array(verificationMethodReference).optional(),
+  verificationMethod: external_exports.array(didVerificationMethodSchema).optional()
+});
+var didDocumentValidator = didDocumentSchema.superRefine(({ id: did, service }, ctx) => {
+  if (service) {
+    const visited = /* @__PURE__ */ new Set();
+    for (let i = 0; i < service.length; i++) {
+      const current = service[i];
+      const serviceId = current.id.startsWith("#") ? `${did}${current.id}` : current.id;
+      if (!visited.has(serviceId)) {
+        visited.add(serviceId);
+      } else {
+        ctx.addIssue({
+          code: external_exports.ZodIssueCode.custom,
+          message: `Duplicate service id (${current.id}) found in the document`,
+          path: ["service", i, "id"]
+        });
+      }
+    }
+  }
+});
+
+// node_modules/@atproto-labs/simple-store/dist/util.js
+function assert(condition, message2 = "Assertion failed") {
+  if (!condition)
+    throw new Error(message2);
+}
+
+// node_modules/@atproto-labs/simple-store/dist/cached-getter.js
+var returnTrue = () => true;
+var returnFalse = () => false;
+var CachedGetter = class {
+  #pending = /* @__PURE__ */ new Map();
+  #getter;
+  #store;
+  #options = {};
+  constructor(getter, store, options = {}) {
+    this.#getter = getter;
+    this.#store = store;
+    this.#options = options;
+  }
+  async get(key, { signal, context, allowStale = false, noCache = false } = {}) {
+    signal?.throwIfAborted();
+    const { isStale, deleteOnError } = this.#options;
+    const allowStored = noCache ? returnFalse : allowStale || isStale == null ? returnTrue : async (value2) => !await isStale(key, value2);
+    let previousExecutionFlow;
+    while (previousExecutionFlow = this.#pending.get(key)) {
+      try {
+        const { isFresh, value: value2 } = await previousExecutionFlow;
+        if (isFresh)
+          return value2;
+        if (await allowStored(value2))
+          return value2;
+      } catch {
+      }
+      signal?.throwIfAborted();
+    }
+    const currentExecutionFlow = Promise.resolve().then(async () => {
+      signal?.throwIfAborted();
+      const storedValue = await this.getStored(key, { signal });
+      if (storedValue !== void 0 && await allowStored(storedValue)) {
+        return { isFresh: false, value: storedValue };
+      }
+      signal?.throwIfAborted();
+      return Promise.resolve().then(async () => {
+        const options = { signal, noCache, context };
+        return this.#getter.call(null, key, options, storedValue);
+      }).catch(async (err) => {
+        if (storedValue !== void 0) {
+          try {
+            if (await deleteOnError?.(err, key, storedValue)) {
+              await this.delStored(key, err);
+            }
+          } catch (error) {
+            throw new AggregateError([err, error], "Error while deleting stored value");
+          }
+        }
+        throw err;
+      }).then(async (value2) => {
+        await this.setStored(key, value2);
+        return { isFresh: true, value: value2 };
+      });
+    }).finally(() => {
+      assert(this.#pending.get(key) === currentExecutionFlow, `Pending item for key "${key}" was replaced before it finished.`);
+      this.#pending.delete(key);
+    });
+    assert(!this.#pending.has(key), `Concurrent execution flow for key "${key}" should not exist.`);
+    this.#pending.set(key, currentExecutionFlow);
+    const { value } = await currentExecutionFlow;
+    return value;
+  }
+  // @NOTE We propagate errors from the store. If the use-case prefers to ignore
+  // errors from the store, it should be handled in the store implementation
+  // (eg. by returning `undefined` instead of throwing).
+  // @NOTE We define the store methods here to allow for overriding them in
+  // subclasses.
+  async getStored(key, options) {
+    return this.#store.get(key, options);
+  }
+  async setStored(key, value) {
+    await this.#store.set(key, value);
+  }
+  async delStored(key, _cause) {
+    await this.#store.del(key);
+  }
+};
+
+// node_modules/@atproto-labs/simple-store/dist/swallow-store-errors.js
+var logStoreError = (err, operation) => {
+  console.error(`SimpleStore error during "${operation}"`, err);
+};
+function swallowStoreErrors(store, onError = logStoreError) {
+  return {
+    async get(key, options) {
+      options?.signal?.throwIfAborted();
+      try {
+        return await store.get(key, options);
+      } catch (err) {
+        if (options?.signal?.aborted)
+          throw err;
+        onError(err, "get", key);
+        return void 0;
+      }
+    },
+    async set(key, value) {
+      try {
+        await store.set(key, value);
+      } catch (err) {
+        onError(err, "set", key);
+      }
+    },
+    async del(key) {
+      try {
+        await store.del(key);
+      } catch (err) {
+        onError(err, "del", key);
+      }
+    },
+    async clear() {
+      try {
+        await store.clear?.();
+      } catch (err) {
+        onError(err, "clear");
+      }
+    }
+  };
+}
+
+// node_modules/lru-cache/dist/esm/index.js
+var perf = typeof performance === "object" && performance && typeof performance.now === "function" ? performance : Date;
+var warned = /* @__PURE__ */ new Set();
+var PROCESS = typeof process === "object" && !!process ? process : {};
+var emitWarning = (msg, type, code, fn) => {
+  typeof PROCESS.emitWarning === "function" ? PROCESS.emitWarning(msg, type, code, fn) : console.error(`[${code}] ${type}: ${msg}`);
+};
+var AC = globalThis.AbortController;
+var AS = globalThis.AbortSignal;
+if (typeof AC === "undefined") {
+  AS = class AbortSignal {
+    onabort;
+    _onabort = [];
+    reason;
+    aborted = false;
+    addEventListener(_, fn) {
+      this._onabort.push(fn);
+    }
+  };
+  AC = class AbortController {
+    constructor() {
+      warnACPolyfill();
+    }
+    signal = new AS();
+    abort(reason) {
+      if (this.signal.aborted)
+        return;
+      this.signal.reason = reason;
+      this.signal.aborted = true;
+      for (const fn of this.signal._onabort) {
+        fn(reason);
+      }
+      this.signal.onabort?.(reason);
+    }
+  };
+  let printACPolyfillWarning = PROCESS.env?.LRU_CACHE_IGNORE_AC_WARNING !== "1";
+  const warnACPolyfill = () => {
+    if (!printACPolyfillWarning)
+      return;
+    printACPolyfillWarning = false;
+    emitWarning("AbortController is not defined. If using lru-cache in node 14, load an AbortController polyfill from the `node-abort-controller` package. A minimal polyfill is provided for use by LRUCache.fetch(), but it should not be relied upon in other contexts (eg, passing it to other APIs that use AbortController/AbortSignal might have undesirable effects). You may disable this with LRU_CACHE_IGNORE_AC_WARNING=1 in the env.", "NO_ABORT_CONTROLLER", "ENOTSUP", warnACPolyfill);
+  };
+}
+var shouldWarn = (code) => !warned.has(code);
+var TYPE = Symbol("type");
+var isPosInt = (n) => n && n === Math.floor(n) && n > 0 && isFinite(n);
+var getUintArray = (max) => !isPosInt(max) ? null : max <= Math.pow(2, 8) ? Uint8Array : max <= Math.pow(2, 16) ? Uint16Array : max <= Math.pow(2, 32) ? Uint32Array : max <= Number.MAX_SAFE_INTEGER ? ZeroArray : null;
+var ZeroArray = class extends Array {
+  constructor(size) {
+    super(size);
+    this.fill(0);
+  }
+};
+var Stack = class _Stack {
+  heap;
+  length;
+  // private constructor
+  static #constructing = false;
+  static create(max) {
+    const HeapCls = getUintArray(max);
+    if (!HeapCls)
+      return [];
+    _Stack.#constructing = true;
+    const s = new _Stack(max, HeapCls);
+    _Stack.#constructing = false;
+    return s;
+  }
+  constructor(max, HeapCls) {
+    if (!_Stack.#constructing) {
+      throw new TypeError("instantiate Stack using Stack.create(n)");
+    }
+    this.heap = new HeapCls(max);
+    this.length = 0;
+  }
+  push(n) {
+    this.heap[this.length++] = n;
+  }
+  pop() {
+    return this.heap[--this.length];
+  }
+};
+var LRUCache = class _LRUCache {
+  // options that cannot be changed without disaster
+  #max;
+  #maxSize;
+  #dispose;
+  #disposeAfter;
+  #fetchMethod;
+  #memoMethod;
+  /**
+   * {@link LRUCache.OptionsBase.ttl}
+   */
+  ttl;
+  /**
+   * {@link LRUCache.OptionsBase.ttlResolution}
+   */
+  ttlResolution;
+  /**
+   * {@link LRUCache.OptionsBase.ttlAutopurge}
+   */
+  ttlAutopurge;
+  /**
+   * {@link LRUCache.OptionsBase.updateAgeOnGet}
+   */
+  updateAgeOnGet;
+  /**
+   * {@link LRUCache.OptionsBase.updateAgeOnHas}
+   */
+  updateAgeOnHas;
+  /**
+   * {@link LRUCache.OptionsBase.allowStale}
+   */
+  allowStale;
+  /**
+   * {@link LRUCache.OptionsBase.noDisposeOnSet}
+   */
+  noDisposeOnSet;
+  /**
+   * {@link LRUCache.OptionsBase.noUpdateTTL}
+   */
+  noUpdateTTL;
+  /**
+   * {@link LRUCache.OptionsBase.maxEntrySize}
+   */
+  maxEntrySize;
+  /**
+   * {@link LRUCache.OptionsBase.sizeCalculation}
+   */
+  sizeCalculation;
+  /**
+   * {@link LRUCache.OptionsBase.noDeleteOnFetchRejection}
+   */
+  noDeleteOnFetchRejection;
+  /**
+   * {@link LRUCache.OptionsBase.noDeleteOnStaleGet}
+   */
+  noDeleteOnStaleGet;
+  /**
+   * {@link LRUCache.OptionsBase.allowStaleOnFetchAbort}
+   */
+  allowStaleOnFetchAbort;
+  /**
+   * {@link LRUCache.OptionsBase.allowStaleOnFetchRejection}
+   */
+  allowStaleOnFetchRejection;
+  /**
+   * {@link LRUCache.OptionsBase.ignoreFetchAbort}
+   */
+  ignoreFetchAbort;
+  // computed properties
+  #size;
+  #calculatedSize;
+  #keyMap;
+  #keyList;
+  #valList;
+  #next;
+  #prev;
+  #head;
+  #tail;
+  #free;
+  #disposed;
+  #sizes;
+  #starts;
+  #ttls;
+  #hasDispose;
+  #hasFetchMethod;
+  #hasDisposeAfter;
+  /**
+   * Do not call this method unless you need to inspect the
+   * inner workings of the cache.  If anything returned by this
+   * object is modified in any way, strange breakage may occur.
+   *
+   * These fields are private for a reason!
+   *
+   * @internal
+   */
+  static unsafeExposeInternals(c) {
+    return {
+      // properties
+      starts: c.#starts,
+      ttls: c.#ttls,
+      sizes: c.#sizes,
+      keyMap: c.#keyMap,
+      keyList: c.#keyList,
+      valList: c.#valList,
+      next: c.#next,
+      prev: c.#prev,
+      get head() {
+        return c.#head;
+      },
+      get tail() {
+        return c.#tail;
+      },
+      free: c.#free,
+      // methods
+      isBackgroundFetch: (p) => c.#isBackgroundFetch(p),
+      backgroundFetch: (k, index, options, context) => c.#backgroundFetch(k, index, options, context),
+      moveToTail: (index) => c.#moveToTail(index),
+      indexes: (options) => c.#indexes(options),
+      rindexes: (options) => c.#rindexes(options),
+      isStale: (index) => c.#isStale(index)
+    };
+  }
+  // Protected read-only members
+  /**
+   * {@link LRUCache.OptionsBase.max} (read-only)
+   */
+  get max() {
+    return this.#max;
+  }
+  /**
+   * {@link LRUCache.OptionsBase.maxSize} (read-only)
+   */
+  get maxSize() {
+    return this.#maxSize;
+  }
+  /**
+   * The total computed size of items in the cache (read-only)
+   */
+  get calculatedSize() {
+    return this.#calculatedSize;
+  }
+  /**
+   * The number of items stored in the cache (read-only)
+   */
+  get size() {
+    return this.#size;
+  }
+  /**
+   * {@link LRUCache.OptionsBase.fetchMethod} (read-only)
+   */
+  get fetchMethod() {
+    return this.#fetchMethod;
+  }
+  get memoMethod() {
+    return this.#memoMethod;
+  }
+  /**
+   * {@link LRUCache.OptionsBase.dispose} (read-only)
+   */
+  get dispose() {
+    return this.#dispose;
+  }
+  /**
+   * {@link LRUCache.OptionsBase.disposeAfter} (read-only)
+   */
+  get disposeAfter() {
+    return this.#disposeAfter;
+  }
+  constructor(options) {
+    const { max = 0, ttl, ttlResolution = 1, ttlAutopurge, updateAgeOnGet, updateAgeOnHas, allowStale, dispose, disposeAfter, noDisposeOnSet, noUpdateTTL, maxSize = 0, maxEntrySize = 0, sizeCalculation, fetchMethod, memoMethod, noDeleteOnFetchRejection, noDeleteOnStaleGet, allowStaleOnFetchRejection, allowStaleOnFetchAbort, ignoreFetchAbort } = options;
+    if (max !== 0 && !isPosInt(max)) {
+      throw new TypeError("max option must be a nonnegative integer");
+    }
+    const UintArray = max ? getUintArray(max) : Array;
+    if (!UintArray) {
+      throw new Error("invalid max value: " + max);
+    }
+    this.#max = max;
+    this.#maxSize = maxSize;
+    this.maxEntrySize = maxEntrySize || this.#maxSize;
+    this.sizeCalculation = sizeCalculation;
+    if (this.sizeCalculation) {
+      if (!this.#maxSize && !this.maxEntrySize) {
+        throw new TypeError("cannot set sizeCalculation without setting maxSize or maxEntrySize");
+      }
+      if (typeof this.sizeCalculation !== "function") {
+        throw new TypeError("sizeCalculation set to non-function");
+      }
+    }
+    if (memoMethod !== void 0 && typeof memoMethod !== "function") {
+      throw new TypeError("memoMethod must be a function if defined");
+    }
+    this.#memoMethod = memoMethod;
+    if (fetchMethod !== void 0 && typeof fetchMethod !== "function") {
+      throw new TypeError("fetchMethod must be a function if specified");
+    }
+    this.#fetchMethod = fetchMethod;
+    this.#hasFetchMethod = !!fetchMethod;
+    this.#keyMap = /* @__PURE__ */ new Map();
+    this.#keyList = new Array(max).fill(void 0);
+    this.#valList = new Array(max).fill(void 0);
+    this.#next = new UintArray(max);
+    this.#prev = new UintArray(max);
+    this.#head = 0;
+    this.#tail = 0;
+    this.#free = Stack.create(max);
+    this.#size = 0;
+    this.#calculatedSize = 0;
+    if (typeof dispose === "function") {
+      this.#dispose = dispose;
+    }
+    if (typeof disposeAfter === "function") {
+      this.#disposeAfter = disposeAfter;
+      this.#disposed = [];
+    } else {
+      this.#disposeAfter = void 0;
+      this.#disposed = void 0;
+    }
+    this.#hasDispose = !!this.#dispose;
+    this.#hasDisposeAfter = !!this.#disposeAfter;
+    this.noDisposeOnSet = !!noDisposeOnSet;
+    this.noUpdateTTL = !!noUpdateTTL;
+    this.noDeleteOnFetchRejection = !!noDeleteOnFetchRejection;
+    this.allowStaleOnFetchRejection = !!allowStaleOnFetchRejection;
+    this.allowStaleOnFetchAbort = !!allowStaleOnFetchAbort;
+    this.ignoreFetchAbort = !!ignoreFetchAbort;
+    if (this.maxEntrySize !== 0) {
+      if (this.#maxSize !== 0) {
+        if (!isPosInt(this.#maxSize)) {
+          throw new TypeError("maxSize must be a positive integer if specified");
+        }
+      }
+      if (!isPosInt(this.maxEntrySize)) {
+        throw new TypeError("maxEntrySize must be a positive integer if specified");
+      }
+      this.#initializeSizeTracking();
+    }
+    this.allowStale = !!allowStale;
+    this.noDeleteOnStaleGet = !!noDeleteOnStaleGet;
+    this.updateAgeOnGet = !!updateAgeOnGet;
+    this.updateAgeOnHas = !!updateAgeOnHas;
+    this.ttlResolution = isPosInt(ttlResolution) || ttlResolution === 0 ? ttlResolution : 1;
+    this.ttlAutopurge = !!ttlAutopurge;
+    this.ttl = ttl || 0;
+    if (this.ttl) {
+      if (!isPosInt(this.ttl)) {
+        throw new TypeError("ttl must be a positive integer if specified");
+      }
+      this.#initializeTTLTracking();
+    }
+    if (this.#max === 0 && this.ttl === 0 && this.#maxSize === 0) {
+      throw new TypeError("At least one of max, maxSize, or ttl is required");
+    }
+    if (!this.ttlAutopurge && !this.#max && !this.#maxSize) {
+      const code = "LRU_CACHE_UNBOUNDED";
+      if (shouldWarn(code)) {
+        warned.add(code);
+        const msg = "TTL caching without ttlAutopurge, max, or maxSize can result in unbounded memory consumption.";
+        emitWarning(msg, "UnboundedCacheWarning", code, _LRUCache);
+      }
+    }
+  }
+  /**
+   * Return the number of ms left in the item's TTL. If item is not in cache,
+   * returns `0`. Returns `Infinity` if item is in cache without a defined TTL.
+   */
+  getRemainingTTL(key) {
+    return this.#keyMap.has(key) ? Infinity : 0;
+  }
+  #initializeTTLTracking() {
+    const ttls = new ZeroArray(this.#max);
+    const starts = new ZeroArray(this.#max);
+    this.#ttls = ttls;
+    this.#starts = starts;
+    this.#setItemTTL = (index, ttl, start = perf.now()) => {
+      starts[index] = ttl !== 0 ? start : 0;
+      ttls[index] = ttl;
+      if (ttl !== 0 && this.ttlAutopurge) {
+        const t = setTimeout(() => {
+          if (this.#isStale(index)) {
+            this.#delete(this.#keyList[index], "expire");
+          }
+        }, ttl + 1);
+        if (t.unref) {
+          t.unref();
+        }
+      }
+    };
+    this.#updateItemAge = (index) => {
+      starts[index] = ttls[index] !== 0 ? perf.now() : 0;
+    };
+    this.#statusTTL = (status, index) => {
+      if (ttls[index]) {
+        const ttl = ttls[index];
+        const start = starts[index];
+        if (!ttl || !start)
+          return;
+        status.ttl = ttl;
+        status.start = start;
+        status.now = cachedNow || getNow();
+        const age = status.now - start;
+        status.remainingTTL = ttl - age;
+      }
+    };
+    let cachedNow = 0;
+    const getNow = () => {
+      const n = perf.now();
+      if (this.ttlResolution > 0) {
+        cachedNow = n;
+        const t = setTimeout(() => cachedNow = 0, this.ttlResolution);
+        if (t.unref) {
+          t.unref();
+        }
+      }
+      return n;
+    };
+    this.getRemainingTTL = (key) => {
+      const index = this.#keyMap.get(key);
+      if (index === void 0) {
+        return 0;
+      }
+      const ttl = ttls[index];
+      const start = starts[index];
+      if (!ttl || !start) {
+        return Infinity;
+      }
+      const age = (cachedNow || getNow()) - start;
+      return ttl - age;
+    };
+    this.#isStale = (index) => {
+      const s = starts[index];
+      const t = ttls[index];
+      return !!t && !!s && (cachedNow || getNow()) - s > t;
+    };
+  }
+  // conditionally set private methods related to TTL
+  #updateItemAge = () => {
+  };
+  #statusTTL = () => {
+  };
+  #setItemTTL = () => {
+  };
+  /* c8 ignore stop */
+  #isStale = () => false;
+  #initializeSizeTracking() {
+    const sizes = new ZeroArray(this.#max);
+    this.#calculatedSize = 0;
+    this.#sizes = sizes;
+    this.#removeItemSize = (index) => {
+      this.#calculatedSize -= sizes[index];
+      sizes[index] = 0;
+    };
+    this.#requireSize = (k, v, size, sizeCalculation) => {
+      if (this.#isBackgroundFetch(v)) {
+        return 0;
+      }
+      if (!isPosInt(size)) {
+        if (sizeCalculation) {
+          if (typeof sizeCalculation !== "function") {
+            throw new TypeError("sizeCalculation must be a function");
+          }
+          size = sizeCalculation(v, k);
+          if (!isPosInt(size)) {
+            throw new TypeError("sizeCalculation return invalid (expect positive integer)");
+          }
+        } else {
+          throw new TypeError("invalid size value (must be positive integer). When maxSize or maxEntrySize is used, sizeCalculation or size must be set.");
+        }
+      }
+      return size;
+    };
+    this.#addItemSize = (index, size, status) => {
+      sizes[index] = size;
+      if (this.#maxSize) {
+        const maxSize = this.#maxSize - sizes[index];
+        while (this.#calculatedSize > maxSize) {
+          this.#evict(true);
+        }
+      }
+      this.#calculatedSize += sizes[index];
+      if (status) {
+        status.entrySize = size;
+        status.totalCalculatedSize = this.#calculatedSize;
+      }
+    };
+  }
+  #removeItemSize = (_i) => {
+  };
+  #addItemSize = (_i, _s, _st) => {
+  };
+  #requireSize = (_k, _v, size, sizeCalculation) => {
+    if (size || sizeCalculation) {
+      throw new TypeError("cannot set size without setting maxSize or maxEntrySize on cache");
+    }
+    return 0;
+  };
+  *#indexes({ allowStale = this.allowStale } = {}) {
+    if (this.#size) {
+      for (let i = this.#tail; true; ) {
+        if (!this.#isValidIndex(i)) {
+          break;
+        }
+        if (allowStale || !this.#isStale(i)) {
+          yield i;
+        }
+        if (i === this.#head) {
+          break;
+        } else {
+          i = this.#prev[i];
+        }
+      }
+    }
+  }
+  *#rindexes({ allowStale = this.allowStale } = {}) {
+    if (this.#size) {
+      for (let i = this.#head; true; ) {
+        if (!this.#isValidIndex(i)) {
+          break;
+        }
+        if (allowStale || !this.#isStale(i)) {
+          yield i;
+        }
+        if (i === this.#tail) {
+          break;
+        } else {
+          i = this.#next[i];
+        }
+      }
+    }
+  }
+  #isValidIndex(index) {
+    return index !== void 0 && this.#keyMap.get(this.#keyList[index]) === index;
+  }
+  /**
+   * Return a generator yielding `[key, value]` pairs,
+   * in order from most recently used to least recently used.
+   */
+  *entries() {
+    for (const i of this.#indexes()) {
+      if (this.#valList[i] !== void 0 && this.#keyList[i] !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+        yield [this.#keyList[i], this.#valList[i]];
+      }
+    }
+  }
+  /**
+   * Inverse order version of {@link LRUCache.entries}
+   *
+   * Return a generator yielding `[key, value]` pairs,
+   * in order from least recently used to most recently used.
+   */
+  *rentries() {
+    for (const i of this.#rindexes()) {
+      if (this.#valList[i] !== void 0 && this.#keyList[i] !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+        yield [this.#keyList[i], this.#valList[i]];
+      }
+    }
+  }
+  /**
+   * Return a generator yielding the keys in the cache,
+   * in order from most recently used to least recently used.
+   */
+  *keys() {
+    for (const i of this.#indexes()) {
+      const k = this.#keyList[i];
+      if (k !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+        yield k;
+      }
+    }
+  }
+  /**
+   * Inverse order version of {@link LRUCache.keys}
+   *
+   * Return a generator yielding the keys in the cache,
+   * in order from least recently used to most recently used.
+   */
+  *rkeys() {
+    for (const i of this.#rindexes()) {
+      const k = this.#keyList[i];
+      if (k !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+        yield k;
+      }
+    }
+  }
+  /**
+   * Return a generator yielding the values in the cache,
+   * in order from most recently used to least recently used.
+   */
+  *values() {
+    for (const i of this.#indexes()) {
+      const v = this.#valList[i];
+      if (v !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+        yield this.#valList[i];
+      }
+    }
+  }
+  /**
+   * Inverse order version of {@link LRUCache.values}
+   *
+   * Return a generator yielding the values in the cache,
+   * in order from least recently used to most recently used.
+   */
+  *rvalues() {
+    for (const i of this.#rindexes()) {
+      const v = this.#valList[i];
+      if (v !== void 0 && !this.#isBackgroundFetch(this.#valList[i])) {
+        yield this.#valList[i];
+      }
+    }
+  }
+  /**
+   * Iterating over the cache itself yields the same results as
+   * {@link LRUCache.entries}
+   */
+  [Symbol.iterator]() {
+    return this.entries();
+  }
+  /**
+   * A String value that is used in the creation of the default string
+   * description of an object. Called by the built-in method
+   * `Object.prototype.toString`.
+   */
+  [Symbol.toStringTag] = "LRUCache";
+  /**
+   * Find a value for which the supplied fn method returns a truthy value,
+   * similar to `Array.find()`. fn is called as `fn(value, key, cache)`.
+   */
+  find(fn, getOptions = {}) {
+    for (const i of this.#indexes()) {
+      const v = this.#valList[i];
+      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+      if (value === void 0)
+        continue;
+      if (fn(value, this.#keyList[i], this)) {
+        return this.get(this.#keyList[i], getOptions);
+      }
+    }
+  }
+  /**
+   * Call the supplied function on each item in the cache, in order from most
+   * recently used to least recently used.
+   *
+   * `fn` is called as `fn(value, key, cache)`.
+   *
+   * If `thisp` is provided, function will be called in the `this`-context of
+   * the provided object, or the cache if no `thisp` object is provided.
+   *
+   * Does not update age or recenty of use, or iterate over stale values.
+   */
+  forEach(fn, thisp = this) {
+    for (const i of this.#indexes()) {
+      const v = this.#valList[i];
+      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+      if (value === void 0)
+        continue;
+      fn.call(thisp, value, this.#keyList[i], this);
+    }
+  }
+  /**
+   * The same as {@link LRUCache.forEach} but items are iterated over in
+   * reverse order.  (ie, less recently used items are iterated over first.)
+   */
+  rforEach(fn, thisp = this) {
+    for (const i of this.#rindexes()) {
+      const v = this.#valList[i];
+      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+      if (value === void 0)
+        continue;
+      fn.call(thisp, value, this.#keyList[i], this);
+    }
+  }
+  /**
+   * Delete any stale entries. Returns true if anything was removed,
+   * false otherwise.
+   */
+  purgeStale() {
+    let deleted = false;
+    for (const i of this.#rindexes({ allowStale: true })) {
+      if (this.#isStale(i)) {
+        this.#delete(this.#keyList[i], "expire");
+        deleted = true;
+      }
+    }
+    return deleted;
+  }
+  /**
+   * Get the extended info about a given entry, to get its value, size, and
+   * TTL info simultaneously. Returns `undefined` if the key is not present.
+   *
+   * Unlike {@link LRUCache#dump}, which is designed to be portable and survive
+   * serialization, the `start` value is always the current timestamp, and the
+   * `ttl` is a calculated remaining time to live (negative if expired).
+   *
+   * Always returns stale values, if their info is found in the cache, so be
+   * sure to check for expirations (ie, a negative {@link LRUCache.Entry#ttl})
+   * if relevant.
+   */
+  info(key) {
+    const i = this.#keyMap.get(key);
+    if (i === void 0)
+      return void 0;
+    const v = this.#valList[i];
+    const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+    if (value === void 0)
+      return void 0;
+    const entry = { value };
+    if (this.#ttls && this.#starts) {
+      const ttl = this.#ttls[i];
+      const start = this.#starts[i];
+      if (ttl && start) {
+        const remain = ttl - (perf.now() - start);
+        entry.ttl = remain;
+        entry.start = Date.now();
+      }
+    }
+    if (this.#sizes) {
+      entry.size = this.#sizes[i];
+    }
+    return entry;
+  }
+  /**
+   * Return an array of [key, {@link LRUCache.Entry}] tuples which can be
+   * passed to {@link LRLUCache#load}.
+   *
+   * The `start` fields are calculated relative to a portable `Date.now()`
+   * timestamp, even if `performance.now()` is available.
+   *
+   * Stale entries are always included in the `dump`, even if
+   * {@link LRUCache.OptionsBase.allowStale} is false.
+   *
+   * Note: this returns an actual array, not a generator, so it can be more
+   * easily passed around.
+   */
+  dump() {
+    const arr = [];
+    for (const i of this.#indexes({ allowStale: true })) {
+      const key = this.#keyList[i];
+      const v = this.#valList[i];
+      const value = this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+      if (value === void 0 || key === void 0)
+        continue;
+      const entry = { value };
+      if (this.#ttls && this.#starts) {
+        entry.ttl = this.#ttls[i];
+        const age = perf.now() - this.#starts[i];
+        entry.start = Math.floor(Date.now() - age);
+      }
+      if (this.#sizes) {
+        entry.size = this.#sizes[i];
+      }
+      arr.unshift([key, entry]);
+    }
+    return arr;
+  }
+  /**
+   * Reset the cache and load in the items in entries in the order listed.
+   *
+   * The shape of the resulting cache may be different if the same options are
+   * not used in both caches.
+   *
+   * The `start` fields are assumed to be calculated relative to a portable
+   * `Date.now()` timestamp, even if `performance.now()` is available.
+   */
+  load(arr) {
+    this.clear();
+    for (const [key, entry] of arr) {
+      if (entry.start) {
+        const age = Date.now() - entry.start;
+        entry.start = perf.now() - age;
+      }
+      this.set(key, entry.value, entry);
+    }
+  }
+  /**
+   * Add a value to the cache.
+   *
+   * Note: if `undefined` is specified as a value, this is an alias for
+   * {@link LRUCache#delete}
+   *
+   * Fields on the {@link LRUCache.SetOptions} options param will override
+   * their corresponding values in the constructor options for the scope
+   * of this single `set()` operation.
+   *
+   * If `start` is provided, then that will set the effective start
+   * time for the TTL calculation. Note that this must be a previous
+   * value of `performance.now()` if supported, or a previous value of
+   * `Date.now()` if not.
+   *
+   * Options object may also include `size`, which will prevent
+   * calling the `sizeCalculation` function and just use the specified
+   * number if it is a positive integer, and `noDisposeOnSet` which
+   * will prevent calling a `dispose` function in the case of
+   * overwrites.
+   *
+   * If the `size` (or return value of `sizeCalculation`) for a given
+   * entry is greater than `maxEntrySize`, then the item will not be
+   * added to the cache.
+   *
+   * Will update the recency of the entry.
+   *
+   * If the value is `undefined`, then this is an alias for
+   * `cache.delete(key)`. `undefined` is never stored in the cache.
+   */
+  set(k, v, setOptions = {}) {
+    if (v === void 0) {
+      this.delete(k);
+      return this;
+    }
+    const { ttl = this.ttl, start, noDisposeOnSet = this.noDisposeOnSet, sizeCalculation = this.sizeCalculation, status } = setOptions;
+    let { noUpdateTTL = this.noUpdateTTL } = setOptions;
+    const size = this.#requireSize(k, v, setOptions.size || 0, sizeCalculation);
+    if (this.maxEntrySize && size > this.maxEntrySize) {
+      if (status) {
+        status.set = "miss";
+        status.maxEntrySizeExceeded = true;
+      }
+      this.#delete(k, "set");
+      return this;
+    }
+    let index = this.#size === 0 ? void 0 : this.#keyMap.get(k);
+    if (index === void 0) {
+      index = this.#size === 0 ? this.#tail : this.#free.length !== 0 ? this.#free.pop() : this.#size === this.#max ? this.#evict(false) : this.#size;
+      this.#keyList[index] = k;
+      this.#valList[index] = v;
+      this.#keyMap.set(k, index);
+      this.#next[this.#tail] = index;
+      this.#prev[index] = this.#tail;
+      this.#tail = index;
+      this.#size++;
+      this.#addItemSize(index, size, status);
+      if (status)
+        status.set = "add";
+      noUpdateTTL = false;
+    } else {
+      this.#moveToTail(index);
+      const oldVal = this.#valList[index];
+      if (v !== oldVal) {
+        if (this.#hasFetchMethod && this.#isBackgroundFetch(oldVal)) {
+          oldVal.__abortController.abort(new Error("replaced"));
+          const { __staleWhileFetching: s } = oldVal;
+          if (s !== void 0 && !noDisposeOnSet) {
+            if (this.#hasDispose) {
+              this.#dispose?.(s, k, "set");
+            }
+            if (this.#hasDisposeAfter) {
+              this.#disposed?.push([s, k, "set"]);
+            }
+          }
+        } else if (!noDisposeOnSet) {
+          if (this.#hasDispose) {
+            this.#dispose?.(oldVal, k, "set");
+          }
+          if (this.#hasDisposeAfter) {
+            this.#disposed?.push([oldVal, k, "set"]);
+          }
+        }
+        this.#removeItemSize(index);
+        this.#addItemSize(index, size, status);
+        this.#valList[index] = v;
+        if (status) {
+          status.set = "replace";
+          const oldValue = oldVal && this.#isBackgroundFetch(oldVal) ? oldVal.__staleWhileFetching : oldVal;
+          if (oldValue !== void 0)
+            status.oldValue = oldValue;
+        }
+      } else if (status) {
+        status.set = "update";
+      }
+    }
+    if (ttl !== 0 && !this.#ttls) {
+      this.#initializeTTLTracking();
+    }
+    if (this.#ttls) {
+      if (!noUpdateTTL) {
+        this.#setItemTTL(index, ttl, start);
+      }
+      if (status)
+        this.#statusTTL(status, index);
+    }
+    if (!noDisposeOnSet && this.#hasDisposeAfter && this.#disposed) {
+      const dt = this.#disposed;
+      let task;
+      while (task = dt?.shift()) {
+        this.#disposeAfter?.(...task);
+      }
+    }
+    return this;
+  }
+  /**
+   * Evict the least recently used item, returning its value or
+   * `undefined` if cache is empty.
+   */
+  pop() {
+    try {
+      while (this.#size) {
+        const val = this.#valList[this.#head];
+        this.#evict(true);
+        if (this.#isBackgroundFetch(val)) {
+          if (val.__staleWhileFetching) {
+            return val.__staleWhileFetching;
+          }
+        } else if (val !== void 0) {
+          return val;
+        }
+      }
+    } finally {
+      if (this.#hasDisposeAfter && this.#disposed) {
+        const dt = this.#disposed;
+        let task;
+        while (task = dt?.shift()) {
+          this.#disposeAfter?.(...task);
+        }
+      }
+    }
+  }
+  #evict(free) {
+    const head = this.#head;
+    const k = this.#keyList[head];
+    const v = this.#valList[head];
+    if (this.#hasFetchMethod && this.#isBackgroundFetch(v)) {
+      v.__abortController.abort(new Error("evicted"));
+    } else if (this.#hasDispose || this.#hasDisposeAfter) {
+      if (this.#hasDispose) {
+        this.#dispose?.(v, k, "evict");
+      }
+      if (this.#hasDisposeAfter) {
+        this.#disposed?.push([v, k, "evict"]);
+      }
+    }
+    this.#removeItemSize(head);
+    if (free) {
+      this.#keyList[head] = void 0;
+      this.#valList[head] = void 0;
+      this.#free.push(head);
+    }
+    if (this.#size === 1) {
+      this.#head = this.#tail = 0;
+      this.#free.length = 0;
+    } else {
+      this.#head = this.#next[head];
+    }
+    this.#keyMap.delete(k);
+    this.#size--;
+    return head;
+  }
+  /**
+   * Check if a key is in the cache, without updating the recency of use.
+   * Will return false if the item is stale, even though it is technically
+   * in the cache.
+   *
+   * Check if a key is in the cache, without updating the recency of
+   * use. Age is updated if {@link LRUCache.OptionsBase.updateAgeOnHas} is set
+   * to `true` in either the options or the constructor.
+   *
+   * Will return `false` if the item is stale, even though it is technically in
+   * the cache. The difference can be determined (if it matters) by using a
+   * `status` argument, and inspecting the `has` field.
+   *
+   * Will not update item age unless
+   * {@link LRUCache.OptionsBase.updateAgeOnHas} is set.
+   */
+  has(k, hasOptions = {}) {
+    const { updateAgeOnHas = this.updateAgeOnHas, status } = hasOptions;
+    const index = this.#keyMap.get(k);
+    if (index !== void 0) {
+      const v = this.#valList[index];
+      if (this.#isBackgroundFetch(v) && v.__staleWhileFetching === void 0) {
+        return false;
+      }
+      if (!this.#isStale(index)) {
+        if (updateAgeOnHas) {
+          this.#updateItemAge(index);
+        }
+        if (status) {
+          status.has = "hit";
+          this.#statusTTL(status, index);
+        }
+        return true;
+      } else if (status) {
+        status.has = "stale";
+        this.#statusTTL(status, index);
+      }
+    } else if (status) {
+      status.has = "miss";
+    }
+    return false;
+  }
+  /**
+   * Like {@link LRUCache#get} but doesn't update recency or delete stale
+   * items.
+   *
+   * Returns `undefined` if the item is stale, unless
+   * {@link LRUCache.OptionsBase.allowStale} is set.
+   */
+  peek(k, peekOptions = {}) {
+    const { allowStale = this.allowStale } = peekOptions;
+    const index = this.#keyMap.get(k);
+    if (index === void 0 || !allowStale && this.#isStale(index)) {
+      return;
+    }
+    const v = this.#valList[index];
+    return this.#isBackgroundFetch(v) ? v.__staleWhileFetching : v;
+  }
+  #backgroundFetch(k, index, options, context) {
+    const v = index === void 0 ? void 0 : this.#valList[index];
+    if (this.#isBackgroundFetch(v)) {
+      return v;
+    }
+    const ac = new AC();
+    const { signal } = options;
+    signal?.addEventListener("abort", () => ac.abort(signal.reason), {
+      signal: ac.signal
+    });
+    const fetchOpts = {
+      signal: ac.signal,
+      options,
+      context
+    };
+    const cb = (v2, updateCache = false) => {
+      const { aborted } = ac.signal;
+      const ignoreAbort = options.ignoreFetchAbort && v2 !== void 0;
+      if (options.status) {
+        if (aborted && !updateCache) {
+          options.status.fetchAborted = true;
+          options.status.fetchError = ac.signal.reason;
+          if (ignoreAbort)
+            options.status.fetchAbortIgnored = true;
+        } else {
+          options.status.fetchResolved = true;
+        }
+      }
+      if (aborted && !ignoreAbort && !updateCache) {
+        return fetchFail(ac.signal.reason);
+      }
+      const bf2 = p;
+      if (this.#valList[index] === p) {
+        if (v2 === void 0) {
+          if (bf2.__staleWhileFetching) {
+            this.#valList[index] = bf2.__staleWhileFetching;
+          } else {
+            this.#delete(k, "fetch");
+          }
+        } else {
+          if (options.status)
+            options.status.fetchUpdated = true;
+          this.set(k, v2, fetchOpts.options);
+        }
+      }
+      return v2;
+    };
+    const eb = (er) => {
+      if (options.status) {
+        options.status.fetchRejected = true;
+        options.status.fetchError = er;
+      }
+      return fetchFail(er);
+    };
+    const fetchFail = (er) => {
+      const { aborted } = ac.signal;
+      const allowStaleAborted = aborted && options.allowStaleOnFetchAbort;
+      const allowStale = allowStaleAborted || options.allowStaleOnFetchRejection;
+      const noDelete = allowStale || options.noDeleteOnFetchRejection;
+      const bf2 = p;
+      if (this.#valList[index] === p) {
+        const del = !noDelete || bf2.__staleWhileFetching === void 0;
+        if (del) {
+          this.#delete(k, "fetch");
+        } else if (!allowStaleAborted) {
+          this.#valList[index] = bf2.__staleWhileFetching;
+        }
+      }
+      if (allowStale) {
+        if (options.status && bf2.__staleWhileFetching !== void 0) {
+          options.status.returnedStale = true;
+        }
+        return bf2.__staleWhileFetching;
+      } else if (bf2.__returned === bf2) {
+        throw er;
+      }
+    };
+    const pcall = (res, rej) => {
+      const fmp = this.#fetchMethod?.(k, v, fetchOpts);
+      if (fmp && fmp instanceof Promise) {
+        fmp.then((v2) => res(v2 === void 0 ? void 0 : v2), rej);
+      }
+      ac.signal.addEventListener("abort", () => {
+        if (!options.ignoreFetchAbort || options.allowStaleOnFetchAbort) {
+          res(void 0);
+          if (options.allowStaleOnFetchAbort) {
+            res = (v2) => cb(v2, true);
+          }
+        }
+      });
+    };
+    if (options.status)
+      options.status.fetchDispatched = true;
+    const p = new Promise(pcall).then(cb, eb);
+    const bf = Object.assign(p, {
+      __abortController: ac,
+      __staleWhileFetching: v,
+      __returned: void 0
+    });
+    if (index === void 0) {
+      this.set(k, bf, { ...fetchOpts.options, status: void 0 });
+      index = this.#keyMap.get(k);
+    } else {
+      this.#valList[index] = bf;
+    }
+    return bf;
+  }
+  #isBackgroundFetch(p) {
+    if (!this.#hasFetchMethod)
+      return false;
+    const b = p;
+    return !!b && b instanceof Promise && b.hasOwnProperty("__staleWhileFetching") && b.__abortController instanceof AC;
+  }
+  async fetch(k, fetchOptions = {}) {
+    const {
+      // get options
+      allowStale = this.allowStale,
+      updateAgeOnGet = this.updateAgeOnGet,
+      noDeleteOnStaleGet = this.noDeleteOnStaleGet,
+      // set options
+      ttl = this.ttl,
+      noDisposeOnSet = this.noDisposeOnSet,
+      size = 0,
+      sizeCalculation = this.sizeCalculation,
+      noUpdateTTL = this.noUpdateTTL,
+      // fetch exclusive options
+      noDeleteOnFetchRejection = this.noDeleteOnFetchRejection,
+      allowStaleOnFetchRejection = this.allowStaleOnFetchRejection,
+      ignoreFetchAbort = this.ignoreFetchAbort,
+      allowStaleOnFetchAbort = this.allowStaleOnFetchAbort,
+      context,
+      forceRefresh = false,
+      status,
+      signal
+    } = fetchOptions;
+    if (!this.#hasFetchMethod) {
+      if (status)
+        status.fetch = "get";
+      return this.get(k, {
+        allowStale,
+        updateAgeOnGet,
+        noDeleteOnStaleGet,
+        status
+      });
+    }
+    const options = {
+      allowStale,
+      updateAgeOnGet,
+      noDeleteOnStaleGet,
+      ttl,
+      noDisposeOnSet,
+      size,
+      sizeCalculation,
+      noUpdateTTL,
+      noDeleteOnFetchRejection,
+      allowStaleOnFetchRejection,
+      allowStaleOnFetchAbort,
+      ignoreFetchAbort,
+      status,
+      signal
+    };
+    let index = this.#keyMap.get(k);
+    if (index === void 0) {
+      if (status)
+        status.fetch = "miss";
+      const p = this.#backgroundFetch(k, index, options, context);
+      return p.__returned = p;
+    } else {
+      const v = this.#valList[index];
+      if (this.#isBackgroundFetch(v)) {
+        const stale = allowStale && v.__staleWhileFetching !== void 0;
+        if (status) {
+          status.fetch = "inflight";
+          if (stale)
+            status.returnedStale = true;
+        }
+        return stale ? v.__staleWhileFetching : v.__returned = v;
+      }
+      const isStale = this.#isStale(index);
+      if (!forceRefresh && !isStale) {
+        if (status)
+          status.fetch = "hit";
+        this.#moveToTail(index);
+        if (updateAgeOnGet) {
+          this.#updateItemAge(index);
+        }
+        if (status)
+          this.#statusTTL(status, index);
+        return v;
+      }
+      const p = this.#backgroundFetch(k, index, options, context);
+      const hasStale = p.__staleWhileFetching !== void 0;
+      const staleVal = hasStale && allowStale;
+      if (status) {
+        status.fetch = isStale ? "stale" : "refresh";
+        if (staleVal && isStale)
+          status.returnedStale = true;
+      }
+      return staleVal ? p.__staleWhileFetching : p.__returned = p;
+    }
+  }
+  async forceFetch(k, fetchOptions = {}) {
+    const v = await this.fetch(k, fetchOptions);
+    if (v === void 0)
+      throw new Error("fetch() returned undefined");
+    return v;
+  }
+  memo(k, memoOptions = {}) {
+    const memoMethod = this.#memoMethod;
+    if (!memoMethod) {
+      throw new Error("no memoMethod provided to constructor");
+    }
+    const { context, forceRefresh, ...options } = memoOptions;
+    const v = this.get(k, options);
+    if (!forceRefresh && v !== void 0)
+      return v;
+    const vv = memoMethod(k, v, {
+      options,
+      context
+    });
+    this.set(k, vv, options);
+    return vv;
+  }
+  /**
+   * Return a value from the cache. Will update the recency of the cache
+   * entry found.
+   *
+   * If the key is not found, get() will return `undefined`.
+   */
+  get(k, getOptions = {}) {
+    const { allowStale = this.allowStale, updateAgeOnGet = this.updateAgeOnGet, noDeleteOnStaleGet = this.noDeleteOnStaleGet, status } = getOptions;
+    const index = this.#keyMap.get(k);
+    if (index !== void 0) {
+      const value = this.#valList[index];
+      const fetching = this.#isBackgroundFetch(value);
+      if (status)
+        this.#statusTTL(status, index);
+      if (this.#isStale(index)) {
+        if (status)
+          status.get = "stale";
+        if (!fetching) {
+          if (!noDeleteOnStaleGet) {
+            this.#delete(k, "expire");
+          }
+          if (status && allowStale)
+            status.returnedStale = true;
+          return allowStale ? value : void 0;
+        } else {
+          if (status && allowStale && value.__staleWhileFetching !== void 0) {
+            status.returnedStale = true;
+          }
+          return allowStale ? value.__staleWhileFetching : void 0;
+        }
+      } else {
+        if (status)
+          status.get = "hit";
+        if (fetching) {
+          return value.__staleWhileFetching;
+        }
+        this.#moveToTail(index);
+        if (updateAgeOnGet) {
+          this.#updateItemAge(index);
+        }
+        return value;
+      }
+    } else if (status) {
+      status.get = "miss";
+    }
+  }
+  #connect(p, n) {
+    this.#prev[n] = p;
+    this.#next[p] = n;
+  }
+  #moveToTail(index) {
+    if (index !== this.#tail) {
+      if (index === this.#head) {
+        this.#head = this.#next[index];
+      } else {
+        this.#connect(this.#prev[index], this.#next[index]);
+      }
+      this.#connect(this.#tail, index);
+      this.#tail = index;
+    }
+  }
+  /**
+   * Deletes a key out of the cache.
+   *
+   * Returns true if the key was deleted, false otherwise.
+   */
+  delete(k) {
+    return this.#delete(k, "delete");
+  }
+  #delete(k, reason) {
+    let deleted = false;
+    if (this.#size !== 0) {
+      const index = this.#keyMap.get(k);
+      if (index !== void 0) {
+        deleted = true;
+        if (this.#size === 1) {
+          this.#clear(reason);
+        } else {
+          this.#removeItemSize(index);
+          const v = this.#valList[index];
+          if (this.#isBackgroundFetch(v)) {
+            v.__abortController.abort(new Error("deleted"));
+          } else if (this.#hasDispose || this.#hasDisposeAfter) {
+            if (this.#hasDispose) {
+              this.#dispose?.(v, k, reason);
+            }
+            if (this.#hasDisposeAfter) {
+              this.#disposed?.push([v, k, reason]);
+            }
+          }
+          this.#keyMap.delete(k);
+          this.#keyList[index] = void 0;
+          this.#valList[index] = void 0;
+          if (index === this.#tail) {
+            this.#tail = this.#prev[index];
+          } else if (index === this.#head) {
+            this.#head = this.#next[index];
+          } else {
+            const pi = this.#prev[index];
+            this.#next[pi] = this.#next[index];
+            const ni = this.#next[index];
+            this.#prev[ni] = this.#prev[index];
+          }
+          this.#size--;
+          this.#free.push(index);
+        }
+      }
+    }
+    if (this.#hasDisposeAfter && this.#disposed?.length) {
+      const dt = this.#disposed;
+      let task;
+      while (task = dt?.shift()) {
+        this.#disposeAfter?.(...task);
+      }
+    }
+    return deleted;
+  }
+  /**
+   * Clear the cache entirely, throwing away all values.
+   */
+  clear() {
+    return this.#clear("delete");
+  }
+  #clear(reason) {
+    for (const index of this.#rindexes({ allowStale: true })) {
+      const v = this.#valList[index];
+      if (this.#isBackgroundFetch(v)) {
+        v.__abortController.abort(new Error("deleted"));
+      } else {
+        const k = this.#keyList[index];
+        if (this.#hasDispose) {
+          this.#dispose?.(v, k, reason);
+        }
+        if (this.#hasDisposeAfter) {
+          this.#disposed?.push([v, k, reason]);
+        }
+      }
+    }
+    this.#keyMap.clear();
+    this.#valList.fill(void 0);
+    this.#keyList.fill(void 0);
+    if (this.#ttls && this.#starts) {
+      this.#ttls.fill(0);
+      this.#starts.fill(0);
+    }
+    if (this.#sizes) {
+      this.#sizes.fill(0);
+    }
+    this.#head = 0;
+    this.#tail = 0;
+    this.#free.length = 0;
+    this.#calculatedSize = 0;
+    this.#size = 0;
+    if (this.#hasDisposeAfter && this.#disposed) {
+      const dt = this.#disposed;
+      let task;
+      while (task = dt?.shift()) {
+        this.#disposeAfter?.(...task);
+      }
+    }
+  }
+};
+
+// node_modules/@atproto-labs/simple-store-memory/dist/util.js
+var knownSizes = /* @__PURE__ */ new WeakMap();
+function roughSizeOfObject(value) {
+  const objectList = /* @__PURE__ */ new Set();
+  const stack = [value];
+  let bytes = 0;
+  while (stack.length) {
+    const value2 = stack.pop();
+    switch (typeof value2) {
+      // Types are ordered by frequency
+      case "string":
+        bytes += 12 + 4 * Math.ceil(value2.length / 4);
+        break;
+      case "number":
+        bytes += 12;
+        break;
+      case "boolean":
+        bytes += 4;
+        break;
+      case "object":
+        bytes += 4;
+        if (value2 === null) {
+          break;
+        }
+        if (knownSizes.has(value2)) {
+          bytes += knownSizes.get(value2);
+          break;
+        }
+        if (objectList.has(value2))
+          continue;
+        objectList.add(value2);
+        if (Array.isArray(value2)) {
+          bytes += 4;
+          stack.push(...value2);
+        } else {
+          bytes += 8;
+          const keys = Object.getOwnPropertyNames(value2);
+          for (let i = 0; i < keys.length; i++) {
+            bytes += 4;
+            const key = keys[i];
+            const val = value2[key];
+            if (val !== void 0)
+              stack.push(val);
+            stack.push(key);
+          }
+        }
+        break;
+      case "function":
+        bytes += 8;
+        break;
+      case "symbol":
+        bytes += 8;
+        break;
+      case "bigint":
+        bytes += 16;
+        break;
+    }
+  }
+  if (typeof value === "object" && value !== null) {
+    knownSizes.set(value, bytes);
+  }
+  return bytes;
+}
+
+// node_modules/@atproto-labs/simple-store-memory/dist/index.js
+var nullSymbol = Symbol("nullItem");
+var toLruValue = (value) => value === null ? nullSymbol : value;
+var fromLruValue = (value) => value === nullSymbol ? null : value;
+var SimpleStoreMemory = class {
+  #cache;
+  constructor({ sizeCalculation, ...options }) {
+    this.#cache = new LRUCache({
+      ...options,
+      allowStale: false,
+      updateAgeOnGet: false,
+      updateAgeOnHas: false,
+      sizeCalculation: sizeCalculation ? (value, key) => sizeCalculation(fromLruValue(value), key) : options.maxEntrySize != null || options.maxSize != null ? (
+        // maxEntrySize and maxSize require a size calculation function.
+        roughSizeOfObject
+      ) : void 0
+    });
+  }
+  get(key) {
+    const value = this.#cache.get(key);
+    if (value === void 0)
+      return void 0;
+    return fromLruValue(value);
+  }
+  set(key, value) {
+    this.#cache.set(key, toLruValue(value));
+  }
+  del(key) {
+    this.#cache.delete(key);
+  }
+  clear() {
+    this.#cache.clear();
+  }
+};
+
+// node_modules/@atproto-labs/did-resolver/dist/did-cache-memory.js
+var DEFAULT_TTL = 3600 * 1e3;
+var DEFAULT_MAX_SIZE = 50 * 1024 * 1024;
+var DidCacheMemory = class extends SimpleStoreMemory {
+  constructor(options) {
+    super(options?.max == null ? { ttl: DEFAULT_TTL, maxSize: DEFAULT_MAX_SIZE, ...options } : { ttl: DEFAULT_TTL, ...options });
+  }
+};
+
+// node_modules/@atproto-labs/did-resolver/dist/did-cache.js
+var DidResolverCached = class {
+  constructor(resolver, cache = new DidCacheMemory(), onDidCacheError) {
+    this.getter = new CachedGetter((did, options) => resolver.resolve(did, options), swallowStoreErrors(cache, onDidCacheError));
+  }
+  async resolve(did, options) {
+    return this.getter.get(did, options);
+  }
+};
+
+// node_modules/@atproto-labs/fetch/dist/util.js
+var ifString = (v) => typeof v === "string" ? v : void 0;
+var MaxBytesTransformStream = class extends TransformStream {
+  /**
+   * @param createError - Builds the error the stream fails with once more than
+   * `maxBytes` were read.
+   */
+  constructor(maxBytes, createError = () => new Error("Response too large")) {
+    if (!(maxBytes >= 0)) {
+      throw new TypeError("maxBytes must be a non-negative number");
+    }
+    let bytesRead = 0;
+    super({
+      transform: (chunk, ctrl) => {
+        if ((bytesRead += chunk.length) <= maxBytes) {
+          ctrl.enqueue(chunk);
+        } else {
+          ctrl.error(createError());
+        }
+      }
+    });
+  }
+};
+function logCancellationError(err) {
+  console.warn("Failed to cancel response body", err);
+}
+
+// node_modules/@atproto-labs/fetch/dist/cancel-body.js
+async function cancelBody(body, onCancellationError) {
+  if (body.body && !body.bodyUsed && !body.body.locked && // Support for alternative fetch implementations
+  typeof body.body.cancel === "function") {
+    if (typeof onCancellationError === "function") {
+      void body.body.cancel().catch(onCancellationError);
+    } else if (onCancellationError === "log") {
+      void body.body.cancel().catch(logCancellationError);
+    } else {
+      await body.body.cancel();
+    }
+  }
+}
+
+// node_modules/@atproto-labs/fetch/dist/fetch-error.js
+var FetchError = class extends Error {
+  constructor(statusCode, message2, options) {
+    super(message2, options);
+    this.statusCode = statusCode;
+  }
+  get expose() {
+    return true;
+  }
+};
+
+// node_modules/@atproto-labs/fetch/dist/fetch.js
+function toRequestTransformer(requestTransformer) {
+  return function(input, init) {
+    return requestTransformer.call(this, asRequest(input, init));
+  };
+}
+function asRequest(input, init) {
+  if (!init && input instanceof Request)
+    return input;
+  return new Request(input, init);
+}
+
+// node_modules/@atproto-labs/fetch/dist/fetch-request.js
+var FetchRequestError = class _FetchRequestError extends FetchError {
+  constructor(request, statusCode, message2, options) {
+    if (statusCode == null || !message2) {
+      const info = extractInfo(extractRootCause(options?.cause));
+      statusCode ??= info[0];
+      message2 ||= info[1];
+    }
+    super(statusCode, message2, options);
+    this.request = request;
+  }
+  get expose() {
+    return this.statusCode !== 500;
+  }
+  static from(request, cause) {
+    if (cause instanceof _FetchRequestError)
+      return cause;
+    return new _FetchRequestError(request, void 0, void 0, { cause });
+  }
+};
+function extractRootCause(err) {
+  if (err instanceof TypeError && err.message === "fetch failed" && err.cause !== void 0) {
+    return err.cause;
+  }
+  return err;
+}
+function extractInfo(err) {
+  if (typeof err === "string" && err.length > 0) {
+    return [500, err];
+  }
+  if (!(err instanceof Error)) {
+    return [500, "Failed to fetch"];
+  }
+  switch (err.message) {
+    case "failed to fetch the data URL":
+      return [400, err.message];
+    case "unexpected redirect":
+    case "cors failure":
+    case "blocked":
+    case "proxy authentication required":
+      return [502, err.message];
+  }
+  const code = "code" in err ? err.code : void 0;
+  if (typeof code === "string") {
+    switch (true) {
+      case code === "ENOTFOUND":
+        return [400, "Invalid hostname"];
+      case code === "ECONNREFUSED":
+        return [502, "Connection refused"];
+      case code === "DEPTH_ZERO_SELF_SIGNED_CERT":
+        return [502, "Self-signed certificate"];
+      case code.startsWith("ERR_TLS"):
+        return [502, "TLS error"];
+      case code.startsWith("ECONN"):
+        return [502, "Connection error"];
+      default:
+        return [500, `${code} error`];
+    }
+  }
+  return [500, err.message];
+}
+var DEFAULT_FORBIDDEN_DOMAIN_NAMES = Object.freeze([
+  "example.com",
+  "*.example.com",
+  "example.org",
+  "*.example.org",
+  "example.net",
+  "*.example.net",
+  "googleusercontent.com",
+  "*.googleusercontent.com"
+]);
+
+// node_modules/@atproto-labs/pipe/dist/pipe.js
+function pipe(...pipeline) {
+  return pipeline.reduce(pipeTwo);
+}
+function pipeTwo(first, second) {
+  return async (...args) => second(await first(...args));
+}
+
+// node_modules/@atproto-labs/fetch/dist/fetch-response.js
+var JSON_MIME = /^application\/(?:[^()<>@,;:/[\]\\?={} \t]+\+)?json$/i;
+var FetchResponseError = class _FetchResponseError extends FetchError {
+  constructor(response, statusCode = response.status, message2 = response.statusText, options) {
+    super(statusCode, message2, options);
+    this.response = response;
+  }
+  static async from(response, customMessage = extractResponseMessage, statusCode = response.status, options) {
+    const message2 = typeof customMessage === "string" ? customMessage : typeof customMessage === "function" ? await customMessage(response) : void 0;
+    return new _FetchResponseError(response, statusCode, message2, options);
+  }
+};
+var extractResponseMessage = async (response) => {
+  const mimeType = extractMime(response);
+  if (!mimeType)
+    return void 0;
+  try {
+    if (mimeType === "text/plain") {
+      return await response.text();
+    } else if (JSON_MIME.test(mimeType)) {
+      const json = await response.json();
+      if (typeof json === "string")
+        return json;
+      if (typeof json === "object" && json != null) {
+        if ("error_description" in json) {
+          const errorDescription = ifString(json.error_description);
+          if (errorDescription)
+            return errorDescription;
+        }
+        if ("error" in json) {
+          const error = ifString(json.error);
+          if (error)
+            return error;
+        }
+        if ("message" in json) {
+          const message2 = ifString(json.message);
+          if (message2)
+            return message2;
+        }
+      }
+    }
+  } catch {
+  }
+  return void 0;
+};
+async function peekJson(response, maxSize = Infinity) {
+  const type = extractMime(response);
+  if (type !== "application/json")
+    return void 0;
+  checkLength(response, maxSize);
+  const clonedResponse = response.clone();
+  if (!clonedResponse.body || maxSize === Infinity) {
+    return clonedResponse.json();
+  }
+  const bytes = await readStreamBytes(clonedResponse.body, maxSize);
+  if (!bytes) {
+    throw new FetchResponseError(response, 502, "Response too large");
+  }
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+async function readStreamBytes(stream, maxBytes) {
+  const reader = stream.getReader();
+  const chunks = [];
+  let length = 0;
+  for (let r = await reader.read(); !r.done; r = await reader.read()) {
+    length += r.value.byteLength;
+    if (length > maxBytes) {
+      reader.cancel().catch(logCancellationError);
+      return null;
+    }
+    chunks.push(r.value);
+  }
+  if (chunks.length === 1)
+    return chunks[0];
+  const bytes = new Uint8Array(length);
+  let offset = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return bytes;
+}
+function checkLength(response, maxBytes) {
+  if (!(maxBytes >= 0)) {
+    throw new TypeError("maxBytes must be a non-negative number");
+  }
+  const length = extractLength(response);
+  if (length != null && length > maxBytes) {
+    throw new FetchResponseError(response, 502, "Response too large");
+  }
+  return length;
+}
+function extractLength(response) {
+  const contentLength = response.headers.get("Content-Length");
+  if (contentLength == null)
+    return void 0;
+  if (!/^\d+$/.test(contentLength)) {
+    throw new FetchResponseError(response, 502, "Invalid Content-Length");
+  }
+  const length = Number(contentLength);
+  if (!Number.isSafeInteger(length)) {
+    throw new FetchResponseError(response, 502, "Content-Length too large");
+  }
+  return length;
+}
+function extractMime(response) {
+  const contentType = response.headers.get("Content-Type");
+  if (contentType == null)
+    return void 0;
+  return contentType.split(";", 1)[0].trim();
+}
+function cancelBodyOnError(transformer, onCancellationError = logCancellationError) {
+  return async (response) => {
+    try {
+      return await transformer(response);
+    } catch (err) {
+      await cancelBody(response, onCancellationError ?? void 0);
+      throw err;
+    }
+  };
+}
+function fetchOkProcessor(customMessage) {
+  return cancelBodyOnError((response) => {
+    return fetchOkTransformer(response, customMessage);
+  });
+}
+async function fetchOkTransformer(response, customMessage) {
+  if (response.ok)
+    return response;
+  throw await FetchResponseError.from(response, customMessage);
+}
+function fetchTypeProcessor(expectedMime, contentTypeRequired = true) {
+  const isExpected = typeof expectedMime === "string" ? (mimeType) => mimeType === expectedMime : expectedMime instanceof RegExp ? (mimeType) => expectedMime.test(mimeType) : expectedMime;
+  return cancelBodyOnError((response) => {
+    return fetchResponseTypeChecker(response, isExpected, contentTypeRequired);
+  });
+}
+async function fetchResponseTypeChecker(response, isExpectedMime, contentTypeRequired = true) {
+  const mimeType = extractMime(response);
+  if (mimeType) {
+    if (!isExpectedMime(mimeType.toLowerCase())) {
+      throw await FetchResponseError.from(response, `Unexpected response Content-Type (${mimeType})`, 502);
+    }
+  } else if (contentTypeRequired) {
+    throw await FetchResponseError.from(response, "Missing response Content-Type header", 502);
+  }
+  return response;
+}
+async function fetchResponseJsonTransformer(response) {
+  const text = await response.text();
+  try {
+    const json = JSON.parse(text);
+    return { response, json };
+  } catch (cause) {
+    throw new FetchResponseError(response, 502, "Unable to parse response as JSON", { cause });
+  }
+}
+function fetchJsonProcessor(expectedMime = JSON_MIME, contentTypeRequired = true) {
+  return pipe(fetchTypeProcessor(expectedMime, contentTypeRequired), cancelBodyOnError(fetchResponseJsonTransformer));
+}
+function fetchJsonValidatorProcessor(schema, params) {
+  if ("parseAsync" in schema && typeof schema.parseAsync === "function") {
+    return async (jsonResponse) => schema.parseAsync(jsonResponse.json, params);
+  }
+  if ("parse" in schema && typeof schema.parse === "function") {
+    return async (jsonResponse) => schema.parse(jsonResponse.json, params);
+  }
+  throw new TypeError("Invalid schema");
+}
+var fetchJsonZodProcessor = fetchJsonValidatorProcessor;
+
+// node_modules/@atproto-labs/fetch/dist/fetch-wrap.js
+function bindFetch(fetch = globalThis.fetch, context = globalThis) {
+  return toRequestTransformer(async (request) => {
+    try {
+      return await fetch.call(context, request);
+    } catch (err) {
+      throw FetchRequestError.from(request, err);
+    }
+  });
+}
+
+// node_modules/@atproto-labs/did-resolver/dist/did-resolver-base.js
+var DidResolverBase = class {
+  constructor(methods) {
+    this.methods = new Map(Object.entries(methods));
+  }
+  async resolve(did, options) {
+    options?.signal?.throwIfAborted();
+    const method = extractDidMethod(did);
+    const resolver = this.methods.get(method);
+    if (!resolver) {
+      throw new DidError(did, `Unsupported DID method`, "did-method-invalid", 400);
+    }
+    try {
+      const document2 = await resolver.resolve(did, options);
+      if (document2.id !== did) {
+        throw new DidError(did, `DID document id (${document2.id}) does not match DID`, "did-document-id-mismatch", 400);
+      }
+      return document2;
+    } catch (err) {
+      if (err instanceof FetchResponseError) {
+        const status = err.response.status >= 500 ? 502 : err.response.status;
+        throw new DidError(did, err.message, "did-fetch-error", status, err);
+      }
+      if (err instanceof FetchError) {
+        throw new DidError(did, err.message, "did-fetch-error", 400, err);
+      }
+      if (err instanceof ZodError) {
+        throw new DidError(did, err.message, "did-document-format-error", 503, err);
+      }
+      throw DidError.from(err, did);
+    }
+  }
+};
+
+// node_modules/@atproto-labs/did-resolver/dist/methods/plc.js
+var fetchSuccessHandler = pipe(fetchOkProcessor(), fetchJsonProcessor(/^application\/(did\+ld\+)?json$/), fetchJsonZodProcessor(didDocumentValidator));
+var DidPlcMethod = class {
+  constructor(options) {
+    this.plcDirectoryUrl = new URL(options?.plcDirectoryUrl || "https://plc.directory/");
+    this.fetch = bindFetch(options?.fetch);
+  }
+  async resolve(did, options) {
+    assertDidPlc(did);
+    const url = new URL(`/${encodeURIComponent(did)}`, this.plcDirectoryUrl);
+    return this.fetch(url, {
+      redirect: "error",
+      headers: { accept: "application/did+ld+json,application/json" },
+      signal: options?.signal
+    }).then(fetchSuccessHandler);
+  }
+};
+
+// node_modules/@atproto-labs/did-resolver/dist/methods/web.js
+var fetchSuccessHandler2 = pipe(fetchOkProcessor(), fetchJsonProcessor(/^application\/(did\+ld\+)?json$/), fetchJsonZodProcessor(didDocumentValidator));
+var DidWebMethod = class {
+  constructor({ fetch = globalThis.fetch, allowHttp = true } = {}) {
+    this.fetch = bindFetch(fetch);
+    this.allowHttp = allowHttp;
+  }
+  async resolve(did, options) {
+    const didDocumentUrl = buildDidWebDocumentUrl(did);
+    if (!this.allowHttp && didDocumentUrl.protocol === "http:") {
+      throw new DidError(did, 'Resolution of "http" did:web is not allowed', "did-web-http-not-allowed");
+    }
+    return this.fetch(didDocumentUrl, {
+      redirect: "error",
+      headers: { accept: "application/did+ld+json,application/json" },
+      signal: options?.signal
+    }).then(fetchSuccessHandler2);
+  }
+};
+function buildDidWebDocumentUrl(did) {
+  const url = didWebToUrl(did);
+  if (url.pathname === "/") {
+    return new URL(`/.well-known/did.json`, url);
+  } else {
+    return new URL(`${url.pathname}/did.json`, url);
+  }
+}
+
+// node_modules/@atproto-labs/did-resolver/dist/did-resolver-common.js
+var DidResolverCommon = class extends DidResolverBase {
+  constructor(options) {
+    super({
+      plc: new DidPlcMethod(options),
+      web: new DidWebMethod(options)
+    });
+  }
+};
+
+// node_modules/@atproto-labs/did-resolver/dist/create-did-resolver.js
+function createDidResolver(options) {
+  const { didResolver, didCache, onDidCacheError } = options;
+  if (didResolver instanceof DidResolverCached && !didCache) {
+    return didResolver;
+  }
+  return new DidResolverCached(didResolver ?? new DidResolverCommon(options), didCache, onDidCacheError);
+}
+
+// node_modules/@atproto-labs/handle-resolver/dist/handle-resolver-error.js
+var HandleResolverError = class extends Error {
+  constructor() {
+    super(...arguments);
+    this.name = "HandleResolverError";
+  }
+};
+
+// node_modules/@atproto-labs/handle-resolver/dist/types.js
+function isResolvedHandle(value) {
+  return value === null || isAtprotoDid(value);
+}
+
+// node_modules/@atproto-labs/handle-resolver/dist/xrpc-handle-resolver.js
+var xrpcErrorSchema = external_exports.object({
+  error: external_exports.string(),
+  message: external_exports.string().optional()
+});
+var XrpcHandleResolver = class {
+  constructor(service, options) {
+    this.serviceUrl = new URL(service);
+    this.fetch = options?.fetch ?? globalThis.fetch;
+  }
+  async resolve(handle, options) {
+    const url = new URL("/xrpc/com.atproto.identity.resolveHandle", this.serviceUrl);
+    url.searchParams.set("handle", handle);
+    const response = await this.fetch.call(null, url, {
+      cache: options?.noCache ? "no-cache" : void 0,
+      signal: options?.signal,
+      redirect: "error"
+    });
+    const payload = await response.json();
+    if (response.status === 400) {
+      const { error, data } = xrpcErrorSchema.safeParse(payload);
+      if (error) {
+        throw new HandleResolverError(`Invalid response from resolveHandle method: ${error.message}`, { cause: error });
+      }
+      if (data.error === "InvalidRequest" && data.message === "Unable to resolve handle") {
+        return null;
+      }
+    }
+    if (!response.ok) {
+      throw new HandleResolverError("Invalid status code from resolveHandle method");
+    }
+    const value = payload?.did;
+    if (!isResolvedHandle(value)) {
+      throw new HandleResolverError("Invalid DID returned from resolveHandle method");
+    }
+    return value;
+  }
+};
+
+// node_modules/@atproto-labs/handle-resolver/dist/cached-handle-resolver.js
+var CachedHandleResolver = class {
+  constructor(resolver, cache = new SimpleStoreMemory({
+    max: 1e3,
+    ttl: 10 * 6e4
+  }), onHandleCacheError) {
+    this.getter = new CachedGetter((handle, options) => resolver.resolve(handle, options), swallowStoreErrors(cache, onHandleCacheError));
+  }
+  async resolve(handle, options) {
+    return this.getter.get(handle, options);
+  }
+};
+
+// node_modules/@atproto-labs/handle-resolver/dist/create-handle-resolver.js
+function createHandleResolver(options) {
+  const { handleResolver, handleCache, onHandleCacheError } = options;
+  if (handleResolver instanceof CachedHandleResolver && !handleCache) {
+    return handleResolver;
+  }
+  return new CachedHandleResolver(typeof handleResolver === "string" || handleResolver instanceof URL ? new XrpcHandleResolver(handleResolver, options) : handleResolver, handleCache, onHandleCacheError);
+}
+
+// node_modules/@atproto/jwk/dist/errors.js
+var ERR_JWKS_NO_MATCHING_KEY3 = "ERR_JWKS_NO_MATCHING_KEY";
+var ERR_JWK_INVALID3 = "ERR_JWK_INVALID";
+var ERR_JWK_NOT_FOUND3 = "ERR_JWK_NOT_FOUND";
+var ERR_JWT_INVALID3 = "ERR_JWT_INVALID";
+var ERR_JWT_CREATE3 = "ERR_JWT_CREATE";
+var ERR_JWT_VERIFY3 = "ERR_JWT_VERIFY";
+var JwkError3 = class extends TypeError {
+  constructor(message2 = "JWK error", code = ERR_JWK_INVALID3, options) {
+    super(message2, options);
+    this.code = code;
+  }
+};
+var JwtCreateError3 = class _JwtCreateError extends Error {
+  constructor(message2 = "Unable to create JWT", code = ERR_JWT_CREATE3, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtCreateError)
+      return cause;
+    if (cause instanceof JwkError3) {
+      return new _JwtCreateError(message2, cause.code, { cause });
+    }
+    return new _JwtCreateError(message2, code, { cause });
+  }
+};
+var JwtVerifyError3 = class _JwtVerifyError extends Error {
+  constructor(message2 = "Invalid JWT", code = ERR_JWT_VERIFY3, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtVerifyError)
+      return cause;
+    if (cause instanceof JwkError3) {
+      return new _JwtVerifyError(message2, cause.code, { cause });
+    }
+    return new _JwtVerifyError(message2, code, { cause });
+  }
+};
+
+// node_modules/@atproto/jwk/dist/util.js
+var isDefined3 = (i) => i !== void 0;
+var preferredOrderCmp3 = (order) => (a, b) => {
+  const aIdx = order.indexOf(a);
+  const bIdx = order.indexOf(b);
+  if (aIdx === bIdx)
+    return 0;
+  if (aIdx === -1)
+    return 1;
+  if (bIdx === -1)
+    return -1;
+  return aIdx - bIdx;
+};
+function matchesAny3(value) {
+  return value == null ? (v) => true : Array.isArray(value) ? (v) => value.includes(v) : (v) => v === value;
+}
+var cachedGetter3 = (target, _context) => {
+  return function() {
+    const value = target.call(this);
+    Object.defineProperty(this, target.name, {
+      get: () => value,
+      enumerable: true,
+      configurable: true
+    });
+    return value;
+  };
+};
+var decoder4 = new TextDecoder();
+function parseB64uJson3(input) {
+  const inputBytes = base64url.baseDecode(input);
+  const json = decoder4.decode(inputBytes);
+  return JSON.parse(json);
+}
+var jwtCharsRefinement3 = (data, ctx) => {
+  let char;
+  for (let i = 0; i < data.length; i++) {
+    char = data.charCodeAt(i);
+    if (
+      // Base64 URL encoding (most frequent)
+      65 <= char && char <= 90 || // A-Z
+      97 <= char && char <= 122 || // a-z
+      48 <= char && char <= 57 || // 0-9
+      char === 45 || // -
+      char === 95 || // _
+      // Boundary (least frequent, check last)
+      char === 46
+    ) {
+    } else {
+      const invalidChar = String.fromCodePoint(data.codePointAt(i));
+      return ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `Invalid character "${invalidChar}" in JWT at position ${i}`
+      });
+    }
+  }
+};
+var segmentedStringRefinementFactory3 = (count, minPartLength = 2) => {
+  if (!Number.isFinite(count) || count < 1 || (count | 0) !== count) {
+    throw new TypeError(`Count must be a natural number (got ${count})`);
+  }
+  const minTotalLength = count * minPartLength + (count - 1);
+  const errorPrefix = `Invalid JWT format`;
+  return (data, ctx) => {
+    if (data.length < minTotalLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too short`
+      });
+      return false;
+    }
+    let currentStart = 0;
+    for (let i = 0; i < count - 1; i++) {
+      const nextDot = data.indexOf(".", currentStart);
+      if (nextDot === -1) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: expected ${count} segments, got ${i + 1}`
+        });
+        return false;
+      }
+      if (nextDot - currentStart < minPartLength) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: segment ${i + 1} is too short`
+        });
+        return false;
+      }
+      currentStart = nextDot + 1;
+    }
+    if (data.indexOf(".", currentStart) !== -1) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too many segments`
+      });
+      return false;
+    }
+    if (data.length - currentStart < minPartLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: last segment is too short`
+      });
+      return false;
+    }
+    return true;
+  };
+};
+function isLastOccurrence3(v, i, arr) {
+  return arr.indexOf(v, i + 1) === -1;
+}
+
+// node_modules/@atproto/jwk/dist/jwk.js
+var PUBLIC_KEY_USAGE3 = ["verify", "encrypt", "wrapKey"];
+var publicKeyUsageSchema3 = external_exports.enum(PUBLIC_KEY_USAGE3);
+function isPublicKeyUsage3(usage) {
+  return PUBLIC_KEY_USAGE3.includes(usage);
+}
+function isSigKeyUsage3(v) {
+  return v === "verify";
+}
+function isEncKeyUsage3(v) {
+  return v === "encrypt" || v === "wrapKey";
+}
+var PRIVATE_KEY_USAGE3 = [
+  "sign",
+  "decrypt",
+  "unwrapKey",
+  "deriveKey",
+  "deriveBits"
+];
+var privateKeyUsageSchema3 = external_exports.enum(PRIVATE_KEY_USAGE3);
+function isPrivateKeyUsage3(usage) {
+  return PRIVATE_KEY_USAGE3.includes(usage);
+}
+var KEY_USAGE3 = [...PRIVATE_KEY_USAGE3, ...PUBLIC_KEY_USAGE3];
+var keyUsageSchema3 = external_exports.enum(KEY_USAGE3);
+var jwkBaseSchema3 = external_exports.object({
+  kty: external_exports.string().min(1),
+  alg: external_exports.string().min(1).optional(),
+  kid: external_exports.string().min(1).optional(),
+  use: external_exports.enum(["sig", "enc"]).optional(),
+  key_ops: external_exports.array(keyUsageSchema3).min(1, { message: "At least one key usage must be specified" }).refine((ops) => ops.every(isLastOccurrence3), {
+    message: "key_ops must not contain duplicates"
+  }).optional(),
+  x5c: external_exports.array(external_exports.string()).optional(),
+  // X.509 Certificate Chain
+  x5t: external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-1 Thumbprint
+  "x5t#S256": external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-256 Thumbprint
+  x5u: external_exports.string().url().optional(),
+  // X.509 URL
+  // https://www.w3.org/TR/webcrypto/
+  ext: external_exports.boolean().optional(),
+  // Extractable
+  // Federation Historical Keys Response
+  // https://openid.net/specs/openid-federation-1_0.html#name-federation-historical-keys-res
+  iat: external_exports.number().int().optional(),
+  // Issued At (timestamp)
+  exp: external_exports.number().int().optional(),
+  // Expiration Time (timestamp)
+  nbf: external_exports.number().int().optional(),
+  // Not Before (timestamp)
+  revoked: external_exports.object({
+    revoked_at: external_exports.number().int(),
+    reason: external_exports.string().optional()
+  }).optional()
+});
+var jwkRsaKeySchema3 = jwkBaseSchema3.extend({
+  kty: external_exports.literal("RSA"),
+  alg: external_exports.enum(["RS256", "RS384", "RS512", "PS256", "PS384", "PS512"]).optional(),
+  n: external_exports.string().min(1),
+  // Modulus
+  e: external_exports.string().min(1),
+  // Exponent
+  d: external_exports.string().min(1).optional(),
+  // Private Exponent
+  p: external_exports.string().min(1).optional(),
+  // First Prime Factor
+  q: external_exports.string().min(1).optional(),
+  // Second Prime Factor
+  dp: external_exports.string().min(1).optional(),
+  // First Factor CRT Exponent
+  dq: external_exports.string().min(1).optional(),
+  // Second Factor CRT Exponent
+  qi: external_exports.string().min(1).optional(),
+  // First CRT Coefficient
+  oth: external_exports.array(external_exports.object({
+    r: external_exports.string().optional(),
+    d: external_exports.string().optional(),
+    t: external_exports.string().optional()
+  })).min(1).optional()
+  // Other Primes Info
+});
+var jwkEcKeySchema3 = jwkBaseSchema3.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256", "ES384", "ES512"]).optional(),
+  crv: external_exports.enum(["P-256", "P-384", "P-521"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkEcSecp256k1KeySchema3 = jwkBaseSchema3.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256K"]).optional(),
+  crv: external_exports.enum(["secp256k1"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkOkpKeySchema3 = jwkBaseSchema3.extend({
+  kty: external_exports.literal("OKP"),
+  alg: external_exports.enum(["EdDSA"]).optional(),
+  crv: external_exports.enum(["Ed25519", "Ed448"]),
+  x: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkSymKeySchema3 = jwkBaseSchema3.extend({
+  kty: external_exports.literal("oct"),
+  // Octet Sequence (used to represent symmetric keys)
+  alg: external_exports.enum(["HS256", "HS384", "HS512"]).optional(),
+  k: external_exports.string()
+  // Key Value (base64url encoded)
+});
+var jwkSchema3 = external_exports.union([
+  jwkRsaKeySchema3,
+  jwkEcKeySchema3,
+  jwkEcSecp256k1KeySchema3,
+  jwkOkpKeySchema3,
+  jwkSymKeySchema3
+]).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.2
+  // > The "use" (public key use) parameter identifies the intended use of the
+  // > public key
+  (k) => k.use == null || isPublicJwk3(k),
+  {
+    message: '"use" can only be used with public keys',
+    path: ["use"]
+  }
+).refine((k) => !k.key_ops?.some(isPrivateKeyUsage3) || isPrivateJwk3(k), {
+  message: "private key usage not allowed for public keys",
+  path: ["key_ops"]
+}).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.3
+  // > The "use" and "key_ops" JWK members SHOULD NOT be used together;
+  // > however, if both are used, the information they convey MUST be
+  // > consistent.
+  (k) => k.use == null || k.key_ops == null || k.use === "sig" && k.key_ops.every(isSigKeyUsage3) || k.use === "enc" && k.key_ops.every(isEncKeyUsage3),
+  {
+    message: '"key_ops" must be consistent with "use"',
+    path: ["key_ops"]
+  }
+);
+var jwkPubSchema3 = jwkSchema3.refine(hasKid3, {
+  message: '"kid" is required',
+  path: ["kid"]
+}).refine(isPublicJwk3, {
+  message: "private key not allowed"
+}).refine((k) => !k.key_ops || k.key_ops.every(isPublicKeyUsage3), {
+  message: '"key_ops" must not contain private key usage for public keys',
+  path: ["key_ops"]
+});
+var jwkPrivateSchema3 = jwkSchema3.refine(isPrivateJwk3, {
+  message: "private key required"
+});
+function hasKid3(jwk) {
+  return "kid" in jwk && jwk.kid != null;
+}
+function hasSharedSecretJwk3(jwk) {
+  return "k" in jwk && jwk.k != null;
+}
+function hasPrivateSecretJwk3(jwk) {
+  return "d" in jwk && jwk.d != null;
+}
+function isPrivateJwk3(jwk) {
+  return hasPrivateSecretJwk3(jwk) || hasSharedSecretJwk3(jwk);
+}
+function isPublicJwk3(jwk) {
+  return !hasPrivateSecretJwk3(jwk) && !hasSharedSecretJwk3(jwk);
+}
+
+// node_modules/@atproto/jwk/dist/alg.js
+var { process: process4 } = globalThis;
+var IS_NODE_RUNTIME3 = typeof process4 !== "undefined" && typeof process4?.versions?.node === "string";
+function* jwkAlgorithms3(jwk) {
+  if (typeof jwk.alg === "string") {
+    yield jwk.alg;
+    return;
+  }
+  switch (jwk.kty) {
+    case "EC": {
+      if (jwkSupportsEnc3(jwk)) {
+        yield "ECDH-ES";
+        yield "ECDH-ES+A128KW";
+        yield "ECDH-ES+A192KW";
+        yield "ECDH-ES+A256KW";
+      }
+      if (jwkSupportsSig3(jwk)) {
+        const crv = "crv" in jwk ? jwk.crv : void 0;
+        switch (crv) {
+          case "P-256":
+          case "P-384":
+            yield `ES${crv.slice(-3)}`;
+            break;
+          case "P-521":
+            yield "ES512";
+            break;
+          case "secp256k1":
+            if (IS_NODE_RUNTIME3)
+              yield "ES256K";
+            break;
+          default:
+            throw new JwkError3(`Unsupported crv "${crv}"`);
+        }
+      }
+      return;
+    }
+    case "OKP": {
+      if (!jwk.use)
+        throw new JwkError3('Missing "use" Parameter value');
+      yield "ECDH-ES";
+      yield "ECDH-ES+A128KW";
+      yield "ECDH-ES+A192KW";
+      yield "ECDH-ES+A256KW";
+      return;
+    }
+    case "RSA": {
+      if (jwkSupportsEnc3(jwk)) {
+        yield "RSA-OAEP";
+        yield "RSA-OAEP-256";
+        yield "RSA-OAEP-384";
+        yield "RSA-OAEP-512";
+        if (IS_NODE_RUNTIME3)
+          yield "RSA1_5";
+      }
+      if (jwkSupportsSig3(jwk)) {
+        yield "PS256";
+        yield "PS384";
+        yield "PS512";
+        yield "RS256";
+        yield "RS384";
+        yield "RS512";
+      }
+      return;
+    }
+    case "oct": {
+      if (jwkSupportsEnc3(jwk)) {
+        yield "A128GCMKW";
+        yield "A192GCMKW";
+        yield "A256GCMKW";
+        yield "A128KW";
+        yield "A192KW";
+        yield "A256KW";
+      }
+      if (jwkSupportsSig3(jwk)) {
+        yield "HS256";
+        yield "HS384";
+        yield "HS512";
+      }
+      return;
+    }
+    default:
+      throw new JwkError3(`Unsupported kty "${jwk.kty}"`);
+  }
+}
+function jwkSupportsEnc3(jwk) {
+  return jwk.key_ops?.some(isEncKeyUsage3) ?? (jwk.use == null || jwk.use === "enc");
+}
+function jwkSupportsSig3(jwk) {
+  return jwk.key_ops?.some(isSigKeyUsage3) ?? (jwk.use == null || jwk.use === "sig");
+}
+
+// node_modules/@atproto/jwk/dist/jwks.js
+var jwksSchema3 = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkSchema3.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+var jwksPubSchema3 = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkPubSchema3.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+
+// node_modules/@atproto/jwk/dist/jwt.js
+var signedJwtSchema3 = external_exports.string().superRefine(jwtCharsRefinement3).superRefine(segmentedStringRefinementFactory3(3));
+var unsignedJwtSchema3 = external_exports.string().superRefine(jwtCharsRefinement3).superRefine(segmentedStringRefinementFactory3(2));
+var jwtHeaderSchema3 = external_exports.object({
+  /** "alg" (Algorithm) Header Parameter */
+  alg: external_exports.string(),
+  /** "jku" (JWK Set URL) Header Parameter */
+  jku: external_exports.string().url().optional(),
+  /** "jwk" (JSON Web Key) Header Parameter */
+  jwk: external_exports.object({
+    kty: external_exports.string(),
+    crv: external_exports.string().optional(),
+    x: external_exports.string().optional(),
+    y: external_exports.string().optional(),
+    e: external_exports.string().optional(),
+    n: external_exports.string().optional()
+  }).optional(),
+  /** "kid" (Key ID) Header Parameter */
+  kid: external_exports.string().optional(),
+  /** "x5u" (X.509 URL) Header Parameter */
+  x5u: external_exports.string().optional(),
+  /** "x5c" (X.509 Certificate Chain) Header Parameter */
+  x5c: external_exports.array(external_exports.string()).optional(),
+  /** "x5t" (X.509 Certificate SHA-1 Thumbprint) Header Parameter */
+  x5t: external_exports.string().optional(),
+  /** "x5t#S256" (X.509 Certificate SHA-256 Thumbprint) Header Parameter */
+  "x5t#S256": external_exports.string().optional(),
+  /** "typ" (Type) Header Parameter */
+  typ: external_exports.string().optional(),
+  /** "cty" (Content Type) Header Parameter */
+  cty: external_exports.string().optional(),
+  /** "crit" (Critical) Header Parameter */
+  crit: external_exports.array(external_exports.string()).optional()
+}).passthrough();
+var htuSchema3 = external_exports.string().superRefine((value, ctx) => {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "http:" && url.protocol !== "https:") {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Only http: and https: protocols are allowed"
+      });
+    }
+    if (url.username || url.password) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Credentials not allowed"
+      });
+    }
+    if (url.search) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Query string not allowed"
+      });
+    }
+    if (url.hash) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Fragment not allowed"
+      });
+    }
+  } catch (err) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.invalid_string,
+      validation: "url"
+    });
+  }
+  return value;
+});
+var jwtPayloadSchema3 = external_exports.object({
+  iss: external_exports.string().optional(),
+  aud: external_exports.union([external_exports.string(), external_exports.array(external_exports.string()).nonempty()]).optional(),
+  sub: external_exports.string().optional(),
+  exp: external_exports.number().int().optional(),
+  nbf: external_exports.number().int().optional(),
+  iat: external_exports.number().int().optional(),
+  jti: external_exports.string().optional(),
+  htm: external_exports.string().optional(),
+  htu: htuSchema3.optional(),
+  ath: external_exports.string().optional(),
+  acr: external_exports.string().optional(),
+  azp: external_exports.string().optional(),
+  amr: external_exports.array(external_exports.string()).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc7800
+  cnf: external_exports.object({
+    kid: external_exports.string().optional(),
+    // Key ID
+    jwk: jwkPubSchema3.optional(),
+    // JWK
+    jwe: external_exports.string().optional(),
+    // Encrypted key
+    jku: external_exports.string().url().optional(),
+    // JWK Set URI ("kid" should also be provided)
+    // https://datatracker.ietf.org/doc/html/rfc9449#section-6.1
+    jkt: external_exports.string().optional(),
+    // https://datatracker.ietf.org/doc/html/rfc8705
+    "x5t#S256": external_exports.string().optional(),
+    // X.509 Certificate SHA-256 Thumbprint
+    // https://datatracker.ietf.org/doc/html/rfc9203
+    osc: external_exports.string().optional()
+    // OSCORE_Input_Material carrying the parameters for using OSCORE per-message security with implicit key confirmation
+  }).optional(),
+  client_id: external_exports.string().optional(),
+  scope: external_exports.string().optional(),
+  nonce: external_exports.string().optional(),
+  at_hash: external_exports.string().optional(),
+  c_hash: external_exports.string().optional(),
+  s_hash: external_exports.string().optional(),
+  auth_time: external_exports.number().int().optional(),
+  // https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims
+  // OpenID: "profile" scope
+  name: external_exports.string().optional(),
+  family_name: external_exports.string().optional(),
+  given_name: external_exports.string().optional(),
+  middle_name: external_exports.string().optional(),
+  nickname: external_exports.string().optional(),
+  preferred_username: external_exports.string().optional(),
+  gender: external_exports.string().optional(),
+  // OpenID only defines "male" and "female" without forbidding other values
+  picture: external_exports.string().url().optional(),
+  profile: external_exports.string().url().optional(),
+  website: external_exports.string().url().optional(),
+  birthdate: external_exports.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),
+  zoneinfo: external_exports.string().regex(/^[A-Za-z0-9_/]+$/).optional(),
+  locale: external_exports.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),
+  updated_at: external_exports.number().int().optional(),
+  // OpenID: "email" scope
+  email: external_exports.string().optional(),
+  email_verified: external_exports.boolean().optional(),
+  // OpenID: "phone" scope
+  phone_number: external_exports.string().optional(),
+  phone_number_verified: external_exports.boolean().optional(),
+  // OpenID: "address" scope
+  // https://openid.net/specs/openid-connect-core-1_0.html#AddressClaim
+  address: external_exports.object({
+    formatted: external_exports.string().optional(),
+    street_address: external_exports.string().optional(),
+    locality: external_exports.string().optional(),
+    region: external_exports.string().optional(),
+    postal_code: external_exports.string().optional(),
+    country: external_exports.string().optional()
+  }).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9396#section-14.2
+  authorization_details: external_exports.array(external_exports.object({
+    type: external_exports.string(),
+    // https://datatracker.ietf.org/doc/html/rfc9396#section-2.2
+    locations: external_exports.array(external_exports.string()).optional(),
+    actions: external_exports.array(external_exports.string()).optional(),
+    datatypes: external_exports.array(external_exports.string()).optional(),
+    identifier: external_exports.string().optional(),
+    privileges: external_exports.array(external_exports.string()).optional()
+  }).passthrough()).optional()
+}).passthrough();
+
+// node_modules/@atproto/jwk/dist/jwt-decode.js
+function unsafeDecodeJwt3(jwt) {
+  const { 0: headerEnc, 1: payloadEnc, length } = jwt.split(".");
+  if (length > 3 || length < 2) {
+    throw new JwtVerifyError3(void 0, ERR_JWT_INVALID3);
+  }
+  const header = jwtHeaderSchema3.parse(parseB64uJson3(headerEnc));
+  if (length === 2 && header?.alg !== "none") {
+    throw new JwtVerifyError3(void 0, ERR_JWT_INVALID3);
+  }
+  const payload = jwtPayloadSchema3.parse(parseB64uJson3(payloadEnc));
+  return { header, payload };
+}
+
+// node_modules/@atproto/jwk/dist/key.js
+var __runInitializers5 = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate5 = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var Key3 = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_isPrivate_decorators;
+  let _get_isSymetric_decorators;
+  let _get_publicJwk_decorators;
+  let _get_bareJwk_decorators;
+  let _get_algorithms_decorators;
+  return class Key {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      _get_isPrivate_decorators = [cachedGetter3];
+      _get_isSymetric_decorators = [cachedGetter3];
+      _get_publicJwk_decorators = [cachedGetter3];
+      _get_bareJwk_decorators = [cachedGetter3];
+      _get_algorithms_decorators = [cachedGetter3];
+      __esDecorate5(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate5(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate5(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate5(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate5(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(jwk) {
+      this.jwk = (__runInitializers5(this, _instanceExtraInitializers), jwk);
+    }
+    get isPrivate() {
+      return isPrivateJwk3(this.jwk);
+    }
+    get isSymetric() {
+      return hasSharedSecretJwk3(this.jwk);
+    }
+    get privateJwk() {
+      if (!this.isPrivate)
+        return void 0;
+      return this.jwk;
+    }
+    get publicJwk() {
+      if (this.isSymetric)
+        return void 0;
+      if (!this.isPrivate)
+        return this.jwk;
+      const validated = jwkPubSchema3.safeParse({
+        ...this.jwk,
+        d: void 0,
+        k: void 0,
+        use: void 0,
+        key_ops: buildPublicKeyOps3(this.keyOps) ?? PUBLIC_KEY_USAGE3
+      });
+      if (!validated.success)
+        return void 0;
+      return Object.freeze(validated.data);
+    }
+    get bareJwk() {
+      if (this.isSymetric)
+        return void 0;
+      const { kty, crv, e, n, x, y } = this.jwk;
+      return Object.freeze(jwkSchema3.parse({ crv, e, kty, n, x, y }));
+    }
+    /**
+     * @note Only defined on public keys
+     */
+    get use() {
+      return this.jwk.use;
+    }
+    get keyOps() {
+      return this.jwk.key_ops;
+    }
+    /**
+     * The (forced) algorithm to use. If not provided, the key will be usable with
+     * any of the algorithms in {@link algorithms}.
+     *
+     * @see {@link https://datatracker.ietf.org/doc/html/rfc7518#section-3.1 | "alg" (Algorithm) Header Parameter Values for JWS}
+     */
+    get alg() {
+      return this.jwk.alg;
+    }
+    get kid() {
+      return this.jwk.kid;
+    }
+    get crv() {
+      return this.jwk.crv;
+    }
+    /**
+     * All the algorithms that this key can be used with. If `alg` is provided,
+     * this set will only contain that algorithm.
+     */
+    get algorithms() {
+      return Object.freeze(Array.from(jwkAlgorithms3(this.jwk)));
+    }
+    get isRevoked() {
+      return this.jwk.revoked != null;
+    }
+    isActive(options) {
+      if (!options?.allowRevoked && this.isRevoked)
+        return false;
+      const tolerance = options?.clockTolerance ?? 0;
+      if (tolerance !== Infinity) {
+        const now = options?.currentDate?.getTime() ?? Date.now();
+        const { exp, nbf } = this.jwk;
+        if (nbf != null && !(now >= nbf * 1e3 - tolerance))
+          return false;
+        if (exp != null && !(now < exp * 1e3 + tolerance))
+          return false;
+      }
+      return true;
+    }
+    matches(opts) {
+      if (opts.kid != null) {
+        const matchesKid = Array.isArray(opts.kid) ? this.kid != null && opts.kid.includes(this.kid) : this.kid === opts.kid;
+        if (!matchesKid)
+          return false;
+      }
+      if (opts.alg != null) {
+        const matchesAlg = Array.isArray(opts.alg) ? opts.alg.some((a) => this.algorithms.includes(a)) : this.algorithms.includes(opts.alg);
+        if (!matchesAlg)
+          return false;
+      }
+      if (opts.usage != null) {
+        const matchesOps = this.keyOps == null || this.keyOps.includes(opts.usage) || // @NOTE Because this.jwk represents the private key (typically used for
+        // private operations), the public counterpart operations are allowed.
+        opts.usage === "verify" && this.keyOps.includes("sign") || opts.usage === "encrypt" && this.keyOps.includes("decrypt") || opts.usage === "wrapKey" && this.keyOps.includes("unwrapKey");
+        if (!matchesOps)
+          return false;
+        const matchesUse = this.use == null || this.use === "sig" && isSigKeyUsage3(opts.usage) || this.use === "enc" && isEncKeyUsage3(opts.usage);
+        if (!matchesUse)
+          return false;
+        const matchesKeyType = this.isPrivate || isPublicKeyUsage3(opts.usage);
+        if (!matchesKeyType)
+          return false;
+      }
+      return true;
+    }
+  };
+})();
+function buildPublicKeyOps3(keyUsages) {
+  if (keyUsages == null)
+    return void 0;
+  const publicOps = new Set(keyUsages.filter(isPublicKeyUsage3));
+  if (keyUsages.includes("sign"))
+    publicOps.add("verify");
+  if (keyUsages.includes("decrypt"))
+    publicOps.add("encrypt");
+  if (keyUsages.includes("unwrapKey"))
+    publicOps.add("wrapKey");
+  return Array.from(publicOps);
+}
+
+// node_modules/@atproto/jwk/dist/keyset.js
+var __runInitializers6 = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate6 = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var extractPrivateJwk3 = (key) => key.privateJwk;
+var extractPublicJwk3 = (key) => key.publicJwk;
+var Keyset3 = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_signAlgorithms_decorators;
+  let _get_publicJwks_decorators;
+  let _get_privateJwks_decorators;
+  return class Keyset5 {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      __esDecorate6(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate6(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate6(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+      // Prefer elliptic curve algorithms
+      "EdDSA",
+      "ES256K",
+      "ES256",
+      // https://datatracker.ietf.org/doc/html/rfc7518#section-3.5
+      "PS256",
+      "PS384",
+      "PS512",
+      "HS256",
+      "HS384",
+      "HS512"
+    ]) {
+      this.preferredSigningAlgorithms = (__runInitializers6(this, _instanceExtraInitializers), preferredSigningAlgorithms);
+      const keys = [];
+      const keyIds = /* @__PURE__ */ new Set();
+      for (const key of iterable) {
+        if (!key)
+          continue;
+        keys.push(key);
+        if (key.kid) {
+          if (keyIds.has(key.kid))
+            throw new JwkError3(`Duplicate key: ${key.kid}`);
+          else
+            keyIds.add(key.kid);
+        }
+      }
+      this.keys = Object.freeze(keys);
+    }
+    get size() {
+      return this.keys.length;
+    }
+    get signAlgorithms() {
+      const algorithms = /* @__PURE__ */ new Set();
+      for (const key of this) {
+        if (key.use !== "sig")
+          continue;
+        for (const alg of key.algorithms) {
+          algorithms.add(alg);
+        }
+      }
+      return Object.freeze([...algorithms].sort(preferredOrderCmp3(this.preferredSigningAlgorithms)));
+    }
+    get publicJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPublicJwk3).filter(isDefined3))
+      });
+    }
+    get privateJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPrivateJwk3).filter(isDefined3))
+      });
+    }
+    has(kid) {
+      return this.keys.some((key) => key.kid === kid);
+    }
+    get(options) {
+      const key = this.find(options);
+      if (key)
+        return key;
+      throw new JwkError3(`Key not found ${options.kid ?? options.alg ?? options.usage ?? "<unknown>"}`, ERR_JWK_NOT_FOUND3);
+    }
+    find(options) {
+      for (const key of this.list(options)) {
+        return key;
+      }
+      return void 0;
+    }
+    *list(options) {
+      for (const key of this) {
+        if (key.isActive(options) && key.matches(options)) {
+          yield key;
+        }
+      }
+    }
+    findPrivateKey({ kid, alg, usage, ...options }) {
+      const matchingKeys = [];
+      if (Array.isArray(alg) && alg.length === 1)
+        alg = alg[0];
+      for (const key of this.list({ ...options, kid, alg, usage })) {
+        if (typeof alg === "string")
+          return { key, alg };
+        matchingKeys.push(key);
+      }
+      const isAllowedAlg = matchesAny3(alg);
+      const candidates = matchingKeys.map((key) => [key, key.algorithms.filter(isAllowedAlg)]);
+      for (const prefAlg of this.preferredSigningAlgorithms) {
+        for (const [matchingKey, matchingAlgs] of candidates) {
+          if (matchingAlgs.includes(prefAlg)) {
+            return { key: matchingKey, alg: prefAlg };
+          }
+        }
+      }
+      for (const [matchingKey, matchingAlgs] of candidates) {
+        for (const alg2 of matchingAlgs) {
+          return { key: matchingKey, alg: alg2 };
+        }
+      }
+      throw new JwkError3(`No private key found for ${kid || alg || usage}`, ERR_JWK_NOT_FOUND3);
+    }
+    [(_get_signAlgorithms_decorators = [cachedGetter3], _get_publicJwks_decorators = [cachedGetter3], _get_privateJwks_decorators = [cachedGetter3], Symbol.iterator)]() {
+      return this.keys.values();
+    }
+    async createJwt({ alg: sAlg, kid: sKid, ...header }, payload) {
+      try {
+        const { key, alg } = this.findPrivateKey({
+          alg: sAlg,
+          kid: sKid,
+          usage: "sign",
+          allowRevoked: false
+          // For explicitness (default value is false)
+        });
+        const protectedHeader = { ...header, alg, kid: key.kid };
+        if (typeof payload === "function") {
+          payload = await payload(protectedHeader, key);
+        }
+        return await key.createJwt(protectedHeader, payload);
+      } catch (err) {
+        throw JwtCreateError3.from(err);
+      }
+    }
+    async verifyJwt(token, options) {
+      const { header } = unsafeDecodeJwt3(token);
+      const { kid, alg } = header;
+      const errors = [];
+      for (const key of this.list({ ...options, kid, alg, usage: "verify" })) {
+        try {
+          const result = await key.verifyJwt(token, options);
+          return { ...result, key };
+        } catch (err) {
+          errors.push(err);
+        }
+      }
+      switch (errors.length) {
+        case 0:
+          throw new JwtVerifyError3("No key matched", ERR_JWKS_NO_MATCHING_KEY3);
+        case 1:
+          throw JwtVerifyError3.from(errors[0], ERR_JWT_INVALID3);
+        default:
+          throw JwtVerifyError3.from(errors, ERR_JWT_INVALID3);
+      }
+    }
+    toJSON() {
+      return structuredClone(this.publicJwks);
+    }
+  };
+})();
+
+// node_modules/@atproto-labs/identity-resolver/dist/constants.js
+var HANDLE_INVALID = "handle.invalid";
+
+// node_modules/@atproto-labs/identity-resolver/dist/identity-resolver-error.js
+var IdentityResolverError = class extends Error {
+  constructor() {
+    super(...arguments);
+    this.name = "IdentityResolverError";
+  }
+};
+
+// node_modules/@atproto-labs/identity-resolver/dist/util.js
+function extractAtprotoHandle(document2) {
+  if (document2.alsoKnownAs) {
+    for (const h of document2.alsoKnownAs) {
+      if (h.startsWith("at://")) {
+        return h.slice(5);
+      }
+    }
+  }
+  return void 0;
+}
+function extractNormalizedHandle(document2) {
+  const handle = extractAtprotoHandle(document2);
+  if (!handle)
+    return void 0;
+  return asNormalizedHandle(handle);
+}
+function asNormalizedHandle(input) {
+  const handle = normalizeHandle(input);
+  return isValidHandle(handle) ? handle : void 0;
+}
+function normalizeHandle(handle) {
+  return handle.toLowerCase();
+}
+function isValidHandle(handle) {
+  return handle.length > 0 && handle.length < 254 && /^([a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?$/.test(handle);
+}
+
+// node_modules/@atproto-labs/identity-resolver/dist/atproto-identity-resolver.js
+var AtprotoIdentityResolver = class {
+  constructor(didResolver, handleResolver) {
+    this.didResolver = didResolver;
+    this.handleResolver = handleResolver;
+  }
+  async resolve(input, options) {
+    return isAtprotoDid(input) ? this.resolveFromDid(input, options) : this.resolveFromHandle(input, options);
+  }
+  async resolveFromDid(did, options) {
+    const document2 = await this.getDocumentFromDid(did, options);
+    options?.signal?.throwIfAborted();
+    const handle = extractNormalizedHandle(document2);
+    const resolvedDid = handle ? await this.handleResolver.resolve(handle, options).catch(() => void 0) : void 0;
+    return {
+      did: document2.id,
+      didDoc: document2,
+      handle: handle && resolvedDid === did ? handle : HANDLE_INVALID
+    };
+  }
+  async resolveFromHandle(handle, options) {
+    const document2 = await this.getDocumentFromHandle(handle, options);
+    return {
+      did: document2.id,
+      didDoc: document2,
+      handle: extractNormalizedHandle(document2) || HANDLE_INVALID
+    };
+  }
+  async getDocumentFromDid(did, options) {
+    return this.didResolver.resolve(did, options);
+  }
+  async getDocumentFromHandle(input, options) {
+    const handle = asNormalizedHandle(input);
+    if (!handle) {
+      throw new IdentityResolverError(`Invalid handle "${input}" provided.`);
+    }
+    const did = await this.handleResolver.resolve(handle, options);
+    if (!did) {
+      throw new IdentityResolverError(`Handle "${handle}" does not resolve to a DID`);
+    }
+    options?.signal?.throwIfAborted();
+    const document2 = await this.didResolver.resolve(did, options);
+    if (handle !== extractNormalizedHandle(document2)) {
+      throw new IdentityResolverError(`Did document for "${did}" does not include the handle "${handle}"`);
+    }
+    return document2;
+  }
+};
+
+// node_modules/@atproto-labs/identity-resolver/dist/create-identity-resolver.js
+function createIdentityResolver(options) {
+  if ("identityResolver" in options && options.identityResolver != null) {
+    return options.identityResolver;
+  }
+  if ("handleResolver" in options && options.handleResolver != null) {
+    const didResolver = createDidResolver(options);
+    const handleResolver = createHandleResolver(options);
+    return new AtprotoIdentityResolver(didResolver, handleResolver);
+  }
+  throw new TypeError("identityResolver or handleResolver option is required");
+}
+
+// node_modules/@atproto/oauth-types/dist/constants.js
+var CLIENT_ASSERTION_TYPE_JWT_BEARER = "urn:ietf:params:oauth:client-assertion-type:jwt-bearer";
+
+// node_modules/@atproto/oauth-types/dist/util.js
+var canParseUrl = URL.canParse?.bind(URL) ?? // URL.canParse is not available in Node.js < 18.7.0
+((urlStr) => {
+  try {
+    new URL(urlStr);
+    return true;
+  } catch {
+    return false;
+  }
+});
+function isHostnameIP(hostname) {
+  if (hostname.match(/^\d+\.\d+\.\d+\.\d+$/))
+    return true;
+  if (hostname.startsWith("[") && hostname.endsWith("]"))
+    return true;
+  return false;
+}
+function isLoopbackHost(host) {
+  return host === "localhost" || host === "127.0.0.1" || host === "[::1]";
+}
+function isLocalHostname(hostname) {
+  const parts = hostname.split(".");
+  if (parts.length < 2)
+    return true;
+  const tld = parts.at(-1).toLowerCase();
+  return tld === "test" || tld === "local" || tld === "localhost" || tld === "invalid" || tld === "example";
+}
+function extractUrlPath(url) {
+  const endOfProtocol = url.startsWith("https://") ? 8 : url.startsWith("http://") ? 7 : -1;
+  if (endOfProtocol === -1) {
+    throw new TypeError('URL must use the "https:" or "http:" protocol');
+  }
+  const hashIdx = url.indexOf("#", endOfProtocol);
+  const questionIdx = url.indexOf("?", endOfProtocol);
+  const queryStrIdx = questionIdx !== -1 && (hashIdx === -1 || questionIdx < hashIdx) ? questionIdx : -1;
+  const pathEnd = hashIdx === -1 ? queryStrIdx === -1 ? url.length : queryStrIdx : queryStrIdx === -1 ? hashIdx : Math.min(hashIdx, queryStrIdx);
+  const slashIdx = url.indexOf("/", endOfProtocol);
+  const pathStart = slashIdx === -1 || slashIdx > pathEnd ? pathEnd : slashIdx;
+  if (endOfProtocol === pathStart) {
+    throw new TypeError("URL must contain a host");
+  }
+  return url.substring(pathStart, pathEnd);
+}
+var jsonObjectPreprocess = (val) => {
+  if (typeof val === "string" && val.startsWith("{") && val.endsWith("}")) {
+    try {
+      return JSON.parse(val);
+    } catch {
+      return val;
+    }
+  }
+  return val;
+};
+var numberPreprocess = (val) => {
+  if (typeof val === "string") {
+    const number = Number(val);
+    if (!Number.isNaN(number))
+      return number;
+  }
+  return val;
+};
+var isSpaceSeparatedValue = (value, input) => {
+  if (value.length === 0)
+    throw new TypeError("Value cannot be empty");
+  if (value.includes(" "))
+    throw new TypeError("Value cannot contain spaces");
+  const inputLength = input.length;
+  const valueLength = value.length;
+  if (inputLength < valueLength)
+    return false;
+  let idx = input.indexOf(value);
+  let idxEnd;
+  while (idx !== -1) {
+    idxEnd = idx + valueLength;
+    if (
+      // at beginning or preceded by space
+      (idx === 0 || input.charCodeAt(idx - 1) === 32) && // at end or followed by space
+      (idxEnd === inputLength || input.charCodeAt(idxEnd) === 32)
+    ) {
+      return true;
+    }
+    idx = input.indexOf(value, idxEnd + 1);
+  }
+  return false;
+};
+
+// node_modules/@atproto/oauth-types/dist/uri.js
+var dangerousUriSchema = external_exports.string().refine((data) => data.includes(":") && canParseUrl(data), {
+  message: "Invalid URL"
+});
+var loopbackUriSchema = dangerousUriSchema.superRefine((value, ctx) => {
+  if (!value.startsWith("http://")) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: 'URL must use the "http:" protocol'
+    });
+    return false;
+  }
+  const url = new URL(value);
+  if (!isLoopbackHost(url.hostname)) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: 'URL must use "localhost", "127.0.0.1" or "[::1]" as hostname'
+    });
+    return false;
+  }
+  return true;
+});
+var httpsUriSchema = dangerousUriSchema.superRefine((value, ctx) => {
+  if (!value.startsWith("https://")) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: 'URL must use the "https:" protocol'
+    });
+    return false;
+  }
+  const url = new URL(value);
+  if (isLoopbackHost(url.hostname)) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: "https: URL must not use a loopback host"
+    });
+    return false;
+  }
+  if (isHostnameIP(url.hostname)) {
+  } else {
+    if (!url.hostname.includes(".")) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: "Domain name must contain at least two segments"
+      });
+      return false;
+    }
+    if (url.hostname.endsWith(".local")) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: 'Domain name must not end with ".local"'
+      });
+      return false;
+    }
+  }
+  return true;
+});
+var webUriSchema = external_exports.string().superRefine((value, ctx) => {
+  if (value.startsWith("http://")) {
+    const result = loopbackUriSchema.safeParse(value);
+    if (!result.success)
+      result.error.issues.forEach(ctx.addIssue, ctx);
+    return result.success;
+  }
+  if (value.startsWith("https://")) {
+    const result = httpsUriSchema.safeParse(value);
+    if (!result.success)
+      result.error.issues.forEach(ctx.addIssue, ctx);
+    return result.success;
+  }
+  ctx.addIssue({
+    code: ZodIssueCode.custom,
+    message: 'URL must use the "http:" or "https:" protocol'
+  });
+  return false;
+});
+var privateUseUriSchema = dangerousUriSchema.superRefine((value, ctx) => {
+  const dotIdx = value.indexOf(".");
+  const colonIdx = value.indexOf(":");
+  if (dotIdx === -1 || colonIdx === -1 || dotIdx > colonIdx) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: 'Private-use URI scheme requires a "." as part of the protocol'
+    });
+    return false;
+  }
+  const url = new URL(value);
+  if (!url.protocol.includes(".")) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: "Invalid private-use URI scheme"
+    });
+    return false;
+  }
+  const uriScheme = url.protocol.slice(0, -1);
+  const urlDomain = uriScheme.split(".").reverse().join(".");
+  if (isLocalHostname(urlDomain)) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: `Private-use URI Scheme redirect URI must not be a local hostname`
+    });
+  }
+  if (url.href.startsWith(`${url.protocol}//`) || url.username || url.password || url.hostname || url.port) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: "Private-Use URI Scheme must be in the form <scheme>:/{path} (notice the single slash!) as per RFC 8252"
+    });
+    return false;
+  }
+  return true;
+});
+
+// node_modules/@atproto/oauth-types/dist/atproto-loopback-client-redirect-uris.js
+var DEFAULT_LOOPBACK_CLIENT_REDIRECT_URIS = Object.freeze([
+  `http://127.0.0.1/`,
+  `http://[::1]/`
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-scope.js
+var OAUTH_SCOPE_REGEXP = /^[\x21\x23-\x5B\x5D-\x7E]+(?: [\x21\x23-\x5B\x5D-\x7E]+)*$/;
+var isOAuthScope = (input) => OAUTH_SCOPE_REGEXP.test(input);
+var oauthScopeSchema = external_exports.string().refine(isOAuthScope, {
+  message: "Invalid OAuth scope"
+});
+
+// node_modules/@atproto/oauth-types/dist/atproto-oauth-scope.js
+var ATPROTO_SCOPE_VALUE = "atproto";
+function isAtprotoOAuthScope(input) {
+  return isOAuthScope(input) && isSpaceSeparatedValue(ATPROTO_SCOPE_VALUE, input);
+}
+var atprotoOAuthScopeSchema = external_exports.string().refine(isAtprotoOAuthScope, {
+  message: "Invalid ATProto OAuth scope"
+});
+var DEFAULT_ATPROTO_OAUTH_SCOPE = ATPROTO_SCOPE_VALUE;
+
+// node_modules/@atproto/oauth-types/dist/oauth-client-id.js
+var oauthClientIdSchema = external_exports.string().min(1);
+
+// node_modules/@atproto/oauth-types/dist/oauth-redirect-uri.js
+var loopbackRedirectURISchema = loopbackUriSchema.superRefine((value, ctx) => {
+  if (value.startsWith("http://localhost")) {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: 'Use of "localhost" hostname is not allowed (RFC 8252), use a loopback IP such as "127.0.0.1" instead'
+    });
+    return false;
+  }
+  return true;
+});
+var oauthLoopbackClientRedirectUriSchema = loopbackRedirectURISchema;
+var oauthRedirectUriSchema = external_exports.string().superRefine((value, ctx) => {
+  if (value.startsWith("https:")) {
+    const result = httpsUriSchema.safeParse(value);
+    if (!result.success)
+      result.error.issues.forEach(ctx.addIssue, ctx);
+    return result.success;
+  } else if (value.startsWith("http:")) {
+    const result = loopbackRedirectURISchema.safeParse(value);
+    if (!result.success)
+      result.error.issues.forEach(ctx.addIssue, ctx);
+    return result.success;
+  } else if (/^[^.:]+(?:\.[^.:]+)+:/.test(value)) {
+    const result = privateUseUriSchema.safeParse(value);
+    if (!result.success)
+      result.error.issues.forEach(ctx.addIssue, ctx);
+    return result.success;
+  } else {
+    ctx.addIssue({
+      code: ZodIssueCode.custom,
+      message: 'URL must use the "https:" or "http:" protocol, or a private-use URI scheme (RFC 8252)'
+    });
+    return false;
+  }
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-client-id-loopback.js
+var LOOPBACK_CLIENT_ID_ORIGIN = "http://localhost";
+var oauthClientIdLoopbackSchema = oauthClientIdSchema.superRefine((input, ctx) => {
+  const result = safeParseOAuthLoopbackClientId(input);
+  if (!result.success) {
+    ctx.addIssue({ code: "custom", message: result.message });
+  }
+  return result.success;
+});
+function assertOAuthLoopbackClientId(input) {
+  void parseOAuthLoopbackClientId(input);
+}
+function isOAuthClientIdLoopback(input) {
+  return safeParseOAuthLoopbackClientId(input).success;
+}
+function parseOAuthLoopbackClientId(input) {
+  const result = safeParseOAuthLoopbackClientId(input);
+  if (result.success)
+    return result.value;
+  throw new TypeError(`Invalid loopback client ID: ${result.message}`);
+}
+function safeParseOAuthLoopbackClientId(input) {
+  if (!input.startsWith(LOOPBACK_CLIENT_ID_ORIGIN)) {
+    return {
+      success: false,
+      message: `Value must start with "${LOOPBACK_CLIENT_ID_ORIGIN}"`
+    };
+  }
+  if (input.includes("#", LOOPBACK_CLIENT_ID_ORIGIN.length)) {
+    return {
+      success: false,
+      message: "Value must not contain a hash component"
+    };
+  }
+  const queryStringIdx = input.length > LOOPBACK_CLIENT_ID_ORIGIN.length && input.charCodeAt(LOOPBACK_CLIENT_ID_ORIGIN.length) === 47 ? LOOPBACK_CLIENT_ID_ORIGIN.length + 1 : LOOPBACK_CLIENT_ID_ORIGIN.length;
+  if (input.length !== queryStringIdx && input.charCodeAt(queryStringIdx) !== 63) {
+    return {
+      success: false,
+      message: "Value must not contain a path component"
+    };
+  }
+  const queryString = input.slice(queryStringIdx + 1);
+  return safeParseOAuthLoopbackClientIdQueryString(queryString);
+}
+function safeParseOAuthLoopbackClientIdQueryString(input) {
+  const params = {};
+  const it = typeof input === "string" ? new URLSearchParams(input) : input;
+  for (const [key, value] of it) {
+    if (key === "scope") {
+      if ("scope" in params) {
+        return {
+          success: false,
+          message: 'Duplicate "scope" query parameter'
+        };
+      }
+      const res = oauthScopeSchema.safeParse(value);
+      if (!res.success) {
+        const reason = res.error.issues.map((i) => i.message).join(", ");
+        return {
+          success: false,
+          message: `Invalid "scope" query parameter: ${reason || "Validation failed"}`
+        };
+      }
+      params.scope = res.data;
+    } else if (key === "redirect_uri") {
+      const res = oauthLoopbackClientRedirectUriSchema.safeParse(value);
+      if (!res.success) {
+        const reason = res.error.issues.map((i) => i.message).join(", ");
+        return {
+          success: false,
+          message: `Invalid "redirect_uri" query parameter: ${reason || "Validation failed"}`
+        };
+      }
+      if (params.redirect_uris == null)
+        params.redirect_uris = [res.data];
+      else
+        params.redirect_uris.push(res.data);
+    } else {
+      return {
+        success: false,
+        message: `Unexpected query parameter "${key}"`
+      };
+    }
+  }
+  return {
+    success: true,
+    value: params
+  };
+}
+
+// node_modules/@atproto/oauth-types/dist/atproto-loopback-client-id.js
+function parseAtprotoLoopbackClientId(clientId) {
+  const { scope = DEFAULT_ATPROTO_OAUTH_SCOPE, redirect_uris } = parseOAuthLoopbackClientId(clientId);
+  if (!isAtprotoOAuthScope(scope)) {
+    throw new TypeError('ATProto Loopback ClientID must include "atproto" scope');
+  }
+  return {
+    scope,
+    redirect_uris: redirect_uris ?? [...DEFAULT_LOOPBACK_CLIENT_REDIRECT_URIS]
+  };
+}
+
+// node_modules/@atproto/oauth-types/dist/atproto-loopback-client-metadata.js
+function atprotoLoopbackClientMetadata(clientId) {
+  const params = parseAtprotoLoopbackClientId(clientId);
+  return buildMetadataInternal(clientId, params);
+}
+function buildMetadataInternal(clientId, clientParams) {
+  return {
+    client_id: clientId,
+    scope: clientParams.scope,
+    redirect_uris: clientParams.redirect_uris,
+    response_types: ["code"],
+    grant_types: ["authorization_code", "refresh_token"],
+    token_endpoint_auth_method: "none",
+    application_type: "native",
+    dpop_bound_access_tokens: true
+  };
+}
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/errors.js
+var ERR_JWKS_NO_MATCHING_KEY4 = "ERR_JWKS_NO_MATCHING_KEY";
+var ERR_JWK_INVALID4 = "ERR_JWK_INVALID";
+var ERR_JWK_NOT_FOUND4 = "ERR_JWK_NOT_FOUND";
+var ERR_JWT_INVALID4 = "ERR_JWT_INVALID";
+var ERR_JWT_CREATE4 = "ERR_JWT_CREATE";
+var ERR_JWT_VERIFY4 = "ERR_JWT_VERIFY";
+var JwkError4 = class extends TypeError {
+  constructor(message2 = "JWK error", code = ERR_JWK_INVALID4, options) {
+    super(message2, options);
+    this.code = code;
+  }
+};
+var JwtCreateError4 = class _JwtCreateError extends Error {
+  constructor(message2 = "Unable to create JWT", code = ERR_JWT_CREATE4, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtCreateError)
+      return cause;
+    if (cause instanceof JwkError4) {
+      return new _JwtCreateError(message2, cause.code, { cause });
+    }
+    return new _JwtCreateError(message2, code, { cause });
+  }
+};
+var JwtVerifyError4 = class _JwtVerifyError extends Error {
+  constructor(message2 = "Invalid JWT", code = ERR_JWT_VERIFY4, options) {
+    super(message2, options);
+    this.code = code;
+  }
+  static from(cause, code, message2) {
+    if (cause instanceof _JwtVerifyError)
+      return cause;
+    if (cause instanceof JwkError4) {
+      return new _JwtVerifyError(message2, cause.code, { cause });
+    }
+    return new _JwtVerifyError(message2, code, { cause });
+  }
+};
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/util.js
+var isDefined4 = (i) => i !== void 0;
+var preferredOrderCmp4 = (order) => (a, b) => {
+  const aIdx = order.indexOf(a);
+  const bIdx = order.indexOf(b);
+  if (aIdx === bIdx)
+    return 0;
+  if (aIdx === -1)
+    return 1;
+  if (bIdx === -1)
+    return -1;
+  return aIdx - bIdx;
+};
+function matchesAny4(value) {
+  return value == null ? (v) => true : Array.isArray(value) ? (v) => value.includes(v) : (v) => v === value;
+}
+var cachedGetter4 = (target, _context) => {
+  return function() {
+    const value = target.call(this);
+    Object.defineProperty(this, target.name, {
+      get: () => value,
+      enumerable: true,
+      configurable: true
+    });
+    return value;
+  };
+};
+var decoder5 = new TextDecoder();
+function parseB64uJson4(input) {
+  const inputBytes = base64url.baseDecode(input);
+  const json = decoder5.decode(inputBytes);
+  return JSON.parse(json);
+}
+var jwtCharsRefinement4 = (data, ctx) => {
+  let char;
+  for (let i = 0; i < data.length; i++) {
+    char = data.charCodeAt(i);
+    if (
+      // Base64 URL encoding (most frequent)
+      65 <= char && char <= 90 || // A-Z
+      97 <= char && char <= 122 || // a-z
+      48 <= char && char <= 57 || // 0-9
+      char === 45 || // -
+      char === 95 || // _
+      // Boundary (least frequent, check last)
+      char === 46
+    ) {
+    } else {
+      const invalidChar = String.fromCodePoint(data.codePointAt(i));
+      return ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `Invalid character "${invalidChar}" in JWT at position ${i}`
+      });
+    }
+  }
+};
+var segmentedStringRefinementFactory4 = (count, minPartLength = 2) => {
+  if (!Number.isFinite(count) || count < 1 || (count | 0) !== count) {
+    throw new TypeError(`Count must be a natural number (got ${count})`);
+  }
+  const minTotalLength = count * minPartLength + (count - 1);
+  const errorPrefix = `Invalid JWT format`;
+  return (data, ctx) => {
+    if (data.length < minTotalLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too short`
+      });
+      return false;
+    }
+    let currentStart = 0;
+    for (let i = 0; i < count - 1; i++) {
+      const nextDot = data.indexOf(".", currentStart);
+      if (nextDot === -1) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: expected ${count} segments, got ${i + 1}`
+        });
+        return false;
+      }
+      if (nextDot - currentStart < minPartLength) {
+        ctx.addIssue({
+          code: ZodIssueCode.custom,
+          message: `${errorPrefix}: segment ${i + 1} is too short`
+        });
+        return false;
+      }
+      currentStart = nextDot + 1;
+    }
+    if (data.indexOf(".", currentStart) !== -1) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: too many segments`
+      });
+      return false;
+    }
+    if (data.length - currentStart < minPartLength) {
+      ctx.addIssue({
+        code: ZodIssueCode.custom,
+        message: `${errorPrefix}: last segment is too short`
+      });
+      return false;
+    }
+    return true;
+  };
+};
+function isLastOccurrence4(v, i, arr) {
+  return arr.indexOf(v, i + 1) === -1;
+}
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/jwk.js
+var PUBLIC_KEY_USAGE4 = ["verify", "encrypt", "wrapKey"];
+var publicKeyUsageSchema4 = external_exports.enum(PUBLIC_KEY_USAGE4);
+function isPublicKeyUsage4(usage) {
+  return PUBLIC_KEY_USAGE4.includes(usage);
+}
+function isSigKeyUsage4(v) {
+  return v === "verify";
+}
+function isEncKeyUsage4(v) {
+  return v === "encrypt" || v === "wrapKey";
+}
+var PRIVATE_KEY_USAGE4 = [
+  "sign",
+  "decrypt",
+  "unwrapKey",
+  "deriveKey",
+  "deriveBits"
+];
+var privateKeyUsageSchema4 = external_exports.enum(PRIVATE_KEY_USAGE4);
+function isPrivateKeyUsage4(usage) {
+  return PRIVATE_KEY_USAGE4.includes(usage);
+}
+var KEY_USAGE4 = [...PRIVATE_KEY_USAGE4, ...PUBLIC_KEY_USAGE4];
+var keyUsageSchema4 = external_exports.enum(KEY_USAGE4);
+var jwkBaseSchema4 = external_exports.object({
+  kty: external_exports.string().min(1),
+  alg: external_exports.string().min(1).optional(),
+  kid: external_exports.string().min(1).optional(),
+  use: external_exports.enum(["sig", "enc"]).optional(),
+  key_ops: external_exports.array(keyUsageSchema4).min(1, { message: "At least one key usage must be specified" }).refine((ops) => ops.every(isLastOccurrence4), {
+    message: "key_ops must not contain duplicates"
+  }).optional(),
+  x5c: external_exports.array(external_exports.string()).optional(),
+  // X.509 Certificate Chain
+  x5t: external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-1 Thumbprint
+  "x5t#S256": external_exports.string().min(1).optional(),
+  // X.509 Certificate SHA-256 Thumbprint
+  x5u: external_exports.string().url().optional(),
+  // X.509 URL
+  // https://www.w3.org/TR/webcrypto/
+  ext: external_exports.boolean().optional(),
+  // Extractable
+  // Federation Historical Keys Response
+  // https://openid.net/specs/openid-federation-1_0.html#name-federation-historical-keys-res
+  iat: external_exports.number().int().optional(),
+  // Issued At (timestamp)
+  exp: external_exports.number().int().optional(),
+  // Expiration Time (timestamp)
+  nbf: external_exports.number().int().optional(),
+  // Not Before (timestamp)
+  revoked: external_exports.object({
+    revoked_at: external_exports.number().int(),
+    reason: external_exports.string().optional()
+  }).optional()
+});
+var jwkRsaKeySchema4 = jwkBaseSchema4.extend({
+  kty: external_exports.literal("RSA"),
+  alg: external_exports.enum(["RS256", "RS384", "RS512", "PS256", "PS384", "PS512"]).optional(),
+  n: external_exports.string().min(1),
+  // Modulus
+  e: external_exports.string().min(1),
+  // Exponent
+  d: external_exports.string().min(1).optional(),
+  // Private Exponent
+  p: external_exports.string().min(1).optional(),
+  // First Prime Factor
+  q: external_exports.string().min(1).optional(),
+  // Second Prime Factor
+  dp: external_exports.string().min(1).optional(),
+  // First Factor CRT Exponent
+  dq: external_exports.string().min(1).optional(),
+  // Second Factor CRT Exponent
+  qi: external_exports.string().min(1).optional(),
+  // First CRT Coefficient
+  oth: external_exports.array(external_exports.object({
+    r: external_exports.string().optional(),
+    d: external_exports.string().optional(),
+    t: external_exports.string().optional()
+  })).min(1).optional()
+  // Other Primes Info
+});
+var jwkEcKeySchema4 = jwkBaseSchema4.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256", "ES384", "ES512"]).optional(),
+  crv: external_exports.enum(["P-256", "P-384", "P-521"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkEcSecp256k1KeySchema4 = jwkBaseSchema4.extend({
+  kty: external_exports.literal("EC"),
+  alg: external_exports.enum(["ES256K"]).optional(),
+  crv: external_exports.enum(["secp256k1"]),
+  x: external_exports.string().min(1),
+  y: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkOkpKeySchema4 = jwkBaseSchema4.extend({
+  kty: external_exports.literal("OKP"),
+  alg: external_exports.enum(["EdDSA"]).optional(),
+  crv: external_exports.enum(["Ed25519", "Ed448"]),
+  x: external_exports.string().min(1),
+  d: external_exports.string().min(1).optional()
+  // ECC Private Key
+});
+var jwkSymKeySchema4 = jwkBaseSchema4.extend({
+  kty: external_exports.literal("oct"),
+  // Octet Sequence (used to represent symmetric keys)
+  alg: external_exports.enum(["HS256", "HS384", "HS512"]).optional(),
+  k: external_exports.string()
+  // Key Value (base64url encoded)
+});
+var jwkSchema4 = external_exports.union([
+  jwkRsaKeySchema4,
+  jwkEcKeySchema4,
+  jwkEcSecp256k1KeySchema4,
+  jwkOkpKeySchema4,
+  jwkSymKeySchema4
+]).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.2
+  // > The "use" (public key use) parameter identifies the intended use of the
+  // > public key
+  (k) => k.use == null || isPublicJwk4(k),
+  {
+    message: '"use" can only be used with public keys',
+    path: ["use"]
+  }
+).refine((k) => !k.key_ops?.some(isPrivateKeyUsage4) || isPrivateJwk4(k), {
+  message: "private key usage not allowed for public keys",
+  path: ["key_ops"]
+}).refine(
+  // https://datatracker.ietf.org/doc/html/rfc7517#section-4.3
+  // > The "use" and "key_ops" JWK members SHOULD NOT be used together;
+  // > however, if both are used, the information they convey MUST be
+  // > consistent.
+  (k) => k.use == null || k.key_ops == null || k.use === "sig" && k.key_ops.every(isSigKeyUsage4) || k.use === "enc" && k.key_ops.every(isEncKeyUsage4),
+  {
+    message: '"key_ops" must be consistent with "use"',
+    path: ["key_ops"]
+  }
+);
+var jwkPubSchema4 = jwkSchema4.refine(hasKid4, {
+  message: '"kid" is required',
+  path: ["kid"]
+}).refine(isPublicJwk4, {
+  message: "private key not allowed"
+}).refine((k) => !k.key_ops || k.key_ops.every(isPublicKeyUsage4), {
+  message: '"key_ops" must not contain private key usage for public keys',
+  path: ["key_ops"]
+});
+var jwkPrivateSchema4 = jwkSchema4.refine(isPrivateJwk4, {
+  message: "private key required"
+});
+function hasKid4(jwk) {
+  return "kid" in jwk && jwk.kid != null;
+}
+function hasSharedSecretJwk4(jwk) {
+  return "k" in jwk && jwk.k != null;
+}
+function hasPrivateSecretJwk4(jwk) {
+  return "d" in jwk && jwk.d != null;
+}
+function isPrivateJwk4(jwk) {
+  return hasPrivateSecretJwk4(jwk) || hasSharedSecretJwk4(jwk);
+}
+function isPublicJwk4(jwk) {
+  return !hasPrivateSecretJwk4(jwk) && !hasSharedSecretJwk4(jwk);
+}
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/alg.js
+var { process: process5 } = globalThis;
+var IS_NODE_RUNTIME4 = typeof process5 !== "undefined" && typeof process5?.versions?.node === "string";
+function* jwkAlgorithms4(jwk) {
+  if (typeof jwk.alg === "string") {
+    yield jwk.alg;
+    return;
+  }
+  switch (jwk.kty) {
+    case "EC": {
+      if (jwkSupportsEnc4(jwk)) {
+        yield "ECDH-ES";
+        yield "ECDH-ES+A128KW";
+        yield "ECDH-ES+A192KW";
+        yield "ECDH-ES+A256KW";
+      }
+      if (jwkSupportsSig4(jwk)) {
+        const crv = "crv" in jwk ? jwk.crv : void 0;
+        switch (crv) {
+          case "P-256":
+          case "P-384":
+            yield `ES${crv.slice(-3)}`;
+            break;
+          case "P-521":
+            yield "ES512";
+            break;
+          case "secp256k1":
+            if (IS_NODE_RUNTIME4)
+              yield "ES256K";
+            break;
+          default:
+            throw new JwkError4(`Unsupported crv "${crv}"`);
+        }
+      }
+      return;
+    }
+    case "OKP": {
+      if (!jwk.use)
+        throw new JwkError4('Missing "use" Parameter value');
+      yield "ECDH-ES";
+      yield "ECDH-ES+A128KW";
+      yield "ECDH-ES+A192KW";
+      yield "ECDH-ES+A256KW";
+      return;
+    }
+    case "RSA": {
+      if (jwkSupportsEnc4(jwk)) {
+        yield "RSA-OAEP";
+        yield "RSA-OAEP-256";
+        yield "RSA-OAEP-384";
+        yield "RSA-OAEP-512";
+        if (IS_NODE_RUNTIME4)
+          yield "RSA1_5";
+      }
+      if (jwkSupportsSig4(jwk)) {
+        yield "PS256";
+        yield "PS384";
+        yield "PS512";
+        yield "RS256";
+        yield "RS384";
+        yield "RS512";
+      }
+      return;
+    }
+    case "oct": {
+      if (jwkSupportsEnc4(jwk)) {
+        yield "A128GCMKW";
+        yield "A192GCMKW";
+        yield "A256GCMKW";
+        yield "A128KW";
+        yield "A192KW";
+        yield "A256KW";
+      }
+      if (jwkSupportsSig4(jwk)) {
+        yield "HS256";
+        yield "HS384";
+        yield "HS512";
+      }
+      return;
+    }
+    default:
+      throw new JwkError4(`Unsupported kty "${jwk.kty}"`);
+  }
+}
+function jwkSupportsEnc4(jwk) {
+  return jwk.key_ops?.some(isEncKeyUsage4) ?? (jwk.use == null || jwk.use === "enc");
+}
+function jwkSupportsSig4(jwk) {
+  return jwk.key_ops?.some(isSigKeyUsage4) ?? (jwk.use == null || jwk.use === "sig");
+}
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/jwks.js
+var jwksSchema4 = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkSchema4.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+var jwksPubSchema4 = external_exports.object({
+  keys: external_exports.array(external_exports.unknown()).transform((input) => {
+    return input.map((item) => jwkPubSchema4.safeParse(item)).filter((res) => res.success).map((res) => res.data);
+  })
+});
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/jwt.js
+var signedJwtSchema4 = external_exports.string().superRefine(jwtCharsRefinement4).superRefine(segmentedStringRefinementFactory4(3));
+var unsignedJwtSchema4 = external_exports.string().superRefine(jwtCharsRefinement4).superRefine(segmentedStringRefinementFactory4(2));
+var jwtHeaderSchema4 = external_exports.object({
+  /** "alg" (Algorithm) Header Parameter */
+  alg: external_exports.string(),
+  /** "jku" (JWK Set URL) Header Parameter */
+  jku: external_exports.string().url().optional(),
+  /** "jwk" (JSON Web Key) Header Parameter */
+  jwk: external_exports.object({
+    kty: external_exports.string(),
+    crv: external_exports.string().optional(),
+    x: external_exports.string().optional(),
+    y: external_exports.string().optional(),
+    e: external_exports.string().optional(),
+    n: external_exports.string().optional()
+  }).optional(),
+  /** "kid" (Key ID) Header Parameter */
+  kid: external_exports.string().optional(),
+  /** "x5u" (X.509 URL) Header Parameter */
+  x5u: external_exports.string().optional(),
+  /** "x5c" (X.509 Certificate Chain) Header Parameter */
+  x5c: external_exports.array(external_exports.string()).optional(),
+  /** "x5t" (X.509 Certificate SHA-1 Thumbprint) Header Parameter */
+  x5t: external_exports.string().optional(),
+  /** "x5t#S256" (X.509 Certificate SHA-256 Thumbprint) Header Parameter */
+  "x5t#S256": external_exports.string().optional(),
+  /** "typ" (Type) Header Parameter */
+  typ: external_exports.string().optional(),
+  /** "cty" (Content Type) Header Parameter */
+  cty: external_exports.string().optional(),
+  /** "crit" (Critical) Header Parameter */
+  crit: external_exports.array(external_exports.string()).optional()
+}).passthrough();
+var htuSchema4 = external_exports.string().superRefine((value, ctx) => {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "http:" && url.protocol !== "https:") {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Only http: and https: protocols are allowed"
+      });
+    }
+    if (url.username || url.password) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Credentials not allowed"
+      });
+    }
+    if (url.search) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Query string not allowed"
+      });
+    }
+    if (url.hash) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: "Fragment not allowed"
+      });
+    }
+  } catch (err) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.invalid_string,
+      validation: "url"
+    });
+  }
+  return value;
+});
+var jwtPayloadSchema4 = external_exports.object({
+  iss: external_exports.string().optional(),
+  aud: external_exports.union([external_exports.string(), external_exports.array(external_exports.string()).nonempty()]).optional(),
+  sub: external_exports.string().optional(),
+  exp: external_exports.number().int().optional(),
+  nbf: external_exports.number().int().optional(),
+  iat: external_exports.number().int().optional(),
+  jti: external_exports.string().optional(),
+  htm: external_exports.string().optional(),
+  htu: htuSchema4.optional(),
+  ath: external_exports.string().optional(),
+  acr: external_exports.string().optional(),
+  azp: external_exports.string().optional(),
+  amr: external_exports.array(external_exports.string()).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc7800
+  cnf: external_exports.object({
+    kid: external_exports.string().optional(),
+    // Key ID
+    jwk: jwkPubSchema4.optional(),
+    // JWK
+    jwe: external_exports.string().optional(),
+    // Encrypted key
+    jku: external_exports.string().url().optional(),
+    // JWK Set URI ("kid" should also be provided)
+    // https://datatracker.ietf.org/doc/html/rfc9449#section-6.1
+    jkt: external_exports.string().optional(),
+    // https://datatracker.ietf.org/doc/html/rfc8705
+    "x5t#S256": external_exports.string().optional(),
+    // X.509 Certificate SHA-256 Thumbprint
+    // https://datatracker.ietf.org/doc/html/rfc9203
+    osc: external_exports.string().optional()
+    // OSCORE_Input_Material carrying the parameters for using OSCORE per-message security with implicit key confirmation
+  }).optional(),
+  client_id: external_exports.string().optional(),
+  scope: external_exports.string().optional(),
+  nonce: external_exports.string().optional(),
+  at_hash: external_exports.string().optional(),
+  c_hash: external_exports.string().optional(),
+  s_hash: external_exports.string().optional(),
+  auth_time: external_exports.number().int().optional(),
+  // https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims
+  // OpenID: "profile" scope
+  name: external_exports.string().optional(),
+  family_name: external_exports.string().optional(),
+  given_name: external_exports.string().optional(),
+  middle_name: external_exports.string().optional(),
+  nickname: external_exports.string().optional(),
+  preferred_username: external_exports.string().optional(),
+  gender: external_exports.string().optional(),
+  // OpenID only defines "male" and "female" without forbidding other values
+  picture: external_exports.string().url().optional(),
+  profile: external_exports.string().url().optional(),
+  website: external_exports.string().url().optional(),
+  birthdate: external_exports.string().regex(/\d{4}-\d{2}-\d{2}/).optional(),
+  zoneinfo: external_exports.string().regex(/^[A-Za-z0-9_/]+$/).optional(),
+  locale: external_exports.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?$/).optional(),
+  updated_at: external_exports.number().int().optional(),
+  // OpenID: "email" scope
+  email: external_exports.string().optional(),
+  email_verified: external_exports.boolean().optional(),
+  // OpenID: "phone" scope
+  phone_number: external_exports.string().optional(),
+  phone_number_verified: external_exports.boolean().optional(),
+  // OpenID: "address" scope
+  // https://openid.net/specs/openid-connect-core-1_0.html#AddressClaim
+  address: external_exports.object({
+    formatted: external_exports.string().optional(),
+    street_address: external_exports.string().optional(),
+    locality: external_exports.string().optional(),
+    region: external_exports.string().optional(),
+    postal_code: external_exports.string().optional(),
+    country: external_exports.string().optional()
+  }).optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9396#section-14.2
+  authorization_details: external_exports.array(external_exports.object({
+    type: external_exports.string(),
+    // https://datatracker.ietf.org/doc/html/rfc9396#section-2.2
+    locations: external_exports.array(external_exports.string()).optional(),
+    actions: external_exports.array(external_exports.string()).optional(),
+    datatypes: external_exports.array(external_exports.string()).optional(),
+    identifier: external_exports.string().optional(),
+    privileges: external_exports.array(external_exports.string()).optional()
+  }).passthrough()).optional()
+}).passthrough();
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/jwt-decode.js
+function unsafeDecodeJwt4(jwt) {
+  const { 0: headerEnc, 1: payloadEnc, length } = jwt.split(".");
+  if (length > 3 || length < 2) {
+    throw new JwtVerifyError4(void 0, ERR_JWT_INVALID4);
+  }
+  const header = jwtHeaderSchema4.parse(parseB64uJson4(headerEnc));
+  if (length === 2 && header?.alg !== "none") {
+    throw new JwtVerifyError4(void 0, ERR_JWT_INVALID4);
+  }
+  const payload = jwtPayloadSchema4.parse(parseB64uJson4(payloadEnc));
+  return { header, payload };
+}
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/key.js
+var __runInitializers7 = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate7 = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var Key4 = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_isPrivate_decorators;
+  let _get_isSymetric_decorators;
+  let _get_publicJwk_decorators;
+  let _get_bareJwk_decorators;
+  let _get_algorithms_decorators;
+  return class Key {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      _get_isPrivate_decorators = [cachedGetter4];
+      _get_isSymetric_decorators = [cachedGetter4];
+      _get_publicJwk_decorators = [cachedGetter4];
+      _get_bareJwk_decorators = [cachedGetter4];
+      _get_algorithms_decorators = [cachedGetter4];
+      __esDecorate7(this, null, _get_isPrivate_decorators, { kind: "getter", name: "isPrivate", static: false, private: false, access: { has: (obj) => "isPrivate" in obj, get: (obj) => obj.isPrivate }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate7(this, null, _get_isSymetric_decorators, { kind: "getter", name: "isSymetric", static: false, private: false, access: { has: (obj) => "isSymetric" in obj, get: (obj) => obj.isSymetric }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate7(this, null, _get_publicJwk_decorators, { kind: "getter", name: "publicJwk", static: false, private: false, access: { has: (obj) => "publicJwk" in obj, get: (obj) => obj.publicJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate7(this, null, _get_bareJwk_decorators, { kind: "getter", name: "bareJwk", static: false, private: false, access: { has: (obj) => "bareJwk" in obj, get: (obj) => obj.bareJwk }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate7(this, null, _get_algorithms_decorators, { kind: "getter", name: "algorithms", static: false, private: false, access: { has: (obj) => "algorithms" in obj, get: (obj) => obj.algorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(jwk) {
+      this.jwk = (__runInitializers7(this, _instanceExtraInitializers), jwk);
+    }
+    get isPrivate() {
+      return isPrivateJwk4(this.jwk);
+    }
+    get isSymetric() {
+      return hasSharedSecretJwk4(this.jwk);
+    }
+    get privateJwk() {
+      if (!this.isPrivate)
+        return void 0;
+      return this.jwk;
+    }
+    get publicJwk() {
+      if (this.isSymetric)
+        return void 0;
+      if (!this.isPrivate)
+        return this.jwk;
+      const validated = jwkPubSchema4.safeParse({
+        ...this.jwk,
+        d: void 0,
+        k: void 0,
+        use: void 0,
+        key_ops: buildPublicKeyOps4(this.keyOps) ?? PUBLIC_KEY_USAGE4
+      });
+      if (!validated.success)
+        return void 0;
+      return Object.freeze(validated.data);
+    }
+    get bareJwk() {
+      if (this.isSymetric)
+        return void 0;
+      const { kty, crv, e, n, x, y } = this.jwk;
+      return Object.freeze(jwkSchema4.parse({ crv, e, kty, n, x, y }));
+    }
+    /**
+     * @note Only defined on public keys
+     */
+    get use() {
+      return this.jwk.use;
+    }
+    get keyOps() {
+      return this.jwk.key_ops;
+    }
+    /**
+     * The (forced) algorithm to use. If not provided, the key will be usable with
+     * any of the algorithms in {@link algorithms}.
+     *
+     * @see {@link https://datatracker.ietf.org/doc/html/rfc7518#section-3.1 | "alg" (Algorithm) Header Parameter Values for JWS}
+     */
+    get alg() {
+      return this.jwk.alg;
+    }
+    get kid() {
+      return this.jwk.kid;
+    }
+    get crv() {
+      return this.jwk.crv;
+    }
+    /**
+     * All the algorithms that this key can be used with. If `alg` is provided,
+     * this set will only contain that algorithm.
+     */
+    get algorithms() {
+      return Object.freeze(Array.from(jwkAlgorithms4(this.jwk)));
+    }
+    get isRevoked() {
+      return this.jwk.revoked != null;
+    }
+    isActive(options) {
+      if (!options?.allowRevoked && this.isRevoked)
+        return false;
+      const tolerance = options?.clockTolerance ?? 0;
+      if (tolerance !== Infinity) {
+        const now = options?.currentDate?.getTime() ?? Date.now();
+        const { exp, nbf } = this.jwk;
+        if (nbf != null && !(now >= nbf * 1e3 - tolerance))
+          return false;
+        if (exp != null && !(now < exp * 1e3 + tolerance))
+          return false;
+      }
+      return true;
+    }
+    matches(opts) {
+      if (opts.kid != null) {
+        const matchesKid = Array.isArray(opts.kid) ? this.kid != null && opts.kid.includes(this.kid) : this.kid === opts.kid;
+        if (!matchesKid)
+          return false;
+      }
+      if (opts.alg != null) {
+        const matchesAlg = Array.isArray(opts.alg) ? opts.alg.some((a) => this.algorithms.includes(a)) : this.algorithms.includes(opts.alg);
+        if (!matchesAlg)
+          return false;
+      }
+      if (opts.usage != null) {
+        const matchesOps = this.keyOps == null || this.keyOps.includes(opts.usage) || // @NOTE Because this.jwk represents the private key (typically used for
+        // private operations), the public counterpart operations are allowed.
+        opts.usage === "verify" && this.keyOps.includes("sign") || opts.usage === "encrypt" && this.keyOps.includes("decrypt") || opts.usage === "wrapKey" && this.keyOps.includes("unwrapKey");
+        if (!matchesOps)
+          return false;
+        const matchesUse = this.use == null || this.use === "sig" && isSigKeyUsage4(opts.usage) || this.use === "enc" && isEncKeyUsage4(opts.usage);
+        if (!matchesUse)
+          return false;
+        const matchesKeyType = this.isPrivate || isPublicKeyUsage4(opts.usage);
+        if (!matchesKeyType)
+          return false;
+      }
+      return true;
+    }
+  };
+})();
+function buildPublicKeyOps4(keyUsages) {
+  if (keyUsages == null)
+    return void 0;
+  const publicOps = new Set(keyUsages.filter(isPublicKeyUsage4));
+  if (keyUsages.includes("sign"))
+    publicOps.add("verify");
+  if (keyUsages.includes("decrypt"))
+    publicOps.add("encrypt");
+  if (keyUsages.includes("unwrapKey"))
+    publicOps.add("wrapKey");
+  return Array.from(publicOps);
+}
+
+// node_modules/@atproto/oauth-types/node_modules/@atproto/jwk/dist/keyset.js
+var __runInitializers8 = function(thisArg, initializers, value) {
+  var useValue = arguments.length > 2;
+  for (var i = 0; i < initializers.length; i++) {
+    value = useValue ? initializers[i].call(thisArg, value) : initializers[i].call(thisArg);
+  }
+  return useValue ? value : void 0;
+};
+var __esDecorate8 = function(ctor, descriptorIn, decorators, contextIn, initializers, extraInitializers) {
+  function accept(f) {
+    if (f !== void 0 && typeof f !== "function") throw new TypeError("Function expected");
+    return f;
+  }
+  var kind = contextIn.kind, key = kind === "getter" ? "get" : kind === "setter" ? "set" : "value";
+  var target = !descriptorIn && ctor ? contextIn["static"] ? ctor : ctor.prototype : null;
+  var descriptor = descriptorIn || (target ? Object.getOwnPropertyDescriptor(target, contextIn.name) : {});
+  var _, done2 = false;
+  for (var i = decorators.length - 1; i >= 0; i--) {
+    var context = {};
+    for (var p in contextIn) context[p] = p === "access" ? {} : contextIn[p];
+    for (var p in contextIn.access) context.access[p] = contextIn.access[p];
+    context.addInitializer = function(f) {
+      if (done2) throw new TypeError("Cannot add initializers after decoration has completed");
+      extraInitializers.push(accept(f || null));
+    };
+    var result = (0, decorators[i])(kind === "accessor" ? { get: descriptor.get, set: descriptor.set } : descriptor[key], context);
+    if (kind === "accessor") {
+      if (result === void 0) continue;
+      if (result === null || typeof result !== "object") throw new TypeError("Object expected");
+      if (_ = accept(result.get)) descriptor.get = _;
+      if (_ = accept(result.set)) descriptor.set = _;
+      if (_ = accept(result.init)) initializers.unshift(_);
+    } else if (_ = accept(result)) {
+      if (kind === "field") initializers.unshift(_);
+      else descriptor[key] = _;
+    }
+  }
+  if (target) Object.defineProperty(target, contextIn.name, descriptor);
+  done2 = true;
+};
+var extractPrivateJwk4 = (key) => key.privateJwk;
+var extractPublicJwk4 = (key) => key.publicJwk;
+var Keyset4 = (() => {
+  let _instanceExtraInitializers = [];
+  let _get_signAlgorithms_decorators;
+  let _get_publicJwks_decorators;
+  let _get_privateJwks_decorators;
+  return class Keyset5 {
+    static {
+      const _metadata = typeof Symbol === "function" && Symbol.metadata ? /* @__PURE__ */ Object.create(null) : void 0;
+      __esDecorate8(this, null, _get_signAlgorithms_decorators, { kind: "getter", name: "signAlgorithms", static: false, private: false, access: { has: (obj) => "signAlgorithms" in obj, get: (obj) => obj.signAlgorithms }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate8(this, null, _get_publicJwks_decorators, { kind: "getter", name: "publicJwks", static: false, private: false, access: { has: (obj) => "publicJwks" in obj, get: (obj) => obj.publicJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      __esDecorate8(this, null, _get_privateJwks_decorators, { kind: "getter", name: "privateJwks", static: false, private: false, access: { has: (obj) => "privateJwks" in obj, get: (obj) => obj.privateJwks }, metadata: _metadata }, null, _instanceExtraInitializers);
+      if (_metadata) Object.defineProperty(this, Symbol.metadata, { enumerable: true, configurable: true, writable: true, value: _metadata });
+    }
+    constructor(iterable, preferredSigningAlgorithms = iterable instanceof Keyset5 ? [...iterable.preferredSigningAlgorithms] : [
+      // Prefer elliptic curve algorithms
+      "EdDSA",
+      "ES256K",
+      "ES256",
+      // https://datatracker.ietf.org/doc/html/rfc7518#section-3.5
+      "PS256",
+      "PS384",
+      "PS512",
+      "HS256",
+      "HS384",
+      "HS512"
+    ]) {
+      this.preferredSigningAlgorithms = (__runInitializers8(this, _instanceExtraInitializers), preferredSigningAlgorithms);
+      const keys = [];
+      const keyIds = /* @__PURE__ */ new Set();
+      for (const key of iterable) {
+        if (!key)
+          continue;
+        keys.push(key);
+        if (key.kid) {
+          if (keyIds.has(key.kid))
+            throw new JwkError4(`Duplicate key: ${key.kid}`);
+          else
+            keyIds.add(key.kid);
+        }
+      }
+      this.keys = Object.freeze(keys);
+    }
+    get size() {
+      return this.keys.length;
+    }
+    get signAlgorithms() {
+      const algorithms = /* @__PURE__ */ new Set();
+      for (const key of this) {
+        if (key.use !== "sig")
+          continue;
+        for (const alg of key.algorithms) {
+          algorithms.add(alg);
+        }
+      }
+      return Object.freeze([...algorithms].sort(preferredOrderCmp4(this.preferredSigningAlgorithms)));
+    }
+    get publicJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPublicJwk4).filter(isDefined4))
+      });
+    }
+    get privateJwks() {
+      return Object.freeze({
+        keys: Object.freeze(Array.from(this, extractPrivateJwk4).filter(isDefined4))
+      });
+    }
+    has(kid) {
+      return this.keys.some((key) => key.kid === kid);
+    }
+    get(options) {
+      const key = this.find(options);
+      if (key)
+        return key;
+      throw new JwkError4(`Key not found ${options.kid ?? options.alg ?? options.usage ?? "<unknown>"}`, ERR_JWK_NOT_FOUND4);
+    }
+    find(options) {
+      for (const key of this.list(options)) {
+        return key;
+      }
+      return void 0;
+    }
+    *list(options) {
+      for (const key of this) {
+        if (key.isActive(options) && key.matches(options)) {
+          yield key;
+        }
+      }
+    }
+    findPrivateKey({ kid, alg, usage, ...options }) {
+      const matchingKeys = [];
+      if (Array.isArray(alg) && alg.length === 1)
+        alg = alg[0];
+      for (const key of this.list({ ...options, kid, alg, usage })) {
+        if (typeof alg === "string")
+          return { key, alg };
+        matchingKeys.push(key);
+      }
+      const isAllowedAlg = matchesAny4(alg);
+      const candidates = matchingKeys.map((key) => [key, key.algorithms.filter(isAllowedAlg)]);
+      for (const prefAlg of this.preferredSigningAlgorithms) {
+        for (const [matchingKey, matchingAlgs] of candidates) {
+          if (matchingAlgs.includes(prefAlg)) {
+            return { key: matchingKey, alg: prefAlg };
+          }
+        }
+      }
+      for (const [matchingKey, matchingAlgs] of candidates) {
+        for (const alg2 of matchingAlgs) {
+          return { key: matchingKey, alg: alg2 };
+        }
+      }
+      throw new JwkError4(`No private key found for ${kid || alg || usage}`, ERR_JWK_NOT_FOUND4);
+    }
+    [(_get_signAlgorithms_decorators = [cachedGetter4], _get_publicJwks_decorators = [cachedGetter4], _get_privateJwks_decorators = [cachedGetter4], Symbol.iterator)]() {
+      return this.keys.values();
+    }
+    async createJwt({ alg: sAlg, kid: sKid, ...header }, payload) {
+      try {
+        const { key, alg } = this.findPrivateKey({
+          alg: sAlg,
+          kid: sKid,
+          usage: "sign",
+          allowRevoked: false
+          // For explicitness (default value is false)
+        });
+        const protectedHeader = { ...header, alg, kid: key.kid };
+        if (typeof payload === "function") {
+          payload = await payload(protectedHeader, key);
+        }
+        return await key.createJwt(protectedHeader, payload);
+      } catch (err) {
+        throw JwtCreateError4.from(err);
+      }
+    }
+    async verifyJwt(token, options) {
+      const { header } = unsafeDecodeJwt4(token);
+      const { kid, alg } = header;
+      const errors = [];
+      for (const key of this.list({ ...options, kid, alg, usage: "verify" })) {
+        try {
+          const result = await key.verifyJwt(token, options);
+          return { ...result, key };
+        } catch (err) {
+          errors.push(err);
+        }
+      }
+      switch (errors.length) {
+        case 0:
+          throw new JwtVerifyError4("No key matched", ERR_JWKS_NO_MATCHING_KEY4);
+        case 1:
+          throw JwtVerifyError4.from(errors[0], ERR_JWT_INVALID4);
+        default:
+          throw JwtVerifyError4.from(errors, ERR_JWT_INVALID4);
+      }
+    }
+    toJSON() {
+      return structuredClone(this.publicJwks);
+    }
+  };
+})();
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-details.js
+var oauthAuthorizationDetailSchema = external_exports.object({
+  type: external_exports.string(),
+  /**
+   * An array of strings representing the location of the resource or RS. These
+   * strings are typically URIs identifying the location of the RS.
+   */
+  locations: external_exports.array(dangerousUriSchema).optional(),
+  /**
+   * An array of strings representing the kinds of actions to be taken at the
+   * resource.
+   */
+  actions: external_exports.array(external_exports.string()).optional(),
+  /**
+   * An array of strings representing the kinds of data being requested from the
+   * resource.
+   */
+  datatypes: external_exports.array(external_exports.string()).optional(),
+  /**
+   * A string identifier indicating a specific resource available at the API.
+   */
+  identifier: external_exports.string().optional(),
+  /**
+   * An array of strings representing the types or levels of privilege being
+   * requested at the resource.
+   */
+  privileges: external_exports.array(external_exports.string()).optional()
+});
+var oauthAuthorizationDetailsSchema = external_exports.array(oauthAuthorizationDetailSchema);
+
+// node_modules/@atproto/oauth-types/dist/oauth-token-type.js
+var oauthTokenTypeSchema = external_exports.union([
+  external_exports.string().regex(/^DPoP$/i).transform(() => "DPoP"),
+  external_exports.string().regex(/^Bearer$/i).transform(() => "Bearer")
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-token-response.js
+var oauthTokenResponseSchema = external_exports.object({
+  // https://www.rfc-editor.org/rfc/rfc6749.html#section-5.1
+  access_token: external_exports.string(),
+  token_type: oauthTokenTypeSchema,
+  scope: external_exports.string().optional(),
+  refresh_token: external_exports.string().optional(),
+  expires_in: external_exports.number().optional(),
+  // https://openid.net/specs/openid-connect-core-1_0.html#TokenResponse
+  id_token: signedJwtSchema4.optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9396#name-enriched-authorization-deta
+  authorization_details: oauthAuthorizationDetailsSchema.optional()
+}).passthrough();
+
+// node_modules/@atproto/oauth-types/dist/atproto-oauth-token-response.js
+var atprotoOAuthTokenResponseSchema = oauthTokenResponseSchema.extend({
+  token_type: external_exports.literal("DPoP"),
+  sub: atprotoDidSchema,
+  scope: atprotoOAuthScopeSchema,
+  // OpenID is not compatible with atproto identities
+  id_token: external_exports.never().optional()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-access-token.js
+var oauthAccessTokenSchema = external_exports.string().min(1);
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-code-grant-token-request.js
+var oauthAuthorizationCodeGrantTokenRequestSchema = external_exports.object({
+  grant_type: external_exports.literal("authorization_code"),
+  code: external_exports.string().min(1),
+  redirect_uri: oauthRedirectUriSchema,
+  /** @see {@link https://datatracker.ietf.org/doc/html/rfc7636#section-4.1} */
+  code_verifier: external_exports.string().min(43).max(128).regex(/^[a-zA-Z0-9-._~]+$/).optional()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-request-jar.js
+var oauthAuthorizationRequestJarSchema = external_exports.object({
+  /**
+   * AuthorizationRequest inside a JWT:
+   * - "iat" is required and **MUST** be less than one minute
+   *
+   * @see {@link https://datatracker.ietf.org/doc/html/rfc9101}
+   */
+  request: external_exports.union([signedJwtSchema4, unsignedJwtSchema4])
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-code-challenge-method.js
+var oauthCodeChallengeMethodSchema = external_exports.enum(["S256", "plain"]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-prompt-mode.js
+var oauthPromptModeSchema = external_exports.enum([
+  "none",
+  "login",
+  "consent",
+  "select_account",
+  "create"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-response-mode.js
+var oauthResponseModeSchema = external_exports.enum([
+  "query",
+  "fragment",
+  "form_post"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-response-type.js
+var oauthResponseTypeSchema = external_exports.enum([
+  // OAuth2 (https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-10#section-4.1.1)
+  "code",
+  // Authorization Code Grant
+  "token",
+  // Implicit Grant
+  // OIDC (https://openid.net/specs/oauth-v2-multiple-response-types-1_0.html)
+  "none",
+  "code id_token token",
+  "code id_token",
+  "code token",
+  "id_token token",
+  "id_token"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oidc-claims-parameter.js
+var oidcClaimsParameterSchema = external_exports.enum([
+  // https://openid.net/specs/openid-provider-authentication-policy-extension-1_0.html#rfc.section.5.2
+  // if client metadata "require_auth_time" is true, this *must* be provided
+  "auth_time",
+  // OIDC
+  "nonce",
+  "acr",
+  // OpenID: "profile" scope
+  "name",
+  "family_name",
+  "given_name",
+  "middle_name",
+  "nickname",
+  "preferred_username",
+  "gender",
+  "picture",
+  "profile",
+  "website",
+  "birthdate",
+  "zoneinfo",
+  "locale",
+  "updated_at",
+  // OpenID: "email" scope
+  "email",
+  "email_verified",
+  // OpenID: "phone" scope
+  "phone_number",
+  "phone_number_verified",
+  // OpenID: "address" scope
+  "address"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oidc-claims-properties.js
+var oidcClaimsValueSchema = external_exports.union([external_exports.string(), external_exports.number(), external_exports.boolean()]);
+var oidcClaimsPropertiesSchema = external_exports.object({
+  essential: external_exports.boolean().optional(),
+  value: oidcClaimsValueSchema.optional(),
+  values: external_exports.array(oidcClaimsValueSchema).optional()
+});
+
+// node_modules/@atproto/oauth-types/dist/oidc-entity-type.js
+var oidcEntityTypeSchema = external_exports.enum(["userinfo", "id_token"]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-request-parameters.js
+var oauthAuthorizationRequestParametersSchema = external_exports.object({
+  client_id: oauthClientIdSchema,
+  state: external_exports.string().optional(),
+  redirect_uri: oauthRedirectUriSchema.optional(),
+  scope: oauthScopeSchema.optional(),
+  response_type: oauthResponseTypeSchema,
+  // PKCE
+  // https://datatracker.ietf.org/doc/html/rfc7636#section-4.3
+  code_challenge: external_exports.string().optional(),
+  code_challenge_method: oauthCodeChallengeMethodSchema.optional(),
+  // DPOP
+  // https://datatracker.ietf.org/doc/html/rfc9449#section-12.3
+  dpop_jkt: external_exports.string().optional(),
+  // OIDC
+  // Default depend on response_type
+  response_mode: oauthResponseModeSchema.optional(),
+  nonce: external_exports.string().optional(),
+  // Specifies the allowable elapsed time in seconds since the last time the
+  // End-User was actively authenticated by the OP. If the elapsed time is
+  // greater than this value, the OP MUST attempt to actively re-authenticate
+  // the End-User. (The max_age request parameter corresponds to the OpenID 2.0
+  // PAPE [OpenID.PAPE] max_auth_age request parameter.) When max_age is used,
+  // the ID Token returned MUST include an auth_time Claim Value. Note that
+  // max_age=0 is equivalent to prompt=login.
+  max_age: external_exports.preprocess(numberPreprocess, external_exports.number().int().min(0)).optional(),
+  claims: external_exports.preprocess(jsonObjectPreprocess, external_exports.record(oidcEntityTypeSchema, external_exports.record(oidcClaimsParameterSchema, external_exports.union([external_exports.literal(null), oidcClaimsPropertiesSchema])))).optional(),
+  // https://openid.net/specs/openid-connect-core-1_0.html#RegistrationParameter
+  // Not supported by this library (yet?)
+  // registration: clientMetadataSchema.optional(),
+  login_hint: external_exports.string().min(1).optional(),
+  ui_locales: external_exports.string().regex(/^[a-z]{2,3}(-[A-Z]{2})?( [a-z]{2,3}(-[A-Z]{2})?)*$/).optional(),
+  // Previous ID Token, should be provided when prompt=none is used
+  id_token_hint: signedJwtSchema4.optional(),
+  // Type of UI the AS is displayed on
+  display: external_exports.enum(["page", "popup", "touch", "wap"]).optional(),
+  // How the AS should prompt the user for authorization:
+  prompt: oauthPromptModeSchema.optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9396
+  authorization_details: external_exports.preprocess(jsonObjectPreprocess, oauthAuthorizationDetailsSchema).optional()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-request-par.js
+var oauthAuthorizationRequestParSchema = external_exports.union([
+  oauthAuthorizationRequestParametersSchema,
+  oauthAuthorizationRequestJarSchema
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-request-uri.js
+var oauthRequestUriSchema = external_exports.string().min(1);
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-request-uri.js
+var oauthAuthorizationRequestUriSchema = external_exports.object({
+  request_uri: oauthRequestUriSchema
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-request-query.js
+var oauthAuthorizationRequestQuerySchema = external_exports.intersection(external_exports.object({
+  // REQUIRED. OAuth 2.0 [RFC6749] client_id.
+  client_id: oauthClientIdSchema
+}), external_exports.union([
+  // @NOTE a query should only ever match one of the three types: URI, JAR, or
+  // parameters
+  oauthAuthorizationRequestUriSchema.extend({
+    request: external_exports.never().optional()
+  }),
+  oauthAuthorizationRequestJarSchema.extend({
+    request_uri: external_exports.never().optional()
+  }),
+  oauthAuthorizationRequestParametersSchema.extend({
+    request_uri: external_exports.never().optional(),
+    request: external_exports.never().optional()
+  })
+]));
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-response-error.js
+var oauthAuthorizationResponseErrorSchema = external_exports.enum([
+  // The request is missing a required parameter, includes an invalid parameter value, includes a parameter more than once, or is otherwise malformed.
+  "invalid_request",
+  // The client is not authorized to request an authorization code using this method.
+  "unauthorized_client",
+  // The resource owner or authorization server denied the request.
+  "access_denied",
+  // The authorization server does not support obtaining an authorization code using this method.
+  "unsupported_response_type",
+  // The requested scope is invalid, unknown, or malformed.
+  "invalid_scope",
+  // The authorization server encountered an unexpected condition that prevented it from fulfilling the request. (This error code is needed because a 500 Internal Server Error HTTP status code cannot be returned to the client via an HTTP redirect.)
+  "server_error",
+  // The authorization server is currently unable to handle the request due to a temporary overloading or maintenance of the server. (This error code is needed because a 503 Service Unavailable HTTP status code cannot be returned to the client via an HTTP redirect.)
+  "temporarily_unavailable"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-issuer-identifier.js
+var oauthIssuerIdentifierSchema = webUriSchema.superRefine((value, ctx) => {
+  if (value.endsWith("/")) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "Issuer URL must not end with a slash"
+    });
+    return false;
+  }
+  const url = new URL(value);
+  if (url.username || url.password) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "Issuer URL must not contain a username or password"
+    });
+    return false;
+  }
+  if (url.hash || url.search) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "Issuer URL must not contain a query or fragment"
+    });
+    return false;
+  }
+  const canonicalValue = url.pathname === "/" ? url.origin : url.href;
+  if (value !== canonicalValue) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "Issuer URL must be in the canonical form"
+    });
+    return false;
+  }
+  return true;
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-authorization-server-metadata.js
+var oauthAuthorizationServerMetadataSchema = external_exports.object({
+  issuer: oauthIssuerIdentifierSchema,
+  claims_supported: external_exports.array(external_exports.string()).optional(),
+  claims_locales_supported: external_exports.array(external_exports.string()).optional(),
+  claims_parameter_supported: external_exports.boolean().optional(),
+  request_parameter_supported: external_exports.boolean().optional(),
+  request_uri_parameter_supported: external_exports.boolean().optional(),
+  require_request_uri_registration: external_exports.boolean().optional(),
+  scopes_supported: external_exports.array(external_exports.string()).optional(),
+  subject_types_supported: external_exports.array(external_exports.string()).optional(),
+  response_types_supported: external_exports.array(external_exports.string()).optional(),
+  response_modes_supported: external_exports.array(external_exports.string()).optional(),
+  grant_types_supported: external_exports.array(external_exports.string()).optional(),
+  code_challenge_methods_supported: external_exports.array(oauthCodeChallengeMethodSchema).min(1).optional(),
+  ui_locales_supported: external_exports.array(external_exports.string()).optional(),
+  id_token_signing_alg_values_supported: external_exports.array(external_exports.string()).optional(),
+  display_values_supported: external_exports.array(external_exports.string()).optional(),
+  request_object_signing_alg_values_supported: external_exports.array(external_exports.string()).optional(),
+  authorization_response_iss_parameter_supported: external_exports.boolean().optional(),
+  authorization_details_types_supported: external_exports.array(external_exports.string()).optional(),
+  request_object_encryption_alg_values_supported: external_exports.array(external_exports.string()).optional(),
+  request_object_encryption_enc_values_supported: external_exports.array(external_exports.string()).optional(),
+  jwks_uri: webUriSchema.optional(),
+  authorization_endpoint: webUriSchema,
+  // .optional(),
+  token_endpoint: webUriSchema,
+  // .optional(),
+  // https://www.rfc-editor.org/rfc/rfc8414.html#section-2
+  token_endpoint_auth_methods_supported: external_exports.array(external_exports.string()).default(["client_secret_basic"]),
+  token_endpoint_auth_signing_alg_values_supported: external_exports.array(external_exports.string()).optional(),
+  revocation_endpoint: webUriSchema.optional(),
+  introspection_endpoint: webUriSchema.optional(),
+  pushed_authorization_request_endpoint: webUriSchema.optional(),
+  require_pushed_authorization_requests: external_exports.boolean().optional(),
+  userinfo_endpoint: webUriSchema.optional(),
+  end_session_endpoint: webUriSchema.optional(),
+  registration_endpoint: webUriSchema.optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9449#section-5.1
+  dpop_signing_alg_values_supported: external_exports.array(external_exports.string()).optional(),
+  // https://www.rfc-editor.org/rfc/rfc9728.html#section-4
+  protected_resources: external_exports.array(webUriSchema).optional(),
+  // https://www.ietf.org/archive/id/draft-ietf-oauth-client-id-metadata-document-00.html
+  client_id_metadata_document_supported: external_exports.boolean().optional(),
+  // https://openid.net/specs/openid-connect-prompt-create-1_0.html#section-4.2
+  prompt_values_supported: external_exports.array(oauthPromptModeSchema).optional()
+});
+var oauthAuthorizationServerMetadataValidator = oauthAuthorizationServerMetadataSchema.superRefine((data, ctx) => {
+  if (data.require_pushed_authorization_requests && !data.pushed_authorization_request_endpoint) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: '"pushed_authorization_request_endpoint" required when "require_pushed_authorization_requests" is true'
+    });
+  }
+}).superRefine((data, ctx) => {
+  if (data.response_types_supported) {
+    if (!data.response_types_supported.includes("code")) {
+      ctx.addIssue({
+        code: external_exports.ZodIssueCode.custom,
+        message: 'Response type "code" is required'
+      });
+    }
+  }
+}).superRefine((data, ctx) => {
+  if (data.token_endpoint_auth_signing_alg_values_supported?.includes("none")) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: 'Client authentication method "none" is not allowed'
+    });
+  }
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-client-credentials-grant-token-request.js
+var oauthClientCredentialsGrantTokenRequestSchema = external_exports.object({
+  grant_type: external_exports.literal("client_credentials")
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-client-credentials.js
+var oauthClientCredentialsJwtBearerSchema = external_exports.object({
+  client_id: oauthClientIdSchema,
+  client_assertion_type: external_exports.literal(CLIENT_ASSERTION_TYPE_JWT_BEARER),
+  /**
+   * - "sub" the subject MUST be the "client_id" of the OAuth client
+   * - "iat" is required and MUST be less than one minute
+   * - "aud" must containing a value that identifies the authorization server
+   * - The JWT MAY contain a "jti" (JWT ID) claim that provides a unique identifier for the token.
+   * - Note that the authorization server may reject JWTs with an "exp" claim value that is unreasonably far in the future.
+   *
+   * @see {@link https://datatracker.ietf.org/doc/html/rfc7523#section-3}
+   */
+  client_assertion: signedJwtSchema4
+});
+var oauthClientCredentialsSecretPostSchema = external_exports.object({
+  client_id: oauthClientIdSchema,
+  client_secret: external_exports.string()
+});
+var oauthClientCredentialsNoneSchema = external_exports.object({
+  client_id: oauthClientIdSchema
+});
+var oauthClientCredentialsSchema = external_exports.union([
+  oauthClientCredentialsJwtBearerSchema,
+  oauthClientCredentialsSecretPostSchema,
+  // Must be last since it is less specific
+  oauthClientCredentialsNoneSchema
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-client-id-discoverable.js
+var oauthClientIdDiscoverableSchema = external_exports.intersection(oauthClientIdSchema, httpsUriSchema).superRefine((value, ctx) => {
+  const url = new URL(value);
+  if (url.username || url.password) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "ClientID must not contain credentials"
+    });
+    return false;
+  }
+  if (url.hash) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "ClientID must not contain a fragment"
+    });
+    return false;
+  }
+  if (url.pathname === "/") {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: 'ClientID must contain a path component (e.g. "/client-metadata.json")'
+    });
+    return false;
+  }
+  if (url.pathname.endsWith("/")) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "ClientID path must not end with a trailing slash"
+    });
+    return false;
+  }
+  if (isHostnameIP(url.hostname)) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "ClientID hostname must not be an IP address"
+    });
+    return false;
+  }
+  if (extractUrlPath(value) !== url.pathname) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: `ClientID must be in canonical form ("${url.href}", got "${value}")`
+    });
+    return false;
+  }
+  return true;
+});
+var conventionalOAuthClientIdSchema = oauthClientIdDiscoverableSchema.superRefine((value, ctx) => {
+  const url = new URL(value);
+  if (url.port) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "ClientID must not contain a port"
+    });
+    return false;
+  }
+  if (url.search) {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: "ClientID must not contain a query string"
+    });
+    return false;
+  }
+  if (url.pathname !== "/oauth-client-metadata.json") {
+    ctx.addIssue({
+      code: external_exports.ZodIssueCode.custom,
+      message: 'ClientID must be "/oauth-client-metadata.json"'
+    });
+    return false;
+  }
+  return true;
+});
+function assertOAuthDiscoverableClientId(value) {
+  void oauthClientIdDiscoverableSchema.parse(value);
+}
+
+// node_modules/@atproto/oauth-types/dist/oauth-endpoint-auth-method.js
+var oauthEndpointAuthMethod = external_exports.enum([
+  "client_secret_basic",
+  "client_secret_jwt",
+  "client_secret_post",
+  "none",
+  "private_key_jwt",
+  "self_signed_tls_client_auth",
+  "tls_client_auth"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-grant-type.js
+var oauthGrantTypeSchema = external_exports.enum([
+  "authorization_code",
+  "implicit",
+  "refresh_token",
+  "password",
+  // Not part of OAuth 2.1
+  "client_credentials",
+  "urn:ietf:params:oauth:grant-type:jwt-bearer",
+  "urn:ietf:params:oauth:grant-type:saml2-bearer"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oauth-client-metadata.js
+var oauthClientMetadataSchema = external_exports.object({
+  /**
+   * @note redirect_uris require additional validation
+   */
+  // https://www.rfc-editor.org/rfc/rfc7591.html#section-2
+  redirect_uris: external_exports.array(oauthRedirectUriSchema).nonempty(),
+  response_types: external_exports.array(oauthResponseTypeSchema).nonempty().default(["code"]),
+  grant_types: external_exports.array(oauthGrantTypeSchema).nonempty().default(["authorization_code"]),
+  scope: oauthScopeSchema.optional(),
+  // https://www.rfc-editor.org/rfc/rfc7591.html#section-2
+  token_endpoint_auth_method: oauthEndpointAuthMethod.default("client_secret_basic"),
+  token_endpoint_auth_signing_alg: external_exports.string().optional(),
+  userinfo_signed_response_alg: external_exports.string().optional(),
+  userinfo_encrypted_response_alg: external_exports.string().optional(),
+  jwks_uri: webUriSchema.optional(),
+  jwks: jwksPubSchema4.optional(),
+  application_type: external_exports.enum(["web", "native"]).default("web"),
+  // default, per spec, is "web"
+  subject_type: external_exports.enum(["public", "pairwise"]).default("public"),
+  request_object_signing_alg: external_exports.string().optional(),
+  id_token_signed_response_alg: external_exports.string().optional(),
+  authorization_signed_response_alg: external_exports.string().default("RS256"),
+  authorization_encrypted_response_enc: external_exports.enum(["A128CBC-HS256"]).optional(),
+  authorization_encrypted_response_alg: external_exports.string().optional(),
+  client_id: oauthClientIdSchema.optional(),
+  client_name: external_exports.string().optional(),
+  client_uri: webUriSchema.optional(),
+  policy_uri: webUriSchema.optional(),
+  tos_uri: webUriSchema.optional(),
+  logo_uri: webUriSchema.optional(),
+  // @TODO: allow data: uri ?
+  /**
+   * Default Maximum Authentication Age. Specifies that the End-User MUST be
+   * actively authenticated if the End-User was authenticated longer ago than
+   * the specified number of seconds. The max_age request parameter overrides
+   * this default value. If omitted, no default Maximum Authentication Age is
+   * specified.
+   */
+  default_max_age: external_exports.number().optional(),
+  require_auth_time: external_exports.boolean().optional(),
+  contacts: external_exports.array(external_exports.string().email()).optional(),
+  tls_client_certificate_bound_access_tokens: external_exports.boolean().optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9449#section-5.2
+  dpop_bound_access_tokens: external_exports.boolean().optional(),
+  // https://datatracker.ietf.org/doc/html/rfc9396#section-14.5
+  authorization_details_types: external_exports.array(external_exports.string()).optional()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-par-response.js
+var oauthParResponseSchema = external_exports.object({
+  request_uri: external_exports.string(),
+  expires_in: external_exports.number().int().positive()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-password-grant-token-request.js
+var oauthPasswordGrantTokenRequestSchema = external_exports.object({
+  grant_type: external_exports.literal("password"),
+  username: external_exports.string(),
+  password: external_exports.string()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-protected-resource-metadata.js
+var oauthProtectedResourceMetadataSchema = external_exports.object({
+  /**
+   * REQUIRED. The protected resource's resource identifier, which is a URL that
+   * uses the https scheme and has no query or fragment components. Using these
+   * well-known resources is described in Section 3.
+   *
+   * @note This schema allows non https URLs for testing & development purposes.
+   * Make sure to validate the URL before using it in a production environment.
+   */
+  resource: webUriSchema.refine((url) => !url.includes("?"), {
+    message: "Resource URL must not contain query parameters"
+  }).refine((url) => !url.includes("#"), {
+    message: "Resource URL must not contain a fragment"
+  }),
+  /**
+   * OPTIONAL. JSON array containing a list of OAuth authorization server issuer
+   * identifiers, as defined in [RFC8414], for authorization servers that can be
+   * used with this protected resource. Protected resources MAY choose not to
+   * advertise some supported authorization servers even when this parameter is
+   * used. In some use cases, the set of authorization servers will not be
+   * enumerable, in which case this metadata parameter would not be used.
+   */
+  authorization_servers: external_exports.array(oauthIssuerIdentifierSchema).optional(),
+  /**
+   * OPTIONAL. URL of the protected resource's JWK Set [JWK] document. This
+   * contains public keys belonging to the protected resource, such as signing
+   * key(s) that the resource server uses to sign resource responses. This URL
+   * MUST use the https scheme. When both signing and encryption keys are made
+   * available, a use (public key use) parameter value is REQUIRED for all keys
+   * in the referenced JWK Set to indicate each key's intended usage.
+   */
+  jwks_uri: webUriSchema.optional(),
+  /**
+   * RECOMMENDED. JSON array containing a list of the OAuth 2.0 [RFC6749] scope
+   * values that are used in authorization requests to request access to this
+   * protected resource. Protected resources MAY choose not to advertise some
+   * scope values supported even when this parameter is used.
+   */
+  scopes_supported: external_exports.array(external_exports.string()).optional(),
+  /**
+   * OPTIONAL. JSON array containing a list of the supported methods of sending
+   * an OAuth 2.0 Bearer Token [RFC6750] to the protected resource. Defined
+   * values are ["header", "body", "query"], corresponding to Sections 2.1, 2.2,
+   * and 2.3 of RFC 6750.
+   */
+  bearer_methods_supported: external_exports.array(external_exports.enum(["header", "body", "query"])).optional(),
+  /**
+   * OPTIONAL. JSON array containing a list of the JWS [JWS] signing algorithms
+   * (alg values) [JWA] supported by the protected resource for signing resource
+   * responses, for instance, as described in [FAPI.MessageSigning]. No default
+   * algorithms are implied if this entry is omitted. The value none MUST NOT be
+   * used.
+   */
+  resource_signing_alg_values_supported: external_exports.array(external_exports.string()).optional(),
+  /**
+   * OPTIONAL. URL of a page containing human-readable information that
+   * developers might want or need to know when using the protected resource
+   */
+  resource_documentation: webUriSchema.optional(),
+  /**
+   * OPTIONAL. URL that the protected resource provides to read about the
+   * protected resource's requirements on how the client can use the data
+   * provided by the protected resource
+   */
+  resource_policy_uri: webUriSchema.optional(),
+  /**
+   * OPTIONAL. URL that the protected resource provides to read about the
+   * protected resource's terms of service
+   */
+  resource_tos_uri: webUriSchema.optional()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-refresh-token.js
+var oauthRefreshTokenSchema = external_exports.string().min(1);
+
+// node_modules/@atproto/oauth-types/dist/oauth-refresh-token-grant-token-request.js
+var oauthRefreshTokenGrantTokenRequestSchema = external_exports.object({
+  grant_type: external_exports.literal("refresh_token"),
+  refresh_token: oauthRefreshTokenSchema
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-token-identification.js
+var oauthTokenIdentificationSchema = external_exports.object({
+  token: external_exports.union([oauthAccessTokenSchema, oauthRefreshTokenSchema]),
+  token_type_hint: external_exports.enum(["access_token", "refresh_token"]).optional()
+});
+
+// node_modules/@atproto/oauth-types/dist/oauth-token-request.js
+var oauthTokenRequestSchema = external_exports.discriminatedUnion("grant_type", [
+  oauthAuthorizationCodeGrantTokenRequestSchema,
+  oauthRefreshTokenGrantTokenRequestSchema,
+  oauthPasswordGrantTokenRequestSchema,
+  oauthClientCredentialsGrantTokenRequestSchema
+]);
+
+// node_modules/@atproto/oauth-types/dist/oidc-authorization-error-response.js
+var oidcAuthorizationResponseErrorSchema = external_exports.enum([
+  // The Authorization Server requires End-User interaction of some form to proceed. This error MAY be returned when the prompt parameter value in the Authentication Request is none, but the Authentication Request cannot be completed without displaying a user interface for End-User interaction.
+  "interaction_required",
+  // The Authorization Server requires End-User authentication. This error MAY be returned when the prompt parameter value in the Authentication Request is none, but the Authentication Request cannot be completed without displaying a user interface for End-User authentication.
+  "login_required",
+  // The End-User is REQUIRED to select a session at the Authorization Server. The End-User MAY be authenticated at the Authorization Server with different associated accounts, but the End-User did not select a session. This error MAY be returned when the prompt parameter value in the Authentication Request is none, but the Authentication Request cannot be completed without displaying a user interface to prompt for a session to use.
+  "account_selection_required",
+  // The Authorization Server requires End-User consent. This error MAY be returned when the prompt parameter value in the Authentication Request is none, but the Authentication Request cannot be completed without displaying a user interface for End-User consent.
+  "consent_required",
+  // The request_uri in the Authorization Request returns an error or contains invalid data.
+  "invalid_request_uri",
+  // The request parameter contains an invalid Request Object.
+  "invalid_request_object",
+  // The OP does not support use of the request parameter defined in Section 6.
+  "request_not_supported",
+  // The OP does not support use of the request_uri parameter defined in Section 6.
+  "request_uri_not_supported",
+  // The OP does not support use of the registration parameter defined in Section 7.2.1.
+  "registration_not_supported"
+]);
+
+// node_modules/@atproto/oauth-types/dist/oidc-userinfo.js
+var oidcUserinfoSchema = external_exports.object({
+  sub: external_exports.string(),
+  iss: external_exports.string().url().optional(),
+  aud: external_exports.union([external_exports.string(), external_exports.array(external_exports.string()).min(1)]).optional(),
+  email: external_exports.string().email().optional(),
+  email_verified: external_exports.boolean().optional(),
+  name: external_exports.string().optional(),
+  preferred_username: external_exports.string().optional(),
+  picture: external_exports.string().url().optional()
+});
+
+// node_modules/@atproto/oauth-resolver/dist/util.js
+function contentMime(headers) {
+  return headers.get("content-type")?.split(";")[0].trim();
+}
+
+// node_modules/@atproto/oauth-resolver/dist/oauth-authorization-server-metadata-resolver.js
+var OAuthAuthorizationServerMetadataResolver = class extends CachedGetter {
+  constructor(cache, fetch, config) {
+    super(async (issuer, options) => this.fetchMetadata(issuer, options), swallowStoreErrors(cache, config?.onCacheError));
+    this.fetch = bindFetch(fetch);
+    this.allowHttpIssuer = config?.allowHttpIssuer === true;
+  }
+  async get(input, options) {
+    const issuer = oauthIssuerIdentifierSchema.parse(String(input));
+    if (!this.allowHttpIssuer && issuer.startsWith("http:")) {
+      throw new TypeError("Unsecure issuer URL protocol only allowed in development and test environments");
+    }
+    return super.get(issuer, options);
+  }
+  async fetchMetadata(issuer, options) {
+    const url = new URL(`/.well-known/oauth-authorization-server`, issuer);
+    const request = new Request(url, {
+      headers: { accept: "application/json" },
+      cache: options?.noCache ? "no-cache" : void 0,
+      signal: options?.signal,
+      redirect: "manual"
+      // response must be 200 OK
+    });
+    const response = await this.fetch(request);
+    if (response.status !== 200) {
+      await cancelBody(response, "log");
+      throw await FetchResponseError.from(response, `Unexpected status code ${response.status} for "${url}"`, void 0, { cause: request });
+    }
+    if (contentMime(response.headers) !== "application/json") {
+      await cancelBody(response, "log");
+      throw await FetchResponseError.from(response, `Unexpected content type for "${url}"`, void 0, { cause: request });
+    }
+    const metadata = oauthAuthorizationServerMetadataValidator.parse(await response.json());
+    if (metadata.issuer !== issuer) {
+      throw new TypeError(`Invalid issuer ${metadata.issuer}`);
+    }
+    if (metadata.client_id_metadata_document_supported !== true) {
+      throw new TypeError(`Authorization server "${issuer}" does not support client_id_metadata_document`);
+    }
+    return metadata;
+  }
+};
+
+// node_modules/@atproto/oauth-resolver/dist/oauth-protected-resource-metadata-resolver.js
+var OAuthProtectedResourceMetadataResolver = class extends CachedGetter {
+  constructor(cache, fetch = globalThis.fetch, config) {
+    super(async (origin, options) => this.fetchMetadata(origin, options), swallowStoreErrors(cache, config?.onCacheError));
+    this.fetch = bindFetch(fetch);
+    this.allowHttpResource = config?.allowHttpResource === true;
+  }
+  async get(resource, options) {
+    const { protocol, origin } = new URL(resource);
+    if (protocol !== "https:" && protocol !== "http:") {
+      throw new TypeError(`Invalid protected resource metadata URL protocol: ${protocol}`);
+    }
+    if (protocol === "http:" && !this.allowHttpResource) {
+      throw new TypeError(`Unsecure resource metadata URL (${protocol}) only allowed in development and test environments`);
+    }
+    return super.get(origin, options);
+  }
+  async fetchMetadata(origin, options) {
+    const url = new URL(`/.well-known/oauth-protected-resource`, origin);
+    const request = new Request(url, {
+      signal: options?.signal,
+      headers: { accept: "application/json" },
+      cache: options?.noCache ? "no-cache" : void 0,
+      redirect: "manual"
+      // response must be 200 OK
+    });
+    const response = await this.fetch(request);
+    if (response.status === 404) {
+      await cancelBody(response, "log");
+      return null;
+    }
+    if (response.status !== 200) {
+      await cancelBody(response, "log");
+      throw await FetchResponseError.from(response, `Unexpected status code ${response.status} for "${url}"`, void 0, { cause: request });
+    }
+    if (contentMime(response.headers) !== "application/json") {
+      await cancelBody(response, "log");
+      throw await FetchResponseError.from(response, `Unexpected content type for "${url}"`, void 0, { cause: request });
+    }
+    const metadata = oauthProtectedResourceMetadataSchema.parse(await response.json());
+    if (metadata.resource !== origin) {
+      throw new TypeError(`Invalid issuer ${metadata.resource}`);
+    }
+    return metadata;
+  }
+};
+
+// node_modules/@atproto/oauth-resolver/dist/oauth-resolver-error.js
+var OAuthResolverError = class _OAuthResolverError extends Error {
+  constructor(message2, options) {
+    super(message2, options);
+  }
+  static from(cause, message2) {
+    if (cause instanceof _OAuthResolverError)
+      return cause;
+    const validationReason = cause instanceof ZodError ? `${cause.errors[0].path} ${cause.errors[0].message}` : null;
+    const fullMessage = (message2 ?? `Unable to resolve identity`) + (validationReason ? ` (${validationReason})` : "");
+    return new _OAuthResolverError(fullMessage, {
+      cause
+    });
+  }
+};
+
+// node_modules/@atproto/oauth-resolver/dist/oauth-resolver.js
+var OAuthResolver = class {
+  constructor(identityResolver, protectedResourceMetadataResolver, authorizationServerMetadataResolver) {
+    this.identityResolver = identityResolver;
+    this.protectedResourceMetadataResolver = protectedResourceMetadataResolver;
+    this.authorizationServerMetadataResolver = authorizationServerMetadataResolver;
+  }
+  /**
+   * @param input - A handle, DID, PDS URL or Entryway URL
+   */
+  async resolve(input, options) {
+    return /^https?:\/\//.test(input) ? this.resolveFromService(input, options) : this.resolveFromIdentity(input, options);
+  }
+  /**
+   * @note this method can be used to verify if a particular uri supports OAuth
+   * based sign-in (for compatibility with legacy implementation).
+   */
+  async resolveFromService(input, options) {
+    try {
+      const metadata = await this.getResourceServerMetadata(input, options);
+      return { metadata };
+    } catch (err) {
+      if (!options?.signal?.aborted && err instanceof OAuthResolverError) {
+        try {
+          const result = oauthIssuerIdentifierSchema.safeParse(input);
+          if (result.success) {
+            const metadata = await this.getAuthorizationServerMetadata(result.data, options);
+            return { metadata };
+          }
+        } catch {
+        }
+      }
+      throw err;
+    }
+  }
+  async resolveFromIdentity(input, options) {
+    const identityInfo = await this.resolveIdentity(input, options);
+    options?.signal?.throwIfAborted();
+    const pds = extractPdsUrl(identityInfo.didDoc);
+    const metadata = await this.getResourceServerMetadata(pds, options);
+    return { identityInfo, metadata, pds };
+  }
+  async resolveIdentity(input, options) {
+    try {
+      return await this.identityResolver.resolve(input, options);
+    } catch (cause) {
+      throw OAuthResolverError.from(cause, `Failed to resolve identity: ${input}`);
+    }
+  }
+  async getAuthorizationServerMetadata(issuer, options) {
+    try {
+      return await this.authorizationServerMetadataResolver.get(issuer, options);
+    } catch (cause) {
+      throw OAuthResolverError.from(cause, `Failed to resolve OAuth server metadata for issuer: ${issuer}`);
+    }
+  }
+  async getResourceServerMetadata(pdsUrl, options) {
+    try {
+      const rsMetadata = await this.protectedResourceMetadataResolver.get(pdsUrl, options);
+      if (!rsMetadata) {
+        return this.getAuthorizationServerMetadata(pdsUrl, options);
+      }
+      if (rsMetadata.authorization_servers?.length !== 1) {
+        throw new OAuthResolverError(rsMetadata.authorization_servers?.length ? `Unable to determine authorization server for PDS: ${pdsUrl}` : `No authorization servers found for PDS: ${pdsUrl}`);
+      }
+      const issuer = rsMetadata.authorization_servers[0];
+      options?.signal?.throwIfAborted();
+      const asMetadata = await this.getAuthorizationServerMetadata(issuer, options);
+      if (asMetadata.protected_resources) {
+        if (!asMetadata.protected_resources.includes(rsMetadata.resource)) {
+          throw new OAuthResolverError(`PDS "${pdsUrl}" not protected by issuer "${issuer}"`);
+        }
+      }
+      return asMetadata;
+    } catch (cause) {
+      throw OAuthResolverError.from(cause, `Failed to resolve OAuth server metadata for resource: ${pdsUrl}`);
+    }
+  }
+};
+
+// node_modules/@atproto/oauth-resolver/dist/create-oauth-resolver.js
+function createOAuthResolver({ fetch = globalThis.fetch, allowHttp = false, protectedResourceMetadataCache = new SimpleStoreMemory({
+  ttl: 6e4,
+  max: 100
+}), authorizationServerMetadataCache = new SimpleStoreMemory({
+  ttl: 6e4,
+  max: 100
+}), onCacheError, ...options }) {
+  const identityResolver = createIdentityResolver({
+    ...options,
+    allowHttp,
+    fetch
+  });
+  return new OAuthResolver(identityResolver, new OAuthProtectedResourceMetadataResolver(protectedResourceMetadataCache, fetch, { allowHttpResource: allowHttp, onCacheError }), new OAuthAuthorizationServerMetadataResolver(authorizationServerMetadataCache, fetch, { allowHttpIssuer: allowHttp, onCacheError }));
+}
+
+// node_modules/@atproto/oauth-client/dist/lock.js
+var locks = /* @__PURE__ */ new Map();
+function acquireLocalLock(name) {
+  return new Promise((resolveAcquire) => {
+    const prev = locks.get(name) ?? Promise.resolve();
+    const next = prev.then(() => {
+      return new Promise((resolveRelease) => {
+        const release = () => {
+          if (locks.get(name) === next)
+            locks.delete(name);
+          resolveRelease();
+        };
+        resolveAcquire(release);
+      });
+    });
+    locks.set(name, next);
+  });
+}
+var requestLocalLock = (name, fn) => {
+  return acquireLocalLock(name).then(async (release) => {
+    try {
+      return await fn();
+    } finally {
+      release();
+    }
+  });
+};
+
+// node_modules/@atproto/oauth-client/dist/oauth-callback-error.js
+var OAuthCallbackError = class _OAuthCallbackError extends Error {
+  static from(err, params, state) {
+    if (err instanceof _OAuthCallbackError)
+      return err;
+    const message2 = err instanceof Error ? err.message : void 0;
+    return new _OAuthCallbackError(params, message2, state, err);
+  }
+  constructor(params, message2 = params.get("error_description") || "OAuth callback error", state, cause) {
+    super(message2, { cause });
+    this.params = params;
+    this.state = state;
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/constants.js
+var FALLBACK_ALG = "ES256";
+
+// node_modules/@atproto/oauth-client/dist/errors/auth-method-unsatisfiable-error.js
+var AuthMethodUnsatisfiableError = class extends Error {
+};
+
+// node_modules/@atproto/oauth-client/dist/errors/token-revoked-error.js
+var TokenRevokedError = class extends Error {
+  constructor(sub, message2 = `The session for "${sub}" was successfully revoked`, options) {
+    super(message2, options);
+    this.sub = sub;
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/oauth-client-auth.js
+function negotiateClientAuthMethod(serverMetadata, clientMetadata, keyset) {
+  const method = clientMetadata.token_endpoint_auth_method;
+  const methods = supportedMethods(serverMetadata);
+  if (!methods.includes(method)) {
+    throw new Error(`The server does not support "${method}" authentication. Supported methods are: ${methods.join(", ")}.`);
+  }
+  if (method === "private_key_jwt") {
+    if (!keyset)
+      throw new Error("A keyset is required for private_key_jwt");
+    const alg = supportedAlgs(serverMetadata);
+    for (const key of keyset.list({ alg, usage: "sign" })) {
+      if (key.kid)
+        return { method: "private_key_jwt", kid: key.kid };
+    }
+    throw new Error(alg.includes(FALLBACK_ALG) ? `Client authentication method "${method}" requires at least one "${FALLBACK_ALG}" signing key with a "kid" property` : (
+      // AS is not compliant with the ATproto OAuth spec.
+      `Authorization server requires "${method}" authentication method, but does not support "${FALLBACK_ALG}" algorithm.`
+    ));
+  }
+  if (method === "none") {
+    return { method: "none" };
+  }
+  throw new Error(`The ATProto OAuth spec requires that client use either "none" or "private_key_jwt" authentication method.` + (method === "client_secret_basic" ? ' You might want to explicitly set "token_endpoint_auth_method" to one of those values in the client metadata document.' : ` You set "${method}" which is not allowed.`));
+}
+function createClientCredentialsFactory(authMethod, serverMetadata, clientMetadata, runtime, keyset) {
+  if (!supportedMethods(serverMetadata).includes(authMethod.method)) {
+    throw new AuthMethodUnsatisfiableError(`Client authentication method "${authMethod.method}" no longer supported`);
+  }
+  if (authMethod.method === "none") {
+    return () => ({
+      payload: {
+        client_id: clientMetadata.client_id
+      }
+    });
+  }
+  if (authMethod.method === "private_key_jwt") {
+    try {
+      if (!keyset)
+        throw new Error("A keyset is required for private_key_jwt");
+      const { key, alg } = keyset.findPrivateKey({
+        usage: "sign",
+        kid: authMethod.kid,
+        alg: supportedAlgs(serverMetadata)
+      });
+      return async () => ({
+        payload: {
+          client_id: clientMetadata.client_id,
+          client_assertion_type: CLIENT_ASSERTION_TYPE_JWT_BEARER,
+          client_assertion: await key.createJwt({ alg }, {
+            // > The JWT MUST contain an "iss" (issuer) claim that contains a
+            // > unique identifier for the entity that issued the JWT.
+            iss: clientMetadata.client_id,
+            // > For client authentication, the subject MUST be the
+            // > "client_id" of the OAuth client.
+            sub: clientMetadata.client_id,
+            // > The JWT MUST contain an "aud" (audience) claim containing a value
+            // > that identifies the authorization server as an intended audience.
+            // > The token endpoint URL of the authorization server MAY be used as a
+            // > value for an "aud" element to identify the authorization server as an
+            // > intended audience of the JWT.
+            aud: serverMetadata.issuer,
+            // > The JWT MAY contain a "jti" (JWT ID) claim that provides a
+            // > unique identifier for the token.
+            jti: await runtime.generateNonce(),
+            // > The JWT MAY contain an "iat" (issued at) claim that
+            // > identifies the time at which the JWT was issued.
+            iat: Math.floor(Date.now() / 1e3),
+            // > The JWT MUST contain an "exp" (expiration time) claim that
+            // > limits the time window during which the JWT can be used.
+            exp: Math.floor(Date.now() / 1e3) + 60
+            // 1 minute
+          })
+        }
+      });
+    } catch (cause) {
+      throw new AuthMethodUnsatisfiableError("Failed to load private key", {
+        cause
+      });
+    }
+  }
+  throw new AuthMethodUnsatisfiableError(
+    // @ts-expect-error
+    `Unsupported auth method ${authMethod.method}`
+  );
+}
+function supportedMethods(serverMetadata) {
+  return serverMetadata["token_endpoint_auth_methods_supported"];
+}
+function supportedAlgs(serverMetadata) {
+  return serverMetadata["token_endpoint_auth_signing_alg_values_supported"] ?? [
+    // @NOTE If not specified, assume that the server supports the ES256
+    // algorithm, as prescribed by the spec:
+    //
+    // > Clients and Authorization Servers currently must support the ES256
+    // > cryptographic system [for client authentication].
+    //
+    // https://atproto.com/specs/oauth#confidential-client-authentication
+    FALLBACK_ALG
+  ];
+}
+
+// node_modules/@atproto/oauth-client/dist/errors/token-refresh-error.js
+var TokenRefreshError = class extends Error {
+  constructor(sub, message2, options) {
+    super(message2, options);
+    this.sub = sub;
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/fetch-dpop.js
+var subtle = globalThis.crypto?.subtle;
+var ReadableStream = globalThis.ReadableStream;
+function dpopFetchWrapper({
+  key,
+  // @TODO we should provide a default based on specs
+  supportedAlgs: supportedAlgs2,
+  nonces,
+  sha256 = typeof subtle !== "undefined" ? subtleSha256 : void 0,
+  isAuthServer,
+  fetch = globalThis.fetch
+}) {
+  if (!sha256) {
+    throw new TypeError(`crypto.subtle is not available in this environment. Please provide a sha256 function.`);
+  }
+  const alg = negotiateAlg(key, supportedAlgs2);
+  return async function(input, init) {
+    const request = init == null && input instanceof Request ? input : new Request(input, init);
+    const authorizationHeader = request.headers.get("Authorization");
+    const ath = authorizationHeader?.startsWith("DPoP ") ? await sha256(authorizationHeader.slice(5)) : void 0;
+    const { origin } = new URL(request.url);
+    const htm = request.method;
+    const htu = buildHtu(request.url);
+    let initNonce;
+    try {
+      initNonce = await nonces.get(origin);
+    } catch {
+    }
+    const initProof = await buildProof(key, alg, htm, htu, initNonce, ath);
+    request.headers.set("DPoP", initProof);
+    const initResponse = await fetch.call(this, request);
+    const nextNonce = initResponse.headers.get("DPoP-Nonce");
+    if (!nextNonce || nextNonce === initNonce) {
+      return initResponse;
+    }
+    try {
+      await nonces.set(origin, nextNonce);
+    } catch {
+    }
+    let shouldRetry;
+    try {
+      shouldRetry = await isUseDpopNonceError(initResponse, isAuthServer);
+    } catch (err) {
+      await cancelBody(initResponse, "log");
+      throw err;
+    }
+    if (!shouldRetry) {
+      return initResponse;
+    }
+    if (input === request) {
+      return initResponse;
+    }
+    if (ReadableStream && init?.body instanceof ReadableStream) {
+      return initResponse;
+    }
+    await cancelBody(initResponse, "log");
+    const nextProof = await buildProof(key, alg, htm, htu, nextNonce, ath);
+    const nextRequest = new Request(input, init);
+    nextRequest.headers.set("DPoP", nextProof);
+    const retryRequest = await fetch.call(this, nextRequest);
+    const retryNonce = retryRequest.headers.get("DPoP-Nonce");
+    if (!retryNonce || retryNonce === initNonce) {
+      return retryRequest;
+    }
+    try {
+      await nonces.set(origin, retryNonce);
+    } catch {
+    }
+    return retryRequest;
+  };
+}
+function buildHtu(url) {
+  const fragmentIndex = url.indexOf("#");
+  const queryIndex = url.indexOf("?");
+  const end = fragmentIndex === -1 ? queryIndex : queryIndex === -1 ? fragmentIndex : Math.min(fragmentIndex, queryIndex);
+  return end === -1 ? url : url.slice(0, end);
+}
+async function buildProof(key, alg, htm, htu, nonce, ath) {
+  const jwk = key.bareJwk;
+  if (!jwk) {
+    throw new Error("Only asymmetric keys can be used as DPoP proofs");
+  }
+  const now = Math.floor(Date.now() / 1e3);
+  return key.createJwt(
+    // https://datatracker.ietf.org/doc/html/rfc9449#section-4.2
+    {
+      alg,
+      typ: "dpop+jwt",
+      jwk
+    },
+    {
+      iat: now,
+      // Any collision will cause the request to be rejected by the server. no biggie.
+      jti: Math.random().toString(36).slice(2),
+      htm,
+      htu,
+      nonce,
+      ath
+    }
+  );
+}
+async function isUseDpopNonceError(response, isAuthServer) {
+  if (isAuthServer === void 0 || isAuthServer === false) {
+    if (response.status === 401) {
+      const wwwAuth = response.headers.get("WWW-Authenticate");
+      if (wwwAuth?.startsWith("DPoP")) {
+        return wwwAuth.includes('error="use_dpop_nonce"');
+      }
+    }
+  }
+  if (isAuthServer === void 0 || isAuthServer === true) {
+    if (response.status === 400) {
+      try {
+        const json = await peekJson(response, 10 * 1024);
+        return json?.["error"] === "use_dpop_nonce";
+      } catch (err) {
+        if (err instanceof FetchResponseError)
+          return false;
+        if (err instanceof SyntaxError)
+          return false;
+        throw err;
+      }
+    }
+  }
+  return false;
+}
+function negotiateAlg(key, supportedAlgs2) {
+  if (supportedAlgs2) {
+    const alg = supportedAlgs2.find((a) => key.algorithms.includes(a));
+    if (alg)
+      return alg;
+  } else {
+    const [alg] = key.algorithms;
+    if (alg)
+      return alg;
+  }
+  throw new Error("Key does not match any alg supported by the server");
+}
+async function subtleSha256(input) {
+  if (subtle == null) {
+    throw new Error(`crypto.subtle is not available in this environment. Please provide a sha256 function.`);
+  }
+  const bytes = new TextEncoder().encode(input);
+  const digest2 = await subtle.digest("SHA-256", bytes);
+  const digestBytes = new Uint8Array(digest2);
+  return base64url.baseEncode(digestBytes);
+}
+
+// node_modules/@atproto/oauth-client/dist/util.js
+var ifString2 = (v) => typeof v === "string" ? v : void 0;
+function timeoutSignal(ms) {
+  if (typeof AbortSignal.timeout === "function") {
+    return AbortSignal.timeout(ms);
+  }
+  const controller = new AbortController();
+  setTimeout(() => controller.abort(timeoutError(ms)), ms);
+  return controller.signal;
+}
+function timeoutError(ms) {
+  return buildAbortReason2(`The operation timed out after ${ms} ms`, "TimeoutError");
+}
+function buildAbortReason2(message2, name) {
+  if (typeof DOMException !== "function") {
+    return Object.assign(new Error(message2), { name });
+  }
+  return new DOMException(message2, name);
+}
+function combineSignals(signals) {
+  const controller = new DisposableAbortController();
+  const onAbort = function(_event) {
+    const reason = new Error("This operation was aborted", {
+      cause: this.reason
+    });
+    controller.abort(reason);
+  };
+  try {
+    for (const sig of signals) {
+      if (sig) {
+        sig.throwIfAborted();
+        sig.addEventListener("abort", onAbort, { signal: controller.signal });
+      }
+    }
+    return controller;
+  } catch (err) {
+    controller.abort(err);
+    throw err;
+  }
+}
+var DisposableAbortController = class extends AbortController {
+  [Symbol.dispose]() {
+    this.abort(new Error("AbortController was disposed"));
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/oauth-response-error.js
+var OAuthResponseError = class extends Error {
+  constructor(response, payload) {
+    const error = ifString2(payload?.["error"]);
+    const errorDescription = ifString2(payload?.["error_description"]);
+    const messageError = error ? `"${error}"` : "unknown";
+    const messageDesc = errorDescription ? `: ${errorDescription}` : "";
+    const message2 = `OAuth ${messageError} error${messageDesc}`;
+    super(message2);
+    this.response = response;
+    this.payload = payload;
+    this.error = error;
+    this.errorDescription = errorDescription;
+  }
+  get status() {
+    return this.response.status;
+  }
+  get headers() {
+    return this.response.headers;
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/oauth-server-agent.js
+var OAuthServerAgent = class {
+  /**
+   * @throws see {@link createClientCredentialsFactory}
+   */
+  constructor(authMethod, dpopKey, serverMetadata, clientMetadata, dpopNonces, oauthResolver, runtime, keyset, fetch) {
+    this.authMethod = authMethod;
+    this.dpopKey = dpopKey;
+    this.serverMetadata = serverMetadata;
+    this.clientMetadata = clientMetadata;
+    this.dpopNonces = dpopNonces;
+    this.oauthResolver = oauthResolver;
+    this.runtime = runtime;
+    this.keyset = keyset;
+    this.clientCredentialsFactory = createClientCredentialsFactory(authMethod, serverMetadata, clientMetadata, runtime, keyset);
+    this.dpopFetch = dpopFetchWrapper({
+      fetch: bindFetch(fetch),
+      key: dpopKey,
+      supportedAlgs: serverMetadata.dpop_signing_alg_values_supported,
+      sha256: async (v) => runtime.sha256(v),
+      nonces: dpopNonces,
+      isAuthServer: true
+    });
+  }
+  get issuer() {
+    return this.serverMetadata.issuer;
+  }
+  async revoke(token) {
+    try {
+      await this.request("revocation", { token });
+    } catch {
+    }
+  }
+  async exchangeCode(code, codeVerifier, redirectUri) {
+    const now = Date.now();
+    const tokenResponse = await this.request("token", {
+      grant_type: "authorization_code",
+      // redirectUri should always be passed by the calling code, but if it is
+      // not, default to the first redirect_uri registered for the client:
+      redirect_uri: redirectUri ?? this.clientMetadata.redirect_uris[0],
+      code,
+      code_verifier: codeVerifier
+    });
+    try {
+      const aud = await this.verifyIssuer(tokenResponse.sub);
+      return {
+        aud,
+        sub: tokenResponse.sub,
+        iss: this.issuer,
+        scope: tokenResponse.scope,
+        refresh_token: tokenResponse.refresh_token,
+        access_token: tokenResponse.access_token,
+        token_type: tokenResponse.token_type,
+        expires_at: typeof tokenResponse.expires_in === "number" ? new Date(now + tokenResponse.expires_in * 1e3).toISOString() : void 0
+      };
+    } catch (err) {
+      await this.revoke(tokenResponse.access_token);
+      throw err;
+    }
+  }
+  async refresh(tokenSet) {
+    if (!tokenSet.refresh_token) {
+      throw new TokenRefreshError(tokenSet.sub, "No refresh token available");
+    }
+    const aud = await this.verifyIssuer(tokenSet.sub);
+    const now = Date.now();
+    const tokenResponse = await this.request("token", {
+      grant_type: "refresh_token",
+      refresh_token: tokenSet.refresh_token
+    });
+    return {
+      aud,
+      sub: tokenSet.sub,
+      iss: this.issuer,
+      scope: tokenResponse.scope,
+      refresh_token: tokenResponse.refresh_token,
+      access_token: tokenResponse.access_token,
+      token_type: tokenResponse.token_type,
+      expires_at: typeof tokenResponse.expires_in === "number" ? new Date(now + tokenResponse.expires_in * 1e3).toISOString() : void 0
+    };
+  }
+  /**
+   * VERY IMPORTANT ! Always call this to process token responses.
+   *
+   * Whenever an OAuth token response is received, we **MUST** verify that the
+   * "sub" is a DID, whose issuer authority is indeed the server we just
+   * obtained credentials from. This check is a critical step to actually be
+   * able to use the "sub" (DID) as being the actual user's identifier.
+   *
+   * @returns The user's PDS URL (the resource server for the user)
+   */
+  async verifyIssuer(sub) {
+    const resolved = await this.oauthResolver.resolveFromIdentity(sub, {
+      noCache: true,
+      allowStale: false,
+      signal: timeoutSignal(1e4)
+    });
+    if (this.issuer !== resolved.metadata.issuer) {
+      throw new TypeError("Issuer mismatch");
+    }
+    return resolved.pds.href;
+  }
+  async request(endpoint, payload) {
+    const url = this.serverMetadata[`${endpoint}_endpoint`];
+    if (!url)
+      throw new Error(`No ${endpoint} endpoint available`);
+    const auth = await this.clientCredentialsFactory();
+    const { response, json } = await this.dpopFetch(url, {
+      method: "POST",
+      headers: {
+        ...auth.headers,
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      body: wwwFormUrlEncode({ ...payload, ...auth.payload })
+    }).then(fetchJsonProcessor());
+    if (response.ok) {
+      switch (endpoint) {
+        case "token":
+          return atprotoOAuthTokenResponseSchema.parse(json);
+        case "pushed_authorization_request":
+          return oauthParResponseSchema.parse(json);
+        default:
+          return json;
+      }
+    } else {
+      throw new OAuthResponseError(response, json);
+    }
+  }
+};
+function wwwFormUrlEncode(payload) {
+  return new URLSearchParams(Object.entries(payload).filter(entryHasDefinedValue).map(stringifyEntryValue)).toString();
+}
+function entryHasDefinedValue(entry) {
+  return entry[1] !== void 0;
+}
+function stringifyEntryValue(entry) {
+  const name = entry[0];
+  const value = entry[1];
+  switch (typeof value) {
+    case "string":
+      return [name, value];
+    case "number":
+    case "boolean":
+      return [name, String(value)];
+    default: {
+      const enc = JSON.stringify(value);
+      if (enc === void 0) {
+        throw new Error(`Unsupported value type for ${name}: ${String(value)}`);
+      }
+      return [name, enc];
+    }
+  }
+}
+
+// node_modules/@atproto/oauth-client/dist/oauth-server-factory.js
+var OAuthServerFactory = class {
+  constructor(clientMetadata, runtime, resolver, fetch, keyset, dpopNonceCache) {
+    this.clientMetadata = clientMetadata;
+    this.runtime = runtime;
+    this.resolver = resolver;
+    this.fetch = fetch;
+    this.keyset = keyset;
+    this.dpopNonceCache = dpopNonceCache;
+  }
+  /**
+   * @param authMethod `undefined` means that we are restoring a session that
+   * was created before we started storing the `authMethod` in the session. In
+   * that case, we will use the first key from the keyset.
+   *
+   * Support for this might be removed in the future.
+   *
+   * @throws see {@link OAuthServerFactory.fromMetadata}
+   */
+  async fromIssuer(issuer, authMethod, dpopKey, options) {
+    const serverMetadata = await this.resolver.getAuthorizationServerMetadata(issuer, options);
+    return this.fromMetadata(serverMetadata, authMethod, dpopKey);
+  }
+  /**
+   * @throws see {@link OAuthServerAgent}
+   */
+  async fromMetadata(serverMetadata, authMethod, dpopKey) {
+    return new OAuthServerAgent(authMethod, dpopKey, serverMetadata, this.clientMetadata, this.dpopNonceCache, this.resolver, this.runtime, this.keyset, this.fetch);
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/errors/token-invalid-error.js
+var TokenInvalidError = class extends Error {
+  constructor(sub, message2 = `The session for "${sub}" is invalid`, options) {
+    super(message2, options);
+    this.sub = sub;
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/oauth-session.js
+var ReadableStream2 = globalThis.ReadableStream;
+var OAuthSession = class {
+  constructor(server, sub, sessionGetter, fetch = globalThis.fetch) {
+    this.server = server;
+    this.sub = sub;
+    this.sessionGetter = sessionGetter;
+    this.dpopFetch = dpopFetchWrapper({
+      fetch: bindFetch(fetch),
+      key: server.dpopKey,
+      supportedAlgs: server.serverMetadata.dpop_signing_alg_values_supported,
+      sha256: async (v) => server.runtime.sha256(v),
+      nonces: server.dpopNonces,
+      isAuthServer: false
+    });
+  }
+  get did() {
+    return this.sub;
+  }
+  get serverMetadata() {
+    return this.server.serverMetadata;
+  }
+  /**
+   * @param refresh When `true`, the credentials will be refreshed even if they
+   * are not expired. When `false`, the credentials will not be refreshed even
+   * if they are expired. When `undefined`, the credentials will be refreshed
+   * if, and only if, they are (about to be) expired. Defaults to `undefined`.
+   */
+  async getTokenSet(refresh) {
+    const { tokenSet } = await this.sessionGetter.getSession(this.sub, refresh);
+    return tokenSet;
+  }
+  async getTokenInfo(refresh = "auto") {
+    const tokenSet = await this.getTokenSet(refresh);
+    const expiresAt = tokenSet.expires_at == null ? void 0 : new Date(tokenSet.expires_at);
+    return {
+      expiresAt,
+      get expired() {
+        return expiresAt == null ? void 0 : expiresAt.getTime() < Date.now() - 5e3;
+      },
+      scope: tokenSet.scope,
+      iss: tokenSet.iss,
+      aud: tokenSet.aud,
+      sub: tokenSet.sub
+    };
+  }
+  async signOut() {
+    try {
+      const tokenSet = await this.getTokenSet(false);
+      await this.server.revoke(tokenSet.access_token);
+    } finally {
+      await this.sessionGetter.delStored(this.sub, new TokenRevokedError(this.sub));
+    }
+  }
+  async fetchHandler(pathname, init) {
+    const tokenSet = await this.getTokenSet("auto");
+    const initialUrl = new URL(pathname, tokenSet.aud);
+    const initialAuth = `${tokenSet.token_type} ${tokenSet.access_token}`;
+    const headers = new Headers(init?.headers);
+    headers.set("Authorization", initialAuth);
+    const initialResponse = await this.dpopFetch(initialUrl, {
+      ...init,
+      headers
+    });
+    if (!isInvalidTokenResponse(initialResponse)) {
+      return initialResponse;
+    }
+    let tokenSetFresh;
+    try {
+      tokenSetFresh = await this.getTokenSet(true);
+    } catch (err) {
+      return initialResponse;
+    }
+    if (ReadableStream2 && init?.body instanceof ReadableStream2) {
+      return initialResponse;
+    }
+    const finalAuth = `${tokenSetFresh.token_type} ${tokenSetFresh.access_token}`;
+    const finalUrl = new URL(pathname, tokenSetFresh.aud);
+    headers.set("Authorization", finalAuth);
+    const finalResponse = await this.dpopFetch(finalUrl, { ...init, headers });
+    if (isInvalidTokenResponse(finalResponse)) {
+      await this.sessionGetter.delStored(this.sub, new TokenInvalidError(this.sub));
+    }
+    return finalResponse;
+  }
+};
+function isInvalidTokenResponse(response) {
+  if (response.status !== 401)
+    return false;
+  const wwwAuth = response.headers.get("WWW-Authenticate");
+  return wwwAuth != null && (wwwAuth.startsWith("Bearer ") || wwwAuth.startsWith("DPoP ")) && wwwAuth.includes('error="invalid_token"');
+}
+
+// node_modules/@atproto/oauth-client/dist/runtime.js
+var Runtime = class {
+  constructor(implementation) {
+    this.implementation = implementation;
+    const { requestLock } = implementation;
+    this.hasImplementationLock = requestLock != null;
+    this.usingLock = requestLock?.bind(implementation) || // Falling back to a local lock
+    requestLocalLock;
+  }
+  async generateKey(algs) {
+    const algsSorted = Array.from(algs).sort(compareAlgos);
+    return this.implementation.createKey(algsSorted);
+  }
+  async sha256(text) {
+    const bytes = new TextEncoder().encode(text);
+    const digest2 = await this.implementation.digest(bytes, { name: "sha256" });
+    return base64url.baseEncode(digest2);
+  }
+  async generateNonce(length = 16) {
+    const bytes = await this.implementation.getRandomValues(length);
+    return base64url.baseEncode(bytes);
+  }
+  async generatePKCE(byteLength) {
+    const verifier = await this.generateVerifier(byteLength);
+    return {
+      verifier,
+      challenge: await this.sha256(verifier),
+      method: "S256"
+    };
+  }
+  async calculateJwkThumbprint(jwk) {
+    const components = extractJktComponents(jwk);
+    const data = JSON.stringify(components);
+    return this.sha256(data);
+  }
+  /**
+   * @see {@link https://datatracker.ietf.org/doc/html/rfc7636#section-4.1}
+   * @note It is RECOMMENDED that the output of a suitable random number generator
+   * be used to create a 32-octet sequence. The octet sequence is then
+   * base64url-encoded to produce a 43-octet URL safe string to use as the code
+   * verifier.
+   */
+  async generateVerifier(byteLength = 32) {
+    if (byteLength < 32 || byteLength > 96) {
+      throw new TypeError("Invalid code_verifier length");
+    }
+    const bytes = await this.implementation.getRandomValues(byteLength);
+    return base64url.baseEncode(bytes);
+  }
+};
+function extractJktComponents(jwk) {
+  const get = (field) => {
+    const value = jwk[field];
+    if (typeof value !== "string" || !value) {
+      throw new TypeError(`"${field}" Parameter missing or invalid`);
+    }
+    return value;
+  };
+  switch (jwk.kty) {
+    case "EC":
+      return { crv: get("crv"), kty: get("kty"), x: get("x"), y: get("y") };
+    case "OKP":
+      return { crv: get("crv"), kty: get("kty"), x: get("x") };
+    case "RSA":
+      return { e: get("e"), kty: get("kty"), n: get("n") };
+    case "oct":
+      return { k: get("k"), kty: get("kty") };
+    default:
+      throw new TypeError('"kty" (Key Type) Parameter missing or unsupported');
+  }
+}
+function compareAlgos(a, b) {
+  if (a === "ES256K")
+    return -1;
+  if (b === "ES256K")
+    return 1;
+  for (const prefix of ["ES", "PS", "RS"]) {
+    if (a.startsWith(prefix)) {
+      if (b.startsWith(prefix)) {
+        const aLen = parseInt(a.slice(2, 5));
+        const bLen = parseInt(b.slice(2, 5));
+        return aLen - bLen;
+      }
+      return -1;
+    } else if (b.startsWith(prefix)) {
+      return 1;
+    }
+  }
+  return 0;
+}
+
+// node_modules/@atproto/oauth-client/dist/session-getter.js
+var __addDisposableResource = function(env, value, async) {
+  if (value !== null && value !== void 0) {
+    if (typeof value !== "object" && typeof value !== "function") throw new TypeError("Object expected.");
+    var dispose, inner;
+    if (async) {
+      if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
+      dispose = value[Symbol.asyncDispose];
+    }
+    if (dispose === void 0) {
+      if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
+      dispose = value[Symbol.dispose];
+      if (async) inner = dispose;
+    }
+    if (typeof dispose !== "function") throw new TypeError("Object not disposable.");
+    if (inner) dispose = function() {
+      try {
+        inner.call(this);
+      } catch (e) {
+        return Promise.reject(e);
+      }
+    };
+    env.stack.push({ value, dispose, async });
+  } else if (async) {
+    env.stack.push({ async: true });
+  }
+  return value;
+};
+var __disposeResources = /* @__PURE__ */ function(SuppressedError2) {
+  return function(env) {
+    function fail(e) {
+      env.error = env.hasError ? new SuppressedError2(e, env.error, "An error was suppressed during disposal.") : e;
+      env.hasError = true;
+    }
+    var r, s = 0;
+    function next() {
+      while (r = env.stack.pop()) {
+        try {
+          if (!r.async && s === 1) return s = 0, env.stack.push(r), Promise.resolve().then(next);
+          if (r.dispose) {
+            var result = r.dispose.call(r.value);
+            if (r.async) return s |= 2, Promise.resolve(result).then(next, function(e) {
+              fail(e);
+              return next();
+            });
+          } else s |= 1;
+        } catch (e) {
+          fail(e);
+        }
+      }
+      if (s === 1) return env.hasError ? Promise.reject(env.error) : Promise.resolve();
+      if (env.hasError) throw env.error;
+    }
+    return next();
+  };
+}(typeof SuppressedError === "function" ? SuppressedError : function(error, suppressed, message2) {
+  var e = new Error(message2);
+  return e.name = "SuppressedError", e.error = error, e.suppressed = suppressed, e;
+});
+function isExpectedSessionError(err) {
+  return err instanceof TokenRefreshError || err instanceof TokenRevokedError || err instanceof TokenInvalidError || err instanceof AuthMethodUnsatisfiableError || // The stored session is invalid (e.g. missing properties) and cannot
+  // be used properly
+  err instanceof TypeError;
+}
+var SessionGetter = class extends CachedGetter {
+  #serverFactory;
+  #runtime;
+  #options;
+  constructor(sessionStore, serverFactory, runtime, options = {}) {
+    super(async (sub, { signal }, storedSession) => {
+      if (storedSession === void 0) {
+        const msg = "The session was deleted by another process";
+        const cause = new TokenRefreshError(sub, msg);
+        await options.onSessionDeleted?.call(null, sub, cause);
+        throw cause;
+      }
+      const { dpopKey, authMethod, tokenSet } = storedSession;
+      if (sub !== tokenSet.sub) {
+        throw new TokenRefreshError(sub, "Stored session sub mismatch");
+      }
+      if (!tokenSet.refresh_token) {
+        throw new TokenRefreshError(sub, "No refresh token available");
+      }
+      const server = await serverFactory.fromIssuer(tokenSet.iss, authMethod, dpopKey, { signal });
+      signal?.throwIfAborted();
+      try {
+        const newTokenSet = await server.refresh(tokenSet);
+        if (sub !== newTokenSet.sub) {
+          throw new TokenRefreshError(sub, "Token set sub mismatch");
+        }
+        return {
+          dpopKey,
+          tokenSet: newTokenSet,
+          authMethod: server.authMethod
+        };
+      } catch (cause) {
+        if (cause instanceof OAuthResponseError && cause.status === 400 && cause.error === "invalid_grant") {
+          if (!runtime.hasImplementationLock) {
+            await new Promise((r) => setTimeout(r, 1e3));
+            const stored = await this.getStored(sub);
+            if (stored === void 0) {
+              const msg2 = "The session was deleted by another process";
+              throw new TokenRefreshError(sub, msg2, { cause });
+            } else if (stored.tokenSet.access_token !== tokenSet.access_token || stored.tokenSet.refresh_token !== tokenSet.refresh_token) {
+              return stored;
+            } else {
+            }
+          }
+          const msg = cause.errorDescription ?? "The session was revoked";
+          throw new TokenRefreshError(sub, msg, { cause });
+        }
+        throw cause;
+      }
+    }, sessionStore, {
+      isStale: (sub, { tokenSet }) => {
+        return tokenSet.expires_at != null && new Date(tokenSet.expires_at).getTime() < Date.now() + // Add some lee way to ensure the token is not expired when it
+        // reaches the server.
+        1e4 + // Add some randomness to reduce the chances of multiple
+        // instances trying to refresh the token at the same.
+        3e4 * Math.random();
+      },
+      deleteOnError: isExpectedSessionError
+    });
+    this.#serverFactory = serverFactory;
+    this.#runtime = runtime;
+    this.#options = options;
+  }
+  async setStored(sub, session2) {
+    if (sub !== session2.tokenSet.sub) {
+      throw new Error("Token set does not match the expected sub");
+    }
+    try {
+      await super.setStored(sub, session2);
+    } catch (err) {
+      const errors = [err];
+      try {
+        const { tokenSet, dpopKey, authMethod } = session2;
+        const server = await this.#serverFactory.fromIssuer(tokenSet.iss, authMethod, dpopKey);
+        await server.revoke(tokenSet.refresh_token ?? tokenSet.access_token);
+      } catch (err2) {
+        errors.push(err2);
+      }
+      try {
+        await this.delStored(sub, err);
+      } catch (err2) {
+        errors.push(err2);
+      }
+      throw new AggregateError(errors, `Failed to store session for ${sub}`);
+    }
+    await this.#options.onSessionUpdated?.call(null, sub, session2);
+  }
+  async delStored(sub, cause) {
+    await super.delStored(sub, cause);
+    await this.#options.onSessionDeleted?.call(null, sub, cause);
+  }
+  async get(sub, options) {
+    const session2 = await this.#runtime.usingLock(`@atproto-oauth-client-${sub}`, async () => {
+      const env_1 = { stack: [], error: void 0, hasError: false };
+      try {
+        const signal = timeoutSignal(3e4);
+        const abortController = __addDisposableResource(env_1, combineSignals([options?.signal, signal]), false);
+        return await super.get(sub, {
+          ...options,
+          signal: abortController.signal
+        });
+      } catch (e_1) {
+        env_1.error = e_1;
+        env_1.hasError = true;
+      } finally {
+        __disposeResources(env_1);
+      }
+    });
+    if (sub !== session2.tokenSet.sub) {
+      throw new Error("Token set does not match the expected sub");
+    }
+    return session2;
+  }
+  /**
+   * @param refresh When `true`, the credentials will be refreshed even if they
+   * are not expired. When `false`, the credentials will not be refreshed even
+   * if they are expired. When `undefined`, the credentials will be refreshed
+   * if, and only if, they are (about to be) expired. Defaults to `undefined`.
+   */
+  async getSession(sub, refresh = "auto") {
+    return this.get(sub, {
+      noCache: refresh === true,
+      allowStale: refresh === false
+    });
+  }
+};
+
+// node_modules/@atproto/oauth-client/dist/types.js
+var clientMetadataSchema = oauthClientMetadataSchema.extend({
+  client_id: external_exports.union([
+    oauthClientIdDiscoverableSchema,
+    oauthClientIdLoopbackSchema
+  ])
+});
+
+// node_modules/@atproto/oauth-client/dist/validate-client-metadata.js
+function validateClientMetadata(input, keyset) {
+  if (!input.jwks && !input.jwks_uri && keyset?.size) {
+    input = { ...input, jwks: keyset.toJSON() };
+  }
+  const metadata = clientMetadataSchema.parse(input);
+  if (metadata.client_id.startsWith("http:")) {
+    assertOAuthLoopbackClientId(metadata.client_id);
+  } else {
+    assertOAuthDiscoverableClientId(metadata.client_id);
+  }
+  const scopes = metadata.scope?.split(" ");
+  if (!scopes?.includes("atproto")) {
+    throw new TypeError(`Client metadata must include the "atproto" scope`);
+  }
+  if (!metadata.response_types.includes("code")) {
+    throw new TypeError(`"response_types" must include "code"`);
+  }
+  if (!metadata.grant_types.includes("authorization_code")) {
+    throw new TypeError(`"grant_types" must include "authorization_code"`);
+  }
+  const method = metadata.token_endpoint_auth_method;
+  const methodAlg = metadata.token_endpoint_auth_signing_alg;
+  switch (method) {
+    case "none":
+      if (methodAlg) {
+        throw new TypeError(`"token_endpoint_auth_signing_alg" must not be provided when "token_endpoint_auth_method" is "${method}"`);
+      }
+      break;
+    case "private_key_jwt": {
+      if (!methodAlg) {
+        throw new TypeError(`"token_endpoint_auth_signing_alg" must be provided when "token_endpoint_auth_method" is "${method}"`);
+      }
+      if (!keyset) {
+        throw new TypeError(`Client authentication method "${method}" requires a keyset`);
+      }
+      const signingKeys = Array.from(keyset.list({ usage: "sign" })).filter((key) => key.kid);
+      if (!signingKeys.length) {
+        throw new TypeError(`Client authentication method "${method}" requires at least one active signing key with a "kid" property`);
+      }
+      if (!signingKeys.some((key) => key.algorithms.includes(FALLBACK_ALG))) {
+        throw new TypeError(`Client authentication method "${method}" requires at least one active "${FALLBACK_ALG}" signing key`);
+      }
+      if (metadata.jwks) {
+        for (const key of signingKeys) {
+          if (!metadata.jwks.keys.some((k) => k.kid === key.kid && !k.revoked)) {
+            throw new TypeError(`Missing or inactive key "${key.kid}" in jwks. Make sure that every signing key of the Keyset is declared as an active key in the Metadata's JWKS.`);
+          }
+        }
+      } else if (metadata.jwks_uri) {
+      } else {
+        throw new TypeError(`Client authentication method "${method}" requires a JWKS`);
+      }
+      break;
+    }
+    default:
+      throw new TypeError(`Unsupported "token_endpoint_auth_method" value: ${method}`);
+  }
+  return metadata;
+}
+
+// node_modules/@atproto/oauth-client/dist/oauth-client.js
+var OAuthClient = class {
+  static async fetchMetadata({ clientId, fetch = globalThis.fetch, signal }) {
+    signal?.throwIfAborted();
+    const request = new Request(clientId, {
+      redirect: "error",
+      signal
+    });
+    const response = await fetch(request);
+    if (response.status !== 200) {
+      await response.body?.cancel?.();
+      throw new TypeError(`Failed to fetch client metadata: ${response.status}`);
+    }
+    const mime = response.headers.get("content-type")?.split(";")[0].trim();
+    if (mime !== "application/json") {
+      await response.body?.cancel?.();
+      throw new TypeError(`Invalid client metadata content type: ${mime}`);
+    }
+    const json = await response.json();
+    signal?.throwIfAborted();
+    return oauthClientMetadataSchema.parse(json);
+  }
+  constructor(options) {
+    const { stateStore, sessionStore, dpopNonceCache = new SimpleStoreMemory({ ttl: 6e4, max: 100 }), responseMode, clientMetadata, runtimeImplementation: runtimeImplementation2, keyset } = options;
+    this.keyset = keyset ? keyset instanceof Keyset3 ? keyset : new Keyset3(keyset) : void 0;
+    this.clientMetadata = validateClientMetadata(clientMetadata, this.keyset);
+    this.responseMode = responseMode;
+    this.runtime = new Runtime(runtimeImplementation2);
+    this.fetch = options.fetch ?? globalThis.fetch;
+    this.oauthResolver = createOAuthResolver(options);
+    this.serverFactory = new OAuthServerFactory(this.clientMetadata, this.runtime, this.oauthResolver, this.fetch, this.keyset, dpopNonceCache);
+    this.stateStore = stateStore;
+    this.sessionGetter = new SessionGetter(sessionStore, this.serverFactory, this.runtime, options);
+  }
+  // Exposed as public API for convenience
+  get identityResolver() {
+    return this.oauthResolver.identityResolver;
+  }
+  get jwks() {
+    return this.keyset?.publicJwks ?? { keys: [] };
+  }
+  async authorize(input, { signal, ...options } = {}) {
+    const redirectUri = options?.redirect_uri ?? this.clientMetadata.redirect_uris[0];
+    if (!this.clientMetadata.redirect_uris.includes(redirectUri)) {
+      throw new TypeError("Invalid redirect_uri");
+    }
+    const { identityInfo, metadata } = await this.oauthResolver.resolve(input, {
+      signal
+    });
+    const pkce = await this.runtime.generatePKCE();
+    const dpopKey = await this.runtime.generateKey(metadata.dpop_signing_alg_values_supported || [FALLBACK_ALG]);
+    const authMethod = negotiateClientAuthMethod(metadata, this.clientMetadata, this.keyset);
+    const state = await this.runtime.generateNonce();
+    await this.stateStore.set(state, {
+      iss: metadata.issuer,
+      dpopKey,
+      authMethod,
+      verifier: pkce.verifier,
+      appState: options?.state
+    });
+    const parameters = {
+      ...options,
+      client_id: this.clientMetadata.client_id,
+      redirect_uri: redirectUri,
+      code_challenge: pkce.challenge,
+      code_challenge_method: pkce.method,
+      state,
+      login_hint: identityInfo ? identityInfo.handle !== HANDLE_INVALID ? identityInfo.handle : identityInfo.did : void 0,
+      response_mode: this.responseMode,
+      response_type: "code",
+      scope: options?.scope ?? this.clientMetadata.scope
+    };
+    const authorizationUrl = new URL(metadata.authorization_endpoint);
+    if (authorizationUrl.protocol !== "https:" && authorizationUrl.protocol !== "http:") {
+      throw new TypeError(`Invalid authorization endpoint protocol: ${authorizationUrl.protocol}`);
+    }
+    if (metadata.pushed_authorization_request_endpoint) {
+      const server = await this.serverFactory.fromMetadata(metadata, authMethod, dpopKey);
+      const parResponse = await server.request("pushed_authorization_request", parameters);
+      authorizationUrl.searchParams.set("client_id", this.clientMetadata.client_id);
+      authorizationUrl.searchParams.set("request_uri", parResponse.request_uri);
+      return authorizationUrl;
+    } else if (metadata.require_pushed_authorization_requests) {
+      throw new Error("Server requires pushed authorization requests (PAR) but no PAR endpoint is available");
+    } else {
+      for (const [key, value] of Object.entries(parameters)) {
+        if (value)
+          authorizationUrl.searchParams.set(key, String(value));
+      }
+      const urlLength = authorizationUrl.pathname.length + authorizationUrl.search.length;
+      if (urlLength < 2048) {
+        return authorizationUrl;
+      } else if (!metadata.pushed_authorization_request_endpoint) {
+        throw new Error("Login URL too long");
+      }
+    }
+    throw new Error("Server does not support pushed authorization requests (PAR)");
+  }
+  /**
+   * This method allows the client to proactively revoke the request_uri it
+   * created through PAR.
+   */
+  async abortRequest(authorizeUrl) {
+    const requestUri = authorizeUrl.searchParams.get("request_uri");
+    if (!requestUri)
+      return;
+  }
+  async callback(params, options = {}) {
+    const responseJwt = params.get("response");
+    if (responseJwt != null) {
+      throw new OAuthCallbackError(params, "JARM not supported");
+    }
+    const issuerParam = params.get("iss");
+    const stateParam = params.get("state");
+    const errorParam = params.get("error");
+    const codeParam = params.get("code");
+    if (!stateParam) {
+      throw new OAuthCallbackError(params, 'Missing "state" parameter');
+    }
+    const stateData = await this.stateStore.get(stateParam);
+    if (stateData) {
+      await this.stateStore.del(stateParam);
+    } else {
+      throw new OAuthCallbackError(params, `Unknown authorization session "${stateParam}"`);
+    }
+    try {
+      if (errorParam != null) {
+        throw new OAuthCallbackError(params, void 0, stateData.appState);
+      }
+      if (!codeParam) {
+        throw new OAuthCallbackError(params, 'Missing "code" query param', stateData.appState);
+      }
+      const server = await this.serverFactory.fromIssuer(stateData.iss, stateData.authMethod, stateData.dpopKey);
+      if (issuerParam != null) {
+        if (!server.issuer) {
+          throw new OAuthCallbackError(params, "Issuer not found in metadata", stateData.appState);
+        }
+        if (server.issuer !== issuerParam) {
+          throw new OAuthCallbackError(params, "Issuer mismatch", stateData.appState);
+        }
+      } else if (server.serverMetadata.authorization_response_iss_parameter_supported) {
+        throw new OAuthCallbackError(params, "iss missing from the response", stateData.appState);
+      }
+      const tokenSet = await server.exchangeCode(codeParam, stateData.verifier, options?.redirect_uri ?? server.clientMetadata.redirect_uris[0]);
+      try {
+        await this.revoke(tokenSet.sub);
+      } catch {
+      }
+      try {
+        await this.sessionGetter.setStored(tokenSet.sub, {
+          dpopKey: stateData.dpopKey,
+          authMethod: server.authMethod,
+          tokenSet
+        });
+        const session2 = this.createSession(server, tokenSet.sub);
+        return { session: session2, state: stateData.appState ?? null };
+      } catch (err) {
+        await server.revoke(tokenSet.refresh_token || tokenSet.access_token);
+        throw err;
+      }
+    } catch (err) {
+      throw OAuthCallbackError.from(err, params, stateData.appState);
+    }
+  }
+  /**
+   * Load a stored session. This will refresh the token only if needed (about to
+   * expire) by default.
+   *
+   * @see {@link SessionGetter.restore}
+   */
+  async restore(sub, refresh = "auto") {
+    assertAtprotoDid(sub);
+    const { dpopKey, authMethod, tokenSet } = await this.sessionGetter.getSession(sub, refresh);
+    try {
+      const server = await this.serverFactory.fromIssuer(tokenSet.iss, authMethod, dpopKey, {
+        noCache: refresh === true,
+        allowStale: refresh === false
+      });
+      return this.createSession(server, sub);
+    } catch (err) {
+      if (err instanceof AuthMethodUnsatisfiableError) {
+        await this.sessionGetter.delStored(sub, err);
+      }
+      throw err;
+    }
+  }
+  async revoke(sub) {
+    assertAtprotoDid(sub);
+    const res = await this.sessionGetter.getSession(sub, false).catch((err) => {
+      if (isExpectedSessionError(err))
+        return null;
+      throw err;
+    });
+    if (!res)
+      return;
+    const { dpopKey, authMethod, tokenSet } = res;
+    try {
+      const server = await this.serverFactory.fromIssuer(tokenSet.iss, authMethod, dpopKey);
+      await server.revoke(tokenSet.access_token);
+    } finally {
+      await this.sessionGetter.delStored(sub, new TokenRevokedError(sub));
+    }
+  }
+  createSession(server, sub) {
+    return new OAuthSession(server, sub, this.sessionGetter, this.fetch);
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/indexed-db/db.js
+var import_dispose3 = __toESM(require_dispose(), 1);
+
+// node_modules/@atproto/oauth-client-browser/dist/indexed-db/db-transaction.js
+var import_dispose2 = __toESM(require_dispose(), 1);
+
+// node_modules/@atproto/oauth-client-browser/dist/indexed-db/util.js
+function handleRequest(request, onSuccess, onError) {
+  const cleanup = () => {
+    request.removeEventListener("success", success);
+    request.removeEventListener("error", error);
+  };
+  const success = () => {
+    onSuccess(request.result);
+    cleanup();
+  };
+  const error = () => {
+    onError(request.error || new Error("Unknown error"));
+    cleanup();
+  };
+  request.addEventListener("success", success);
+  request.addEventListener("error", error);
+}
+function promisify(request) {
+  return new Promise((resolve, reject) => {
+    handleRequest(request, resolve, reject);
+  });
+}
+
+// node_modules/@atproto/oauth-client-browser/dist/indexed-db/db-index.js
+var DBIndex = class {
+  constructor(idbIndex) {
+    this.idbIndex = idbIndex;
+  }
+  count(query) {
+    return promisify(this.idbIndex.count(query));
+  }
+  get(query) {
+    return promisify(this.idbIndex.get(query));
+  }
+  getKey(query) {
+    return promisify(this.idbIndex.getKey(query));
+  }
+  getAll(query, count) {
+    return promisify(this.idbIndex.getAll(query, count));
+  }
+  getAllKeys(query, count) {
+    return promisify(this.idbIndex.getAllKeys(query, count));
+  }
+  deleteAll(query) {
+    return new Promise((resolve, reject) => {
+      const result = this.idbIndex.openCursor(query);
+      result.onsuccess = function(event) {
+        const cursor = event.target.result;
+        if (cursor) {
+          cursor.delete();
+          cursor.continue();
+        } else {
+          resolve();
+        }
+      };
+      result.onerror = function(event) {
+        reject(event.target?.error || new Error("Unexpected error"));
+      };
+    });
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/indexed-db/db-object-store.js
+var DBObjectStore = class {
+  constructor(idbObjStore) {
+    this.idbObjStore = idbObjStore;
+  }
+  get name() {
+    return this.idbObjStore.name;
+  }
+  index(name) {
+    return new DBIndex(this.idbObjStore.index(name));
+  }
+  get(key) {
+    return promisify(this.idbObjStore.get(key));
+  }
+  getKey(query) {
+    return promisify(this.idbObjStore.getKey(query));
+  }
+  getAll(query, count) {
+    return promisify(this.idbObjStore.getAll(query, count));
+  }
+  getAllKeys(query, count) {
+    return promisify(this.idbObjStore.getAllKeys(query, count));
+  }
+  add(value, key) {
+    return promisify(this.idbObjStore.add(value, key));
+  }
+  put(value, key) {
+    return promisify(this.idbObjStore.put(value, key));
+  }
+  delete(key) {
+    return promisify(this.idbObjStore.delete(key));
+  }
+  clear() {
+    return promisify(this.idbObjStore.clear());
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/indexed-db/db-transaction.js
+var DBTransaction = class {
+  #tx;
+  constructor(tx) {
+    this.#tx = tx;
+    const onAbort = () => {
+      cleanup();
+    };
+    const onComplete = () => {
+      cleanup();
+    };
+    const cleanup = () => {
+      this.#tx = null;
+      tx.removeEventListener("abort", onAbort);
+      tx.removeEventListener("complete", onComplete);
+    };
+    tx.addEventListener("abort", onAbort);
+    tx.addEventListener("complete", onComplete);
+  }
+  get tx() {
+    if (!this.#tx)
+      throw new Error("Transaction already ended");
+    return this.#tx;
+  }
+  async abort() {
+    const { tx } = this;
+    this.#tx = null;
+    tx.abort();
+  }
+  async commit() {
+    const { tx } = this;
+    this.#tx = null;
+    tx.commit?.();
+  }
+  objectStore(name) {
+    const store = this.tx.objectStore(name);
+    return new DBObjectStore(store);
+  }
+  [Symbol.dispose]() {
+    if (this.#tx)
+      this.commit();
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/indexed-db/db.js
+var DB = class _DB {
+  static async open(dbName, migrations, txOptions) {
+    const db = await new Promise((resolve, reject) => {
+      const request = indexedDB.open(dbName, migrations.length);
+      request.onerror = () => reject(request.error);
+      request.onsuccess = () => resolve(request.result);
+      request.onupgradeneeded = ({ oldVersion, newVersion }) => {
+        const db2 = request.result;
+        try {
+          for (let version = oldVersion; version < (newVersion ?? migrations.length); ++version) {
+            const migration = migrations[version];
+            if (migration)
+              migration(db2);
+            else
+              throw new Error(`Missing migration for version ${version}`);
+          }
+        } catch (err) {
+          db2.close();
+          reject(err);
+        }
+      };
+    });
+    return new _DB(db, txOptions);
+  }
+  #db;
+  constructor(db, txOptions) {
+    this.txOptions = txOptions;
+    this.#db = db;
+    const cleanup = () => {
+      this.#db = null;
+      db.removeEventListener("versionchange", cleanup);
+      db.removeEventListener("close", cleanup);
+      db.close();
+    };
+    db.addEventListener("versionchange", cleanup);
+    db.addEventListener("close", cleanup);
+  }
+  get db() {
+    if (!this.#db)
+      throw new Error("Database closed");
+    return this.#db;
+  }
+  get name() {
+    return this.db.name;
+  }
+  get objectStoreNames() {
+    return this.db.objectStoreNames;
+  }
+  get version() {
+    return this.db.version;
+  }
+  async transaction(storeNames, mode, run) {
+    return new Promise(async (resolve, reject) => {
+      try {
+        const tx = this.db.transaction(storeNames, mode, this.txOptions);
+        let result = { done: false };
+        tx.oncomplete = () => {
+          if (result.done)
+            resolve(result.value);
+          else
+            reject(new Error("Transaction completed without result"));
+        };
+        tx.onerror = () => reject(tx.error);
+        tx.onabort = () => reject(tx.error || new Error("Transaction aborted"));
+        try {
+          const value = await run(new DBTransaction(tx));
+          result = { done: true, value };
+          tx.commit();
+        } catch (err) {
+          tx.abort();
+          throw err;
+        }
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+  close() {
+    const { db } = this;
+    this.#db = null;
+    db.close();
+  }
+  async [Symbol.asyncDispose]() {
+    if (this.#db)
+      await this.close();
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/browser-oauth-database.js
+function encodeKey(key) {
+  if (!(key instanceof WebcryptoKey) || !key.kid) {
+    throw new Error("Invalid key object");
+  }
+  return {
+    keyId: key.kid,
+    keyPair: key.cryptoKeyPair
+  };
+}
+async function decodeKey(encoded) {
+  return WebcryptoKey.fromKeypair(encoded.keyPair, encoded.keyId);
+}
+var STORES = [
+  "state",
+  "session",
+  "didCache",
+  "dpopNonceCache",
+  "handleCache",
+  "authorizationServerMetadataCache",
+  "protectedResourceMetadataCache"
+];
+var BrowserOAuthDatabase = class {
+  #dbPromise;
+  #cleanupInterval;
+  constructor(options) {
+    this.#dbPromise = DB.open(options?.name ?? "@atproto-oauth-client", [
+      (db) => {
+        for (const name of STORES) {
+          const store = db.createObjectStore(name, { autoIncrement: true });
+          store.createIndex("expiresAt", "expiresAt", { unique: false });
+        }
+      }
+    ], { durability: options?.durability ?? "strict" });
+    this.#cleanupInterval = setInterval(() => {
+      void this.cleanup();
+    }, options?.cleanupInterval ?? 3e4);
+  }
+  async run(storeName, mode, fn) {
+    const db = await this.#dbPromise;
+    return await db.transaction([storeName], mode, (tx) => fn(tx.objectStore(storeName)));
+  }
+  createStore(name, { encode: encode3, decode: decode3, expiresAt }) {
+    return {
+      get: async (key) => {
+        const item = await this.run(name, "readonly", (store) => store.get(key));
+        if (item === void 0)
+          return void 0;
+        if (item.expiresAt != null && new Date(item.expiresAt) < /* @__PURE__ */ new Date()) {
+          await this.run(name, "readwrite", (store) => store.delete(key));
+          return void 0;
+        }
+        return decode3(item.value);
+      },
+      set: async (key, value) => {
+        const item = {
+          value: await encode3(value),
+          expiresAt: expiresAt(value)?.toISOString()
+        };
+        await this.run(name, "readwrite", (store) => store.put(item, key));
+      },
+      del: async (key) => {
+        await this.run(name, "readwrite", (store) => store.delete(key));
+      }
+    };
+  }
+  getSessionStore() {
+    return this.createStore("session", {
+      expiresAt: ({ tokenSet }) => tokenSet.refresh_token || tokenSet.expires_at == null ? null : new Date(tokenSet.expires_at),
+      encode: ({ dpopKey, ...session2 }) => ({
+        ...session2,
+        dpopKey: encodeKey(dpopKey)
+      }),
+      decode: async ({ dpopKey, ...encoded }) => ({
+        ...encoded,
+        dpopKey: await decodeKey(dpopKey)
+      })
+    });
+  }
+  getStateStore() {
+    return this.createStore("state", {
+      expiresAt: (_value) => new Date(Date.now() + 10 * 6e4),
+      encode: ({ dpopKey, ...session2 }) => ({
+        ...session2,
+        dpopKey: encodeKey(dpopKey)
+      }),
+      decode: async ({ dpopKey, ...encoded }) => ({
+        ...encoded,
+        dpopKey: await decodeKey(dpopKey)
+      })
+    });
+  }
+  getDpopNonceCache() {
+    return this.createStore("dpopNonceCache", {
+      expiresAt: (_value) => new Date(Date.now() + 6e5),
+      encode: (value) => value,
+      decode: (encoded) => encoded
+    });
+  }
+  getDidCache() {
+    return this.createStore("didCache", {
+      expiresAt: (_value) => new Date(Date.now() + 6e4),
+      encode: (value) => value,
+      decode: (encoded) => encoded
+    });
+  }
+  getHandleCache() {
+    return this.createStore("handleCache", {
+      expiresAt: (_value) => new Date(Date.now() + 6e4),
+      encode: (value) => value,
+      decode: (encoded) => encoded
+    });
+  }
+  getAuthorizationServerMetadataCache() {
+    return this.createStore("authorizationServerMetadataCache", {
+      expiresAt: (_value) => new Date(Date.now() + 6e4),
+      encode: (value) => value,
+      decode: (encoded) => encoded
+    });
+  }
+  getProtectedResourceMetadataCache() {
+    return this.createStore("protectedResourceMetadataCache", {
+      expiresAt: (_value) => new Date(Date.now() + 6e4),
+      encode: (value) => value,
+      decode: (encoded) => encoded
+    });
+  }
+  async cleanup() {
+    const db = await this.#dbPromise;
+    for (const name of STORES) {
+      await db.transaction([name], "readwrite", (tx) => tx.objectStore(name).index("expiresAt").deleteAll(IDBKeyRange.upperBound(Date.now())));
+    }
+  }
+  async [Symbol.asyncDispose]() {
+    clearInterval(this.#cleanupInterval);
+    this.#cleanupInterval = void 0;
+    const dbPromise = this.#dbPromise;
+    this.#dbPromise = Promise.reject(new Error("Database has been disposed"));
+    this.#dbPromise.catch(() => null);
+    const db = await dbPromise.catch(() => null);
+    if (db)
+      await db[Symbol.asyncDispose]();
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/browser-runtime-implementation.js
+var nativeRequestLock = typeof navigator !== "undefined" && navigator.locks?.request ? (name, fn) => navigator.locks.request(name, { mode: "exclusive" }, async () => fn()) : void 0;
+var BrowserRuntimeImplementation = class {
+  constructor() {
+    this.requestLock = nativeRequestLock;
+    if (typeof crypto !== "object" || !crypto?.subtle) {
+      throw new Error("Crypto with CryptoSubtle is required. If running in a browser, make sure the current page is loaded over HTTPS.");
+    }
+    if (!this.requestLock) {
+      console.warn("Locks API not available. You should consider using a more recent browser.");
+    }
+  }
+  async createKey(algs) {
+    return WebcryptoKey.generate(algs);
+  }
+  getRandomValues(byteLength) {
+    return crypto.getRandomValues(new Uint8Array(byteLength));
+  }
+  async digest(data, { name }) {
+    switch (name) {
+      case "sha256":
+      case "sha384":
+      case "sha512": {
+        const buf = await crypto.subtle.digest(`SHA-${name.slice(3)}`, data);
+        return new Uint8Array(buf);
+      }
+      default:
+        throw new Error(`Unsupported digest algorithm: ${name}`);
+    }
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/errors.js
+var LoginContinuedInParentWindowError = class extends Error {
+  constructor() {
+    super("Login complete, please close the popup window.");
+    this.code = "LOGIN_CONTINUED_IN_PARENT_WINDOW";
+  }
+};
+
+// node_modules/@atproto/oauth-client-browser/dist/util.js
+function buildLoopbackClientId(location2, localhost = "127.0.0.1") {
+  if (!isLoopbackHost(location2.hostname)) {
+    throw new TypeError(`Expected a loopback host, got ${location2.hostname}`);
+  }
+  const redirectUri = `http://${location2.hostname === "localhost" ? localhost : location2.hostname}${location2.port && !location2.port.startsWith(":") ? `:${location2.port}` : location2.port}${location2.pathname}`;
+  return `http://localhost${location2.pathname === "/" ? "" : location2.pathname}?redirect_uri=${encodeURIComponent(redirectUri)}`;
+}
+
+// node_modules/@atproto/oauth-client-browser/dist/browser-oauth-client.js
+var NAMESPACE = `@@atproto/oauth-client-browser`;
+var POPUP_CHANNEL_NAME = `${NAMESPACE}(popup-channel)`;
+var POPUP_STATE_PREFIX = `${NAMESPACE}(popup-state):`;
+var syncChannel = new BroadcastChannel(`${NAMESPACE}(synchronization-channel:2)`);
+var runtimeImplementation = new BrowserRuntimeImplementation();
+var BrowserOAuthClient = class _BrowserOAuthClient extends OAuthClient {
+  static async load({ clientId, ...options }) {
+    if (clientId.startsWith("http:")) {
+      const clientMetadata = atprotoLoopbackClientMetadata(clientId);
+      return new _BrowserOAuthClient({ clientMetadata, ...options });
+    } else if (clientId.startsWith("https:")) {
+      assertOAuthDiscoverableClientId(clientId);
+      const clientMetadata = await OAuthClient.fetchMetadata({
+        clientId,
+        ...options
+      });
+      return new _BrowserOAuthClient({ ...options, clientMetadata });
+    } else {
+      throw new TypeError(`Invalid client id: ${clientId}`);
+    }
+  }
+  constructor({
+    clientMetadata = atprotoLoopbackClientMetadata(buildLoopbackClientId(window.location)),
+    // "fragment" is a safer default as the query params will not be sent to the server
+    responseMode = "fragment",
+    ...options
+  }) {
+    if (!globalThis.crypto?.subtle) {
+      throw new Error("WebCrypto API is required");
+    }
+    if (!["query", "fragment"].includes(responseMode)) {
+      throw new TypeError(`Invalid response mode: ${responseMode}`);
+    }
+    const database = new BrowserOAuthDatabase();
+    super({
+      ...options,
+      clientMetadata,
+      responseMode,
+      keyset: void 0,
+      runtimeImplementation,
+      sessionStore: database.getSessionStore(),
+      stateStore: database.getStateStore(),
+      didCache: database.getDidCache(),
+      handleCache: database.getHandleCache(),
+      dpopNonceCache: database.getDpopNonceCache(),
+      authorizationServerMetadataCache: database.getAuthorizationServerMetadataCache(),
+      protectedResourceMetadataCache: database.getProtectedResourceMetadataCache(),
+      onSessionDeleted: async (sub, cause) => {
+        if (localStorage.getItem(`${NAMESPACE}(sub)`) === sub) {
+          localStorage.removeItem(`${NAMESPACE}(sub)`);
+        }
+        syncChannel.postMessage({
+          name: "onSessionDeleted",
+          args: [sub, cause]
+        });
+        return options.onSessionDeleted?.call(null, sub, cause);
+      },
+      onSessionUpdated: async (sub, session2) => {
+        syncChannel.postMessage({
+          name: "onSessionUpdated",
+          args: [sub, session2]
+        });
+        return options.onSessionUpdated?.call(null, sub, session2);
+      }
+    });
+    this.ac = new AbortController();
+    this.database = database;
+    const { signal } = this.ac;
+    syncChannel.addEventListener(
+      "message",
+      (event) => {
+        if (event.source === window)
+          return;
+        const { name, args } = event.data;
+        const hook = options[name];
+        void hook?.(...args);
+      },
+      // Remove the listener when the client is disposed
+      { signal }
+    );
+  }
+  /**
+   * This method will automatically restore any existing session, or attempt to
+   * process login callback if the URL contains oauth parameters.
+   *
+   * Use {@link BrowserOAuthClient.initCallback} instead of this method if you
+   * want to force a login callback. This can be esp. useful if you are using
+   * this lib from a framework that has some kind of URL manipulation (like a
+   * client side router).
+   *
+   * Use {@link BrowserOAuthClient.initRestore} instead of this method if you
+   * want to only restore existing sessions, and bypass the automatic processing
+   * of login callbacks.
+   */
+  async init(refresh) {
+    const params = this.readCallbackParams();
+    if (params) {
+      const redirectUri = this.findRedirectUrl();
+      if (redirectUri)
+        return this.initCallback(params, redirectUri);
+    }
+    return this.initRestore(refresh);
+  }
+  async initRestore(refresh) {
+    await fixLocation(this.clientMetadata);
+    const sub = localStorage.getItem(`${NAMESPACE}(sub)`);
+    if (sub) {
+      try {
+        const session2 = await this.restore(sub, refresh);
+        return { session: session2 };
+      } catch (err) {
+        localStorage.removeItem(`${NAMESPACE}(sub)`);
+        throw err;
+      }
+    }
+  }
+  async restore(sub, refresh) {
+    const session2 = await super.restore(sub, refresh);
+    localStorage.setItem(`${NAMESPACE}(sub)`, session2.sub);
+    return session2;
+  }
+  async revoke(sub) {
+    localStorage.removeItem(`${NAMESPACE}(sub)`);
+    return super.revoke(sub);
+  }
+  async signIn(input, options) {
+    if (options?.display === "popup") {
+      return this.signInPopup(input, options);
+    } else {
+      return this.signInRedirect(input, options);
+    }
+  }
+  async signInRedirect(input, options) {
+    const url = await this.authorize(input, options);
+    window.location.href = url.href;
+    return new Promise((resolve, reject) => {
+      setTimeout((err) => {
+        this.abortRequest(url).then(() => reject(err), (reason) => reject(new AggregateError([err, reason])));
+      }, 5e3, new Error("User navigated back"));
+    });
+  }
+  async signInPopup(input, options) {
+    const popupTarget = options?.popupName ?? "_blank";
+    const popupFeatures = options?.popupFeatures ?? "width=600,height=600,menubar=no,toolbar=no";
+    let popup = window.open("about:blank", popupTarget, popupFeatures);
+    const stateKey = `${Math.random().toString(36).slice(2)}`;
+    const url = await this.authorize(input, {
+      ...options,
+      state: `${POPUP_STATE_PREFIX}${stateKey}`,
+      display: options?.display ?? "popup"
+    });
+    options?.signal?.throwIfAborted();
+    if (popup) {
+      popup.window.location.href = url.href;
+    } else {
+      popup = window.open(url.href, popupTarget, popupFeatures);
+    }
+    popup?.focus();
+    return new Promise((resolve, reject) => {
+      const popupChannel = new BroadcastChannel(POPUP_CHANNEL_NAME);
+      const cleanup = () => {
+        clearTimeout(timeout);
+        popupChannel.removeEventListener("message", onMessage);
+        popupChannel.close();
+        options?.signal?.removeEventListener("abort", cancel);
+        popup?.close();
+      };
+      const cancel = () => {
+        reject(new Error(options?.signal?.aborted ? "Aborted" : "Timeout"));
+        cleanup();
+      };
+      options?.signal?.addEventListener("abort", cancel);
+      const timeout = setTimeout(cancel, 5 * 6e4);
+      const onMessage = async ({ data }) => {
+        if (data.key !== stateKey)
+          return;
+        if (!("result" in data))
+          return;
+        popupChannel.postMessage({ key: stateKey, ack: true });
+        cleanup();
+        const { result } = data;
+        if (result.status === "fulfilled") {
+          const sub = result.value;
+          try {
+            options?.signal?.throwIfAborted();
+            resolve(await this.restore(sub, false));
+          } catch (err) {
+            reject(err);
+            void this.revoke(sub);
+          }
+        } else {
+          const { message: message2, params } = result.reason;
+          reject(new OAuthCallbackError(new URLSearchParams(params), message2));
+        }
+      };
+      popupChannel.addEventListener("message", onMessage);
+    });
+  }
+  findRedirectUrl() {
+    for (const uri of this.clientMetadata.redirect_uris) {
+      const url = new URL(uri);
+      if (location.origin === url.origin && location.pathname === url.pathname) {
+        return uri;
+      }
+    }
+    return void 0;
+  }
+  readCallbackParams() {
+    const params = this.responseMode === "fragment" ? new URLSearchParams(location.hash.slice(1)) : new URLSearchParams(location.search);
+    if (!params.has("state") || !(params.has("code") || params.has("error"))) {
+      return null;
+    }
+    return params;
+  }
+  async initCallback(params = this.readCallbackParams(), redirectUri = this.findRedirectUrl()) {
+    if (!params) {
+      throw new TypeError("No OAuth callback parameters found in the URL");
+    }
+    if (this.responseMode === "fragment") {
+      history.replaceState(null, "", location.pathname + location.search);
+    } else if (this.responseMode === "query") {
+      history.replaceState(null, "", location.pathname);
+    }
+    const sendPopupResult = (message2) => {
+      const popupChannel = new BroadcastChannel(POPUP_CHANNEL_NAME);
+      return new Promise((resolve) => {
+        const cleanup = (result) => {
+          clearTimeout(timer);
+          popupChannel.removeEventListener("message", onMessage);
+          popupChannel.close();
+          resolve(result);
+        };
+        const onMessage = ({ data }) => {
+          if ("ack" in data && message2.key === data.key)
+            cleanup(true);
+        };
+        popupChannel.addEventListener("message", onMessage);
+        popupChannel.postMessage(message2);
+        const timer = setTimeout(cleanup, 500, false);
+      });
+    };
+    return this.callback(params, { redirect_uri: redirectUri }).then(async (result) => {
+      if (result.state?.startsWith(POPUP_STATE_PREFIX)) {
+        const receivedByParent = await sendPopupResult({
+          key: result.state.slice(POPUP_STATE_PREFIX.length),
+          result: {
+            status: "fulfilled",
+            value: result.session.sub
+          }
+        });
+        if (!receivedByParent)
+          await result.session.signOut();
+        throw new LoginContinuedInParentWindowError();
+      }
+      localStorage.setItem(`${NAMESPACE}(sub)`, result.session.sub);
+      return result;
+    }).catch(async (err) => {
+      if (err instanceof OAuthCallbackError && err.state?.startsWith(POPUP_STATE_PREFIX)) {
+        await sendPopupResult({
+          key: err.state.slice(POPUP_STATE_PREFIX.length),
+          result: {
+            status: "rejected",
+            reason: {
+              message: err.message,
+              params: Array.from(err.params.entries())
+            }
+          }
+        });
+        throw new LoginContinuedInParentWindowError();
+      }
+      throw err;
+    }).catch((err) => {
+      if (err instanceof LoginContinuedInParentWindowError) {
+        window.close();
+      }
+      throw err;
+    });
+  }
+  async [Symbol.asyncDispose]() {
+    try {
+      this.ac.abort();
+    } finally {
+      await this.database[Symbol.asyncDispose]();
+    }
+  }
+  async dispose() {
+    await this[Symbol.asyncDispose]();
+  }
+};
+function fixLocation(clientMetadata) {
+  if (!isOAuthClientIdLoopback(clientMetadata.client_id))
+    return;
+  if (window.location.hostname !== "localhost")
+    return;
+  const locationUrl = new URL(window.location.href);
+  for (const uri of clientMetadata.redirect_uris) {
+    const url = new URL(uri);
+    if ((url.hostname === "127.0.0.1" || url.hostname === "[::1]") && (!url.port || url.port === locationUrl.port) && url.protocol === locationUrl.protocol && url.pathname === locationUrl.pathname) {
+      url.port = locationUrl.port;
+      window.location.href = url.href;
+      throw new Error("Redirecting to loopback IP...");
+    }
+  }
+  throw new Error(`Please use the loopback IP address instead of ${locationUrl}`);
+}
+
+// src/app.js
+var CLIENT_ID = "https://also.here/polka/oauth-client-metadata.json";
+var COLLECTION = "here.also.polka.example";
+var NAMESPACE2 = "here.also.polka.";
+var $ = (id) => document.getElementById(id);
+var log = (msg) => {
+  $("status").textContent = msg;
+};
+var done = (msg) => {
+  log("");
+  $("history").append(`${(/* @__PURE__ */ new Date()).toLocaleTimeString()}  ${msg}
+`);
+};
+var DEFAULT_LOCATION = { lat: 34.0562, lng: -118.2365, label: "default: union station, los angeles" };
+var session;
+var here = null;
+function showMap({ lat, lng, label }) {
+  const dLat = 6e-3, dLng = 0.01;
+  const bbox = [lng - dLng, lat - dLat, lng + dLng, lat + dLat].map((n) => n.toFixed(6)).join(",");
+  $("map").src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lng}`;
+  $("osm").href = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=17/${lat}/${lng}`;
+  $("where").textContent = `${lat.toFixed(6)}, ${lng.toFixed(6)} (${label})`;
+}
+function askLocation() {
+  return new Promise((resolve, reject) => {
+    if (!navigator.geolocation) return reject(new Error("geolocation is not available in this browser"));
+    log("asking for location...");
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => {
+        here = { lat: coords.latitude, lng: coords.longitude, accuracy: coords.accuracy };
+        showMap({ ...here, label: `current, \xB1${Math.round(here.accuracy)} m` });
+        log("");
+        resolve(here);
+      },
+      (err) => reject(new Error("location: " + err.message)),
+      { enableHighAccuracy: true, timeout: 15e3 }
+    );
+  });
+}
+var pending = null;
+async function xrpc(method, params, body) {
+  const qs = params ? "?" + new URLSearchParams(params) : "";
+  const res = await session.fetchHandler(`/xrpc/${method}${qs}`, body ? { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) } : { method: "GET" });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(`${res.status} ${json.error || ""} ${json.message || ""}`.trim());
+  return json;
+}
+async function listNamespaceRecords() {
+  const { collections = [] } = await xrpc("com.atproto.repo.describeRepo", { repo: session.did });
+  const records = [];
+  for (const collection of collections.filter((c) => c.startsWith(NAMESPACE2))) {
+    let cursor;
+    do {
+      const page = await xrpc(
+        "com.atproto.repo.listRecords",
+        { repo: session.did, collection, limit: "100", ...cursor ? { cursor } : {} }
+      );
+      for (const r of page.records) records.push({ collection, rkey: r.uri.split("/").pop() });
+      cursor = page.cursor;
+    } while (cursor);
+  }
+  return records;
+}
+function resetDelete() {
+  pending = null;
+  $("delete").textContent = `[delete all records in ${NAMESPACE2}*]`;
+  $("cancel").hidden = true;
+}
+function render() {
+  $("signed-out").hidden = !!session;
+  $("signed-in").hidden = !session;
+  if (session) {
+    $("who").textContent = session.did;
+    xrpc("com.atproto.repo.describeRepo", { repo: session.did }).then(({ handle, handleIsCorrect }) => {
+      if (handle && handleIsCorrect !== false) $("who").textContent = `${handle} with ${session.did}`;
+    }).catch(() => {
+    });
+    $("browse").href = `https://pdsls.dev/at://${session.did}/${COLLECTION}`;
+  }
+}
+async function main() {
+  showMap(DEFAULT_LOCATION);
+  $("ask").onclick = () => askLocation().catch((err) => log("error: " + err.message));
+  if (location.origin !== new URL(CLIENT_ID).origin) {
+    log("open https://also.here/polka/ to sign in");
+    return;
+  }
+  const client = await BrowserOAuthClient.load({
+    clientId: CLIENT_ID,
+    handleResolver: "https://bsky.social"
+  });
+  const result = await client.init();
+  session = result?.session;
+  render();
+  $("login").onsubmit = async (e) => {
+    e.preventDefault();
+    const handle = $("handle").value.trim();
+    if (!handle) return;
+    log("redirecting...");
+    try {
+      await client.signIn(handle);
+    } catch (err) {
+      log("sign in failed: " + err.message);
+    }
+  };
+  $("write").onclick = async () => {
+    log("writing...");
+    const res = await session.fetchHandler("/xrpc/com.atproto.repo.createRecord", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        repo: session.did,
+        collection: COLLECTION,
+        record: { $type: COLLECTION, createdAt: (/* @__PURE__ */ new Date()).toISOString() }
+      })
+    });
+    const body = await res.json();
+    if (res.ok) done("wrote " + body.uri);
+    else log("error: " + JSON.stringify(body));
+  };
+  $("write-location").onclick = async () => {
+    try {
+      if (!here) {
+        log("press [ask for location] first");
+        return;
+      }
+      const pos = here;
+      log("writing location...");
+      const body = await xrpc("com.atproto.repo.createRecord", null, {
+        repo: session.did,
+        collection: COLLECTION,
+        record: {
+          $type: COLLECTION,
+          createdAt: (/* @__PURE__ */ new Date()).toISOString(),
+          // atproto records can't hold floats, so coordinates are strings
+          location: {
+            $type: "community.lexicon.location.geo",
+            latitude: pos.lat.toFixed(6),
+            longitude: pos.lng.toFixed(6)
+          }
+        }
+      });
+      done(`wrote location ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
+    } catch (err) {
+      log("error: " + err.message);
+    }
+  };
+  $("delete").onclick = async () => {
+    try {
+      if (!pending) {
+        log("counting records...");
+        const records2 = await listNamespaceRecords();
+        if (!records2.length) {
+          log(`no records in ${NAMESPACE2}*`);
+          return;
+        }
+        const counts = {};
+        for (const r of records2) counts[r.collection] = (counts[r.collection] || 0) + 1;
+        pending = records2;
+        $("delete").textContent = `[confirm: delete ${records2.length} records]`;
+        $("cancel").hidden = false;
+        log(Object.entries(counts).map(([c, n]) => `${c}: ${n}`).join("\n"));
+        return;
+      }
+      const records = pending;
+      resetDelete();
+      for (let i = 0; i < records.length; i += 100) {
+        log(`deleting ${i + 1}-${Math.min(i + 100, records.length)} of ${records.length}...`);
+        await xrpc("com.atproto.repo.applyWrites", null, {
+          repo: session.did,
+          writes: records.slice(i, i + 100).map(({ collection, rkey }) => ({ $type: "com.atproto.repo.applyWrites#delete", collection, rkey }))
+        });
+      }
+      done(`deleted ${records.length} records in ${NAMESPACE2}*`);
+    } catch (err) {
+      resetDelete();
+      const scope = /403|scope|Forbidden/i.test(err.message) ? "\nmissing permission: sign out and sign in again to grant delete access" : "";
+      log("error: " + err.message + scope);
+    }
+  };
+  $("cancel").onclick = () => {
+    resetDelete();
+    log("cancelled");
+  };
+  $("logout").onclick = async () => {
+    await session.signOut();
+    session = void 0;
+    render();
+    log("signed out");
+  };
+}
+main().catch((err) => log("error: " + err.message));
