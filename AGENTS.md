@@ -14,6 +14,7 @@ The project requirements and the table of contents are in [project.md](project.m
 
 - `docs/app.js` is generated. Edit `src/app.js`, then run `npm install && npm run build`, and commit both.
 - Keep the page styled as plain text.
+- Do not load a preview in a (headless) mobile browser to confirm changes. The user checks the page on their own devices.
 - Do not minify anything: no minified bundles, HTML, CSS, or worker code.
 - `npm run build` also stamps `docs/index.html` with `app.js?v=<hash>` so browsers pick up new builds.
 
