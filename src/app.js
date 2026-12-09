@@ -94,6 +94,7 @@ addEventListener("error", (e) => log("error: " + e.message));
 addEventListener("unhandledrejection", (e) => log("error: " + (e.reason?.message || e.reason)));
 
 async function main() {
+  log(""); // clear the "loading app.js..." message from index.html
   render(); // show the sign-in form right away, even if the OAuth client fails to load
   showMap(DEFAULT_LOCATION);
   $("ask").onclick = () => askLocation().catch((err) => log("error: " + err.message));

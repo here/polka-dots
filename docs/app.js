@@ -16784,6 +16784,7 @@ function render() {
 addEventListener("error", (e) => log("error: " + e.message));
 addEventListener("unhandledrejection", (e) => log("error: " + (e.reason?.message || e.reason)));
 async function main() {
+  log("");
   render();
   showMap(DEFAULT_LOCATION);
   $("ask").onclick = () => askLocation().catch((err) => log("error: " + err.message));
