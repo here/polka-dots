@@ -5,22 +5,24 @@
 <style>
   * { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; }
   body { font-family: monospace; line-height: 1.3; margin: 1ch; }
-  /* .l = one line of text (keeps double spaces); .gap = one blank line above */
+  /* .l = one line of text (keeps double spaces); .gap / .gap2 = one / two blank lines above */
   .l { white-space: pre-wrap; }
   .gap { margin-top: 1.3em; }
+  .gap2 { margin-top: 2.6em; }
   a, button, input { text-decoration: underline; cursor: pointer; }
   iframe { display: block; width: 100%; max-width: 80ch; height: 20rem; border: 1px dotted; }
   input { text-decoration: none; cursor: text; border-bottom: 1px dotted; width: 30ch; }
 </style>
 
 <div class="l"><a href="https://also.here/">[also.here]</a> / polka dots</div>
+<div class="l">Location logging example with atproto auth and data storage.</div>
 
-<form id="signed-out" class="gap" hidden>
+<form id="signed-out" class="gap2" hidden>
   <div class="l">handle: <input id="handle" placeholder="you.bsky.social" autocomplete="username"></div>
   <div class="l gap"><button>[sign in]</button></div>
 </form>
 
-<div id="signed-in" class="gap" hidden>
+<div id="signed-in" class="gap2" hidden>
   <div class="l">signed in as <span id="who"></span>  <button type="button" id="logout">[sign out]</button></div>
   <div class="l gap">pds namespace is here.also.polka  <a id="browse" target="_blank" rel="noopener">[browse records on pds]</a></div>
 </div>
@@ -32,13 +34,13 @@
   <div id="status" class="l">loading app.js...</div>
 </div>
 
-<div id="actions" class="gap" hidden>
+<div id="actions" class="gap2" hidden>
   <div class="l"><button id="write">[write timestamp]</button></div>
   <div class="l gap"><button id="write-location">[write location]</button></div>
   <div class="l gap"><button id="delete">[remove all]</button> from polka.example</div>
 </div>
 
-<div class="l gap"><button id="ask">[update location]</button></div>
+<div class="l gap2"><button id="ask">[update location]</button></div>
 
 <div class="l gap">location: <span id="where"></span></div>
 <iframe id="map" title="map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-118.246500,34.050200,-118.226500,34.062200&amp;layer=mapnik&amp;marker=34.0562,-118.2365"></iframe>
