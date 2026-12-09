@@ -80,12 +80,10 @@ function render() {
   $("signed-in").hidden = !session;
   if (session) {
     $("who").textContent = session.did;
-    $("browse").textContent = `[browse pds records for ${session.did}]`;
     xrpc("com.atproto.repo.describeRepo", { repo: session.did })
       .then(({ handle, handleIsCorrect }) => {
         if (handle && handleIsCorrect !== false) {
           $("who").textContent = `${handle} with ${session.did}`;
-          $("browse").textContent = `[browse pds records for ${handle}]`;
         }
       })
       .catch(() => {});
