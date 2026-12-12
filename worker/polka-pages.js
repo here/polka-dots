@@ -1,3 +1,4 @@
+// NOT IN USE: this worker is no longer deployed for also.here/polka*. Kept for reference and possible future use.
 // Serves https://also.here/polka* from the GitHub Pages site https://here.github.io/polka-dots/.
 export default {
   async fetch(req) {
