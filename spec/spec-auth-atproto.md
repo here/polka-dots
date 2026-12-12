@@ -48,12 +48,12 @@ A server is only needed if polka later wants longer sessions (a confidential cli
     "dpop_bound_access_tokens": true
   }
   ```
-- **Scopes:** request `atproto` plus fine-grained `repo:` permissions for only the polka record collections (see [spec-geo-data-structure.md](spec-geo-data-structure.md)). Avoid `transition:generic`. Private data needs `space:` scopes (see [spec-db-atproto-spaces.md](spec-db-atproto-spaces.md)).
+- **Scopes:** request `atproto` plus fine-grained `repo:` permissions for only the polka record collections (see [spec-data.md](spec-data.md)). Avoid `transition:generic`. Private data needs `space:` scopes (see [spec-db-atproto-spaces.md](spec-db-atproto-spaces.md)).
 - **Handle resolution:** browsers can't run DNS TXT lookups, so the SDK resolves handles over HTTPS through a handle resolver service. That service is someone else's infrastructure, not ours. Choose it carefully, because it learns which handles log in.
 - **Local development:** use the atproto localhost client_id (`http://localhost` with redirect to `http://127.0.0.1:<port>/`). The Authorization Server may or may not support this.
 
 ## Open questions
 
-- The record names under the `here.also.polka.*` namespace (see [spec-geo-data-structure.md](spec-geo-data-structure.md)).
+- The record names under the `here.also.polka.*` namespace (see [spec-data.md](spec-data.md)).
 - Which handle resolver to use.
 - Whether a 2-week maximum session is acceptable, or whether polka needs a server-backed confidential client.

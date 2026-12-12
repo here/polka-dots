@@ -1,6 +1,10 @@
-# geo data structure
+# data
 
 Part of the specs; see [spec.md](spec.md) for the full list.
+
+Sub-specs:
+
+- [spec-data-geojson.md](spec-data-geojson.md): GeoJSON
 
 ## Namespace (NSID)
 
