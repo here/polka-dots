@@ -160,6 +160,12 @@ async function main() {
             latitude: pos.lat.toFixed(6),
             longitude: pos.lng.toFixed(6),
           },
+          // the same point as a GeoJSON Point: [longitude, latitude], also as strings
+          geojson: {
+            $type: "community.lexicon.location.geojson",
+            type: "Point",
+            coordinates: [pos.lng.toFixed(6), pos.lat.toFixed(6)],
+          },
         },
       });
       done(`wrote location ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
