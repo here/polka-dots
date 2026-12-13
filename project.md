@@ -46,5 +46,5 @@ polka (https://also.here/polka) is a geosocial app. It lets people mark past, cu
 - The page is styled as plain text.
 
 ### Hosting
-- The app is served at https://also.here/polka, which forwards to the GitHub Pages site https://here.github.io/polka-dots/. See [AGENTS.md](AGENTS.md).
+- The app is served at https://also.here/polka by a worker managed by the also.here root project, which forwards to the GitHub Pages site https://here.github.io/polka-dots/. See [AGENTS.md](AGENTS.md).
 - The Cloudflare worker in [worker/](worker/) is no longer in use; it is kept for reference and possible future use.

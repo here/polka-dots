@@ -22,6 +22,6 @@ The project requirements and the table of contents are in [project.md](project.m
 
 - Domain: `also.here`. The app is hosted at https://also.here/polka.
 - GitHub Pages publishes the `docs/` folder on `main` of the `here/polka-dots` repo to https://here.github.io/polka-dots/. Only files in `docs/` are served.
-- https://also.here/polka is served from here.github.io/polka-dots/ through Cloudflare. `/polka` must redirect to `/polka/`, because relative URLs need the trailing slash. Responses should carry `Cache-Control: public, max-age=60, no-transform`; `no-transform` stops Cloudflare from injecting the cloudflareinsights analytics script.
+- https://also.here/polka is served from here.github.io/polka-dots/ by a Cloudflare worker that the also.here root project manages, not this repo. Changes to routing, redirects or headers are made there. `/polka` must redirect to `/polka/`, because relative URLs need the trailing slash. Responses should carry `Cache-Control: public, max-age=60, no-transform`; `no-transform` stops Cloudflare from injecting the cloudflareinsights analytics script.
 - The Cloudflare worker `polka-pages` is **no longer in use**. Its source stays in `worker/polka-pages.js` for reference and possible future use. Don't deploy it unless the user asks.
 - `docs/.nojekyll` turns off Jekyll, so any Markdown file in `docs/` is served as-is and never turned into an HTML page.
