@@ -16859,6 +16859,24 @@ async function main() {
       log("error: " + err.message);
     }
   };
+  $("write-geojson").onclick = async () => {
+    try {
+      const pos = here || DEFAULT_LOCATION;
+      log("writing geojson...");
+      const body = await xrpc("com.atproto.repo.createRecord", null, {
+        repo: session.did,
+        collection: COLLECTION,
+        record: {
+          $type: COLLECTION,
+          createdAt: (/* @__PURE__ */ new Date()).toISOString(),
+          geojson: geojsonFor(pos)
+        }
+      });
+      done(`wrote geojson ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
+    } catch (err) {
+      log("error: " + err.message);
+    }
+  };
   $("show-geojson").onclick = () => {
     const show = $("geojson").hidden;
     $("geojson").hidden = !show;

@@ -40,6 +40,7 @@ The `here.also.polka.example` collection holds two shapes:
 ```
 
 - The atproto data model has no floats, so coordinates are decimal strings. This follows `community.lexicon.location.geo`.
+- `[write geojson]` writes a third shape: `createdAt` plus only `geojson`, with no `location`.
 - `geojson` holds the same point as a GeoJSON Point (see [spec-data-geojson.md](spec-data-geojson.md)). GeoJSON puts longitude first. The coordinates are strings for the same no-floats reason, so this is GeoJSON-shaped rather than strictly valid GeoJSON, which requires numbers. The `$type` `community.lexicon.location.geojson` has not been checked against a published lexicon.
 - Coordinates are exact (6 decimal places, about 0.1 m). Coarser sharing, for example H3 cells (see [inspiration.md](../inspiration.md)), is still to be designed.
 - Public repo records are readable by anyone. An exact location written here is public; see [spec-db-atproto-spaces.md](spec-db-atproto-spaces.md) for private data.
