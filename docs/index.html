@@ -47,11 +47,12 @@
 <div class="l gap2"><button id="ask">[update location]</button></div>
 
 <div class="l gap">location: <span id="where"></span></div>
-<iframe id="map" title="map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-118.246500,34.050200,-118.226500,34.062200&amp;layer=mapnik&amp;marker=34.0562,-118.2365"></iframe>
+<!-- app.js loads the map after it starts (data-src is the default, used if app.js fails to load) -->
+<iframe id="map" title="map" data-src="https://www.openstreetmap.org/export/embed.html?bbox=-118.246500,34.050200,-118.226500,34.062200&amp;layer=mapnik&amp;marker=34.0562,-118.2365"></iframe>
 <div class="l"><a id="osm" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=34.0562&amp;mlon=-118.2365#map=17/34.0562/-118.2365">[open in openstreetmap.org]</a></div>
 
 <div class="l gap"><a href="https://github.com/here/polka-dots" target="_blank" rel="noopener">[source on github]</a></div>
 
 <div class="l gap">for more info see <a href="https://also.here/">[also.here]</a> and <a href="https://geosocial.here/">[geosocial.here]</a></div>
 
-<script type="module" onerror="var s=document.getElementById('status');s.textContent='error: app.js failed to load';s.hidden=false;document.getElementById('updates').hidden=false" src="app.js?v=2c79c2841d"></script>
+<script type="module" onerror="var s=document.getElementById('status');s.textContent='error: app.js failed to load';s.hidden=false;document.getElementById('updates').hidden=false;var m=document.getElementById('map');m.src=m.dataset.src" src="app.js?v=3873b0ce7a"></script>

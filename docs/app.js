@@ -16731,10 +16731,23 @@ var geojsonFor = ({ lat, lng }) => ({
 function showGeojson() {
   $("geojson").textContent = JSON.stringify(geojsonFor(here || DEFAULT_LOCATION), null, 2);
 }
+var mapUrl = "";
+var mapStarted = false;
+var mapLoaded = "";
+function loadMapFrame() {
+  if (!mapStarted || mapUrl === mapLoaded) return;
+  mapLoaded = mapUrl;
+  $("map").src = mapUrl;
+}
+function startMap() {
+  mapStarted = true;
+  loadMapFrame();
+}
 function showMap({ lat, lng, label }) {
   const dLat = 6e-3, dLng = 0.01;
   const bbox = [lng - dLng, lat - dLat, lng + dLng, lat + dLat].map((n) => n.toFixed(6)).join(",");
-  $("map").src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lng}`;
+  mapUrl = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lng}`;
+  loadMapFrame();
   $("osm").href = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=17/${lat}/${lng}`;
   $("where").textContent = `${lat.toFixed(6)}, ${lng.toFixed(6)} (${label})`;
   showGeojson();
@@ -16906,4 +16919,5 @@ async function main() {
     log("signed out");
   };
 }
-main().catch((err) => log("error: " + err.message));
+main().catch((err) => log("error: " + err.message)).finally(startMap);
+setTimeout(startMap, 3e3);
