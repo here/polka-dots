@@ -16723,12 +16723,21 @@ var done = (msg) => {
 var DEFAULT_LOCATION = { lat: 34.0562, lng: -118.2365, label: "default: union station, los angeles" };
 var session;
 var here = null;
+var geojsonFor = ({ lat, lng }) => ({
+  $type: "community.lexicon.location.geojson",
+  type: "Point",
+  coordinates: [lng.toFixed(6), lat.toFixed(6)]
+});
+function showGeojson() {
+  $("geojson").textContent = JSON.stringify(geojsonFor(here || DEFAULT_LOCATION), null, 2);
+}
 function showMap({ lat, lng, label }) {
   const dLat = 6e-3, dLng = 0.01;
   const bbox = [lng - dLng, lat - dLat, lng + dLng, lat + dLat].map((n) => n.toFixed(6)).join(",");
   $("map").src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lng}`;
   $("osm").href = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=17/${lat}/${lng}`;
   $("where").textContent = `${lat.toFixed(6)}, ${lng.toFixed(6)} (${label})`;
+  showGeojson();
 }
 function askLocation() {
   return new Promise((resolve, reject) => {
@@ -16842,17 +16851,18 @@ async function main() {
             longitude: pos.lng.toFixed(6)
           },
           // the same point as a GeoJSON Point: [longitude, latitude], also as strings
-          geojson: {
-            $type: "community.lexicon.location.geojson",
-            type: "Point",
-            coordinates: [pos.lng.toFixed(6), pos.lat.toFixed(6)]
-          }
+          geojson: geojsonFor(pos)
         }
       });
       done(`wrote location ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
     } catch (err) {
       log("error: " + err.message);
     }
+  };
+  $("show-geojson").onclick = () => {
+    const show = $("geojson").hidden;
+    $("geojson").hidden = !show;
+    $("show-geojson").textContent = show ? "[hide geojson]" : "[show geojson]";
   };
   $("delete").onclick = async () => {
     try {

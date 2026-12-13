@@ -42,6 +42,7 @@ polka (https://also.here/polka) is a geosocial app. It lets people mark past, cu
 - Signed-in users can write a test record to `here.also.polka.example` that contains only a timestamp (`createdAt`).
 - Anyone can press `[update location]` to ask the browser for their current location. An OpenStreetMap view shows it, and defaults to Union Station, Los Angeles.
 - Signed-in users can write the location shown on the map (their current location, or the Union Station default if they haven't pressed `[update location]`) to `here.also.polka.example`: `createdAt`, `location` (`community.lexicon.location.geo`, with latitude and longitude as strings), and `geojson` (`community.lexicon.location.geojson`, a GeoJSON Point with `[longitude, latitude]` as strings).
+- Under `[write location]`, `[show geojson]` toggles a fixed-width block showing the `geojson` value for the location on the map, the same value `[write location]` writes. It follows the map when `[update location]` is pressed.
 - Signed-in users can remove all their `here.also.polka.example` records in one click, with no confirmation step.
 - The page is styled as plain text.
 
