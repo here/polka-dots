@@ -28,12 +28,15 @@ const DEFAULT_LOCATION = { lat: 34.0562, lng: -118.2365, label: "default: union 
 let session;
 let here = null; // { lat, lng, accuracy } from the browser, once asked
 
-// The location as a GeoJSON Point: [longitude, latitude]. atproto records can't hold floats,
-// so the coordinates are strings. Written by [write location] and shown by [show geojson].
+// The location as a community.lexicon.location.geojson object holding a GeoJSON Point:
+// [longitude, latitude]. atproto records can't hold floats, so the coordinates are strings.
+// Written as the record's `location` by [write geojson], and shown by [show geojson].
 const geojsonFor = ({ lat, lng }) => ({
   $type: "community.lexicon.location.geojson",
-  type: "Point",
-  coordinates: [lng.toFixed(6), lat.toFixed(6)],
+  geojson: {
+    type: "Point",
+    coordinates: [lng.toFixed(6), lat.toFixed(6)],
+  },
 });
 
 // Keep the [show geojson] block in step with the location on the map.
@@ -191,8 +194,6 @@ async function main() {
             latitude: pos.lat.toFixed(6),
             longitude: pos.lng.toFixed(6),
           },
-          // the same point as a GeoJSON Point: [longitude, latitude], also as strings
-          geojson: geojsonFor(pos),
         },
       });
       done(`wrote location ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
@@ -201,7 +202,7 @@ async function main() {
     }
   };
 
-  // createdAt plus only the GeoJSON Point for the location on the map (no community.lexicon.location.geo)
+  // createdAt plus the location on the map as community.lexicon.location.geojson (instead of .geo)
   $("write-geojson").onclick = async () => {
     try {
       const pos = here || DEFAULT_LOCATION;
@@ -212,7 +213,7 @@ async function main() {
         record: {
           $type: COLLECTION,
           createdAt: new Date().toISOString(),
-          geojson: geojsonFor(pos),
+          location: geojsonFor(pos),
         },
       });
       done(`wrote geojson ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);

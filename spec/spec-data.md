@@ -16,7 +16,7 @@ polka records use the NSID prefix **`here.also.polka`**, for example `here.also.
 
 ## Example record (current)
 
-The `here.also.polka.example` collection holds three shapes (the third, from `[write geojson]`, is described below):
+The `here.also.polka.example` collection holds three shapes: a timestamp, a `community.lexicon.location.geo` location from `[write location]`, and a `community.lexicon.location.geojson` location from `[write geojson]`.
 
 ```json
 { "$type": "here.also.polka.example", "createdAt": "2026-12-09T20:00:00.000Z" }
@@ -30,18 +30,27 @@ The `here.also.polka.example` collection holds three shapes (the third, from `[w
     "$type": "community.lexicon.location.geo",
     "latitude": "34.056200",
     "longitude": "-118.236500"
-  },
-  "geojson": {
+  }
+}
+```
+
+```json
+{
+  "$type": "here.also.polka.example",
+  "createdAt": "2026-12-09T20:00:00.000Z",
+  "location": {
     "$type": "community.lexicon.location.geojson",
-    "type": "Point",
-    "coordinates": ["-118.236500", "34.056200"]
+    "geojson": {
+      "type": "Point",
+      "coordinates": ["-118.236500", "34.056200"]
+    }
   }
 }
 ```
 
 - The atproto data model has no floats, so coordinates are decimal strings. This follows `community.lexicon.location.geo`.
-- `[write geojson]` writes a third shape: `createdAt` plus only `geojson`, with no `location`.
-- `geojson` holds the same point as a GeoJSON Point (see [spec-data-geojson.md](spec-data-geojson.md)). GeoJSON puts longitude first. The coordinates are strings for the same no-floats reason, so this is GeoJSON-shaped rather than strictly valid GeoJSON, which requires numbers. The `$type` `community.lexicon.location.geojson` has not been checked against a published lexicon.
+- In both location shapes, `location` is a typed object, and its `$type` says which kind it is.
+- In the `community.lexicon.location.geojson` shape, `location.geojson` holds the point as a GeoJSON Point (see [spec-data-geojson.md](spec-data-geojson.md)). GeoJSON puts longitude first. The coordinates are strings for the same no-floats reason, so this is GeoJSON-shaped rather than strictly valid GeoJSON, which requires numbers. The `$type` `community.lexicon.location.geojson` has not been checked against a published lexicon.
 - Coordinates are exact (6 decimal places, about 0.1 m). Coarser sharing, for example H3 cells (see [inspiration.md](../inspiration.md)), is still to be designed.
 - Public repo records are readable by anyone. An exact location written here is public; see [spec-db-atproto-spaces.md](spec-db-atproto-spaces.md) for private data.
 

@@ -16725,8 +16725,10 @@ var session;
 var here = null;
 var geojsonFor = ({ lat, lng }) => ({
   $type: "community.lexicon.location.geojson",
-  type: "Point",
-  coordinates: [lng.toFixed(6), lat.toFixed(6)]
+  geojson: {
+    type: "Point",
+    coordinates: [lng.toFixed(6), lat.toFixed(6)]
+  }
 });
 function showGeojson() {
   $("geojson").textContent = JSON.stringify(geojsonFor(here || DEFAULT_LOCATION), null, 2);
@@ -16862,9 +16864,7 @@ async function main() {
             $type: "community.lexicon.location.geo",
             latitude: pos.lat.toFixed(6),
             longitude: pos.lng.toFixed(6)
-          },
-          // the same point as a GeoJSON Point: [longitude, latitude], also as strings
-          geojson: geojsonFor(pos)
+          }
         }
       });
       done(`wrote location ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
@@ -16882,7 +16882,7 @@ async function main() {
         record: {
           $type: COLLECTION,
           createdAt: (/* @__PURE__ */ new Date()).toISOString(),
-          geojson: geojsonFor(pos)
+          location: geojsonFor(pos)
         }
       });
       done(`wrote geojson ${pos.lat.toFixed(6)}, ${pos.lng.toFixed(6)} ${body.uri}`);
