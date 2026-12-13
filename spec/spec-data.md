@@ -16,7 +16,7 @@ polka records use the NSID prefix **`here.also.polka`**, for example `here.also.
 
 ## Example record (current)
 
-The `here.also.polka.example` collection holds two shapes:
+The `here.also.polka.example` collection holds three shapes (the third, from `[write geojson]`, is described below):
 
 ```json
 { "$type": "here.also.polka.example", "createdAt": "2026-12-09T20:00:00.000Z" }
